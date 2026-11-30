@@ -1,0 +1,59 @@
+{
+  "item_id": "retail_005_synth",
+  "problem_id": "retail_005",
+  "problem_statement": "**Problem Statement:**\n\nA structural challenge is emerging in the retail logistics domain, characterized by a mismatch between labor supply and demand, driven by increasing automation and changing workforce dynamics. The core issue lies in a queuing problem, where a growing demand for warehouse labor (customers seeking to fill positions) is met with a limited supply of skilled workers (job applicants), resulting in a persistent labor shortage. This shortage is exacerbated by an information asymmetry, where workers lack clear communication about the impact of automation on their job prospects, and an incentive mismatch, where low wages and limited benefits make it difficult to attract and retain skilled labor. As automation transitions forward, this structural challenge may worsen, requiring a coordinated effort to address the underlying dynamics driving the labor shortage.",
+  "gold_mapping": {
+    "analogy_id": "retail_005_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the concept of 'niche construction' can be applied to the warehouse labor shortage. When a species (in this case, skilled workers) is displaced by a changing environment (automation), a mismatch arises between the supply of that species and the demand for its services.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "niche construction",
+        "target_element": "warehouse labor shortage in retail logistics",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both involve a change in the environment (automation) leading to a shortage of skilled workers."
+      },
+      {
+        "source_element": "mismatch between supply and demand",
+        "target_element": "labor shortage in retail logistics",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both cases, a mismatch between supply and demand leads to a shortage of skilled workers."
+      },
+      {
+        "source_element": "information asymmetry",
+        "target_element": "information asymmetry in retail logistics",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both cases, a lack of clear communication contributes to the shortage."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

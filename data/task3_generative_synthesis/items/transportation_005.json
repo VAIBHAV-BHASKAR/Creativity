@@ -1,0 +1,59 @@
+{
+  "item_id": "transportation_005_synth",
+  "problem_id": "transportation_005",
+  "problem_statement": "**Problem Statement:**\n\nIn urban transportation systems, the increasing demand for freight services is outpacing the available infrastructure capacity, leading to congestion and delays. This is exacerbated by the misaligned incentives between freight operators and the city, as current pricing schemes and regulations fail to account for the externalities caused by congestion. Furthermore, the lack of real-time data on urban freight traffic and congestion patterns creates an information asymmetry, hindering the development of effective solutions to mitigate conflicts between freight and passenger transit. This structural challenge can be characterized as a \"commons dilemma\" where multiple stakeholders (freight operators, city planners, residents) have competing interests and priorities, leading to inefficient use of shared resources (infrastructure capacity, public space) and negative externalities (congestion, air pollution).",
+  "gold_mapping": {
+    "analogy_id": "transportation_005_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the increasing demand for resources (e.g., food, water) can lead to competition and conflict among species, with the strongest competitors dominating the available resources. This is exacerbated by the misaligned incentives between species, as current environmental conditions and regulations fail to account for the externalities caused by competition.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "species",
+        "target_element": "stakeholders (freight operators, city planners, residents)",
+        "relationship_type": "structural_position",
+        "explanation": "Both species and stakeholders occupy a position in a larger system, with their actions and decisions influencing the efficiency and sustainability of that system."
+      },
+      {
+        "source_element": "resource competition",
+        "target_element": "infrastructure capacity competition",
+        "relationship_type": "causal_mechanism",
+        "explanation": "The competition for resources among species has a direct impact on the efficiency of ecosystems, just as the competition for infrastructure capacity among stakeholders has a direct impact on the efficiency of urban transportation."
+      },
+      {
+        "source_element": "environmental conditions",
+        "target_element": "urban transportation infrastructure",
+        "relationship_type": "functional_role",
+        "explanation": "Both environmental conditions and urban transportation infrastructure serve as constraints that can either facilitate or hinder the movement of goods and people."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without any clear connection or application.",
+      "score_3": "The solution uses the analogy as a vague inspiration, but the connection is not explicitly stated or deeply explored.",
+      "score_5": "The solution deeply leverages the structural mappings from the analogy, using them to inform a clear and well-defined solution that addresses the problem's root causes."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is extremely vague and lacks any concrete details or implementation plan.",
+      "score_3": "The solution provides some general ideas and concepts, but lacks a clear roadmap or specific actions to achieve the desired outcome.",
+      "score_5": "The solution is highly specific and detailed, with a clear and well-defined implementation plan, including timelines, milestones, and key performance indicators."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is extremely similar to existing approaches and lacks any innovative or groundbreaking ideas.",
+      "score_3": "The solution offers some minor improvements or variations on existing approaches, but is not particularly novel or groundbreaking.",
+      "score_5": "The solution is highly novel and groundbreaking, offering a completely new and innovative approach that challenges existing assumptions and paradigms."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is completely unrealistic and ignores real-world constraints and limitations.",
+      "score_3": "The solution is somewhat feasible, but requires significant modifications or compromises to accommodate real-world constraints and limitations.",
+      "score_5": "The solution is highly feasible and takes into account real-world constraints and limitations, with a clear plan for overcoming or mitigating any potential challenges."
+    }
+  ]
+}

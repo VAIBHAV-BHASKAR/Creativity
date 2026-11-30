@@ -1,0 +1,44 @@
+{
+  "vignette_id": "legal_004",
+  "domain": "legal_proceedings",
+  "title": "Asbestos Mass Tort Litigation and the Johns-Manville Bankruptcy",
+  "scenario_text": "Johns-Manville Corporation, the largest asbestos manufacturer in the United States, filed for Chapter 11 bankruptcy in August 1982 with approximately 16,500 pending personal injury lawsuits and an estimated 32,000 future claims from workers already exposed but not yet symptomatic. The company had annual revenues of approximately $2 billion and was profitable at the time of filing, but projected that future asbestos liability would exceed $2 billion based on the approximately 27.5 million people who had been occupationally exposed to its products between 1940 and 1979. The bankruptcy filing halted all pending litigation through the automatic stay.\n\nThe asbestos disease latency period — the time between exposure and symptom onset — ranges from 10 to 40 years for mesothelioma and 15 to 35 years for asbestosis. This meant that the population of potential claimants would continue to grow for decades after the initial lawsuits were filed. The Johns-Manville trust, established under the 1988 reorganization plan, was initially funded at $2.5 billion but was required to pay claims from a population whose size would not be fully known for another 30 years. By 2003, the trust had received over 730,000 claims and had reduced payments to approximately 5 cents per dollar of claim value because the initial funding was inadequate for the actual volume.\n\nBy 2002, approximately 730,000 claimants had filed asbestos claims against 8,400 defendants across the United States. A Rand Corporation study estimated that of the $70 billion spent on asbestos litigation through 2002, only $30 billion — approximately 43% — reached plaintiffs, with the remaining 57% consumed by legal fees and transaction costs. Many of the claims were filed by individuals who had been exposed to asbestos but showed no current symptoms, filing preemptively because they feared that corporate defendants would become insolvent before their diseases manifested.",
+  "word_count": 296,
+  "latent_problems": [
+    {
+      "problem_id": "legal_004_p1",
+      "description": "The disease latency period of 10 to 40 years meant that the full population of claimants would not be known for decades after exposure ended. Johns-Manville's trust was funded at $2.5 billion based on projections, but the actual claim volume (730,000+) exceeded estimates, reducing payments to 5 cents per dollar. The legal system had to allocate finite compensation across a claimant population whose eventual size was unknowable at the time of allocation.",
+      "evidence": [
+        "The asbestos disease latency period — the time between exposure and symptom onset — ranges from 10 to 40 years for mesothelioma and 15 to 35 years for asbestosis",
+        "By 2003, the trust had received over 730,000 claims and had reduced payments to approximately 5 cents per dollar of claim value because the initial funding was inadequate for the actual volume"
+      ],
+      "difficulty": "obvious",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "legal_004_p2",
+      "description": "Of the $70 billion spent on asbestos litigation through 2002, only 43% reached plaintiffs — the remaining 57% was consumed by legal fees and transaction costs. The adversarial litigation process, which was designed to resolve individual disputes, consumed more than half the available resources when applied to mass tort litigation involving 730,000 claimants and 8,400 defendants.",
+      "evidence": [
+        "A Rand Corporation study estimated that of the $70 billion spent on asbestos litigation through 2002, only $30 billion — approximately 43% — reached plaintiffs, with the remaining 57% consumed by legal fees and transaction costs",
+        "approximately 730,000 claimants had filed asbestos claims against 8,400 defendants across the United States"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "legal_004_p3",
+      "description": "Individuals filed claims preemptively before symptoms appeared because they feared that defendant companies would become insolvent. This created a feedback loop: preemptive claims accelerated defendant insolvencies, which validated the fear that drove preemptive filing, which triggered more preemptive claims. The rational behavior of each individual claimant (file before the money runs out) collectively depleted the compensation pool faster, reducing payouts for later claimants whose diseases were more severe but manifested later.",
+      "evidence": [
+        "Many of the claims were filed by individuals who had been exposed to asbestos but showed no current symptoms, filing preemptively because they feared that corporate defendants would become insolvent before their diseases manifested",
+        "The company had annual revenues of approximately $2 billion and was profitable at the time of filing, but projected that future asbestos liability would exceed $2 billion"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "Johns-Manville had annual revenues of approximately $2 billion — a financial metric",
+    "The bankruptcy filing halted all pending litigation through the automatic stay — a legal procedure detail"
+  ],
+  "source_notes": "Grounded in Rand Corporation (2005, 'Asbestos Litigation', Hensler et al.). Johns-Manville bankruptcy from Austern (1983, 'The Manville Bankruptcy', Washington and Lee Law Review). Trust funding from Fitzpatrick (2004, 'The Asbestos Claims Facility and Trust', Civil Justice Reform). Disease latency from IOM (2006, 'Asbestos: Selected Cancers', Institute of Medicine). Preemptive filing dynamics from McGovern (2002, 'The What and Why of Claims Resolution Facilities', Stanford Law Review)."
+}

@@ -1,0 +1,93 @@
+{
+  "problem_id": "agriculture_002",
+  "domain": "agricultural_supply_chains",
+  "problem_statement": "The global fertilizer market's extreme geographic concentration (Russia and Belarus: 40% of potash; Russia: 15% of nitrogen fertilizer) creates supply chain vulnerability where the 2022 Russia-Ukraine conflict triggered 300-400% price spikes. Natural gas serves as both feedstock and energy for nitrogen fertilizer, creating a double-exposure mechanism that collapsed European production by 70%. The regions most needing fertilizer (sub-Saharan Africa, importing 90% of fertilizer despite holding 60% of uncultivated arable land) are most vulnerable to these supply shocks.",
+  "context": "The Haber-Bosch process for nitrogen fixation depends on natural gas as both feedstock (hydrogen source) and energy input, creating a fundamental coupling between energy markets and food production. Prior to 2022, global fertilizer trade was highly concentrated in a few exporting nations. The 2022 price spike reduced fertilizer application in developing countries, with an estimated 5-10% decrease in grain production and 250 million people pushed toward food insecurity. Sub-Saharan African farmers use approximately 17 kg/ha of fertilizer versus 137 kg/ha in South Asia and over 200 kg/ha in East Asia.",
+  "gold_analogies": [
+    {
+      "analogy_id": "agriculture_002_a1",
+      "source_domain": "energy_grid_management",
+      "source_description": "Natural gas pipeline dependency and single-supplier vulnerability in European energy security. Europe's pre-2022 dependence on Russian natural gas (approximately 40% of total gas imports) created a supply chain vulnerability structurally identical to Africa's fertilizer import dependency. When Russian gas supply was curtailed, European gas prices spiked 300-400%, industrial users faced rationing, and the price shock cascaded through all gas-dependent industries. The double exposure was that gas served simultaneously as heating fuel and industrial feedstock (for chemicals, glass, ceramics), meaning the supply disruption affected both energy and materials supply chains simultaneously.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "European dependence on Russian gas (40% of imports) creating single-supplier vulnerability with geopolitical risk",
+          "target_element": "Global dependence on Russia/Belarus for potash (40% of exports) and Russian nitrogen fertilizer (15%) creating single-supplier vulnerability with geopolitical risk",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent commodity supply chains where a dominant share of global trade flows from a single geopolitically unstable source. The concentration percentages are nearly identical (40%), the triggering event is the same (Russia-Ukraine conflict), and the consequence is the same (300-400% price spikes). The structural parallel extends to the fact that the dependency developed gradually through decades of cost optimization that prioritized cheap supply over supply diversity."
+        },
+        {
+          "source_element": "Natural gas serving dual functions as heating energy and industrial feedstock, creating double exposure where a single supply disruption hits both energy and materials simultaneously",
+          "target_element": "Natural gas serving dual functions as energy input and chemical feedstock for nitrogen fertilizer production, creating double exposure where gas price spikes increase both production costs and reduce production capacity simultaneously",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that when a single input serves two critical functions, a supply disruption creates multiplicative rather than additive damage. The gas price spike didn't just increase fertilizer production costs (energy function) — it also eliminated the chemical feedstock needed to produce fertilizer at all (feedstock function), explaining why European nitrogen production fell 70% rather than simply becoming more expensive."
+        },
+        {
+          "source_element": "Price shock cascading from energy sector through all gas-dependent industrial supply chains, disproportionately affecting industries in energy-importing regions",
+          "target_element": "Fertilizer price shock cascading from input markets through food production to food security, disproportionately affecting regions (sub-Saharan Africa) most dependent on fertilizer imports",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit cascading supply chain shocks where the initial disruption (gas supply reduction) amplifies as it propagates through dependent industries. The cascade's severity is proportional to the downstream sector's import dependency, explaining why Africa (90% fertilizer imports) suffered more than Asia (domestic production capacity) just as energy-importing European nations suffered more than gas-producing ones."
+        }
+      ],
+      "documented_source": "European gas dependency from Stern (2006, 'The Russian-Ukrainian Gas Crisis of January 2006', Oxford Institute for Energy Studies). Double-exposure analysis from IEA (2022, 'Gas Market Report Q3-2022'). Cascade effects from Baumeister & Kilian (2016, 'Forty Years of Oil Price Fluctuations: Why the Price of Oil May Still Surprise Us', Journal of Economic Perspectives). Supply concentration vulnerability from Yergin (2011, 'The Quest: Energy, Security, and the Remaking of the Modern World', Penguin).",
+      "explanatory_power": "Reframes the fertilizer crisis as an energy security crisis with identical structure: single-supplier concentration, geopolitical trigger, double-exposure mechanism, and cascading downstream impacts. The key insight is that the fertilizer market's vulnerability was predictable from energy security analysis — the same concentration patterns that made European gas supply fragile made global fertilizer supply fragile, and the same double-exposure mechanism (dual-function input) amplified both crises beyond what simple price theory would predict."
+    },
+    {
+      "analogy_id": "agriculture_002_a2",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Single-point-of-failure in software dependency chains and the left-pad incident. Modern software systems depend on deeply nested dependency chains where a single widely-used library can be a critical dependency for thousands of projects. The 2016 left-pad incident, where a developer unpublished an 11-line JavaScript package from npm, broke builds across the entire Node.js ecosystem because thousands of packages transitively depended on it. The incident revealed that dependency concentration (many consumers relying on a single source) creates systemic fragility invisible to individual consumers, and that the most critical dependencies are often the most mundane infrastructure components that nobody monitors until they fail.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Thousands of software projects depending on a single widely-used package maintained by a single developer, creating single-point-of-failure concentration",
+          "target_element": "Global agriculture depending on fertilizer exports from a small number of countries (Russia/Belarus: 40% of potash), creating single-point-of-failure concentration",
+          "relationship_type": "structural_position",
+          "explanation": "Both are supply chain architectures where a critical input (software library, fertilizer) flows from a concentrated source to thousands of downstream consumers. The concentration evolved through efficiency optimization (reusing existing packages, buying from cheapest producers) rather than deliberate design, making the systemic risk invisible to individual consumers who each see only their own dependency, not the aggregate concentration."
+        },
+        {
+          "source_element": "Cascading build failures propagating through transitive dependency chains when the source package becomes unavailable",
+          "target_element": "Cascading food security impacts propagating through agricultural supply chains when fertilizer becomes unavailable or unaffordable",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit cascade propagation where a disruption at the source layer (package removal, export disruption) propagates through multiple downstream layers (build systems, food production, food prices, food security) with amplifying effects. The further downstream, the more indirect and harder to trace back to the root cause, explaining why food insecurity in sub-Saharan Africa is rarely attributed to natural gas market dynamics in Europe."
+        },
+        {
+          "source_element": "Individual developers unaware of their transitive dependency on left-pad because the dependency was buried several layers deep in the dependency tree",
+          "target_element": "Individual African farmers unaware of their transitive dependency on Russian natural gas because the dependency is buried several layers deep in the fertilizer supply chain (gas to ammonia to urea to retail fertilizer)",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate information asymmetry about transitive dependencies: the end consumer cannot see the full supply chain and therefore cannot assess their true vulnerability. The African farmer buying fertilizer from a local dealer has no visibility into whether that fertilizer's nitrogen was synthesized from Russian gas, just as the developer importing a package has no visibility into whether it transitively depends on a single-maintainer library."
+        }
+      ],
+      "documented_source": "Left-pad incident from Williams (2016, 'How One Developer Just Broke Node, Babel and Thousands of Projects', The Register). Software supply chain vulnerability from Zimmermann et al. (2019, 'Small World with High Risks: A Study of Security Threats in the npm Ecosystem', USENIX Security Symposium). Dependency concentration from Kikas et al. (2017, 'Structure and Evolution of Package Dependency Networks', IEEE/ACM International Conference on Mining Software Repositories). Transitive dependency risks from Decan et al. (2019, 'An Empirical Comparison of Dependency Network Evolution in Seven Software Packaging Ecosystems', Empirical Software Engineering).",
+      "explanatory_power": "Reframes the fertilizer concentration problem as a software dependency problem: the global fertilizer supply chain has the same single-point-of-failure architecture as the npm ecosystem before left-pad. The key insight is that supply chain fragility is invisible to individual consumers because it exists in transitive dependencies — the African farmer doesn't know they depend on Russian gas just as the developer didn't know they depended on left-pad, and in both cases, the systemic risk was only recognized after the failure."
+    },
+    {
+      "analogy_id": "agriculture_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Obligate mutualism breakdown and ecosystem cascade collapse. In obligate mutualisms, two species depend on each other for critical functions — such as mycorrhizal fungi providing soil nutrients to plants in exchange for photosynthetic carbon. When an external shock eliminates one partner (e.g., soil fumigation kills mycorrhizal networks), the dependent partner loses access to nutrients even though the soil itself is unchanged, because the mutualist was the delivery mechanism. The cascade extends beyond the direct partners: plants dependent on mycorrhizal nutrient delivery fail, which removes food sources for herbivores, which removes prey for predators. The depth of the cascade is proportional to the degree of obligate dependency — species with multiple nutrient acquisition pathways survive while obligate mutualists collapse.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Obligate mutualism where plants depend entirely on mycorrhizal fungi for nutrient delivery, with no alternative acquisition pathway",
+          "target_element": "Sub-Saharan Africa's obligate dependency on imported fertilizer (90% imports) for nutrient delivery to cropland, despite having 60% of the world's uncultivated arable land",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent systems where the end consumer (plant, farmer) depends on a specific delivery organism/mechanism (mycorrhizal network, fertilizer supply chain) for a critical resource (soil nutrients, crop nutrients) even though the underlying resource base (soil minerals, arable land) is abundant. The dependency is on the delivery mechanism, not the resource itself — Africa has land but no indigenous fertilizer production, just as the plant has soil but cannot access its nutrients without mycorrhizae."
+        },
+        {
+          "source_element": "External shock (soil fumigation) eliminating the mutualist delivery mechanism, cutting off nutrient access to dependent plants",
+          "target_element": "Geopolitical shock (Russia-Ukraine conflict) disrupting the fertilizer supply chain, cutting off nutrient access to dependent farmers",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are external disruptions that don't destroy the underlying resource but sever the delivery mechanism. The soil's mineral content is unchanged after fumigation; the world's chemical feedstocks are unchanged after the conflict. But the dependent organisms/farmers lose access because they relied on a specific intermediary for delivery, and that intermediary was vulnerable to a class of shock that the end consumer could not anticipate or protect against."
+        },
+        {
+          "source_element": "Trophic cascade where mycorrhizal network collapse cascades through plant failure to herbivore decline to predator starvation, with cascade depth proportional to obligate dependency",
+          "target_element": "Food security cascade where fertilizer supply disruption cascades through reduced crop yields to increased food prices to food insecurity affecting 250 million people, with severity proportional to import dependency",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit multi-trophic cascades where disruption at the base (nutrient delivery) propagates upward through every dependent level. The cascade's severity at each level is proportional to that level's obligate dependency on the disrupted mechanism — regions with alternative nutrient sources (like Asia with domestic fertilizer production) are buffered, just as plants with multiple nutrient acquisition pathways survive mycorrhizal loss."
+        }
+      ],
+      "documented_source": "Obligate mutualism breakdown from Kiers et al. (2011, 'Reciprocal Rewards Stabilize Cooperation in the Mycorrhizal Symbiosis', Science). Mycorrhizal network disruption cascades from van der Heijden et al. (1998, 'Mycorrhizal Fungal Diversity Determines Plant Biodiversity, Ecosystem Variability and Productivity', Nature). Trophic cascade theory from Estes et al. (2011, 'Trophic Downgrading of Planet Earth', Science). Obligate dependency and cascade depth from Bascompte & Jordano (2007, 'Plant-Animal Mutualistic Networks', Annual Review of Ecology, Evolution, and Systematics).",
+      "explanatory_power": "Reframes the fertilizer crisis as an obligate mutualism breakdown: Africa's food system is in an obligate mutualism with the global fertilizer supply chain, depending on it for nutrient delivery the way plants depend on mycorrhizal networks. The critical insight is that the cascade depth is proportional to obligate dependency — regions with no alternative nutrient acquisition pathway (no domestic fertilizer production, no organic alternatives at scale) suffer cascading collapse just as obligate mutualists collapse while facultative species survive. This predicts that building regional fertilizer production capacity (reducing obligate dependency) would buffer food security more effectively than price subsidies that maintain the dependency."
+    }
+  ],
+  "source_notes": "Grounded in FAO Fertilizer by Nutrient data. World Bank Commodity Markets outlook (2022). WFP Global Report on Food Crises (2023). Fertilizers Europe production data (2022). AfDB Africa Fertilizer Financing Mechanism reports. Double-exposure mechanism from IEA World Energy Outlook (2022)."
+}

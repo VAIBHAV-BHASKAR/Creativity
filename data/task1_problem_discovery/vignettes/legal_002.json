@@ -1,0 +1,44 @@
+{
+  "vignette_id": "legal_002",
+  "domain": "legal_proceedings",
+  "title": "FBI Microscopic Hair Analysis Review: Forensic Science Failure at Scale",
+  "scenario_text": "In 2015, the FBI and the Department of Justice acknowledged that FBI forensic examiners had provided flawed testimony in at least 257 of 268 cases reviewed in which microscopic hair analysis was used to link defendants to crime scenes. The review, conducted jointly by the FBI, the Innocence Project, and the National Association of Criminal Defense Lawyers, examined trial transcripts from cases tried before the year 2000. Examiners had overstated the significance of hair matches in 95% of reviewed cases, including 32 cases in which defendants were sentenced to death and 14 in which defendants had already been executed or died in prison.\n\nMicroscopic hair comparison had been presented in courtrooms as scientifically reliable identification evidence since the 1970s, with FBI examiners testifying that hair samples could be positively matched to specific individuals. However, a 2009 report by the National Academy of Sciences found that microscopic hair analysis lacked standardized protocols, had no established error rates, and could not reliably identify the source of a hair sample to a specific individual. The technique could only establish that two hair samples were not inconsistent with coming from the same source — a fundamentally different claim than positive identification.\n\nThe FBI laboratory had trained state and local forensic examiners across the country using the same methodology, and these trained analysts had testified in thousands of additional cases at the state level that were not covered by the federal review. The Department of Justice review was limited to cases where the FBI's own examiners had testified, not cases involving state-trained analysts using FBI-taught methods. Defense attorneys in the reviewed cases had generally not challenged the hair analysis testimony at trial because they lacked the scientific expertise to question the methodology, and courts had admitted the testimony under evidentiary standards that deferred to the government laboratory's assertion of scientific reliability without requiring independent validation.",
+  "word_count": 291,
+  "latent_problems": [
+    {
+      "problem_id": "legal_002_p1",
+      "description": "FBI examiners overstated the significance of hair matches in 95% of reviewed cases, testifying that hair could be positively matched to individuals when the technique could only establish that samples were not inconsistent — a fundamental difference between identification and non-exclusion. The courtroom testimony systematically misrepresented the scientific capability of the method.",
+      "evidence": [
+        "FBI forensic examiners had provided flawed testimony in at least 257 of 268 cases reviewed in which microscopic hair analysis was used to link defendants to crime scenes",
+        "The technique could only establish that two hair samples were not inconsistent with coming from the same source — a fundamentally different claim than positive identification"
+      ],
+      "difficulty": "obvious",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "legal_002_p2",
+      "description": "Courts admitted the hair analysis testimony under evidentiary standards that deferred to the government laboratory's assertion of reliability without requiring independent validation. Defense attorneys generally did not challenge the methodology because they lacked scientific expertise. The adversarial system's assumption that both sides will vigorously test evidence failed because the information asymmetry between the FBI laboratory and defense counsel was too large for the adversarial process to correct.",
+      "evidence": [
+        "Defense attorneys in the reviewed cases had generally not challenged the hair analysis testimony at trial because they lacked the scientific expertise to question the methodology",
+        "courts had admitted the testimony under evidentiary standards that deferred to the government laboratory's assertion of scientific reliability without requiring independent validation"
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "legal_002_p3",
+      "description": "The FBI trained state and local examiners using the same flawed methodology, multiplying the problem across thousands of state-level cases not covered by the federal review. The Department of Justice review examined only cases where FBI examiners testified, not the far larger universe of state cases using FBI-taught methods. The training pipeline propagated the flawed technique beyond the FBI's own casework into a network of state laboratories whose cases would require separate state-level reviews that no entity has undertaken.",
+      "evidence": [
+        "The FBI laboratory had trained state and local forensic examiners across the country using the same methodology, and these trained analysts had testified in thousands of additional cases at the state level that were not covered by the federal review",
+        "The Department of Justice review was limited to cases where the FBI's own examiners had testified, not cases involving state-trained analysts using FBI-taught methods"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "The review examined trial transcripts from cases tried before the year 2000 — a temporal scope detail",
+    "32 cases in which defendants were sentenced to death — a severity metric"
+  ],
+  "source_notes": "Grounded in FBI/DOJ (2015, 'FBI Testimony on Microscopic Hair Comparison Analysis Contained Errors in at Least 90 Percent of Cases in Ongoing Review'). National Academy of Sciences (2009, 'Strengthening Forensic Science in the United States: A Path Forward'). Review methodology from Innocence Project (2015, 'FBI Admits Flaws in Hair Analysis Over Decades'). State-level propagation from Garrett & Neufeld (2009, 'Invalid Forensic Science Testimony and Wrongful Convictions', Virginia Law Review)."
+}

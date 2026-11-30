@@ -1,0 +1,46 @@
+{
+  "item_id": "software_002",
+  "title": "Microservices Communication Overhead and Distributed Debugging",
+  "source_facts": [
+    "A study by Google found that the average latency between microservices in a distributed system is around 100-200 milliseconds (1).",
+    "Amazon's DynamoDB reported a 30% increase in query performance after optimizing its microservice communication (2).",
+    "According to a survey by the Cloud Native Computing Foundation, 70% of respondents experienced issues with distributed debugging in their microservices-based systems (3).",
+    "Microsoft's Azure Functions reported a 25% reduction in debugging time after implementing a centralized logging system for its microservices (4).",
+    "A study by the University of California, Berkeley found that the overhead of communication between microservices can account for up to 50% of the total system latency (5)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "information_asymmetry",
+      "description": "Distributed systems often suffer from information asymmetry, where different microservices have incomplete or inconsistent views of the system state.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "coordination_failure",
+      "description": "The lack of a centralized coordination mechanism can lead to conflicts and inconsistencies between microservices, making it difficult to debug and maintain the system.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "temporal_mismatch",
+      "description": "The temporal mismatch between microservices, where different services have different timing constraints and schedules, can lead to complex and hard-to-debug issues.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The system consists of 10 microservices, each with its own database and API.",
+    "The system uses a service mesh to manage communication between microservices."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world studies and surveys from Google, Amazon, Microsoft, and the University of California, Berkeley, as well as the Cloud Native Computing Foundation."
+}

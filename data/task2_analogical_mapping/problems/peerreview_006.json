@@ -1,0 +1,104 @@
+{
+  "problem_id": "peerreview_006",
+  "domain": "scientific_peer_review",
+  "problem_statement": "**Problem Statement:**\n\nIn the scientific peer review process, a structural challenge arises from the interplay between reviewer-author relationships, incentives, and information asymmetry. Reviewers with conflicts of interest or personal relationships with authors may be incentivized to accept papers based on these connections rather than the research's quality. This creates a feedback loop where authors may not be aware of the conflicts of interest held by reviewers, leading to biased reviews. Furthermore, the lack of standardization in conflict of interest disclosure policies across journals and institutions exacerbates this issue, resulting in inconsistent and ineffective conflict of interest management. This problem can be abstracted as a \" Commons Dilemma\" where individual reviewers' self-interest (accepting papers due to personal connections) conflicts with the collective interest of maintaining the integrity of the peer review process.",
+  "context": "This problem exemplifies incentive_misalignment dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world studies and data from the National Science Foundation and the American Psychological Association....",
+  "gold_analogies": [
+    {
+      "analogy_id": "peerreview_006_a1",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "In software development, conflicts of interest can arise when team members have personal relationships with stakeholders, leading to biased decision-making. This can result in suboptimal project outcomes and undermine the integrity of the development process.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "team members",
+          "target_element": "reviewers",
+          "relationship_type": "functional_role",
+          "explanation": "Both team members and reviewers have a role in evaluating and making decisions about the quality of work, and conflicts of interest can compromise their objectivity."
+        },
+        {
+          "source_element": "stakeholders",
+          "target_element": "authors",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, stakeholders can influence the decision-making process through their relationships with team members or reviewers, leading to biased outcomes."
+        },
+        {
+          "source_element": "project outcomes",
+          "target_element": "research quality",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the quality of the outcome is directly affected by the decision-making process, and conflicts of interest can compromise the integrity of that process."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from software_engineering_orgs to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_006_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation planning, conflicts of interest can arise when transportation planners have personal relationships with developers or stakeholders, leading to biased decisions about infrastructure development. This can result in suboptimal transportation outcomes and undermine the integrity of the planning process.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "transportation planners",
+          "target_element": "reviewers",
+          "relationship_type": "functional_role",
+          "explanation": "Both transportation planners and reviewers have a role in evaluating and making decisions about the quality of work, and conflicts of interest can compromise their objectivity."
+        },
+        {
+          "source_element": "developers/stakeholders",
+          "target_element": "authors",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, stakeholders can influence the decision-making process through their relationships with planners or reviewers, leading to biased outcomes."
+        },
+        {
+          "source_element": "infrastructure development",
+          "target_element": "research publication",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the development or publication of a project can be influenced by the decision-making process, and conflicts of interest can compromise the integrity of that process."
+        },
+        {
+          "source_element": "transportation outcomes",
+          "target_element": "research impact",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the outcomes of a project can be influenced by the decision-making process, and conflicts of interest can compromise the integrity of that process."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In the context of species coexistence, conflicts of interest can arise when one species has a personal relationship with another species, leading to biased interactions and potentially destabilizing the ecosystem. This can result in suboptimal ecosystem outcomes and undermine the integrity of the coexistence process.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "species",
+          "target_element": "reviewers/authors",
+          "relationship_type": "functional_role",
+          "explanation": "Both species and reviewers/authors have a role in interacting and making decisions about the quality of work, and conflicts of interest can compromise their objectivity."
+        },
+        {
+          "source_element": "ecosystem outcomes",
+          "target_element": "research impact",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the outcomes of a system can be influenced by the decision-making process, and conflicts of interest can compromise the integrity of that process."
+        },
+        {
+          "source_element": "species interactions",
+          "target_element": "reviewer-author relationships",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the interactions between entities can be influenced by conflicts of interest, leading to biased outcomes."
+        },
+        {
+          "source_element": "ecosystem stability",
+          "target_element": "research integrity",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the stability of a system can be compromised by conflicts of interest, leading to suboptimal outcomes."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+    }
+  ]
+}

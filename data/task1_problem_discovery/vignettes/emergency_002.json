@@ -1,0 +1,44 @@
+{
+  "vignette_id": "emergency_002",
+  "domain": "emergency_disaster_response",
+  "title": "Fukushima Daiichi 2011: Nuclear Evacuation Decision-Making Under Uncertainty",
+  "scenario_text": "On March 11, 2011, a magnitude 9.0 earthquake triggered a tsunami that struck the Fukushima Daiichi Nuclear Power Plant on Japan's northeastern coast. The tsunami waves, reaching heights of 14 meters, overtopped the plant's 5.7-meter seawall and flooded the basements housing the emergency diesel generators that powered the reactor cooling systems. With both the external power grid and backup generators disabled, the plant lost all capacity to cool three operating reactors simultaneously, a condition known as station blackout.\n\nJapanese Prime Minister Naoto Kan ordered the evacuation of residents within a 3-kilometer radius of the plant within hours of the earthquake, then expanded the zone to 10 kilometers the following morning, and to 20 kilometers by the evening of March 12 after the first hydrogen explosion destroyed the Unit 1 reactor building. However, radiation monitoring data from the System for Prediction of Environmental Emergency Dose Information, known as SPEEDI, was not shared with local municipalities or evacuation planners until March 23, twelve days after the accident began. Several municipalities evacuated residents directly into areas of higher radiation concentration because they lacked the dispersion modeling data that would have directed them away from the radioactive plume.\n\nTokyo Electric Power Company, the plant operator known as TEPCO, and the Japanese government issued conflicting information about reactor status and radiation levels during the first 72 hours. TEPCO initially reported that the Unit 1 reactor core was intact when it had in fact already begun melting down within hours of the station blackout. The approximately 154,000 people evacuated from the 20-kilometer zone were relocated to gymnasiums, community centers, and hotels across Fukushima Prefecture, but no centralized system tracked their locations or medical needs, and approximately 1,600 evacuees died during or shortly after the evacuation process itself due to the physical stress of rapid relocation.",
+  "word_count": 296,
+  "latent_problems": [
+    {
+      "problem_id": "emergency_002_p1",
+      "description": "Radiation dispersion data from SPEEDI existed but was withheld from the municipalities conducting evacuations for twelve days. Without knowing which direction the radioactive plume was traveling, evacuation planners sent residents directly into areas of higher radiation. The information needed to make life-or-death evacuation routing decisions existed within the government but was not transmitted to the decision-makers who needed it.",
+      "evidence": [
+        "radiation monitoring data from the System for Prediction of Environmental Emergency Dose Information, known as SPEEDI, was not shared with local municipalities or evacuation planners until March 23, twelve days after the accident began",
+        "Several municipalities evacuated residents directly into areas of higher radiation concentration because they lacked the dispersion modeling data that would have directed them away from the radioactive plume"
+      ],
+      "difficulty": "obvious",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "emergency_002_p2",
+      "description": "The evacuation zone expanded three times in 36 hours (3km to 10km to 20km) as reactor conditions deteriorated faster than decision-makers anticipated. Each expansion required re-evacuating people who had already been relocated to facilities within the newly expanded zone, compounding the chaos and physical stress on evacuees — the evacuation itself killed approximately 1,600 people.",
+      "evidence": [
+        "ordered the evacuation of residents within a 3-kilometer radius of the plant within hours of the earthquake, then expanded the zone to 10 kilometers the following morning, and to 20 kilometers by the evening of March 12 after the first hydrogen explosion",
+        "approximately 1,600 evacuees died during or shortly after the evacuation process itself due to the physical stress of rapid relocation"
+      ],
+      "difficulty": "moderate",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "emergency_002_p3",
+      "description": "TEPCO and the Japanese government issued conflicting information about reactor status during the first 72 hours — TEPCO reported the Unit 1 core was intact when it had already begun melting down. Local municipalities, TEPCO, the national government, and the nuclear regulatory agency operated without a unified command structure, meaning each entity made decisions based on different (and in some cases false) situational assessments.",
+      "evidence": [
+        "Tokyo Electric Power Company, the plant operator known as TEPCO, and the Japanese government issued conflicting information about reactor status and radiation levels during the first 72 hours",
+        "TEPCO initially reported that the Unit 1 reactor core was intact when it had in fact already begun melting down within hours of the station blackout"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "The tsunami waves reached heights of 14 meters, overtopping the 5.7-meter seawall — a physical cause, not a systemic response problem",
+    "Approximately 154,000 people were evacuated — a population metric"
+  ],
+  "source_notes": "Grounded in the National Diet of Japan Fukushima Nuclear Accident Independent Investigation Commission (2012, 'The Official Report of the Fukushima Nuclear Accident Independent Investigation Commission'). SPEEDI data withholding from Rebuild Japan Initiative Foundation (2012, 'Independent Investigation Commission on the Fukushima Nuclear Accident'). Evacuation mortality from Reconstruction Agency of Japan (2013) and Hayashi & Hughes (2013, 'Fukushima Daiichi: Lessons Learned from Evacuation', Bulletin of the Atomic Scientists)."
+}

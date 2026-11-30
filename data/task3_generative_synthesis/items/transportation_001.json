@@ -1,0 +1,65 @@
+{
+  "item_id": "transportation_001_synth",
+  "problem_id": "transportation_001",
+  "problem_statement": "Urban highway expansion consistently fails to provide lasting congestion relief because of induced demand — additional road capacity generates new vehicle trips that fill the added lanes within a few years. The mechanism operates through multiple feedback channels: reduced travel times attract trips previously made at off-peak hours or by other modes, reduced perceived cost of driving attracts land development to newly accessible areas, and improved accessibility enables longer-distance commuting. The core structural challenge is that the system being optimized (traffic flow) responds endogenously to the intervention (capacity expansion), creating a negative feedback loop where the intervention undermines its own effectiveness.",
+  "gold_mapping": {
+    "analogy_id": "transportation_001_a3",
+    "source_domain": "thermodynamics",
+    "source_description": "Le Chatelier's Principle in chemical equilibrium: when an external change is imposed on a system at equilibrium, the system adjusts to partially counteract the imposed change and reach a new equilibrium. The magnitude of the counteracting response depends on the number of degrees of freedom available to the system.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Chemical system at equilibrium",
+        "target_element": "Transportation network at traffic equilibrium (Wardrop equilibrium)",
+        "relationship_type": "structural_position",
+        "explanation": "Both are systems in a stable equilibrium state where the distribution of entities has settled into a configuration determined by relative costs and constraints."
+      },
+      {
+        "source_element": "External perturbation (change in pressure, temperature, or concentration)",
+        "target_element": "Road capacity expansion as external perturbation to traffic equilibrium",
+        "relationship_type": "functional_role",
+        "explanation": "Both represent an exogenous change to a system parameter intended to shift the equilibrium in a desired direction."
+      },
+      {
+        "source_element": "System shifting to partially counteract the imposed change (Le Chatelier response)",
+        "target_element": "Induced demand partially counteracting the congestion relief from capacity expansion",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both systems, the equilibrium responds to the perturbation by shifting in a direction that partially offsets the imposed change."
+      },
+      {
+        "source_element": "The magnitude of the Le Chatelier response depends on the number of degrees of freedom available to the system",
+        "target_element": "The magnitude of induced demand depends on the number of response channels available (mode shift, time shift, destination shift, trip generation, land use change)",
+        "relationship_type": "process_dynamic",
+        "explanation": "In thermodynamics, systems with more degrees of freedom can more fully counteract perturbations. In transportation, regions with more response channels will show stronger induced demand effects."
+      }
+    ],
+    "documented_source": "The Le Chatelier Principle as formalized for economic systems by Samuelson (1947, Foundations of Economic Analysis). Structural parallel to Wardrop equilibrium (1952) in traffic assignment theory.",
+    "explanatory_power": "Provides a precise formal framework for understanding why induced demand partially but never fully consumes added capacity, and why the magnitude of induced demand depends on how many behavioral response channels are available."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions thermodynamics or Le Chatelier's Principle in passing but proposes generic transportation solutions (congestion pricing, transit investment) without using the structural insight from the analogy. The principle is name-dropped, not exploited.",
+      "score_3": "The response uses the Le Chatelier concept to frame the intervention design — for example, recognizing that interventions must account for equilibrium shifts. But the specific structural features (degrees of freedom, partial counteraction, equilibrium magnitude) are not used to derive specific design choices.",
+      "score_5": "The response explicitly uses multiple structural elements from the thermodynamic mapping: it designs interventions that reduce the degrees of freedom available for counteracting responses (constraining behavioral response channels), predicts the magnitude of induced demand based on available response channels, or designs interventions that work with the equilibrium tendency rather than against it. The solution demonstrates genuine structural transfer from thermodynamics."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers generic suggestions like 'reduce the degrees of freedom in the transportation system' without specifying what this means operationally — which response channels to constrain, through what mechanisms, with what implementation timeline.",
+      "score_3": "The response identifies specific response channels (mode shift, land use change, trip generation) and proposes concrete mechanisms to constrain some of them, but does not provide full implementation detail or quantitative targets.",
+      "score_5": "The response provides a detailed intervention package specifying: which behavioral degrees of freedom to constrain and through what policy mechanisms (e.g., zoning restrictions to constrain land-use response, congestion pricing to constrain time-shift response), quantitative targets or design parameters, implementation sequence, and predicted effectiveness based on the Le Chatelier framework. A transportation planner could evaluate feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known interventions (congestion pricing, transit investment, land-use regulation) without the thermodynamic framework adding any design insight beyond what transportation planners already know.",
+      "score_3": "The response uses the thermodynamic framework to propose at least one intervention design feature that goes beyond standard transportation practice — for example, designing an intervention package that explicitly targets the highest-elasticity response channels first, or a phased approach that sequentially constrains degrees of freedom.",
+      "score_5": "The response proposes a genuinely novel intervention design principle derived from the thermodynamic analogy that a transportation planner would recognize as non-obvious. For example: a dynamic policy that monitors which response channels are most active and adaptively constrains them (analogous to controlling the most reactive degrees of freedom in a chemical system), or a capacity expansion strategy explicitly paired with degree-of-freedom reduction to minimize Le Chatelier counteraction."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires politically impossible changes (e.g., banning new development across entire metropolitan regions), ignores legal constraints, or assumes coordination capabilities that do not exist in US metropolitan governance structures.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major implementation constraints (political feasibility, jurisdictional fragmentation, legal authority) but may underestimate some barriers or require optimistic assumptions about inter-agency coordination.",
+      "score_5": "The proposal works within realistic political and institutional constraints, proposes phased implementation starting with politically achievable steps, identifies specific policy instruments that exist in current transportation planning toolkits, and suggests pilot-scale testing before full deployment. A metropolitan planning organization could realistically consider it."
+    }
+  ]
+}

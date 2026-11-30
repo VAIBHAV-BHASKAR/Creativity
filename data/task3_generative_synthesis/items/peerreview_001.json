@@ -1,0 +1,59 @@
+{
+  "item_id": "peerreview_001_synth",
+  "problem_id": "peerreview_001",
+  "problem_statement": "A self-reinforcing cycle of declining quality and increasing demand characterizes a critical structural challenge in academic publishing, where an exponential growth in submissions outpaces a stagnant or declining pool of volunteer reviewers. This creates a labor shortage, exacerbated by the fact that reviewing, a crucial collective benefit, is uncompensated and competes with publishing, the primary mechanism for individual career advancement. The resulting decline in review quality fuels a feedback loop, where increased variance in publication decisions incentivizes more submissions, further straining reviewer resources and degrading review quality, exemplifying a tragedy of the commons dilemma.",
+  "gold_mapping": {
+    "analogy_id": "peerreview_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In the evolution of a species, a rapid increase in population outpaces the available resources, leading to a decline in population quality and a feedback loop where increased variance in survival rates incentivizes more reproduction, further straining resource availability and degrading population quality.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "rapid increase in population",
+        "target_element": "exponential growth in submissions",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both represent an influx of work that outpaces the available resources, leading to a labor shortage and decreased quality."
+      },
+      {
+        "source_element": "available resources",
+        "target_element": "pool of volunteer reviewers",
+        "relationship_type": "structural_position",
+        "explanation": "Both represent a constraint on the system, limiting the available resources and contributing to the labor shortage."
+      },
+      {
+        "source_element": "population quality",
+        "target_element": "review quality",
+        "relationship_type": "functional_role",
+        "explanation": "Both represent a crucial collective benefit, but are subject to degradation due to the labor shortage and decreased quality."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without any clear connection to the problem.",
+      "score_3": "The solution uses the analogy to identify a key structural issue, but the connection is somewhat superficial and doesn't lead to a clear solution.",
+      "score_5": "The solution deeply integrates the structural mappings from the analogy to create a novel and effective solution, leveraging the insights from ecology-evolutionary biology to address the problem's root causes."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and doesn't provide any concrete details about how it would work.",
+      "score_3": "The solution provides some general ideas, but lacks specific metrics, timelines, or implementation plans.",
+      "score_5": "The solution is highly detailed, with specific metrics, timelines, and implementation plans that demonstrate a clear understanding of the problem and its requirements."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is unoriginal and doesn't bring any new ideas to the table.",
+      "score_3": "The solution introduces some new ideas, but they are not particularly groundbreaking or innovative.",
+      "score_5": "The solution is highly innovative and introduces novel concepts, frameworks, or approaches that significantly improve upon existing solutions."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unrealistic and ignores real-world constraints.",
+      "score_3": "The solution acknowledges some real-world constraints, but doesn't fully consider their impact on feasibility.",
+      "score_5": "The solution is highly feasible and takes into account a wide range of real-world constraints, including technical, social, and economic factors."
+    }
+  ]
+}

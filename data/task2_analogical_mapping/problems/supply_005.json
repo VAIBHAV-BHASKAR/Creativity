@@ -1,0 +1,92 @@
+{
+  "problem_id": "supply_005",
+  "domain": "supply_chain_logistics",
+  "problem_statement": "**Problem Statement:**\n\nThe semiconductor supply chain is vulnerable to geographic concentration risk due to its heavy reliance on a limited number of production hubs in East Asia. This concentration creates a structural mismatch between production capacity and regional demand, making the industry susceptible to regional disruptions. The dominance of a few large companies in the industry incentivizes them to prioritize their own interests over the stability of the global supply chain, exacerbating the risk of supply chain disruptions. Furthermore, the complexity of the semiconductor supply chain and the lack of transparency about production capacity and demand create an information asymmetry that can lead to market volatility and supply chain disruptions. This problem can be abstracted as a classic case of a **commons dilemma**, where a shared resource (in this case, the global semiconductor supply chain) is vulnerable to exploitation by a few dominant actors due to its geographic concentration.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including industry reports, academic studies, and government publications....",
+  "gold_analogies": [
+    {
+      "analogy_id": "supply_005_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "Similar to the semiconductor supply chain, the retail logistics industry is vulnerable to geographic concentration risk due to its reliance on a limited number of distribution hubs. This concentration creates a structural mismatch between distribution capacity and regional demand, making the industry susceptible to regional disruptions.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "distribution hubs",
+          "target_element": "production hubs",
+          "relationship_type": "structural_position",
+          "explanation": "Both distribution hubs and production hubs serve as critical infrastructure points in their respective industries, with a high degree of concentration leading to vulnerability to regional disruptions."
+        },
+        {
+          "source_element": "regional demand",
+          "target_element": "regional demand",
+          "relationship_type": "functional_role",
+          "explanation": "Regional demand drives the need for distribution and production capacity in both industries, making it a critical factor in understanding the geographic concentration risk."
+        },
+        {
+          "source_element": "information asymmetry",
+          "target_element": "information asymmetry",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both industries, information asymmetry between companies and stakeholders can lead to market volatility and disruptions, exacerbating the risk of geographic concentration."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_005_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "Similar to the semiconductor supply chain, the energy grid management system is vulnerable to structural mismatch between generation capacity and regional demand, leading to the risk of regional disruptions. However, unlike the semiconductor supply chain, the energy grid management system is more decentralized, with multiple actors contributing to the grid.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "generation capacity",
+          "target_element": "production capacity",
+          "relationship_type": "functional_role",
+          "explanation": "In both systems, generation and production capacity serve as the foundation for meeting regional demand, making them critical factors in understanding the structural mismatch."
+        },
+        {
+          "source_element": "regional demand",
+          "target_element": "regional demand",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Regional demand drives the need for generation and production capacity in both systems, making it a critical factor in understanding the structural mismatch."
+        },
+        {
+          "source_element": "decentralized actors",
+          "target_element": "multiple companies",
+          "relationship_type": "structural_position",
+          "explanation": "In both systems, multiple actors contribute to the overall system, with decentralized actors in the energy grid management system and multiple companies in the semiconductor supply chain."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from energy_grid_management to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Similar to the semiconductor supply chain, an ecosystem can be vulnerable to the 'island effect', where a limited number of species become concentrated on a single island, leading to a loss of genetic diversity and making the ecosystem more susceptible to disruptions. This concentration creates a structural mismatch between the number of species and the available resources, making the ecosystem vulnerable to regional disruptions.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "species concentration",
+          "target_element": "production hubs concentration",
+          "relationship_type": "structural_position",
+          "explanation": "Both species concentration and production hubs concentration create a structural mismatch between the number of entities and the available resources, leading to vulnerability to regional disruptions."
+        },
+        {
+          "source_element": "genetic diversity",
+          "target_element": "production capacity",
+          "relationship_type": "functional_role",
+          "explanation": "Genetic diversity and production capacity serve as critical factors in understanding the resilience of an ecosystem and a supply chain, respectively."
+        },
+        {
+          "source_element": "regional disruptions",
+          "target_element": "supply chain disruptions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Regional disruptions in an ecosystem and supply chain disruptions share a common causal mechanism, where a structural mismatch between entities and resources leads to a loss of resilience and an increased risk of disruptions."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+    }
+  ]
+}

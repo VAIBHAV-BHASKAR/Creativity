@@ -1,0 +1,44 @@
+{
+  "vignette_id": "legal_003",
+  "domain": "legal_proceedings",
+  "title": "Patent Troll Litigation and Eastern District of Texas Venue Shopping",
+  "scenario_text": "Between 2010 and 2017, the Eastern District of Texas — a federal judicial district headquartered in the small city of Marshall, Texas — handled more patent infringement cases than any other district in the United States, with the district receiving approximately 25% of all US patent cases at its peak in 2015. Patent assertion entities, commonly called patent trolls, are companies that acquire patents not to manufacture products but solely to extract licensing fees or litigation settlements from operating companies. A 2014 study by the Boston University School of Law estimated that patent assertion entity litigation cost defendant companies $29 billion annually in direct costs.\n\nThe Eastern District became the preferred venue for patent assertion entities because of procedural characteristics that favored plaintiffs: the district's judges were known for fast scheduling that reduced the time to trial, limited discovery stays pending claim construction, and jury pools drawn from communities with limited technology industry employment who studies suggested were statistically more likely to find infringement and award higher damages. Patent assertion entities established minimal physical presence in the district — sometimes a shelf in a rented office — to meet venue requirements.\n\nDefendant technology companies based in California, New York, or Washington faced significant litigation costs from being forced to litigate in East Texas, including travel expenses, local counsel fees, and the inability to consolidate related cases in their home jurisdictions. A 2016 PricewaterhouseCoopers study found that median patent damage awards in the Eastern District of Texas were $9.3 million, compared to a national median of $5.3 million. In 2017, the Supreme Court's decision in TC Heartland LLC v. Kraft Foods Group Brands LLC restricted patent venue to the defendant's state of incorporation, causing Eastern District patent filings to drop by 59% within one year and redistributing cases to districts where defendant companies were actually located.",
+  "word_count": 290,
+  "latent_problems": [
+    {
+      "problem_id": "legal_003_p1",
+      "description": "Patent assertion entities selected the Eastern District of Texas specifically because its procedural characteristics favored plaintiffs: fast scheduling, limited discovery stays, and jury pools that awarded higher damages. The venue selection was strategic litigation behavior that exploited variation in judicial procedures across districts to maximize plaintiff advantage, not a reflection of any connection between the dispute and the forum.",
+      "evidence": [
+        "The Eastern District became the preferred venue for patent assertion entities because of procedural characteristics that favored plaintiffs: the district's judges were known for fast scheduling that reduced the time to trial, limited discovery stays pending claim construction, and jury pools drawn from communities with limited technology industry employment who studies suggested were statistically more likely to find infringement and award higher damages",
+        "Patent assertion entities established minimal physical presence in the district — sometimes a shelf in a rented office — to meet venue requirements"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "legal_003_p2",
+      "description": "The concentration of 25% of all US patent cases in a single small district created a forum where patent assertion entities had accumulated expertise, local counsel networks, and familiarity with judges, while defendant companies were forced to litigate far from their operations. The median damage award in the Eastern District ($9.3 million) was 75% higher than the national median ($5.3 million), reflecting a systematic forum selection advantage that shifted wealth from operating companies to patent assertion entities.",
+      "evidence": [
+        "the Eastern District of Texas — a federal judicial district headquartered in the small city of Marshall, Texas — handled more patent infringement cases than any other district in the United States, with the district receiving approximately 25% of all US patent cases at its peak in 2015",
+        "A 2016 PricewaterhouseCoopers study found that median patent damage awards in the Eastern District of Texas were $9.3 million, compared to a national median of $5.3 million"
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "legal_003_p3",
+      "description": "The $29 billion annual cost of patent assertion entity litigation was borne by operating companies that had to defend against patent claims regardless of merit, because the cost of settlement was often less than the cost of litigation in a distant, plaintiff-friendly forum. The economic structure creates a feedback loop: patent assertion entity litigation extracts revenue from operating companies, which funds further patent acquisition, which generates more litigation — and the forum selection advantage amplifies the settlement pressure that funds the cycle.",
+      "evidence": [
+        "A 2014 study by the Boston University School of Law estimated that patent assertion entity litigation cost defendant companies $29 billion annually in direct costs",
+        "Defendant technology companies based in California, New York, or Washington faced significant litigation costs from being forced to litigate in East Texas, including travel expenses, local counsel fees, and the inability to consolidate related cases in their home jurisdictions"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "In 2017, the Supreme Court's TC Heartland decision restricted patent venue — a legal reform event",
+    "Eastern District filings dropped 59% within one year — a post-reform metric"
+  ],
+  "source_notes": "Grounded in Bessen et al. (2014, 'The Direct Costs from NPE Disputes', Boston University School of Law). Venue shopping from Love & Yoon (2017, 'Predictability of Patent Litigation in the Eastern District of Texas', Stanford Technology Law Review). Damage award differentials from PricewaterhouseCoopers (2016, 'Patent Litigation Study'). TC Heartland impact from Lex Machina (2018, 'Patent Litigation Report: 2017 Year in Review')."
+}

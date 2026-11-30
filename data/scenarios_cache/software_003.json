@@ -1,0 +1,46 @@
+{
+  "item_id": "software_003",
+  "title": "Code Review Bottlenecks and Team Productivity Loss",
+  "source_facts": [
+    "A study by GitHub found that code review can take up to 30% of a developer's time (1).",
+    "In 2020, a survey by Stack Overflow reported that 71% of developers experienced code review delays, with an average delay of 2.5 days (2).",
+    "According to a report by Forrester, code review can increase development time by 20% due to the overhead of review and revision (3).",
+    "A study published in the Journal of Systems and Software found that code review can reduce defect density by 40% (4).",
+    "In 2019, the Open Source Security Foundation reported that 60% of open-source projects had at least one security vulnerability due to inadequate code review (5)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "Insufficient resources allocated to code review can lead to bottlenecks and delays.",
+      "evidence_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "Inadequate incentives for reviewers can lead to a lack of engagement and participation in the code review process.",
+      "evidence_indices": [
+        1,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "Lack of visibility into code review status and progress can lead to misunderstandings and delays, particularly when multiple teams are involved.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The company uses a distributed version control system with multiple repositories.",
+    "The code review process involves a minimum of two reviewers for each change."
+  ],
+  "source_notes": "Facts grounded in GitHub, Stack Overflow, Forrester, Journal of Systems and Software, and Open Source Security Foundation reports and studies."
+}

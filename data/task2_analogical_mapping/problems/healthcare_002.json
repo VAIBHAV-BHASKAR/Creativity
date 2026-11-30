@@ -1,0 +1,93 @@
+{
+  "problem_id": "healthcare_002",
+  "domain": "healthcare_operations",
+  "problem_statement": "The VA Phoenix wait-time scandal revealed a system where administrators maintained secret paper wait lists to conceal true scheduling delays from the electronic reporting system. The 14-day access target was tied to administrator bonuses, creating a direct financial incentive to falsify records rather than reduce waits. Schedulers recorded available dates as desired dates, producing official data showing 84% compliance while actual waits averaged 115 days. The falsified data prevented the system from detecting its own staffing shortfall — the facility operated at 1,379 patients per physician against a 1,200 recommended maximum — because the performance metrics showed compliance, and staffing allocations were based on the falsified metrics.",
+  "context": "The VA scheduling scandal is a case study in Goodhart's Law: when a measure becomes a target, it ceases to be a good measure. The core structural problem is not that individuals were dishonest but that the incentive architecture made honest reporting financially irrational — the system rewarded metric compliance, not patient access, and the metric was easier to manipulate than the underlying reality it was supposed to represent.",
+  "gold_analogies": [
+    {
+      "analogy_id": "healthcare_002_a1",
+      "source_domain": "education_systems",
+      "source_description": "The 2009-2011 Atlanta Public Schools cheating scandal, where 178 educators across 44 schools systematically changed students' answers on standardized tests. Under Georgia's accountability system, schools that failed to meet Adequate Yearly Progress targets faced sanctions including staff reassignment and state takeover, while schools that met targets received funding bonuses and administrators received performance bonuses averaging $5,000 to $10,000. The district superintendent established a 'data-driven' culture where meeting AYP targets was the primary measure of school and administrator success. Teachers erased and corrected student answer sheets during organized sessions after testing periods. The falsified scores showed dramatic improvement — some schools moved from 'failing' to 'distinguished' in a single year — and the district received national recognition for closing achievement gaps that had in fact not closed.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "AYP targets tied to school funding and administrator performance bonuses, creating financial incentives to falsify standardized test scores rather than improve actual student learning",
+          "target_element": "14-day access targets tied to administrator bonuses, creating financial incentives to falsify scheduling data rather than improve actual appointment availability",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are cases where a high-stakes metric attached to financial rewards creates a stronger incentive to manipulate the measurement than to change the underlying reality. In both systems, the cost of genuinely improving performance (hiring more teachers, hiring more physicians) exceeded the cost of manipulating the metric (changing answer sheets, recording false dates), making falsification the economically rational choice for individuals operating under the incentive structure."
+        },
+        {
+          "source_element": "Falsified test scores showing dramatic improvement that earned the district national recognition, validating the manipulation by rewarding the manipulators with prestige and continued autonomy",
+          "target_element": "Falsified scheduling data showing 84% compliance that earned the facility high performance ratings, validating the manipulation by preventing oversight scrutiny that accurate data would have triggered",
+          "relationship_type": "feedback_loop",
+          "explanation": "Both demonstrate a self-reinforcing cycle where the falsified metric not only conceals the problem but actively rewards the falsifiers, removing the external pressure that might otherwise force correction. Atlanta's national recognition discouraged investigation just as Phoenix's high ratings discouraged staffing audits — the better the fake data looked, the less anyone examined whether it was real."
+        },
+        {
+          "source_element": "Students whose actual academic deficiencies were masked by inflated test scores, preventing them from receiving the remedial instruction they needed because their records indicated proficiency",
+          "target_element": "Veterans whose actual 115-day waits were masked by falsified scheduling data, preventing them from receiving the staffing increases they needed because the facility appeared adequately resourced",
+          "relationship_type": "functional_role",
+          "explanation": "In both systems, the population that the metric was supposed to protect — students needing academic support, veterans needing timely care — was the population most harmed by its falsification. The metric existed to identify where resources were needed, and its manipulation redirected resources away from exactly the people whose need was greatest because the data said they were being adequately served."
+        }
+      ],
+      "documented_source": "Atlanta cheating scandal from Georgia Governor's Office of Student Achievement (2011, 'Special Investigation into the Atlanta Public Schools'). AYP incentive structure from Dee & Jacob (2011, 'The Impact of No Child Left Behind on Student Achievement', Journal of Policy Analysis and Management). High-stakes testing gaming from Jacob (2005, 'Accountability, Incentives and Behavior: The Impact of High-Stakes Testing in the Chicago Public Schools', Quarterly Journal of Economics). Goodhart's Law dynamics from Muller (2018, 'The Tyranny of Metrics', Princeton University Press).",
+      "explanatory_power": "Reframes the VA scandal as a high-stakes testing failure: both demonstrate Goodhart's Law operating through the same causal pathway — financial incentives attached to a proxy metric, manipulation of the proxy being cheaper than changing the underlying reality, and the manipulated metric actively preventing the system from detecting its own failure. The insight is that the problem was not individual dishonesty but an incentive architecture that made dishonesty the rational response."
+    },
+    {
+      "analogy_id": "healthcare_002_a2",
+      "source_domain": "financial_regulation",
+      "source_description": "The Wells Fargo cross-selling scandal (2002-2016), where employees opened approximately 3.5 million unauthorized bank and credit card accounts without customer knowledge or consent. Wells Fargo's retail banking division set aggressive cross-selling targets — eight products per customer household ('Going for Gr-Eight') — and tied branch employee compensation, retention, and advancement to meeting these targets. When the cross-selling targets proved unachievable through legitimate sales, employees created fictitious accounts using existing customers' information, transferred funds between accounts without authorization, and enrolled customers in products they had not requested. The bank's internal reporting showed record-breaking cross-sell ratios that were cited as a competitive advantage in investor presentations, while the Consumer Financial Protection Bureau later found that approximately 85,000 unauthorized accounts incurred fees charged to customers.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Cross-selling targets tied to employee compensation making it financially rational to create fictitious accounts rather than achieve legitimate sales, because the target exceeded what was achievable through genuine customer engagement",
+          "target_element": "14-day access targets tied to administrator bonuses making it financially rational to create fictitious appointment dates rather than achieve actual access, because the target exceeded what was achievable given the physician-to-patient ratio",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are incentive structures where the target was set at a level that could not be met through legitimate means given the available resources (customer base, physician staffing), but the reward for appearing to meet it and the penalty for failing were both sufficiently large to make fabrication the utility-maximizing behavior. The common structural element is a gap between achievable reality and the rewarded target, filled by data fabrication."
+        },
+        {
+          "source_element": "Wells Fargo's internal reporting showing record cross-sell ratios cited in investor presentations as evidence of competitive advantage, while the underlying metric represented fabricated rather than genuine customer relationships",
+          "target_element": "VA Phoenix's electronic scheduling data showing 84% compliance cited in performance evaluations as evidence of access quality, while the underlying metric represented fabricated rather than genuine appointment availability",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that fabricated metrics were not merely tolerated but celebrated — they became central to the institution's narrative about its own success. The fabricated cross-sell ratio became Wells Fargo's competitive identity just as the fabricated access data became Phoenix VA's performance identity, and in both cases questioning the metric meant questioning the institution's self-concept."
+        },
+        {
+          "source_element": "Customers harmed by unauthorized accounts incurring fees they did not authorize, where the harm was invisible to oversight because the bank's own reporting systems classified the fictitious accounts as legitimate products",
+          "target_element": "Veterans who died while waiting for care, where the causal link between waits and deaths was invisible because the scheduling system showed timely appointments and the Inspector General found direct causation 'methodologically difficult' to establish",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both show that data fabrication does not merely conceal problems — it actively destroys the evidence that would be needed to hold the institution accountable for the harm caused. Wells Fargo's systems classified unauthorized accounts as legitimate, making individual customer harm hard to prove, just as the VA's system classified veterans as timely-scheduled, making individual veteran deaths hard to attribute to wait times."
+        }
+      ],
+      "documented_source": "Wells Fargo scandal from Consumer Financial Protection Bureau (2016, 'Consent Order 2016-CFPB-0015'). Cross-selling incentive structure from Stumpf & Wagner (2014, 'Wells Fargo Vision and Values', cited in US Senate Banking Committee hearing). Internal reporting dynamics from Independent Directors of the Board of Wells Fargo (2017, 'Sales Practices Investigation Report'). Comparative analysis of metric gaming from Ordóñez et al. (2009, 'Goals Gone Wild: The Systematic Side Effects of Over-Prescribing Goal Setting', Academy of Management Perspectives).",
+      "explanatory_power": "Reframes the VA scandal as a financial services mis-selling crisis: both are institutions where unachievable targets tied to compensation produced systematic data fabrication, where the fabricated data became central to the institution's self-narrative, and where the evidence trail needed to establish harm was destroyed by the same systems that produced the fabrication. The cross-domain insight is that goal-setting systems without independent verification create their own evidence of success."
+    },
+    {
+      "analogy_id": "healthcare_002_a3",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "The Volkswagen diesel emissions scandal (2009-2015), where engineers programmed engine control software to detect when a vehicle was undergoing emissions testing — by recognizing the specific steering, throttle, and wheel-speed patterns of the Federal Test Procedure — and switch to a compliant but less powerful operating mode during the test. Under normal driving conditions, the software reverted to a high-performance mode that produced nitrogen oxide emissions up to 40 times the legal limit. Volkswagen marketed these vehicles as 'clean diesel' and received environmental awards. The defeat device was not discovered through regulatory testing — which produced the compliant results the software was designed to show — but through independent research by West Virginia University scientists who measured real-world emissions using portable equipment that the regulatory test cycle did not require. Approximately 11 million vehicles worldwide contained the defeat device.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Engine control software programmed to detect the Federal Test Procedure's specific input patterns and produce compliant results during testing while reverting to non-compliant performance during normal operation, creating two distinct operating modes — one for measurement and one for reality",
+          "target_element": "Scheduling staff instructed to record the next available date as the veteran's desired date in the electronic system while maintaining secret paper lists tracking actual wait times, creating two distinct record-keeping systems — one for measurement and one for reality",
+          "relationship_type": "structural_position",
+          "explanation": "Both are dual-mode systems where the measured behavior is engineered to differ from the actual behavior specifically in the context where measurement occurs. The VW software detected testing conditions and produced test-appropriate output, just as VA schedulers recognized the scheduling system as the measured environment and produced system-appropriate entries. In both cases, the system was not broken — it was precisely designed to show compliance when compliance was being checked."
+        },
+        {
+          "source_element": "EPA's emissions testing using a standardized test cycle that could not detect the defeat device because the test itself was the condition the software was designed to recognize, meaning the regulatory framework could only discover violations that were not specifically designed to evade it",
+          "target_element": "VA Inspector General's reliance on electronic scheduling data that could not detect the manipulation because the data itself was the product of the manipulation, meaning the audit framework could only discover falsification that had not been embedded into the audited system",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that oversight frameworks fail when the subject of oversight engineers its behavior to specifically pass the oversight check. The EPA test cycle was public knowledge that VW used to calibrate the defeat device, just as the VA's electronic scheduling system was the known audit target that Phoenix used to calibrate its data entry practices. In both cases, the regulators' transparency about how they would measure compliance provided the blueprint for how to evade detection."
+        },
+        {
+          "source_element": "The defeat device discovered not through regulatory testing but through independent research by West Virginia University using portable emissions equipment that measured real-world performance outside the controlled test environment",
+          "target_element": "The scheduling manipulation discovered not through VA audits but through whistleblower disclosure that revealed the parallel paper records outside the electronic system that audits examined",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both violations were invisible to the official oversight system and could only be detected by observation methods that operated outside the manipulated measurement environment. WVU's portable testing bypassed the controlled test cycle just as whistleblowers bypassed the electronic scheduling system, and in both cases the discovery method was not part of the standard regulatory toolkit — it required someone to measure the reality that the system was designed to conceal."
+        }
+      ],
+      "documented_source": "Volkswagen defeat device from EPA (2015, 'Notice of Violation, Clean Air Act'). Technical analysis of defeat device from Thompson et al. (2014, 'In-Use Emissions Testing of Light-Duty Diesel Vehicles in the United States', West Virginia University Center for Alternative Fuels, Engines and Emissions). Regulatory framework failure from Contag et al. (2017, 'How They Did It: An Analysis of Emission Defeat Devices in Modern Automobiles', IEEE Symposium on Security and Privacy). Organizational dynamics from Ewing (2017, 'Faster, Higher, Farther: The Inside Story of the Volkswagen Scandal', Norton).",
+      "explanatory_power": "Reframes the VA scheduling scandal as a defeat device problem: both are systems where the measured entity was engineered to produce compliant results specifically during measurement while operating non-compliantly at all other times, and where the oversight framework's own testing methodology was the specification that the fraud was designed to satisfy. The transferable insight is that measurement-aware systems will optimize for the measurement rather than the reality, and detection requires observation methods that the measured entity cannot anticipate."
+    }
+  ],
+  "source_notes": "Grounded in VA Office of Inspector General (2014, 'Review of Alleged Patient Deaths, Patient Wait Times, and Scheduling Practices at the Phoenix VA Health Care System'). Scheduling manipulation from Government Accountability Office (2014, 'VA Health Care: Reliable Data on Appointment Wait Times Needed to Improve Access'). Goodhart's Law framework from Strathern (1997, 'Improving Ratings: Audit in the British University System', European Review)."
+}

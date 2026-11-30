@@ -1,0 +1,92 @@
+{
+  "problem_id": "transportation_004",
+  "domain": "urban_transportation",
+  "problem_statement": "**Problem Statement:**\n\nIn urban transportation systems, a structural challenge arises from the complex interplay between traffic signals, driver behavior, and road conditions, creating a feedback loop that can lead to congestion cascading. This phenomenon is characterized by inadequate communication and coordination between traffic signals, reliance on outdated or incomplete data, and the resulting inefficient signal timing. The core issue is a \"commons dilemma\" where individual traffic signals prioritize their own efficiency over the collective benefit of the system, leading to a suboptimal equilibrium that exacerbates congestion. This structural pattern of interdependent, locally-optimized components interacting in a larger system to produce a suboptimal outcome is a key challenge in traffic signal coordination, with significant economic and environmental consequences.",
+  "context": "This problem exemplifies coordination_failure dynamics. The scenario is grounded in: Facts are grounded in real-world studies and data from the Texas A&M Transportation Institute, Federal Highway Administration, University of California, Berkeley, American Transportation Research Inst...",
+  "gold_analogies": [
+    {
+      "analogy_id": "transportation_004_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, a similar challenge arises from the complex interplay between hospital departments, doctor behavior, and patient flow, creating a feedback loop that can lead to patient wait times and overcrowding. This phenomenon is characterized by inadequate communication and coordination between departments, reliance on outdated or incomplete data, and the resulting inefficient resource allocation.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "hospital departments",
+          "target_element": "traffic signals",
+          "relationship_type": "functional_role",
+          "explanation": "Both hospital departments and traffic signals are local units that prioritize their own efficiency, leading to a suboptimal equilibrium in the larger system."
+        },
+        {
+          "source_element": "doctor behavior",
+          "target_element": "driver behavior",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both doctor behavior and driver behavior can influence the flow of patients and traffic, respectively, and can be influenced by factors such as training and experience."
+        },
+        {
+          "source_element": "patient flow",
+          "target_element": "road conditions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both patient flow and road conditions can affect the efficiency of the system, and can be influenced by factors such as demand and capacity."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_004_a2",
+      "source_domain": "education_systems",
+      "source_description": "In education systems, a similar challenge arises from the complex interplay between school administrators, teacher behavior, and student learning outcomes, creating a feedback loop that can lead to achievement gaps and inefficient resource allocation. This phenomenon is characterized by inadequate communication and coordination between administrators, reliance on outdated or incomplete data, and the resulting inefficient teacher allocation.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "school administrators",
+          "target_element": "traffic signal controllers",
+          "relationship_type": "functional_role",
+          "explanation": "Both school administrators and traffic signal controllers are responsible for optimizing the flow of resources (students and traffic, respectively) through the system."
+        },
+        {
+          "source_element": "teacher behavior",
+          "target_element": "driver behavior",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both teacher behavior and driver behavior can influence the outcomes of students and traffic, respectively, and can be influenced by factors such as training and experience."
+        },
+        {
+          "source_element": "student learning outcomes",
+          "target_element": "traffic congestion",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both student learning outcomes and traffic congestion can affect the efficiency of the system, and can be influenced by factors such as demand and capacity."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from education_systems to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, a similar challenge arises from the complex interplay between species populations, environmental conditions, and ecosystem services, creating a feedback loop that can lead to ecosystem degradation and loss of biodiversity. This phenomenon is characterized by inadequate communication and coordination between species, reliance on outdated or incomplete data, and the resulting inefficient resource allocation.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "species populations",
+          "target_element": "traffic signals",
+          "relationship_type": "functional_role",
+          "explanation": "Both species populations and traffic signals are local units that prioritize their own survival and efficiency, leading to a suboptimal equilibrium in the larger system."
+        },
+        {
+          "source_element": "environmental conditions",
+          "target_element": "road conditions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both environmental conditions and road conditions can affect the efficiency of the system, and can be influenced by factors such as climate change and maintenance."
+        },
+        {
+          "source_element": "ecosystem services",
+          "target_element": "traffic congestion",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both ecosystem services and traffic congestion can affect the efficiency of the system, and can be influenced by factors such as demand and capacity."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+    }
+  ]
+}

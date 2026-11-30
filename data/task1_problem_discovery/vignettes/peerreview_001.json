@@ -1,0 +1,47 @@
+{
+  "vignette_id": "peerreview_001",
+  "domain": "scientific_peer_review",
+  "title": "Reviewer Shortage and Declining Review Quality in Academic Publishing",
+  "scenario_text": "The academic publishing landscape is experiencing unprecedented growth, with top conferences like NeurIPS and ICML receiving 10,000 to 15,000 submissions annually. NeurIPS 2023, for instance, had 13,300 submissions, requiring approximately 40,000 reviews. This surge in submissions has put a strain on the peer review process, with 70% of researchers in a recent survey expressing concerns over the declining quality of peer reviews. The median time from journal submission to first decision has also increased, from 40 days in 2010 to 56 days in 2022, with some fields taking over 120 days.\n\nDespite the crucial role reviewers play in maintaining the integrity of academic research, their efforts remain largely uncompensated. It is estimated that the annual value of unpaid peer review time globally is around $6.8 billion. Furthermore, the reviewer pool is concentrated, with around 10% of researchers writing approximately 50% of all reviews. This cohort, however, is increasingly declining requests, exacerbating the existing labor shortage.\n\nThe system's stress is also evident in the rising instances of fraudulent peer review, which led to the retraction of around 500 papers in 2023 alone. As researchers strive to advance their careers through publications, the pressure to produce high-quality research while also contributing to the peer review process can be overwhelming. With the current system relying heavily on volunteer labor, it remains to be seen how the academic community will address the growing demands on the peer review process and the unintended consequences that may arise from it.",
+  "word_count": 244,
+  "latent_problems": [
+    {
+      "problem_id": "peerreview_001_p1",
+      "description": "Exponential growth in submission volume (10,000-15,000 per conference) against stagnant or declining reviewer pools creates a structural labor shortage \u2014 the system depends on volunteer labor that is not scaling with demand.",
+      "evidence": [
+        "Major AI/ML conferences (NeurIPS, ICML) now receive 10,000-15,000 submissions annually \u2014 NeurIPS 2023 had 13,300 submissions requiring ~40,000 reviews (conference statistics).",
+        "Reviewing is essentially uncompensated volunteer labor \u2014 the estimated annual value of unpaid peer review time globally is $6.8 billion (Research on Research Institute, 2020).",
+        "Reviewer pools are concentrated: ~10% of researchers write ~50% of all reviews, and this cohort is increasingly declining requests (Waltman et al., Scientometrics, 2023)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "peerreview_001_p2",
+      "description": "Reviewing is unpaid ($6.8B in free labor annually) while publishing is the primary career advancement mechanism. Rational researchers minimize reviewing time to maximize publishing time \u2014 the activity that benefits the collective (reviewing) competes with the activity that benefits the individual (publishing).",
+      "evidence": [
+        "Reviewing is essentially uncompensated volunteer labor \u2014 the estimated annual value of unpaid peer review time globally is $6.8 billion (Research on Research Institute, 2020).",
+        "Reviewer pools are concentrated: ~10% of researchers write ~50% of all reviews, and this cohort is increasingly declining requests (Waltman et al., Scientometrics, 2023).",
+        "A 2023 survey of 7,000+ researchers found 70% felt the 'quality of peer reviews has declined in recent years' (Publons/Web of Science Global State of Peer Review, 2023)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "peerreview_001_p3",
+      "description": "Declining review quality increases the variance of publication decisions, which incentivizes submitting to more venues (hedge against randomness), which increases submission volume, which further stretches reviewer pools, which further degrades review quality \u2014 a self-reinforcing cycle where low quality produces behaviors that lower quality further.",
+      "evidence": [
+        "A 2023 survey of 7,000+ researchers found 70% felt the 'quality of peer reviews has declined in recent years' (Publons/Web of Science Global State of Peer Review, 2023).",
+        "Major AI/ML conferences (NeurIPS, ICML) now receive 10,000-15,000 submissions annually \u2014 NeurIPS 2023 had 13,300 submissions requiring ~40,000 reviews (conference statistics).",
+        "The median time from journal submission to first decision has increased from 40 days (2010) to 56 days (2022) across STEM fields, with some fields exceeding 120 days (STM Report 2023)."
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "500 papers retracted for review fraud in 2023 \u2014 a symptom of system stress",
+    "Median time to first decision increased from 40 to 56 days \u2014 a performance metric"
+  ],
+  "source_notes": "Grounded in NeurIPS/ICML submission statistics, Publons/Web of Science Global State of Peer Review survey, STM Report 2023 (International Association of STM Publishers), Research on Research Institute valuation of review labor, and Waltman et al. 'The review and editorial process', Scientometrics, 2023. Retraction data from Retraction Watch database."
+}

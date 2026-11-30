@@ -1,0 +1,46 @@
+{
+  "vignette_id": "legal_001",
+  "domain": "legal_proceedings",
+  "title": "Kalief Browder and the Rikers Island Pretrial Detention Crisis",
+  "scenario_text": "In May 2010, sixteen-year-old Kalief Browder was arrested in the Bronx on charges of stealing a backpack and sent to Rikers Island after his family could not afford the $3,000 bail. Browder maintained his innocence and refused plea bargain offers that would have secured his release. He spent 1,107 days at Rikers Island — approximately three years — without ever going to trial. During his detention, the case was adjourned 31 times: the prosecution repeatedly requested continuances citing the unavailability of witnesses or the need for additional investigation. The charges were ultimately dismissed in 2013.\n\nBrowder's case, while extreme, reflected systemic patterns in New York City's criminal justice system. In 2014, the average time from arraignment to disposition for felony cases in the Bronx was 827 days, compared to 352 days in Manhattan. The Bronx criminal courts had 44 trial judges handling approximately 6,500 pending felony cases, yielding roughly 148 cases per judge. The city's jail population at Rikers Island was approximately 11,500 inmates, of whom approximately 75% were pretrial detainees who had not been convicted of any crime. The annual cost of detaining one person at Rikers was approximately $168,000.\n\nThe Bronx District Attorney's office employed approximately 500 assistant district attorneys prosecuting roughly 40,000 cases per year, creating a caseload of approximately 80 cases per prosecutor. Public defenders in the Bronx Legal Aid Society carried even higher caseloads — approximately 175 open cases per attorney in 2014, significantly above the American Bar Association's recommended maximum of 150 felony cases per attorney per year. The Legal Aid Society attorneys conducted an average of 4.7 interviews with each client before disposition, compared to the 9.2 interviews that a 2009 Rand Corporation study identified as the minimum for adequate felony representation.",
+  "word_count": 291,
+  "latent_problems": [
+    {
+      "problem_id": "legal_001_p1",
+      "description": "The case was adjourned 31 times over three years, with the prosecution repeatedly requesting continuances. The defendant who refused the plea offer bore the full cost of delay (three years of pretrial detention), while the prosecution bore essentially no cost for each continuance request. The adjournment system creates an asymmetric incentive where the party requesting delay externalizes the waiting cost to the detained defendant.",
+      "evidence": [
+        "the case was adjourned 31 times: the prosecution repeatedly requested continuances citing the unavailability of witnesses or the need for additional investigation",
+        "Browder maintained his innocence and refused plea bargain offers that would have secured his release"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "legal_001_p2",
+      "description": "The Bronx criminal courts had 44 judges handling 6,500 pending felony cases (148 per judge), prosecutors carried 80 cases each, and public defenders carried 175 — all creating a system where every actor has insufficient capacity for the caseload. Public defenders averaged 4.7 client interviews against a 9.2 minimum for adequate representation, meaning defendants were systematically under-represented not because of individual attorney negligence but because the staffing ratio made adequate representation structurally impossible.",
+      "evidence": [
+        "The Bronx criminal courts had 44 trial judges handling approximately 6,500 pending felony cases, yielding roughly 148 cases per judge",
+        "Public defenders in the Bronx Legal Aid Society carried even higher caseloads — approximately 175 open cases per attorney in 2014, significantly above the American Bar Association's recommended maximum of 150 felony cases per attorney per year",
+        "The Legal Aid Society attorneys conducted an average of 4.7 interviews with each client before disposition, compared to the 9.2 interviews that a 2009 Rand Corporation study identified as the minimum for adequate felony representation"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "legal_001_p3",
+      "description": "Approximately 75% of the Rikers Island jail population were pretrial detainees at a cost of $168,000 per person per year. The bail system converts the case processing delay into incarceration: defendants who cannot afford bail are detained for the full duration of the court backlog, while those who can afford bail are free regardless of case merit. The system's processing speed determines detention length, and the cost of that detention ($168,000/year) vastly exceeds the bail amount ($3,000 in Browder's case), meaning the city spent approximately $500,000 to detain someone whose bail was $3,000 — a resource allocation where the detention cost exceeded the bail by 167 times.",
+      "evidence": [
+        "his family could not afford the $3,000 bail",
+        "The city's jail population at Rikers Island was approximately 11,500 inmates, of whom approximately 75% were pretrial detainees who had not been convicted of any crime",
+        "The annual cost of detaining one person at Rikers was approximately $168,000"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "Browder was sixteen years old when arrested — an age detail",
+    "The charges were ultimately dismissed in 2013 — a case outcome"
+  ],
+  "source_notes": "Grounded in Gonnerman (2014, 'Before the Law', The New Yorker). Bronx court data from New York State Unified Court System (2014, 'Annual Report'). Rikers detention statistics from NYC Independent Budget Office (2013, 'The Rising Cost of New York City's Jail System'). Public defender caseloads from Legal Aid Society (2014, 'Annual Report'). Adequate representation standards from Rand Corporation (2009, 'Evaluation of the Public Defender in Philadelphia')."
+}

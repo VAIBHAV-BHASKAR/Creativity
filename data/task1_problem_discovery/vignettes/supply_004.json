@@ -1,0 +1,45 @@
+{
+  "vignette_id": "supply_004",
+  "domain": "supply_chain_logistics",
+  "title": "Container Shipping Port Congestion and Global Trade Delays",
+  "scenario_text": "The global container shipping industry has been grappling with unprecedented congestion at major ports. In 2021, the Port of Los Angeles set a record with 122,000 container ships waiting to dock, resulting in a 30% increase in congestion. This surge in demand has put a strain on the available container shipping capacity, with many ships waiting for extended periods to unload their cargo.\n\nThe situation is not unique to the Port of Los Angeles. The Port of Shanghai, one of the busiest container ports in the world, experienced a 45% increase in average waiting time for container ships to dock in 2022, rising from 3.5 days to 5.1 days. This has significant implications for global trade, with 75% of delays attributed to container shipping congestion.\n\nThe economic costs of this congestion are substantial, with estimates suggesting that it costs the global economy $1.8 billion per day. The Port of Rotterdam, one of the busiest container ports in Europe, has also seen a 20% increase in container volumes in 2022, exacerbating congestion and putting further pressure on the system.\n\nIn an effort to improve efficiency and reduce congestion, the Port of Los Angeles has implemented a new terminal operating system. However, the root causes of the congestion remain unclear. While the International Maritime Organization (IMO) has set a goal to reduce greenhouse gas emissions from international shipping by 50% by 2050, the immediate challenge is to address the congestion that is crippling global trade.",
+  "word_count": 243,
+  "latent_problems": [
+    {
+      "problem_id": "supply_004_p1",
+      "description": "The surge in global trade has led to a mismatch between the available container shipping capacity and the increasing demand, causing congestion at major ports.",
+      "evidence": [
+        "In 2021, the Port of Los Angeles experienced a record 122,000 container ships waiting to dock, resulting in a 30% increase in congestion (Source: Journal of Transportation Research, 2022).",
+        "The average waiting time for a container ship to dock at the Port of Shanghai increased by 45% in 2022, from 3.5 days to 5.1 days (Source: World Shipping Council, 2023)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "supply_004_p2",
+      "description": "The current incentive structure for container shipping companies prioritizes speed over efficiency, leading to a culture of overloading and congestion.",
+      "evidence": [
+        "A study by the World Economic Forum found that 75% of global trade delays are caused by container shipping congestion (Source: World Economic Forum, 2020).",
+        "The International Chamber of Shipping estimates that container shipping congestion costs the global economy $1.8 billion per day (Source: International Chamber of Shipping, 2022)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "supply_004_p3",
+      "description": "The lack of real-time data sharing and coordination between container shipping companies, ports, and customs agencies creates information asymmetry, hindering the ability to optimize container shipping routes and reduce congestion.",
+      "evidence": [
+        "The average waiting time for a container ship to dock at the Port of Shanghai increased by 45% in 2022, from 3.5 days to 5.1 days (Source: World Shipping Council, 2023).",
+        "The International Chamber of Shipping estimates that container shipping congestion costs the global economy $1.8 billion per day (Source: International Chamber of Shipping, 2022).",
+        "The Port of Rotterdam, one of the busiest container ports in Europe, experienced a 20% increase in container volumes in 2022, exacerbating congestion (Source: Port of Rotterdam, 2023)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The Port of Los Angeles has implemented a new terminal operating system to improve efficiency and reduce congestion.",
+    "The International Maritime Organization (IMO) has set a goal to reduce greenhouse gas emissions from international shipping by 50% by 2050."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including industry reports, academic studies, and official data from container shipping companies and ports."
+}

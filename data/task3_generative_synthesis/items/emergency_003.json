@@ -1,0 +1,59 @@
+{
+  "item_id": "emergency_003_synth",
+  "problem_id": "emergency_003",
+  "problem_statement": "Hurricane Maria destroyed Puerto Rico's electrical grid for up to eleven months, cascading through hospitals, cell towers, pharmaceutical manufacturing, and municipal services. FEMA pre-positioned for 60,000 people when 3.4 million were affected, and island geography prevented overland mutual aid. The official death toll of 64 was maintained for nearly a year while actual excess mortality was approximately 4,645, because the surveillance system could not count deaths occurring outside powerless hospitals.",
+  "gold_mapping": {
+    "analogy_id": "emergency_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Keystone species removal and multi-trophic ecosystem cascade. Sea otter hunting triggered a cascade: urchin population explosion, kelp forest destruction, rockfish habitat loss, seabird decline. The entire multi-trophic collapse originated from the loss of a single keystone node. Ecosystem damage was invisible for decades because monitoring focused on commercial fish stocks rather than ecosystem structure, only documented when researchers compared otter-present and otter-absent coastlines.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Loss of sea otter keystone predator cascading through trophic levels to destroy kelp forests, fish habitat, and seabird food webs",
+        "target_element": "Loss of electrical grid cascading through infrastructure tiers to disable hospitals, communications, manufacturing, and municipal services",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are multi-level cascades triggered by removal of a single keystone element that supports the entire system."
+      },
+      {
+        "source_element": "Ecosystem damage invisible because monitoring measured commercial fish stocks rather than ecosystem structure",
+        "target_element": "Death toll invisible because surveillance counted hospital-certified deaths rather than total excess mortality",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both monitoring systems measured the wrong indicator, concealing the true scope of damage."
+      },
+      {
+        "source_element": "Conservation plans calibrated for single-species management rather than keystone interaction protection",
+        "target_element": "FEMA plans calibrated for mainland disasters with overland mutual aid rather than island disasters with keystone infrastructure dependency",
+        "relationship_type": "functional_role",
+        "explanation": "Both planning frameworks were designed for structurally different situations than the actual crisis."
+      }
+    ],
+    "documented_source": "Estes & Palmisano (1974, Science). Paine (1969, American Naturalist). Estes et al. (2011, Science). Pauly (1995, Trends in Ecology & Evolution).",
+    "explanatory_power": "Reframes Puerto Rico as a keystone species removal: the grid is keystone infrastructure whose loss cascades through all dependent systems, and monitoring measured the wrong indicator concealing true damage scope."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecosystems or keystone species in passing but proposes generic disaster preparedness measures (more generators, better pre-positioning) without deriving solutions from keystone ecology — specifically the multi-trophic cascade prediction, the wrong-indicator monitoring problem, and the keystone protection priority.",
+      "score_3": "The response uses the keystone framework to argue that the electrical grid is the critical infrastructure whose protection prevents cascading failure, but does not design specific mechanisms — such as 'keystone infrastructure' classification criteria that prioritize grid hardening over other investments, or mortality surveillance systems that measure excess deaths rather than hospital-certified deaths.",
+      "score_5": "The response designs a disaster preparedness system derived from keystone ecology: it classifies infrastructure using a 'keystone dependency analysis' (identifying which infrastructure's failure cascades through the most dependent systems, analogous to identifying keystone species through food web analysis), prioritizes hardening the keystone (grid resilience through microgrids, distributed generation, submarine cable reinforcement) over hardening dependent systems, and redesigns mortality surveillance to measure excess deaths in real time (analogous to measuring ecosystem structure rather than commercial fish stocks). The system addresses the 73:1 death toll discrepancy by designing monitoring that detects cascade effects rather than only direct impacts."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'protect critical infrastructure' or 'improve death counting' without specifying which infrastructure investments, what grid hardening technologies, what mortality surveillance systems, or what pre-positioning levels would implement the keystone-derived principles for island territories.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., microgrid technology, satellite mortality reporting, supply pre-positioning levels) but leaves key details unaddressed — such as what specific grid hardening investments would survive a Category 4 hurricane on a 100×35-mile island, how to conduct real-time mortality surveillance when cell towers are down, or how to scale supply pre-positioning from 60,000 to 3.4 million without prohibitive cost.",
+      "score_5": "The response provides a detailed protocol including: specific keystone infrastructure investments (community microgrids at hospitals and cell tower sites with hardened solar+battery systems sized for 30-day autonomous operation, submarine cable interconnection to the US Virgin Islands for grid redundancy), real-time mortality surveillance design (satellite-enabled mortality reporting devices at community health centers, daily excess death estimation using mobile phone inactivity as a proxy when towers are restored), and pre-positioning scaled to island population (forward supply bases on mainland with pre-contracted airlift capacity, pre-staged on Puerto Rico military installations). A FEMA Region II director could evaluate the plan's feasibility for Puerto Rico."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known disaster preparedness improvements (more generators, better stockpiles, faster federal response) without the keystone ecology framework adding any principle beyond 'prepare better.'",
+      "score_3": "The response uses the keystone framework to propose at least one disaster preparedness feature beyond standard approaches — for example, a 'keystone dependency analysis' that prioritizes infrastructure investments based on cascade potential (how many dependent systems fail if this infrastructure fails) rather than the infrastructure's direct economic value.",
+      "score_5": "The response proposes a genuinely novel disaster preparedness principle derived from keystone ecology that an emergency management specialist would recognize as non-obvious. For example: a 'trophic cascade monitoring' system for infrastructure that tracks not just whether each system is functioning but the cascade depth of each failure (how many dependent systems have lost function), enabling real-time measurement of cascade severity analogous to measuring trophic cascade depth rather than individual species populations — directly addressing the death toll discrepancy by monitoring cascade effects rather than direct impacts."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (Puerto Rico's fiscal crisis and PROMESA oversight board limiting capital investment, the physical impossibility of hardening an entire island's grid against Category 4+ hurricanes, FEMA's annual budget constraints for pre-positioning, political dynamics between the territory and federal government).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (fiscal limitations, physical vulnerability, federal budget, territorial politics) but may require optimistic assumptions about microgrid cost at scale, about the reliability of satellite-based mortality surveillance, or about federal willingness to pre-position supplies at the scale needed.",
+      "score_5": "The proposal works within realistic constraints: prioritizes microgrid investment at the highest-cascade-value nodes (hospitals, water treatment, cell towers) rather than attempting island-wide grid hardening, uses existing FEMA Hazard Mitigation Grant Program funding mechanisms, addresses mortality surveillance through expansion of the existing BioSense Platform syndromic surveillance system to Puerto Rico community health centers, and proposes pre-positioning at a realistic intermediate level (sufficient for 500,000 rather than 3.4 million) with pre-contracted airlift surge capacity for the remainder. A Puerto Rico Emergency Management Agency director could realistically consider implementing components."
+    }
+  ]
+}

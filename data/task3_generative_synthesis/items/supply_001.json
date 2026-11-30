@@ -1,0 +1,59 @@
+{
+  "item_id": "supply_001_synth",
+  "problem_id": "supply_001",
+  "problem_statement": "A critical infrastructure bottleneck, handling a significant proportion of global trade, creates a single-point-of-failure, where a brief disruption cascades into an extended and nonlinear crisis due to the optimized yet fragile nature of just-in-time supply chains. This structural pattern, akin to a queuing system with minimal buffers, amplifies initial delays into prolonged congestion, exemplifying a \"bullwhip\" effect where recovery efforts generate secondary bottlenecks. The absence of parallel capacity and the pursuit of efficiency over resilience render the system vulnerable to instantaneous and far-reaching disruptions, underscoring the need for adaptive strategies to mitigate the risks of hyper-optimized networks.",
+  "gold_mapping": {
+    "analogy_id": "supply_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the concept of a keystone species can be seen as analogous to a critical infrastructure bottleneck, where the loss of a single species can have a disproportionate impact on the entire ecosystem, leading to a cascade of events that can have far-reaching consequences.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Keystone Species",
+        "target_element": "critical infrastructure bottleneck",
+        "relationship_type": "functional_role",
+        "explanation": "Both keystone species and critical infrastructure bottlenecks serve as critical nodes in their respective systems, where disruptions can have far-reaching consequences."
+      },
+      {
+        "source_element": "Ecosystem Disruption",
+        "target_element": "brief disruption",
+        "relationship_type": "process_dynamic",
+        "explanation": "In both domains, a brief disruption can have a ripple effect, causing a cascade of events that can lead to an extended crisis."
+      },
+      {
+        "source_element": "Species Interdependence",
+        "target_element": "just-in-time supply chains",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, species interdependence and just-in-time supply chains rely on efficient and optimized systems to minimize waste and maximize productivity, but also create vulnerabilities to disruptions."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

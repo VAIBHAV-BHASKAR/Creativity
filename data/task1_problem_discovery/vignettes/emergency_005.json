@@ -1,0 +1,46 @@
+{
+  "vignette_id": "emergency_005",
+  "domain": "emergency_disaster_response",
+  "title": "2019-2020 Australian Black Summer Bushfires and Volunteer Firefighter Exhaustion",
+  "scenario_text": "Australia's 2019-2020 Black Summer bushfire season began in June 2019, approximately two months earlier than the typical October start, and continued through February 2020. The fires burned approximately 18.6 million hectares across every Australian state, destroyed over 5,900 buildings including 2,779 homes, and killed 33 people directly with an estimated 445 additional deaths attributed to smoke exposure. The season was unprecedented in its duration, geographic spread, and simultaneous fire activity across multiple states.\n\nThe New South Wales Rural Fire Service, the primary bushfire response agency for Australia's most populous state, relied on approximately 72,000 volunteer firefighters who served without pay. By December 2019, many volunteers had been deployed continuously for weeks or months, exhausting their capacity. Volunteer firefighters reported using personal leave from their regular employment to continue serving, and some faced financial hardship from extended absence from paid work. The Australian Defence Force was deployed to assist with evacuation and logistics in early January 2020, marking the largest peacetime military deployment in Australian history, but military personnel were not trained or equipped for direct firefighting.\n\nThe fire season overwhelmed the established mutual aid system between Australian states. New South Wales, Victoria, Queensland, and South Australia all experienced major fires simultaneously, preventing the normal practice of deploying resources from unaffected states to assist affected ones. International firefighting crews were brought in from the United States, Canada, and New Zealand, but the deployment of international personnel required approximately two weeks for logistical coordination, credentialing, and familiarization with Australian fire behavior and incident management protocols. On the single worst day, January 4, 2020, an estimated 300 fires were burning simultaneously across New South Wales and Victoria.",
+  "word_count": 276,
+  "latent_problems": [
+    {
+      "problem_id": "emergency_005_p1",
+      "description": "The fire season started two months early and lasted eight months — far exceeding the duration that the volunteer-based response system was designed to sustain. Volunteer firefighters were deployed for weeks or months continuously, exhausting their physical capacity and depleting their financial resources from extended absence from paid employment. The response system was designed for short, intense fire seasons, not protracted campaigns.",
+      "evidence": [
+        "Australia's 2019-2020 Black Summer bushfire season began in June 2019, approximately two months earlier than the typical October start, and continued through February 2020",
+        "By December 2019, many volunteers had been deployed continuously for weeks or months, exhausting their capacity",
+        "Volunteer firefighters reported using personal leave from their regular employment to continue serving, and some faced financial hardship from extended absence from paid work"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "emergency_005_p2",
+      "description": "The mutual aid system assumed that at least some states would be unaffected and could lend resources to those on fire. When New South Wales, Victoria, Queensland, and South Australia all burned simultaneously, the mutual aid assumption collapsed — every state needed resources at the same time, and there were no domestic reserves to draw from. International assistance required two weeks of coordination, credentialing, and familiarization, arriving too late for the worst days.",
+      "evidence": [
+        "New South Wales, Victoria, Queensland, and South Australia all experienced major fires simultaneously, preventing the normal practice of deploying resources from unaffected states to assist affected ones",
+        "International firefighting crews were brought in from the United States, Canada, and New Zealand, but the deployment of international personnel required approximately two weeks for logistical coordination, credentialing, and familiarization with Australian fire behavior and incident management protocols"
+      ],
+      "difficulty": "moderate",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "emergency_005_p3",
+      "description": "The volunteer firefighter model creates a hidden subsidy where the cost of emergency response is borne by individual volunteers (through lost wages and personal leave) rather than by the government or taxpayers. This works when fire seasons are short, but during an eight-month season, the personal cost becomes unsustainable, and the government has no mechanism to compensate volunteers at scale because the system was never designed to account for the true cost of extended deployment.",
+      "evidence": [
+        "The New South Wales Rural Fire Service, the primary bushfire response agency for Australia's most populous state, relied on approximately 72,000 volunteer firefighters who served without pay",
+        "Volunteer firefighters reported using personal leave from their regular employment to continue serving, and some faced financial hardship from extended absence from paid work",
+        "The Australian Defence Force was deployed to assist with evacuation and logistics in early January 2020, marking the largest peacetime military deployment in Australian history, but military personnel were not trained or equipped for direct firefighting"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "The fires burned approximately 18.6 million hectares — a scale metric",
+    "An estimated 445 additional deaths were attributed to smoke exposure — a health impact statistic"
+  ],
+  "source_notes": "Grounded in Royal Commission into National Natural Disaster Arrangements (2020, 'Report'). NSW Rural Fire Service volunteer data from NSW Government (2020, 'Final Report of the NSW Bushfire Inquiry'). Military deployment from Australian Defence Force (2020, 'Operation Bushfire Assist 2019-2020'). Smoke-related mortality from Borchers Arriagada et al. (2020, 'Unprecedented Smoke-Related Health Burden Associated with the 2019-20 Bushfires in Eastern Australia', Medical Journal of Australia)."
+}

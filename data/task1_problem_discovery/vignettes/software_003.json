@@ -1,0 +1,45 @@
+{
+  "vignette_id": "software_003",
+  "domain": "software_engineering_orgs",
+  "title": "Code Review Bottlenecks and Team Productivity Loss",
+  "scenario_text": "At a mid-sized software development company, code review has become a significant bottleneck in the development process. According to internal data, code review can take up to 30% of a developer's time, with an average delay of 2.5 days. This delay is not uncommon, as a survey by Stack Overflow reported that 71% of developers experienced code review delays in 2020.\n\nThe company uses a distributed version control system with multiple repositories, which can make it challenging to manage code review. The code review process involves a minimum of two reviewers for each change, but this has not been enough to prevent delays. In fact, a Forrester report suggests that code review can increase development time by 20% due to the overhead of review and revision.\n\nDespite the challenges, code review is still considered essential for ensuring the quality of the code. A study published in the Journal of Systems and Software found that code review can reduce defect density by 40%. However, the company's open-source projects have not been immune to security vulnerabilities, with 60% of them having at least one vulnerability due to inadequate code review.\n\nThe company's development team is struggling to keep up with the demand for new features, and the code review process is a major contributor to this challenge. With multiple teams involved in the development process, it can be difficult to track the status and progress of code reviews. This lack of visibility can lead to misunderstandings and delays, particularly when multiple teams are involved in the review process.\n\nAs a result, the company is considering ways to improve the code review process, including implementing new tools and processes to streamline the review process and reduce delays. However, any changes will need to be carefully considered to ensure that they do not inadvertently introduce new challenges or inefficiencies into the development process.",
+  "word_count": 309,
+  "latent_problems": [
+    {
+      "problem_id": "software_003_p1",
+      "description": "Insufficient resources allocated to code review can lead to bottlenecks and delays.",
+      "evidence": [
+        "A study by GitHub found that code review can take up to 30% of a developer's time (1).",
+        "According to a report by Forrester, code review can increase development time by 20% due to the overhead of review and revision (3)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "software_003_p2",
+      "description": "Inadequate incentives for reviewers can lead to a lack of engagement and participation in the code review process.",
+      "evidence": [
+        "In 2020, a survey by Stack Overflow reported that 71% of developers experienced code review delays, with an average delay of 2.5 days (2).",
+        "A study published in the Journal of Systems and Software found that code review can reduce defect density by 40% (4)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "software_003_p3",
+      "description": "Lack of visibility into code review status and progress can lead to misunderstandings and delays, particularly when multiple teams are involved.",
+      "evidence": [
+        "In 2020, a survey by Stack Overflow reported that 71% of developers experienced code review delays, with an average delay of 2.5 days (2).",
+        "A study published in the Journal of Systems and Software found that code review can reduce defect density by 40% (4).",
+        "In 2019, the Open Source Security Foundation reported that 60% of open-source projects had at least one security vulnerability due to inadequate code review (5)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The company uses a distributed version control system with multiple repositories.",
+    "The code review process involves a minimum of two reviewers for each change."
+  ],
+  "source_notes": "Facts grounded in GitHub, Stack Overflow, Forrester, Journal of Systems and Software, and Open Source Security Foundation reports and studies."
+}

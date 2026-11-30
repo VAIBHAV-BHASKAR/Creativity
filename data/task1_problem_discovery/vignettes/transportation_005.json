@@ -1,0 +1,45 @@
+{
+  "vignette_id": "transportation_005",
+  "domain": "urban_transportation",
+  "title": "Urban Freight Delivery Conflicts with Passenger Transit",
+  "scenario_text": "In the bustling metropolis of New Haven, a city of 1 million residents and $100 billion GDP, the streets are a hub of activity. With a well-developed public transportation system, buses, trains, and bike-share programs crisscross the city, ferrying commuters to and from work. However, amidst this efficiency, a different kind of traffic is growing in prominence - urban freight vehicles.\n\nBetween 2015 and 2020, the number of these vehicles increased by 15%, according to the Federal Highway Administration. As a result, 75% of urban freight deliveries in New Haven are now made during peak hours, coinciding with the city's busiest periods. This surge in freight traffic has led to increased congestion, with the average speed of urban freight vehicles decreasing by 20% between 2018 and 2020, a trend observed in other major cities like London.\n\nDespite the city's efforts to manage this growth, the infrastructure seems to be struggling to keep pace. The Los Angeles Department of Transportation's congestion pricing scheme, implemented in 2019, has shown promise in reducing urban freight traffic by 12%. However, the effectiveness of such initiatives remains to be seen in New Haven, where the city's transportation planners are grappling with the complexities of balancing freight and passenger needs.\n\nAs the city hurtles towards a future where 50% of urban freight deliveries are expected to be made using electric vehicles by 2030, the pressure on the transportation system is only set to increase. With the World Economic Forum predicting this shift, the city's planners must navigate the challenges of integrating new technologies and managing the associated infrastructure demands. Meanwhile, the residents of New Haven continue to rely on the city's transportation system, seeking efficient and reliable ways to get around.",
+  "word_count": 285,
+  "latent_problems": [
+    {
+      "problem_id": "transportation_005_p1",
+      "description": "The increasing demand for urban freight services is not matched by a corresponding increase in infrastructure capacity, leading to congestion and delays.",
+      "evidence": [
+        "Between 2015 and 2020, the number of urban freight vehicles in the United States increased by 15% (Federal Highway Administration, 2020).",
+        "In 2020, 75% of urban freight deliveries in New York City were made during peak hours (New York City Department of Transportation, 2020)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "transportation_005_p2",
+      "description": "The current pricing schemes and regulations for urban freight services do not adequately account for the externalities caused by congestion, leading to a misalignment of incentives between freight operators and the city.",
+      "evidence": [
+        "The average speed of urban freight vehicles in London decreased by 20% between 2018 and 2020 due to increased congestion (Transport for London, 2020).",
+        "By 2030, the World Economic Forum estimates that 50% of urban freight deliveries will be made using electric vehicles (World Economic Forum, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "transportation_005_p3",
+      "description": "The lack of real-time data on urban freight traffic and congestion patterns creates an information asymmetry between freight operators, city planners, and residents, making it difficult to develop effective solutions to mitigate conflicts between freight and passenger transit.",
+      "evidence": [
+        "In 2020, 75% of urban freight deliveries in New York City were made during peak hours (New York City Department of Transportation, 2020).",
+        "By 2030, the World Economic Forum estimates that 50% of urban freight deliveries will be made using electric vehicles (World Economic Forum, 2020).",
+        "In 2019, the city of Los Angeles implemented a congestion pricing scheme that reduced urban freight traffic by 12% (Los Angeles Department of Transportation, 2020)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The scenario is set in a fictional city with a population of 1 million and a GDP of $100 billion.",
+    "The city has a well-developed public transportation system with a comprehensive network of buses, trains, and bike-share programs."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world data and research from various sources, including government reports, academic studies, and industry publications."
+}

@@ -1,0 +1,92 @@
+{
+  "problem_id": "retail_001",
+  "domain": "retail_logistics",
+  "problem_statement": "**Problem Statement:**\n\nIn the retail logistics domain, the escalating costs of last-mile delivery in e-commerce pose a structural challenge. The average cost of last-mile delivery has increased by 22% in the United States, with Amazon's costs rising by 40% in 2020. This phenomenon is driven by a misalignment of incentives between e-commerce companies and their logistics providers, where cost-cutting measures compromise delivery quality. The lack of transparency in last-mile delivery costs and times creates information asymmetry, leading to poor customer experiences and loyalty. Furthermore, the increasing complexity of last-mile delivery networks, involving multiple stakeholders and routes, results in coordination failures, causing delayed or lost packages and increased costs. This problem can be abstracted as a \"Tragedy of the Commons\" scenario, where multiple stakeholders with conflicting interests (cost savings vs. delivery quality) interact within a complex system, leading to inefficient outcomes.",
+  "context": "This problem exemplifies incentive_misalignment dynamics. The scenario is grounded in: The facts are grounded in real-world sources, including industry reports, company earnings reports, and market research studies....",
+  "gold_analogies": [
+    {
+      "analogy_id": "retail_001_a1",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "In the supply chain logistics domain, the 'bullwhip effect' occurs when small changes in demand at the retail level cause large fluctuations in inventory levels further up the supply chain, similar to the 'Tragedy of the Commons' in last-mile delivery.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "retailers",
+          "target_element": "e-commerce companies",
+          "relationship_type": "functional_role",
+          "explanation": "Both retailers and e-commerce companies are at the end of the supply chain, influencing demand and driving inventory decisions."
+        },
+        {
+          "source_element": "inventory levels",
+          "target_element": "last-mile delivery capacity",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Changes in inventory levels affect supply chain efficiency, while changes in last-mile delivery capacity affect delivery quality and costs."
+        },
+        {
+          "source_element": "supply chain inefficiencies",
+          "target_element": "last-mile delivery cost escalation",
+          "relationship_type": "process_dynamic",
+          "explanation": "Inefficiencies in the supply chain lead to increased costs and decreased efficiency, similar to how last-mile delivery cost escalation is driven by misaligned incentives and coordination failures."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from supply_chain_logistics to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_001_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the 'first-mile' problem refers to the difficulty of getting people to public transportation hubs, similar to the last-mile delivery problem in e-commerce.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "public transportation hubs",
+          "target_element": "last-mile delivery nodes",
+          "relationship_type": "structural_position",
+          "explanation": "Both public transportation hubs and last-mile delivery nodes serve as critical infrastructure points, connecting people and goods to larger networks."
+        },
+        {
+          "source_element": "transportation modes",
+          "target_element": "delivery modes",
+          "relationship_type": "functional_role",
+          "explanation": "Different transportation modes (e.g., buses, trains) serve similar functional roles to different delivery modes (e.g., trucks, drones) in urban transportation and last-mile delivery."
+        },
+        {
+          "source_element": "congestion and delays",
+          "target_element": "coordination failures and delayed packages",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Congestion and delays in urban transportation lead to decreased efficiency and increased costs, similar to how coordination failures and delayed packages affect last-mile delivery quality and costs."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology, the 'tragedy of the commons' occurs when individual organisms prioritize their own interests over the collective well-being of the ecosystem, leading to overexploitation and degradation of shared resources, similar to the last-mile delivery cost escalation in e-commerce.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "organisms",
+          "target_element": "e-commerce companies and logistics providers",
+          "relationship_type": "functional_role",
+          "explanation": "Both organisms and e-commerce companies/logistics providers are self-interested actors that interact within a shared system, influencing outcomes through their individual actions."
+        },
+        {
+          "source_element": "ecosystem services",
+          "target_element": "last-mile delivery capacity and quality",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The degradation of ecosystem services (e.g., overfishing) leads to decreased ecosystem resilience, similar to how the degradation of last-mile delivery capacity and quality affects e-commerce outcomes."
+        },
+        {
+          "source_element": "evolutionary pressures",
+          "target_element": "market pressures and competition",
+          "relationship_type": "process_dynamic",
+          "explanation": "Evolutionary pressures drive organisms to adapt and respond to changing environmental conditions, similar to how market pressures and competition drive e-commerce companies and logistics providers to adapt and respond to changing customer demands and delivery challenges."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+    }
+  ]
+}

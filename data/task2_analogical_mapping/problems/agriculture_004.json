@@ -1,0 +1,93 @@
+{
+  "problem_id": "agriculture_004",
+  "domain": "agricultural_supply_chains",
+  "problem_statement": "The 2012 US drought triggered the largest federal crop insurance payout in history ($17.3 billion against $11.8 billion in premiums), revealing that the insurance program's 62% premium subsidy creates moral hazard: farmers in drought-prone western Kansas and the Texas Panhandle expanded corn acreage 30% between 2006-2012 despite declining Ogallala Aquifer levels, displacing drought-resistant crops. Counties with higher insurance participation showed less crop diversification, indicating that the program subsidizes the very risk concentration it should discourage while accelerating long-term aquifer depletion.",
+  "context": "The 2012 drought was the most severe since the 1950s Dust Bowl, affecting 80% of agricultural land with $30 billion in total crop losses. The federal crop insurance program covered 282 million acres (86% of eligible cropland), with revenue-based policies accounting for 73% of coverage. Federal premium subsidies grew from $2.9 billion in 2003 to $7.4 billion in 2012. The program allows coverage between 50-85% of expected revenue, with higher coverage levels receiving proportionally larger subsidies.",
+  "gold_analogies": [
+    {
+      "analogy_id": "agriculture_004_a1",
+      "source_domain": "financial_regulation",
+      "source_description": "Federal deposit insurance moral hazard and the Savings and Loan crisis. The FDIC's deposit insurance, originally designed to prevent bank runs, created moral hazard by allowing S&L institutions to attract deposits at below-market risk premiums because depositors knew they were insured regardless of the bank's risk-taking. Deregulation in the 1980s allowed S&Ls to invest in high-risk assets while federal insurance absorbed losses, leading to the S&L crisis where taxpayers paid approximately $130 billion to cover insured deposits at failed institutions. The insurance premium structure did not adequately price the risk, subsidizing institutions that took the greatest risks.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "FDIC deposit insurance allowing banks to take excessive risks because depositor losses are socialized through federal guarantees",
+          "target_element": "Federal crop insurance allowing farmers to plant high-risk crops in drought-prone areas because yield losses are socialized through 62% premium subsidies",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are government insurance programs that create moral hazard by decoupling risk-taking from risk-bearing. The insured party (bank, farmer) captures the upside of risky behavior (high returns from speculative investments, high revenue from corn on marginal land) while the insurer (FDIC/taxpayers, USDA/taxpayers) absorbs the downside. The premium structure in both cases under-prices the actual risk, subsidizing exactly the risk concentration the program should discourage."
+        },
+        {
+          "source_element": "S&L institutions investing in progressively riskier assets during the 1980s deregulation period because federal insurance eliminated the natural market discipline of depositor flight",
+          "target_element": "Farmers expanding corn acreage 30% into marginal drought-prone land between 2006-2012 because federal insurance eliminated the natural market discipline of crop failure losses",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate progressive risk escalation under insurance protection: as insured entities discover that risk-taking is profitable (upside captured, downside socialized), they rationally increase risk exposure over time. The S&L crisis escalated over a decade; the crop insurance moral hazard escalated over the same timeframe as subsidies grew from $2.9B to $7.4B. In both cases, the escalation was individually rational and collectively destructive."
+        },
+        {
+          "source_element": "Taxpayers bearing $130 billion in costs when the accumulated risk-taking produced systemic failure",
+          "target_element": "Taxpayers bearing $17.3 billion in insurance payouts when the 2012 drought exposed the accumulated risk concentration",
+          "relationship_type": "functional_role",
+          "explanation": "Both are instances where socialized risk absorption enabled private risk accumulation until an external shock (interest rate spike, severe drought) revealed the full extent of the moral hazard. The cost to taxpayers in both cases far exceeded the premiums collected, demonstrating that the insurance pricing was structurally inadequate to cover the risks the insurance itself encouraged."
+        }
+      ],
+      "documented_source": "S&L moral hazard from White (1991, 'The S&L Debacle: Public Policy Lessons for Bank and Thrift Regulation', Oxford University Press). FDIC insurance and risk-taking from Demirguc-Kunt & Detragiache (2002, 'Does Deposit Insurance Increase Banking System Stability?', Journal of Monetary Economics). Moral hazard in government insurance from Calomiris (1999, 'Building an Incentive-Compatible Safety Net', Journal of Banking and Finance).",
+      "explanatory_power": "Reframes the crop insurance moral hazard as an S&L crisis: both are government insurance programs where under-priced premiums subsidize risk-taking by the insured, leading to progressive risk accumulation that becomes systemic. The key insight is that insurance programs designed to stabilize a sector can destabilize it by eliminating the market signals (depositor flight, crop failure losses) that would otherwise discipline risk-taking."
+    },
+    {
+      "analogy_id": "agriculture_004_a2",
+      "source_domain": "healthcare_operations",
+      "source_description": "Opioid prescription moral hazard and pain management externalities. The expansion of prescription opioid coverage by insurance programs in the 1990s-2000s created a moral hazard: patients bore minimal out-of-pocket cost for powerful analgesics, removing the price signal that would otherwise limit demand. Physicians prescribed opioids more liberally when insurance covered them, and pharmaceutical companies marketed them as safe for long-term use. The insurance system absorbed the immediate financial cost of prescriptions while the long-term costs (addiction, overdose, workforce participation decline) fell outside the insurance system's accounting framework — creating a temporal mismatch between short-term covered costs and long-term uncovered externalities.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Insurance coverage reducing patients' out-of-pocket cost for opioids, eliminating the price signal that would limit consumption of a resource with long-term harmful effects",
+          "target_element": "Premium subsidies reducing farmers' insurance cost for high-risk crop choices, eliminating the price signal that would limit planting decisions with long-term harmful effects (aquifer depletion)",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are insurance-induced moral hazards where subsidized coverage removes the cost signal that would naturally constrain harmful resource consumption. Patients consume more opioids when insurance pays; farmers plant more corn on marginal land when insurance covers drought losses. In both cases, the insurance structure makes the individually harmful decision individually rational by socializing the cost."
+        },
+        {
+          "source_element": "Short-term medical cost covered by insurance while long-term externalities (addiction, workforce losses, overdose deaths) fall outside the insurance accounting framework",
+          "target_element": "Short-term crop failure covered by insurance while long-term externalities (aquifer depletion, soil degradation, regional agricultural collapse) fall outside the insurance accounting framework",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit a temporal mismatch where the insurance system's accounting period is shorter than the externality's manifestation period. The crop insurance program evaluates risk on an annual basis, but the aquifer depletion it enables operates on a 25-50 year timescale, just as opioid prescriptions are evaluated per-visit but addiction manifests over years. The mismatch means the insurance system cannot 'see' the cumulative damage it enables."
+        },
+        {
+          "source_element": "Pharmaceutical companies marketing opioids as safe for long-term use, creating information asymmetry about the true risk profile of insured products",
+          "target_element": "Revenue-based crop insurance policies structurally encouraging high-value monocultures by protecting revenue rather than yield, obscuring the true risk of planting corn on marginal land",
+          "relationship_type": "functional_role",
+          "explanation": "Both systems include features that actively distort risk perception. Revenue-based insurance (73% of policies) protects against both yield and price declines, making corn on marginal land appear low-risk, just as pharmaceutical marketing made opioids appear low-risk for long-term use. In both cases, the product design obscures the true risk profile of the insured activity."
+        }
+      ],
+      "documented_source": "Opioid prescription moral hazard from Powell et al. (2020, 'The Evolving Consequences of OxyContin Reformulation on Drug Overdoses', American Journal of Health Economics). Insurance coverage and opioid demand from Sacks et al. (2021, 'Can Policy Regulate the Opioid Epidemic?', American Economic Review Papers & Proceedings). Temporal mismatch in insurance from Cutler & Zeckhauser (2004, 'Extending the Theory to Meet the Practice of Insurance', in Altman et al. (eds.) Regulation of Insurance, MIT Press).",
+      "explanatory_power": "Reframes crop insurance moral hazard as an opioid insurance problem: both are insurance systems that subsidize the consumption of a resource with immediate private benefits and deferred collective harms. The key insight is the temporal mismatch — the insurance system's annual accounting cannot capture the multi-decade externality (aquifer depletion, addiction crisis), meaning the true cost of the subsidized behavior is systematically invisible to the entity paying for it."
+    },
+    {
+      "analogy_id": "agriculture_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Supplemental feeding programs and wildlife population overshoot. In wildlife management, supplemental feeding programs (providing food at feeding stations during winter) allow ungulate populations to survive winters that would normally cull weaker individuals and reduce population density. However, by removing the natural population check, supplemental feeding enables population growth beyond the habitat's natural carrying capacity. When supplemental feeding is reduced or removed, the enlarged population crashes because it has already degraded the habitat's natural food base through overgrazing during the feeding-supported overshoot period. The feeding program thus converts a stable population-habitat equilibrium into a boom-bust cycle where the 'bust' is worse than the natural winter mortality would have been.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Supplemental feeding program removing winter mortality as the natural population check, allowing ungulate populations to grow beyond habitat carrying capacity",
+          "target_element": "Federal crop insurance removing crop failure as the natural check on marginal farming, allowing agricultural activity to expand beyond the aquifer's sustainable yield",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are well-intentioned support programs that remove the natural feedback signal (winter starvation, drought losses) that would otherwise constrain the population/activity to the resource base's carrying capacity. By absorbing the losses that would signal 'too many individuals' or 'too much farming for this aquifer,' the support program enables expansion beyond sustainable levels."
+        },
+        {
+          "source_element": "Ungulate populations overgrazing and degrading the natural food base during the feeding-supported overshoot period, reducing the habitat's future carrying capacity",
+          "target_element": "Farmers depleting the Ogallala Aquifer during the insurance-supported expansion period, reducing the region's future agricultural capacity",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that the support program doesn't just enable unsustainable population levels — it actively degrades the resource base during the overshoot period. The enlarged deer herd doesn't just consume more; it damages the vegetation's regenerative capacity through overgrazing. Similarly, the expanded corn acreage doesn't just use more water; it depletes aquifer storage that cannot recover at current recharge rates. The support program thus makes the eventual correction worse than it would have been without intervention."
+        },
+        {
+          "source_element": "Population crash when supplemental feeding is reduced or removed, producing a bust worse than the natural winter mortality the program was designed to prevent",
+          "target_element": "Projected agricultural collapse when the aquifer is functionally depleted in 25-50 years, producing a regional economic crisis worse than the drought losses the insurance was designed to smooth",
+          "relationship_type": "functional_role",
+          "explanation": "Both predict that the support program's eventual failure will produce a worse outcome than the problem it was designed to solve. Without supplemental feeding, the deer population would have natural winter die-offs but remain at carrying capacity; with it, the population overshoots and then crashes below carrying capacity. Without crop insurance, marginal land would revert to dryland farming but the aquifer would be preserved; with it, the aquifer is depleted and the region loses all irrigated agriculture permanently."
+        }
+      ],
+      "documented_source": "Supplemental feeding and population overshoot from Putman & Staines (2004, 'Supplementary Winter Feeding of Wild Red Deer in Europe and North America', Mammal Review). Wildlife population-habitat dynamics from McCullough (1979, 'The George Reserve Deer Herd: Population Ecology of a K-Selected Species', University of Michigan Press). Feeding program consequences from Milner et al. (2014, 'To Feed or Not to Feed? Evidence of the Intended and Unintended Effects of Feeding Wild Ungulates', Journal of Wildlife Management). Population overshoot theory from Caughley (1970, 'Eruption of Ungulate Populations', Ecology).",
+      "explanatory_power": "Reframes crop insurance as a supplemental feeding program: both are well-intentioned interventions that remove natural resource constraints, enabling population/activity expansion beyond carrying capacity, which degrades the resource base during the overshoot period, making the eventual correction catastrophic rather than gradual. The critical insight is that the insurance program is not merely failing to prevent aquifer depletion — it is actively accelerating depletion by subsidizing the activity that causes it, converting a slow managed decline into an eventual crash."
+    }
+  ],
+  "source_notes": "Grounded in USDA Risk Management Agency Summary of Business (2012). Congressional Research Service (2013, 'Federal Crop Insurance: Background'). Babcock (2013, 'Cutting the Fat', Environmental Working Group). Claassen et al. (2011, 'Grassland to Cropland Conversion', USDA ERS). Yu et al. (2018, 'The Impact of Federal Crop Insurance on Crop Acreage', Journal of Agricultural Economics)."
+}

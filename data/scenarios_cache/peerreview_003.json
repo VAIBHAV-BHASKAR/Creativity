@@ -1,0 +1,46 @@
+{
+  "item_id": "peerreview_003",
+  "title": "Predatory Journal Proliferation and Quality Control Erosion",
+  "source_facts": [
+    "Between 2010 and 2014, the number of predatory journals increased by 34% annually, with over 8,000 new journals emerging (Beall, 2015).",
+    "By 2020, it's estimated that 5.5% of all scientific journals were predatory, with 60% of these operating in the fields of medicine and health sciences (Kleinert & Wieser, 2020).",
+    "In 2019, a study found that 72% of authors who submitted to predatory journals were from low- and middle-income countries (LSE Impact Blog, 2019).",
+    "The Open Access Library, a database of open-access journals, reported that 21% of its listed journals were predatory, with 85% of these journals being based in Asia (DOAJ, 2020).",
+    "A 2018 analysis of journal metrics found that 12% of journals with an Impact Factor (IF) of 0.5 or higher were predatory, highlighting the challenge of distinguishing between legitimate and predatory journals (Kleinert & Wieser, 2020)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The proliferation of predatory journals has led to a mismatch between the resources available for peer review and the number of journals requiring review.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The business model of predatory journals often prioritizes profit over quality, creating an incentive misalignment between journal owners and authors.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The lack of transparency in journal metrics and the difficulty in distinguishing between legitimate and predatory journals create an information asymmetry that can be exploited by authors and journal owners alike.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The Directory of Open Access Journals (DOAJ) is a widely used database of open-access journals.",
+    "The Open Access Library is a database of open-access journals that provides information on journal metrics and quality."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including the work of Jeffrey Beall, who was a prominent critic of predatory journals, and the research of Kleinert and Wieser, who have studied the impact of predatory journals on the scientific community."
+}

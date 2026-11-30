@@ -1,0 +1,46 @@
+{
+  "item_id": "education_002",
+  "title": "Teacher Retention Crisis in High-Poverty Schools",
+  "source_facts": [
+    "According to a 2020 report by the National Education Association (NEA), 51% of teachers in high-poverty schools reported feeling undervalued (NEA, 2020).",
+    "A 2019 study by the Learning Policy Institute found that teacher turnover rates in high-poverty schools were 20% higher than in low-poverty schools (LPI, 2019).",
+    "In 2018, the U.S. Department of Education reported that 17% of teachers in high-poverty schools left their positions after one year, compared to 12% in low-poverty schools (USDOE, 2018).",
+    "A 2022 survey by the American Federation of Teachers found that 62% of teachers in high-poverty schools reported difficulty recruiting and retaining substitute teachers (AFT, 2022).",
+    "Between 2015 and 2019, the number of teachers in high-poverty schools decreased by 12%, while the number of students in these schools increased by 5% (NCES, 2020)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "incentive_misalignment",
+      "description": "The current compensation and benefits packages for teachers in high-poverty schools may not be competitive enough to attract and retain top talent.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "information_asymmetry",
+      "description": "There may be a lack of clear and actionable data on teacher retention and turnover rates in high-poverty schools, making it difficult for policymakers and school administrators to develop effective solutions.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "coordination_failure",
+      "description": "The complex web of federal, state, and local policies governing teacher recruitment and retention in high-poverty schools may create unintended consequences and inefficiencies, ultimately contributing to the teacher retention crisis.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The NEA report cited in source fact 1 was based on a survey of over 1,000 teachers in 50 states.",
+    "The Learning Policy Institute study mentioned in source fact 2 was funded by the Bill and Melinda Gates Foundation."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world reports and studies from reputable organizations, including the National Education Association, the Learning Policy Institute, the U.S. Department of Education, the American Federation of Teachers, and the National Center for Education Statistics."
+}

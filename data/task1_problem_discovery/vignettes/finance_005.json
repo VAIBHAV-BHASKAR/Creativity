@@ -1,0 +1,47 @@
+{
+  "vignette_id": "finance_005",
+  "domain": "financial_regulation",
+  "title": "GameStop Short Squeeze and Retail Trading Market Structure",
+  "scenario_text": "In January 2021, shares of GameStop, a struggling video game retailer, surged from approximately $20 to $483 within two weeks, driven primarily by coordinated buying among retail investors on the Reddit forum WallStreetBets. The catalyst was an unusual market condition: short interest in GameStop exceeded 140% of the company's available float, meaning more shares had been borrowed and sold short than actually existed for trading. As the price rose, short sellers faced margin calls that forced them to buy shares to close their positions, which further drove up the price in a self-reinforcing squeeze. Melvin Capital, a prominent hedge fund with a large short position, lost approximately 53% of its value in January alone and required a $2.75 billion capital injection.\n\nOn January 28, the retail brokerage Robinhood restricted buying of GameStop and several other heavily-shorted stocks, while continuing to allow selling. Robinhood disclosed that the National Securities Clearing Corporation (NSCC) had imposed a deposit requirement exceeding $3 billion due to the volatility of pending trades. This requirement arose from the T+2 settlement system, under which trades execute in real time but formally settle two business days later; during this gap, the clearinghouse requires collateral proportional to the risk of unsettled trades.\n\nRobinhood's business model relies on payment for order flow (PFOF), in which it routes customer orders to market-making firms, primarily Citadel Securities, in exchange for per-share payments. Citadel Securities' parent entity, Citadel LLC, had provided the emergency capital injection to Melvin Capital. Following the buying restrictions, GameStop's price fell 44% in a single day. The SEC's subsequent investigation found no evidence of collusion between Robinhood and Citadel, but noted that Robinhood had insufficient liquidity planning for the tail-risk scenario that materialized.",
+  "word_count": 272,
+  "latent_problems": [
+    {
+      "problem_id": "finance_005_p1",
+      "description": "Short interest exceeding 140% of the float created a mechanical squeeze vulnerability: more shares were owed than existed, making it mathematically impossible for all short sellers to cover simultaneously without driving prices to extreme levels.",
+      "evidence": [
+        "short interest in GameStop exceeded 140% of the company's available float, meaning more shares had been borrowed and sold short than actually existed for trading",
+        "As the price rose, short sellers faced margin calls that forced them to buy shares to close their positions, which further drove up the price in a self-reinforcing squeeze",
+        "Melvin Capital, a prominent hedge fund with a large short position, lost approximately 53% of its value in January alone and required a $2.75 billion capital injection"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "finance_005_p2",
+      "description": "The T+2 settlement system creates a temporal gap between trade execution (real-time) and settlement (two days later), during which clearinghouses impose collateral requirements. This gave the NSCC effective power to halt trading by raising deposit requirements — a market infrastructure designed for institutional participants imposed liquidity constraints on retail brokers that their customers neither understood nor anticipated.",
+      "evidence": [
+        "the National Securities Clearing Corporation (NSCC) had imposed a deposit requirement exceeding $3 billion due to the volatility of pending trades",
+        "This requirement arose from the T+2 settlement system, under which trades execute in real time but formally settle two business days later; during this gap, the clearinghouse requires collateral proportional to the risk of unsettled trades",
+        "Robinhood restricted buying of GameStop and several other heavily-shorted stocks, while continuing to allow selling"
+      ],
+      "difficulty": "moderate",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "finance_005_p3",
+      "description": "Robinhood's PFOF model creates a structural conflict of interest: the broker's revenue comes from selling customer order flow to market makers (Citadel Securities), not from serving customers' interests. When the market maker's affiliated entity (Citadel LLC) had a financial stake in the outcome of GameStop trading (via the Melvin Capital injection), the broker's economic incentives and its customers' trading interests were structurally opposed — even without explicit collusion, the economic dependencies created an appearance and potential reality of misaligned incentives.",
+      "evidence": [
+        "Robinhood's business model relies on payment for order flow (PFOF), in which it routes customer orders to market-making firms, primarily Citadel Securities, in exchange for per-share payments",
+        "Citadel Securities' parent entity, Citadel LLC, had provided the emergency capital injection to Melvin Capital",
+        "Following the buying restrictions, GameStop's price fell 44% in a single day"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "The SEC investigation found no evidence of collusion between Robinhood and Citadel — an exonerating finding, not a structural problem",
+    "GameStop surged from $20 to $483 — a price movement metric"
+  ],
+  "source_notes": "Grounded in SEC Staff Report on Equity and Options Market Structure Conditions in Early 2021 (October 2021). FINRA short interest data for GameStop (January 2021). House Financial Services Committee hearing testimony from Robinhood CEO Vlad Tenev (February 2021). Eaton et al. (2022, 'Zero-Commission Individual Investors, High Frequency Traders, and Stock Market Quality', Journal of Financial and Quantitative Analysis). Barber et al. (2022, 'Attention-Induced Trading and Returns: Evidence from Robinhood Users', Journal of Finance)."
+}

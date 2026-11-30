@@ -1,0 +1,92 @@
+{
+  "problem_id": "software_006",
+  "domain": "software_engineering_orgs",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, a core structural challenge arises from the coexistence of knowledge silos and the bus factor risk. This problem is characterized by a **Commons Dilemma**, where individual teams and employees prioritize their own interests over the collective well-being of the organization, leading to inefficient knowledge distribution and a lack of collaboration. As a result, critical knowledge and skills are concentrated among a small subset of employees, creating a **Queuing Problem** where the departure of these key individuals (the \"bus factor\") can severely disrupt the organization's operations, causing a **Feedback Loop** of inefficiencies, errors, and project delays. This structural challenge undermines the organization's ability to adapt, innovate, and maintain its competitive edge, ultimately threatening its survival.",
+  "context": "This problem exemplifies information_asymmetry dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world studies and surveys, including those by Davenport and Prusak (1998), Stack Overflow (2020), Microsoft (2020), Standish Group (2020), and Harvard B...",
+  "gold_analogies": [
+    {
+      "analogy_id": "software_006_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, the coexistence of knowledge silos and bus factor risk is analogous to the phenomenon of 'information silos' and 'key personnel risk' in hospitals. When critical medical knowledge and skills are concentrated among a small subset of doctors, the departure of these key individuals can severely disrupt patient care, causing a feedback loop of inefficiencies, errors, and patient harm.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Information Silos",
+          "target_element": "Knowledge Silos",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both information silos and knowledge silos refer to the concentration of critical knowledge and skills among a small subset of individuals, leading to inefficiencies and disruptions when these individuals depart."
+        },
+        {
+          "source_element": "Key Personnel Risk",
+          "target_element": "Bus Factor Risk",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both key personnel risk and bus factor risk refer to the risk of severe disruption to an organization's operations when critical individuals depart, leading to a feedback loop of inefficiencies and errors."
+        },
+        {
+          "source_element": "Feedback Loop",
+          "target_element": "Feedback Loop",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both healthcare operations and software engineering organizations experience a feedback loop of inefficiencies, errors, and disruptions when critical knowledge and skills are concentrated among a small subset of individuals."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_006_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the coexistence of knowledge silos and bus factor risk is analogous to the phenomenon of 'single-point failures' and 'operator expertise risk' in public transportation systems. When critical knowledge and skills are concentrated among a small subset of operators, the departure of these key individuals can severely disrupt public transportation services, causing a feedback loop of inefficiencies, delays, and accidents.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Single-Point Failures",
+          "target_element": "Knowledge Silos",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both single-point failures and knowledge silos refer to the concentration of critical knowledge and skills among a small subset of individuals, leading to inefficiencies and disruptions when these individuals depart."
+        },
+        {
+          "source_element": "Operator Expertise Risk",
+          "target_element": "Bus Factor Risk",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both operator expertise risk and bus factor risk refer to the risk of severe disruption to an organization's operations when critical individuals depart, leading to a feedback loop of inefficiencies and errors."
+        },
+        {
+          "source_element": "Public Transportation Services",
+          "target_element": "Organization's Operations",
+          "relationship_type": "functional_role",
+          "explanation": "Both urban transportation and software engineering organizations rely on critical knowledge and skills to maintain their operations, and the departure of key individuals can severely disrupt these operations."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the coexistence of knowledge silos and bus factor risk is analogous to the phenomenon of 'keystone species' and 'ecosystem resilience' in ecosystems. When a keystone species is lost, the ecosystem can experience a cascade of disruptions, leading to a loss of biodiversity and ecosystem function. Similarly, when critical knowledge and skills are concentrated among a small subset of individuals in software engineering organizations, the departure of these key individuals can severely disrupt the organization's operations, causing a feedback loop of inefficiencies, errors, and project delays.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Keystone Species",
+          "target_element": "Critical Knowledge and Skills",
+          "relationship_type": "functional_role",
+          "explanation": "Both keystone species and critical knowledge and skills refer to the critical components of an ecosystem or organization that maintain its function and resilience."
+        },
+        {
+          "source_element": "Ecosystem Resilience",
+          "target_element": "Organization's Adaptability",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both ecosystem resilience and an organization's adaptability refer to the ability of an ecosystem or organization to withstand and recover from disruptions and changes."
+        },
+        {
+          "source_element": "Cascade of Disruptions",
+          "target_element": "Feedback Loop of Inefficiencies",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both ecosystems and software engineering organizations experience a cascade of disruptions or a feedback loop of inefficiencies when critical components are lost or disrupted."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "problem_id": "supply_006",
+  "domain": "supply_chain_logistics",
+  "problem_statement": "**Problem Statement:**\n\nIn developing countries, a complex interplay between resource constraints, inadequate incentives, and data limitations creates a structural challenge to maintaining reliable cold chains for vaccine transportation and storage. This challenge can be abstracted as a \"Commons Dilemma\" where multiple stakeholders (healthcare workers, logistics providers, and governments) have competing interests and limited incentives to prioritize cold chain integrity, despite the critical consequences of vaccine compromise. The lack of clear accountability, inadequate infrastructure, and insufficient real-time data exacerbate this dilemma, resulting in widespread cold chain failures and significant waste of vaccine doses. This problem statement captures the core structural challenge of cold chain failures in developing countries, highlighting the need for innovative solutions that address the underlying incentives and data limitations.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in reports and studies from reputable organizations such as the World Health Organization, the Global Alliance for Vaccines and Immunization, the Bill and Melin...",
+  "gold_analogies": [
+    {
+      "analogy_id": "supply_006_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, the challenge of maintaining reliable supply chains for medical equipment and supplies is structurally similar to the problem of cold chain failures in developing countries. Both involve a complex interplay between resource constraints, inadequate incentives, and data limitations.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Medical equipment supply chain",
+          "target_element": "Pharmaceutical cold chain",
+          "relationship_type": "functional_role",
+          "explanation": "Both medical equipment and pharmaceuticals require specialized storage and transportation conditions to maintain their effectiveness, highlighting the importance of reliable supply chains in both domains."
+        },
+        {
+          "source_element": "Resource-constrained hospitals",
+          "target_element": "Developing countries with limited resources",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, resource constraints can lead to inadequate infrastructure and limited incentives for prioritizing supply chain integrity, exacerbating the challenge of maintaining reliable supply chains."
+        },
+        {
+          "source_element": "Data limitations in hospital operations",
+          "target_element": "Data limitations in developing countries",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, data limitations can hinder the ability to track and manage supply chains effectively, leading to increased risk of failures and waste."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_006_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the challenge of managing traffic flow and reducing congestion is structurally related to the problem of cold chain failures in developing countries. Both involve a complex interplay between competing interests, inadequate infrastructure, and limited incentives for prioritizing efficiency.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Traffic congestion",
+          "target_element": "Cold chain failures",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, congestion or failures can lead to increased costs, decreased efficiency, and negative consequences for users (e.g. delayed vaccine delivery or increased risk of vaccine spoilage)."
+        },
+        {
+          "source_element": "Competing interests in traffic management",
+          "target_element": "Competing interests in cold chain management",
+          "relationship_type": "functional_role",
+          "explanation": "In both cases, multiple stakeholders (e.g. drivers, logistics providers, governments) have competing interests that can lead to inadequate prioritization of efficiency and reliability."
+        },
+        {
+          "source_element": "Limited infrastructure in urban areas",
+          "target_element": "Limited infrastructure in developing countries",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, limited infrastructure can hinder the ability to manage and prioritize supply chains or traffic flow effectively, leading to increased risk of failures and congestion."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the challenge of maintaining biodiversity and ecosystem resilience in the face of environmental stressors is structurally related to the problem of cold chain failures in developing countries. Both involve a complex interplay between competing interests, limited resources, and inadequate incentives for prioritizing long-term sustainability.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Biodiversity loss",
+          "target_element": "Vaccine waste due to cold chain failures",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, the loss of biodiversity or vaccine efficacy can have long-term consequences for the health and well-being of individuals and communities."
+        },
+        {
+          "source_element": "Competing interests in ecosystem management",
+          "target_element": "Competing interests in cold chain management",
+          "relationship_type": "functional_role",
+          "explanation": "In both cases, multiple stakeholders (e.g. conservationists, policymakers, local communities) have competing interests that can lead to inadequate prioritization of long-term sustainability and ecosystem resilience."
+        },
+        {
+          "source_element": "Limited resources in ecosystems",
+          "target_element": "Limited resources in developing countries",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, limited resources can hinder the ability to manage and prioritize ecosystem resilience or cold chain integrity effectively, leading to increased risk of failures and negative consequences."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+    }
+  ]
+}

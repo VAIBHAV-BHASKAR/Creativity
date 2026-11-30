@@ -1,0 +1,59 @@
+{
+  "item_id": "retail_003_synth",
+  "problem_id": "retail_003",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of omnichannel retail, a structural challenge arises from the disconnect between inventory management systems across online and offline channels. This leads to a phenomenon known as the \"inventory bullwhip effect,\" where small changes in demand in one channel create large, disproportionate fluctuations in inventory levels across other channels. The lack of synchronization between inventory systems, combined with the focus on online sales and the resulting information asymmetry, creates a feedback loop that amplifies the effects of minor disruptions, ultimately resulting in stockouts and overstocking. This problem is characterized by a commons dilemma, where individual channel optimization leads to suboptimal outcomes for the entire retail operation, highlighting the need for a more integrated and synchronized approach to inventory management.",
+  "gold_mapping": {
+    "analogy_id": "retail_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the inventory bullwhip effect is analogous to the 'population oscillation' that occurs when a small change in population size leads to a large, disproportionate fluctuation in population dynamics.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Population Oscillation",
+        "target_element": "Inventory Bullwhip Effect",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both involve a chain reaction of events that lead to large, disproportionate fluctuations in population or inventory levels."
+      },
+      {
+        "source_element": "Population Size",
+        "target_element": "Inventory Levels",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both population size and inventory levels can cause a chain reaction of events that lead to population oscillations or inventory bullwhip effects."
+      },
+      {
+        "source_element": "Ecological Niche",
+        "target_element": "Inventory Management System",
+        "relationship_type": "functional_role",
+        "explanation": "Both ecological niches and inventory management systems play a crucial role in maintaining population or inventory levels and preventing oscillations or bullwhip effects."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without applying it to the problem.",
+      "score_3": "The solution uses the analogy to identify key components of the inventory bullwhip effect, but does not leverage them to create a novel solution.",
+      "score_5": "The solution deeply integrates the structural mappings from the analogy to create a comprehensive and innovative solution, addressing the root causes of the inventory bullwhip effect."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and lacks concrete details, making it difficult to understand and evaluate.",
+      "score_3": "The solution provides some concrete details, but lacks a clear implementation plan and specific metrics for evaluation.",
+      "score_5": "The solution is highly specific, providing a detailed implementation plan, clear metrics for evaluation, and a well-defined roadmap for deployment."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is identical to standard approaches and does not offer any new insights or perspectives.",
+      "score_3": "The solution introduces some new ideas, but they are not particularly innovative or groundbreaking.",
+      "score_5": "The solution is highly novel, introducing a completely new approach that challenges existing assumptions and offers a fresh perspective on the problem."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unrealistic and ignores real-world constraints, making it impractical for implementation.",
+      "score_3": "The solution is somewhat feasible, but requires significant modifications to existing systems and processes.",
+      "score_5": "The solution is highly feasible, taking into account real-world constraints and leveraging existing systems and processes to create a practical and effective solution."
+    }
+  ]
+}

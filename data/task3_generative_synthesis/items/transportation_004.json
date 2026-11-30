@@ -1,0 +1,59 @@
+{
+  "item_id": "transportation_004_synth",
+  "problem_id": "transportation_004",
+  "problem_statement": "**Problem Statement:**\n\nIn urban transportation systems, a structural challenge arises from the complex interplay between traffic signals, driver behavior, and road conditions, creating a feedback loop that can lead to congestion cascading. This phenomenon is characterized by inadequate communication and coordination between traffic signals, reliance on outdated or incomplete data, and the resulting inefficient signal timing. The core issue is a \"commons dilemma\" where individual traffic signals prioritize their own efficiency over the collective benefit of the system, leading to a suboptimal equilibrium that exacerbates congestion. This structural pattern of interdependent, locally-optimized components interacting in a larger system to produce a suboptimal outcome is a key challenge in traffic signal coordination, with significant economic and environmental consequences.",
+  "gold_mapping": {
+    "analogy_id": "transportation_004_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, a similar challenge arises from the complex interplay between species populations, environmental conditions, and ecosystem services, creating a feedback loop that can lead to ecosystem degradation and loss of biodiversity. This phenomenon is characterized by inadequate communication and coordination between species, reliance on outdated or incomplete data, and the resulting inefficient resource allocation.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "species populations",
+        "target_element": "traffic signals",
+        "relationship_type": "functional_role",
+        "explanation": "Both species populations and traffic signals are local units that prioritize their own survival and efficiency, leading to a suboptimal equilibrium in the larger system."
+      },
+      {
+        "source_element": "environmental conditions",
+        "target_element": "road conditions",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both environmental conditions and road conditions can affect the efficiency of the system, and can be influenced by factors such as climate change and maintenance."
+      },
+      {
+        "source_element": "ecosystem services",
+        "target_element": "traffic congestion",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both ecosystem services and traffic congestion can affect the efficiency of the system, and can be influenced by factors such as demand and capacity."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

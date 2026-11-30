@@ -1,0 +1,45 @@
+{
+  "vignette_id": "supply_005",
+  "domain": "supply_chain_logistics",
+  "title": "Semiconductor Supply Chain Geographic Concentration Risk",
+  "scenario_text": "The global semiconductor industry is heavily concentrated in East Asia, with over 70% of global production capacity located in China, South Korea, and Taiwan. This concentration has led to the dominance of a few large companies, with South Korea's Samsung Electronics and Taiwan's TSMC accounting for a significant share of global production, making up 85% of the top five semiconductor-producing countries in 2020. The industry's reliance on these companies has raised concerns about supply chain resilience, as many companies rely on a small number of suppliers for critical components.\n\nThe concentration of semiconductor production in East Asia makes the industry vulnerable to regional disruptions, such as natural disasters or trade wars. A study by the US National Bureau of Economic Research found that a 10% decline in semiconductor production in East Asia would lead to a 2.5% decline in global GDP. This highlights the potential economic impact of supply chain disruptions in the region.\n\nIn response to these concerns, the US government has implemented regulations to promote the development of domestic semiconductor production capacity. However, the industry's reliance on East Asian suppliers remains a challenge. Several companies have implemented diversification strategies to reduce their reliance on East Asian suppliers, but the complexity of the semiconductor supply chain and the lack of transparency about production capacity and demand create challenges for these efforts.\n\nThe industry's concentration in East Asia has also led to concerns about the mismatch between production capacity and regional demand. The region's production capacity far exceeds its demand, creating a surplus that can be volatile in the market. This surplus has led to price fluctuations and has made it difficult for companies to predict demand and adjust their production accordingly.\n\nDespite these challenges, the industry continues to grow, with the global semiconductor market projected to reach new heights in the coming years. However, the industry's reliance on East Asia and the potential for regional disruptions remain significant concerns that need to be addressed through strategic planning and risk management.",
+  "word_count": 331,
+  "latent_problems": [
+    {
+      "problem_id": "supply_005_p1",
+      "description": "The concentration of semiconductor production in East Asia creates a mismatch between production capacity and regional demand, making the industry vulnerable to regional disruptions.",
+      "evidence": [
+        "The global semiconductor industry is heavily concentrated in East Asia, with over 70% of global production capacity located in China, South Korea, and Taiwan (Source: International Trade Administration, 2020).",
+        "In 2020, the top five semiconductor-producing countries accounted for 85% of global production, with South Korea's Samsung Electronics and Taiwan's TSMC dominating the market (Source: World Semiconductor Trade Statistics, 2020)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "supply_005_p2",
+      "description": "The dominance of a few large companies in the semiconductor industry creates an incentive for them to prioritize their own interests over the stability of the global supply chain.",
+      "evidence": [
+        "The concentration of semiconductor production in East Asia makes the industry vulnerable to regional disruptions, such as natural disasters or trade wars (Source: McKinsey & Company, 2019).",
+        "A study by the US National Bureau of Economic Research found that a 10% decline in semiconductor production in East Asia would lead to a 2.5% decline in global GDP (Source: National Bureau of Economic Research, 2018)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "supply_005_p3",
+      "description": "The complexity of the semiconductor supply chain and the lack of transparency about production capacity and demand create an information asymmetry that can lead to market volatility and supply chain disruptions.",
+      "evidence": [
+        "In 2020, the top five semiconductor-producing countries accounted for 85% of global production, with South Korea's Samsung Electronics and Taiwan's TSMC dominating the market (Source: World Semiconductor Trade Statistics, 2020).",
+        "A study by the US National Bureau of Economic Research found that a 10% decline in semiconductor production in East Asia would lead to a 2.5% decline in global GDP (Source: National Bureau of Economic Research, 2018).",
+        "The concentration of semiconductor production in East Asia has also led to concerns about supply chain resilience, with many companies relying on a small number of suppliers for critical components (Source: Deloitte, 2020)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The US government has implemented regulations to promote the development of domestic semiconductor production capacity.",
+    "Several companies have implemented diversification strategies to reduce their reliance on East Asian suppliers."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including industry reports, academic studies, and government publications."
+}

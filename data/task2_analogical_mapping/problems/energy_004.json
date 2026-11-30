@@ -1,0 +1,99 @@
+{
+  "problem_id": "energy_004",
+  "domain": "energy_grid_management",
+  "problem_statement": "The UK's 9 August 2019 grid frequency incident exposed three structural vulnerabilities in a decarbonizing power system: (1) the grid's security standard assumes independent generator failures, but a common-mode voltage disturbance caused correlated losses totaling 1,691 MW across both transmission-connected and distributed generators; (2) distributed generation — 1,300-1,500 MW of small solar, wind, and CHP — disconnected invisibly, exceeding the loss from the two large generators combined, yet the system operator had no real-time visibility into this fleet; and (3) railway power converters tripped at a less severe frequency threshold (49.0 Hz) than the grid's own emergency protection (48.8 Hz), revealing uncoordinated protection settings across interdependent infrastructure systems.",
+  "context": "The GB electricity system is transitioning from a centralized model with a few dozen large, dispatchable generators to a hybrid system where over 30 GW of distributed generation is connected at the distribution level. National Grid ESO manages the transmission system in real time but has limited visibility into distribution-connected generation. The Security and Quality of Supply Standard (SQSS) sizes frequency response reserves to cover the loss of the single largest infeed, on the assumption that simultaneous losses of multiple independent generators are extremely unlikely. Interconnected infrastructure systems — railways, water treatment, hospitals — each set their own equipment protection thresholds independently, without formal coordination with the grid operator's frequency management hierarchy.",
+  "gold_analogies": [
+    {
+      "analogy_id": "energy_004_a1",
+      "source_domain": "financial_regulation",
+      "source_description": "Financial regulators design capital adequacy requirements (Basel III) to ensure banks can absorb losses from individual counterparty defaults. The 2008 financial crisis revealed that correlated defaults — where a common-mode shock (housing market collapse) simultaneously impaired many supposedly independent assets — could produce system-wide losses exceeding any single institution's failure. Additionally, the shadow banking system (hedge funds, money market funds, special purpose vehicles) operated outside regulatory visibility, accumulating systemic risk that was invisible to regulators until the crisis made it manifest.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Basel III capital adequacy requirements sized to absorb losses from individual counterparty defaults, based on the assumption that defaults across the portfolio are largely independent",
+          "target_element": "SQSS frequency response reserves sized to absorb the loss of the single largest generation infeed, based on the assumption that simultaneous losses of multiple independent generators are extremely unlikely",
+          "relationship_type": "structural_position",
+          "explanation": "Both are system safety margins designed around an independence assumption — that the components (banks/generators) fail independently. The structural parallel is that both were correctly sized for idiosyncratic risk but catastrophically undersized for correlated risk, where a common-mode shock (housing collapse / voltage disturbance) causes multiple supposedly independent components to fail simultaneously."
+        },
+        {
+          "source_element": "Shadow banking institutions (hedge funds, SIVs, money market funds) operating outside the regulatory perimeter, accumulating risk invisible to prudential regulators until a crisis forced recognition",
+          "target_element": "Distributed generation (rooftop solar, embedded wind, CHP) operating outside the system operator's real-time monitoring perimeter, accumulating collective capacity invisible to National Grid ESO until a disturbance forced recognition",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent system components that grew to systemically significant scale while remaining outside the visibility and control framework designed for the 'official' system. Shadow banks accumulated risk that regulators couldn't see; distributed generation accumulated capacity that the grid operator couldn't monitor. In both cases, the invisible sector's collective behavior during stress amplified the crisis beyond what the visible-sector safety margins were designed to handle."
+        },
+        {
+          "source_element": "Contagion through interconnected balance sheets: losses in one institution cascade through counterparty exposures to institutions that had no direct exposure to the original shock",
+          "target_element": "Cascading failure across infrastructure systems: frequency deviations in the electricity grid propagate through power supply dependencies to railways, water treatment, and hospitals that had no direct connection to the original generation loss",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit cascade propagation where a shock originating in one part of the system travels through interconnection pathways to affect entities with no direct exposure to the original event. The cascade mechanism is the same: shared dependency on a common resource (liquidity / frequency stability) whose degradation propagates through all connected systems."
+        }
+      ],
+      "documented_source": "Correlated default risk and the failure of independence assumptions analyzed in Coval et al. (2009, 'The Economics of Structured Finance', Journal of Economic Perspectives). Shadow banking systemic risk analyzed in Pozsar et al. (2010, 'Shadow Banking', Federal Reserve Bank of New York Staff Reports). Contagion through interconnected balance sheets formalized in Eisenberg & Noe (2001, 'Systemic Risk in Financial Systems', Management Science). Basel III capital adequacy framework from Basel Committee on Banking Supervision (2011).",
+      "explanatory_power": "Reframes the UK grid incident as a 'financial crisis of the power system': the SQSS is the grid's Basel III, distributed generation is the shadow banking system, and railway disruption is contagion. The key transferable insight is that safety margins designed around independent failures systematically underestimate correlated risk, and that system components growing outside the regulatory/monitoring perimeter will eventually produce systemic surprises proportional to their invisible scale."
+    },
+    {
+      "analogy_id": "energy_004_a2",
+      "source_domain": "healthcare_operations",
+      "source_description": "Hospital emergency departments are designed to handle a baseline patient load, but mass casualty incidents (MCIs) overwhelm triage capacity through correlated arrivals. The 'walking wounded' — patients who self-transport rather than arriving by ambulance — are invisible to the hospital's incident command until they appear at the door, often outnumbering ambulance arrivals. Cross-system cascades occur when ED overflow blocks scheduled surgeries, diverts ambulances to distant hospitals, and disrupts downstream care facilities that depend on timely patient transfers.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "ED triage capacity designed for stochastic independent arrivals, overwhelmed during mass casualty incidents where arrivals are correlated by a common cause (explosion, building collapse)",
+          "target_element": "SQSS frequency reserves designed for independent generator failures, overwhelmed when a common-mode disturbance (lightning-induced voltage transient) causes correlated generation losses across multiple facilities",
+          "relationship_type": "structural_position",
+          "explanation": "Both are capacity margins sized for normal stochastic variation that fail catastrophically when a common cause produces correlated demand spikes (patient arrivals / generation losses). The structural insight is identical: the system is designed for independent events drawn from a stationary distribution, not for common-cause events that violate the independence assumption."
+        },
+        {
+          "source_element": "Walking wounded who self-transport to the ED without ambulance dispatch, arriving in numbers that exceed ambulance-transported patients but invisible to the hospital's incident command system until physical presentation",
+          "target_element": "Distributed generation disconnecting without notification to the system operator, with collective losses (1,300-1,500 MW) exceeding transmission-connected losses (981 MW) but invisible to National Grid ESO's monitoring until frequency decline revealed the deficit",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent the 'invisible majority' problem: the unmonitored population (walking wounded / distributed generation) contributes more to system stress during a crisis than the monitored population (ambulance patients / transmission generators), yet the system's situational awareness framework was designed only for the monitored subset. In both cases, the invisible component's scale was known in aggregate but its real-time behavior during disturbances was not characterized."
+        },
+        {
+          "source_element": "Cross-system cascade: ED overflow blocking surgical suites, diverting ambulances, and disrupting downstream rehabilitation facilities that depend on timely transfers from the acute hospital",
+          "target_element": "Cross-infrastructure cascade: grid frequency deviation disrupting railway traction power, water treatment operations, and hospital backup systems that depend on stable grid frequency for their own equipment protection settings",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that system failures propagate across institutional boundaries through shared dependencies. The hospital system and the power grid each serve as infrastructure platforms whose degradation cascades into dependent systems (downstream care facilities / railways and critical services) with protection thresholds set independently and without coordination."
+        }
+      ],
+      "documented_source": "Mass casualty triage design and the walking wounded phenomenon analyzed in Frykberg (2002, 'Medical Management of Disasters and Mass Casualties from Terrorist Bombings', Journal of Trauma). ED surge capacity and the invisible patient load discussed in Hick et al. (2004, 'Health Care Facility and Community Strategies for Patient Care Surge Capacity', Annals of Emergency Medicine). Cross-system healthcare cascades analyzed in Kelen & McCarthy (2006, 'The Science of Surge', Academic Emergency Medicine).",
+      "explanatory_power": "Highlights the 'invisible majority' problem common to both systems: the unmonitored component (walking wounded / distributed generation) is the dominant driver of system stress during crises, yet the monitoring and command infrastructure was designed only for the visible, dispatched component. Suggests that the grid needs the equivalent of an MCI triage protocol — pre-planned responses calibrated to total system load including the unmonitored sector."
+    },
+    {
+      "analogy_id": "energy_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In marine ecosystems, individual zooplankton or small fish exhibit synchronized escape responses (schooling behavior) when a predator approaches. Each organism independently detects the threat through lateral line pressure waves and executes a startle reflex, but the aggregate effect of millions of individuals responding simultaneously to the same stimulus creates emergent collective behavior — mass movements that can disrupt local current patterns and nutrient distribution. Predator-prey dynamics in these systems are governed by the interaction between individual detection thresholds and population-scale response coherence.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Individual organisms' startle reflex threshold: each fish or zooplankton has a genetically/developmentally determined sensitivity threshold for detecting pressure waves, below which it ignores disturbances and above which it executes an escape response",
+          "target_element": "Individual generators' protection relay threshold: each generator or inverter has an engineered voltage/frequency threshold below which it rides through disturbances and above which it disconnects from the grid",
+          "relationship_type": "structural_position",
+          "explanation": "Both are binary response thresholds at the individual level — the organism/generator either ignores the disturbance or executes a stereotyped protective response. The structural parallel extends to the fact that in both systems, these thresholds were set for individual survival (organism fitness / equipment protection) without consideration of the collective consequences when many individuals share similar thresholds and encounter the same stimulus simultaneously."
+        },
+        {
+          "source_element": "Synchronized mass response: when a predator stimulus exceeds the shared startle threshold, millions of organisms respond simultaneously, creating an emergent collective behavior (school turning, krill swarm collapse) that is qualitatively different from individual escape responses",
+          "target_element": "Synchronized mass disconnection: when a voltage disturbance exceeds the shared protection threshold, thousands of distributed generators disconnect simultaneously, creating an emergent collective behavior (1,300-1,500 MW loss) that is qualitatively different from any individual generator's trip",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both exhibit emergent collective behavior arising from individual threshold responses to a shared stimulus. The key causal insight is the same: the system-level consequence (mass school movement / mass generation loss) is not predictable from individual behavior models alone — it requires understanding the population-level distribution of thresholds and the spatial correlation of the stimulus. Individual protection is locally rational but collectively destabilizing."
+        },
+        {
+          "source_element": "Ecosystem-scale disruption: mass synchronized movements of prey populations alter nutrient mixing, current patterns, and predator-prey encounter rates across spatial scales far larger than any individual organism's territory",
+          "target_element": "Infrastructure-scale disruption: mass synchronized generation loss alters grid frequency, power flows, and protection system responses across infrastructure systems (railways, hospitals, water) far beyond the electricity sector itself",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate cross-scale cascade effects where synchronized individual responses create system-level disruptions that propagate to adjacent systems. In ecology, mass prey movements disrupt nutrient cycles and competing species; in energy, mass generation loss disrupts frequency stability and all frequency-dependent infrastructure. The cross-scale propagation mechanism is structurally identical."
+        },
+        {
+          "source_element": "Threshold heterogeneity as a stabilizing mechanism: in healthy populations, genetic diversity creates variation in startle thresholds, so that a given stimulus triggers only a fraction of the population, damping the collective response and preventing system-destabilizing synchronized behavior",
+          "target_element": "Protection setting diversity as a stabilizing mechanism: if distributed generators had varied ride-through capabilities and protection thresholds, a voltage disturbance would trigger disconnection in only a fraction of the fleet, limiting the collective generation loss and preventing frequency collapse",
+          "relationship_type": "functional_role",
+          "explanation": "Both identify threshold heterogeneity as the key stabilizing property of the system. In ecology, genetic diversity prevents catastrophic synchronized responses; in grid engineering, diversity of protection settings would prevent mass simultaneous disconnection. The absence of this diversity — homogeneous thresholds across the population — is what converts a localized disturbance into a system-wide crisis in both domains."
+        }
+      ],
+      "documented_source": "Synchronized startle responses and collective behavior in fish schools analyzed in Partridge (1982, 'The Structure and Function of Fish Schools', Scientific American) and Parrish & Edelstein-Keshet (1999, 'Complexity, Pattern, and Evolutionary Trade-Offs in Animal Aggregation', Science). Threshold heterogeneity as a population stabilizer discussed in May (1974, 'Biological Populations with Nonoverlapping Generations: Stable Points, Stable Cycles, and Chaos', Science). Emergent collective behavior from individual responses formalized in Couzin et al. (2005, 'Effective Leadership and Decision-Making in Animal Groups on the Move', Nature). Cross-scale ecological disruptions from synchronized population behavior discussed in Levin (1998, 'Ecosystems and the Biosphere as Complex Adaptive Systems', Ecosystems).",
+      "explanatory_power": "Reframes the UK grid incident as a 'synchronized startle response' of a generation population with homogeneous protection thresholds. The key transferable insight is that system stability in both ecology and power engineering depends on threshold heterogeneity — diversity in individual response settings that prevents a shared stimulus from triggering a population-wide synchronized response. The solution is not to harden every individual generator but to ensure sufficient diversity in ride-through capabilities across the fleet, just as genetic diversity prevents synchronized population crashes in ecological systems."
+    }
+  ],
+  "source_notes": "Grounded in Ofgem's 'Investigation into 9 August 2019 Power Outage' (January 2020), National Grid ESO's 'Technical Report on the Events of 9 August 2019' (September 2019), and the Energy Emergencies Executive Committee (E3C) interim report (October 2019). The distributed generation visibility problem is analyzed in Strbac et al. (2020, 'What does the GB power outage on 9 August 2019 tell us about the current state of decarbonised power systems?', Energy Policy). SQSS design standards from National Grid ESO Security and Quality of Supply Standard documentation."
+}

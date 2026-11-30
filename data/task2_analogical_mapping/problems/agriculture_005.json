@@ -1,0 +1,93 @@
+{
+  "problem_id": "agriculture_005",
+  "domain": "agricultural_supply_chains",
+  "problem_statement": "India's 2020 farm laws attempted to liberalize agricultural markets by allowing farmers to sell outside the government-regulated mandi system, where intermediary commissions consume 15-25% of sale prices. However, the mandis also provide the only marketplace with government-set Minimum Support Prices (MSPs), creating a system that simultaneously exploits and protects smallholders (86% of Indian farmers cultivate under two hectares). The reform triggered the largest agricultural protest in Indian history (250,000 farmers blockading New Delhi for over a year) and was repealed in 2021, leaving market inefficiencies unresolved and demonstrating that the constituencies who suffer most from the current system are also the ones who most resist its reform.",
+  "context": "India's approximately 7,000 government-regulated wholesale markets (mandis) have been the primary intermediary between farmers and buyers since the Agricultural Produce Market Committee (APMC) acts of the 1960s-70s. The three laws passed in September 2020 would have allowed direct sales, contract farming, and removal of stock limits on essential commodities. Farmers in Punjab and Haryana, where MSP procurement rates exceeded 90%, feared that corporate buyers would initially offer attractive prices then reduce them once mandi infrastructure atrophied. The repeal ahead of Punjab and Uttar Pradesh state elections left the structural problems unaddressed.",
+  "gold_analogies": [
+    {
+      "analogy_id": "agriculture_005_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "Hospital closure spirals in rural America and the access-quality tradeoff. Rural hospitals in the United States face a structural paradox: they provide the only healthcare access for dispersed populations but operate at insufficient volume to maintain financial viability or clinical quality. When policy reforms attempt to consolidate care at regional centers (improving quality and efficiency), rural communities lose their only access point. Over 130 rural hospitals closed between 2010-2020, and communities that lost their hospital experienced worse health outcomes not because the closed hospital was high-quality but because it was the only option. Closure resistance is strongest precisely where the hospital's performance metrics are weakest, because those communities have no alternative.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Rural hospitals that are financially inefficient and clinically suboptimal but provide the only healthcare access for isolated communities",
+          "target_element": "Mandis that extract 15-25% commissions and are economically inefficient but provide the only regulated marketplace with price floors for smallholders under two hectares",
+          "relationship_type": "structural_position",
+          "explanation": "Both are institutional intermediaries that simultaneously exploit their captive constituency (through inefficiency, high commissions) and protect it (by being the only available access point). The inefficiency is real but so is the dependency — closing the institution or bypassing it removes the exploitation but also removes the only available service, leaving the dependent population worse off unless an alternative is simultaneously created."
+        },
+        {
+          "source_element": "Rural communities resisting hospital consolidation most intensely precisely where hospital quality is lowest, because low-quality access is still better than no access",
+          "target_element": "Farmers resisting mandi reform most intensely precisely where mandi commissions are highest, because exploitative market access is still better than unregulated exposure to corporate buyers with superior bargaining power",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate the paradox that reform resistance is strongest where the reform's efficiency argument is most compelling. The rural hospital's poor metrics make the consolidation case; the mandi's high commissions make the liberalization case. But the communities that would benefit most from improved service delivery resist most strongly because they correctly perceive that reform eliminates their current imperfect access without guaranteeing a replacement."
+        },
+        {
+          "source_element": "Post-closure health outcome decline as former patients lose access to the only available care, even though that care was suboptimal",
+          "target_element": "Feared post-reform price decline as farmers lose access to MSP procurement, even though the mandi system extracted significant commissions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both predict that removing an inefficient institution without replacing it produces worse outcomes for the dependent population than the inefficient status quo. The hospital's closure doesn't improve health outcomes for rural patients — it removes their access. The mandi's atrophy wouldn't improve farmer incomes — it would remove their price floor. In both cases, the reform's theoretical efficiency gains cannot be captured by the population that needs them most."
+        }
+      ],
+      "documented_source": "Rural hospital closures from Kaufman et al. (2016, 'The Rising Rate of Rural Hospital Closures', Journal of Rural Health). Post-closure health outcomes from Gujral & Basu (2020, 'Impact of Rural and Urban Hospital Closures on Inpatient Mortality', NBER Working Paper). Access-quality tradeoff from Moscovice & Stensland (2002, 'How Rural Hospitals Compensate for Negative Financial Results', Health Care Financing Review). Rural healthcare paradox from Ricketts (2000, 'The Changing Nature of Rural Health Care', Annual Review of Public Health).",
+      "explanatory_power": "Reframes India's farm law resistance as a rural hospital closure problem: both are cases where reform that would improve system efficiency threatens to remove the only available service for a dependent population. The key insight is that reform resistance is not irrational — it reflects the correct perception that liberalizing a market without simultaneously building alternative access infrastructure for the least mobile participants will make those participants worse off, even when the current system is exploitative."
+    },
+    {
+      "analogy_id": "agriculture_005_a2",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Legacy system migration and the strangler pattern. In software engineering, organizations dependent on legacy systems face a dilemma: the legacy system is outdated, expensive to maintain, and limits new capabilities, but it handles mission-critical functions that cannot tolerate downtime. Direct replacement ('big bang' migration) carries catastrophic risk because the new system may fail, leaving the organization with neither old nor new functionality. The strangler fig pattern, named after the biological phenomenon, gradually routes individual functions to the new system while maintaining the legacy system as a fallback, so that at no point does the organization depend entirely on either system.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Legacy software system that is costly to maintain and limits new capabilities but handles mission-critical functions that cannot tolerate failure",
+          "target_element": "Mandi system that extracts 15-25% commissions and limits market efficiency but provides mission-critical MSP procurement that 86% of smallholders depend on",
+          "relationship_type": "structural_position",
+          "explanation": "Both are legacy infrastructure that the dependent users recognize as inefficient but cannot abandon without replacement because it performs functions (transaction processing, price discovery) that cannot fail even temporarily. The mandi is the institutional equivalent of a legacy COBOL system: everyone agrees it should be modernized, but nobody can afford the risk of it going down during the transition."
+        },
+        {
+          "source_element": "Big-bang migration that replaces the legacy system entirely before the new system is proven, creating catastrophic failure risk",
+          "target_element": "India's farm law approach of opening markets outside mandis without phased transition, creating risk that mandis atrophy before corporate markets prove reliable",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent 'big bang' approaches that eliminate the legacy system's monopoly in a single step rather than gradually transitioning. The risk is identical: if the new system (corporate direct purchasing, new software platform) fails to deliver equivalent functionality, the dependent users have lost their fallback. India's farm laws proposed the institutional equivalent of a cutover migration: turn on the new market, let the old one atrophy."
+        },
+        {
+          "source_element": "Strangler fig pattern: gradually routing individual functions to the new system while maintaining the legacy system as fallback until the new system has proven reliability at scale",
+          "target_element": "Phased market reform that would have opened alternative channels for specific commodities or regions while maintaining mandi MSP procurement as fallback until direct-purchasing markets proved reliable for smallholders",
+          "relationship_type": "functional_role",
+          "explanation": "The strangler pattern suggests the reform approach that was missing from India's farm laws: gradually introduce market alternatives alongside the mandi system, allowing farmers to test corporate direct purchasing while retaining MSP procurement as a safety net, and only decommissioning mandi functions as the alternative proves itself. The binary choice (keep mandis vs. open markets) was a false dichotomy that the strangler pattern resolves."
+        }
+      ],
+      "documented_source": "Strangler fig pattern from Fowler (2004, 'StranglerFigApplication', martinfowler.com). Legacy system migration risks from Bisbal et al. (1999, 'A Survey of Research into Legacy System Migration', University of Durham Technical Report). Big-bang vs. incremental migration from Brodie & Stonebraker (1995, 'Migrating Legacy Systems: Gateways, Interfaces, and the Incremental Approach', Morgan Kaufmann). Migration risk management from Sneed (1995, 'Planning the Reengineering of Legacy Systems', IEEE Software).",
+      "explanatory_power": "Reframes the Indian farm law failure as a big-bang legacy system migration that predictably triggered catastrophic resistance. The key insight is that the reform's failure was not about its destination (more efficient markets) but its migration strategy (binary cutover rather than strangler pattern). Software engineering's decades of experience with legacy migration predicts that the only viable approach is gradual function-by-function transition with maintained fallback — exactly the phased approach that the farm laws' binary structure precluded."
+    },
+    {
+      "analogy_id": "agriculture_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Mutualism-parasitism continuum and the endosymbiont dependency trap. In evolutionary biology, many obligate mutualisms began as parasitic relationships that gradually evolved toward mutualism as the host became dependent on the parasite's metabolic byproducts. Mitochondria, which originated as parasitic bacteria, became essential organelles once host cells lost the metabolic pathways mitochondria provided. The dependency trap means that even if the endosymbiont extracts significant metabolic costs from the host, the host cannot eliminate it because doing so would remove essential functions. The relationship persists not because it is optimal but because the host's loss of independent capability makes exit lethal.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Endosymbiont that extracts metabolic resources from the host (parasitic component) while providing essential functions the host has lost the ability to perform independently (mutualistic component)",
+          "target_element": "Mandi system that extracts 15-25% commissions from farmers (exploitative component) while providing essential price discovery and MSP procurement that farmers have no independent capacity to replace (protective component)",
+          "relationship_type": "structural_position",
+          "explanation": "Both are relationships that lie on the mutualism-parasitism continuum: the intermediary (endosymbiont, mandi) simultaneously extracts resources from and provides essential services to the dependent organism/farmer. The relationship persists not because it is efficient but because the host/farmer has lost (or never developed) the independent capacity to perform the essential function, making the costly relationship preferable to no relationship."
+        },
+        {
+          "source_element": "Host organism having lost the metabolic pathways that the endosymbiont now provides, making the dependency irreversible even though the endosymbiont imposes significant metabolic costs",
+          "target_element": "Smallholder farmers having no independent market access, transport capacity, or price negotiation capability, making dependency on the mandi system irreversible even though it imposes 15-25% commission costs",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate the dependency trap: the host/farmer cannot exit the costly relationship because the partner performs functions the host/farmer is structurally unable to perform independently. The smallholder's 2-hectare plot, lack of transport, and absence of market information make independent sales as impossible as mitochondria-free metabolism for eukaryotic cells. The dependency is structural, not merely habitual."
+        },
+        {
+          "source_element": "Attempting to remove the endosymbiont killing the host because the host lacks independent metabolic capacity, even though the endosymbiont imposes real costs",
+          "target_element": "Removing the mandi system threatening to destroy smallholder livelihoods because farmers lack independent market access, even though the mandi imposes real costs",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both predict that eliminating the costly intermediary without first restoring the host's independent capacity is lethal/catastrophic. The evolutionary insight is that the path to reducing dependency requires gradually rebuilding the host's independent capabilities (farmer cooperatives, digital market platforms, transport infrastructure) before removing the intermediary — the biological equivalent of gene transfer from endosymbiont to host genome."
+        }
+      ],
+      "documented_source": "Mutualism-parasitism continuum from Sachs & Simms (2006, 'Pathways to Mutualism Breakdown', Trends in Ecology and Evolution). Endosymbiont dependency trap from Moran (2006, 'Symbiosis', Current Biology). Mitochondrial origin and host dependency from Margulis (1970, 'Origin of Eukaryotic Cells', Yale University Press). Obligate mutualism evolution from Sachs et al. (2011, 'Evolutionary Transitions in Bacterial Symbiosis', Proceedings of the National Academy of Sciences).",
+      "explanatory_power": "Reframes the Indian farm law paradox as a dependency trap on the mutualism-parasitism continuum: the mandi system is an endosymbiont that simultaneously parasitizes and sustains its host population, and removing it without restoring the host's independent capabilities is as lethal as removing mitochondria from a eukaryotic cell. The critical insight is that the reform pathway requires building the host's independent capacity (farmer cooperatives, digital platforms, transport) before reducing the intermediary's role — the biological equivalent of gradual gene transfer that restores host autonomy before eliminating the symbiont."
+    }
+  ],
+  "source_notes": "Grounded in Parliament of India, Gazette of India Extraordinary (September 2020). Chand (2012, 'Development Policies and Agricultural Markets', Economic and Political Weekly). Agricultural Census of India (2015-16). Jodhka (2021, 'The Farmers' Movement in India', Journal of Peasant Studies). Gulati & Saini (2022, 'Indian Agriculture Under Modi Government', ICRIER)."
+}

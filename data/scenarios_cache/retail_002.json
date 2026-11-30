@@ -1,0 +1,43 @@
+{
+  "item_id": "retail_002",
+  "title": "Returns Processing and Reverse Logistics Inefficiency",
+  "source_facts": [
+    "According to a study by the National Retail Federation, 8.9% of all online orders are returned, resulting in $1.4 billion in lost sales for US retailers in 2020 (National Retail Federation, 2020).",
+    "The average cost of processing a return is $8.25, with 63% of retailers citing a lack of visibility into return data as a major challenge (Invesp, 2020).",
+    "Amazon, the world's largest online retailer, processes over 2.5 million returns per day, with the majority of these returns being shipped back to the company's warehouses (Amazon, 2020).",
+    "A survey of 100 retailers found that 75% of them reported that returns were a major pain point, with 40% citing the need for more efficient reverse logistics as a key challenge (Retail Dive, 2020).",
+    "The average time it takes for a retailer to process a return is 10.5 days, with 25% of retailers taking over 20 days to process a return (Supply Chain Dive, 2020)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "information_asymmetry",
+      "description": "Retailers lack visibility into return data, making it difficult to optimize return processing and reverse logistics.",
+      "evidence_indices": [
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "coordination_failure",
+      "description": "The lack of standardization in return processing and reverse logistics leads to inefficiencies and delays, resulting in lost sales and revenue.",
+      "evidence_indices": [
+        2
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "temporal_mismatch",
+      "description": "The time it takes for retailers to process returns is out of sync with customer expectations, leading to a negative customer experience and lost sales. Furthermore, the high volume of returns creates a temporal mismatch between the retailer's ability to process returns and the customer's desire for quick resolution.",
+      "evidence_indices": [
+        4,
+        5
+      ]
+    }
+  ],
+  "control_details": [
+    "The National Retail Federation is a trade association representing the retail industry in the United States.",
+    "Amazon is the world's largest online retailer, with over $386 billion in annual sales."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including studies and surveys conducted by reputable organizations in the retail industry."
+}

@@ -1,0 +1,93 @@
+{
+  "problem_id": "legal_006",
+  "domain": "legal_proceedings",
+  "problem_statement": "The US immigration court system had 2.0 million pending cases with 600 judges (3,333 per judge), asylum grant rates varied from 4% to 97% by judge even within the same courthouse, only 37% of respondents had attorney representation (14% among detained respondents), and represented respondents were five times more likely to receive favorable outcomes. Immigration judges are DOJ employees whose performance evaluation is controlled by the Attorney General, who also issued precedential decisions narrowing asylum eligibility — combining adjudicative and prosecutorial functions in the same executive branch.",
+  "context": "The immigration court backlog is a system where processing capacity is so far below demand that the queue itself becomes a form of adjudication — cases are effectively decided by how long the respondent can wait rather than by their merits. The structural problem combines a massive caseload-to-capacity mismatch with judge-level outcome variation that makes the system a lottery, and an institutional design where the adjudicator's employer is also the adversary.",
+  "gold_analogies": [
+    {
+      "analogy_id": "legal_006_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "NHS surgical wait lists and the postcode lottery. The UK National Health Service has experienced persistent surgical waiting list backlogs, with approximately 7.2 million people waiting for treatment as of 2023. Wait times vary dramatically by region — patients in some NHS trusts wait over 18 months for procedures that other trusts complete within 6 months. The variation is not driven by medical complexity but by the trust's capacity and management practices. GP referral patterns route patients to specific trusts based on geography, meaning that the patient's outcome (timely treatment vs. prolonged suffering) is determined by their postcode rather than their medical need. The NHS constitution establishes an 18-week referral-to-treatment target, but approximately 30% of patients exceed this target.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "7.2 million patients on NHS surgical wait lists with wait times varying from 6 to 18+ months depending on the trust, where the patient's outcome is determined by geographic assignment rather than medical need",
+          "target_element": "2.0 million respondents in immigration court backlog with asylum grant rates varying from 4% to 97% depending on the assigned judge, where the respondent's outcome is determined by random judge assignment rather than case merits",
+          "relationship_type": "structural_position",
+          "explanation": "Both are systems where the outcome experienced by the individual is determined by an assignment variable (geographic trust, assigned judge) rather than by the individual's actual characteristics (medical need, asylum claim merits). The NHS postcode lottery and the immigration court judge lottery are structurally identical: both convert a system designed for individualized assessment into a system where the assessment is dominated by the assessor's identity rather than the assessed's circumstances."
+        },
+        {
+          "source_element": "GP referral patterns routing patients to specific trusts based on geography, with patients unable to choose a different trust even when they know wait times are shorter elsewhere",
+          "target_element": "Immigration court assignment routing respondents to specific judges, with respondents unable to choose a different judge even when they know grant rates are higher elsewhere",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that the assignment mechanism determines outcomes more than the adjudication process. The GP referral functions like the court's judge assignment: it channels individuals into a specific processing stream based on an arbitrary characteristic (location, case number) rather than on the characteristics that should determine the outcome (medical urgency, asylum merits)."
+        },
+        {
+          "source_element": "The NHS 18-week referral-to-treatment target creating a system-level standard but with approximately 30% of patients exceeding it, meaning the standard exists but lacks enforcement mechanisms sufficient to achieve compliance",
+          "target_element": "Immigration court case processing expectations existing but with no meaningful enforcement, meaning the 2.0 million case backlog grows because there is no mechanism to compel adjudication within a defined timeline",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that establishing a processing standard without adequate capacity or enforcement produces a system where the standard exists nominally but is violated systematically. The NHS target is exceeded by 30% of patients just as immigration court cases routinely exceed any reasonable processing timeline, and in both cases the standard's existence creates an illusion of accountability that the system's actual performance contradicts."
+        }
+      ],
+      "documented_source": "NHS wait list from NHS England (2023, 'Referral to Treatment Waiting Times Statistics'). Postcode lottery from Appleby et al. (2011, 'Variations in Health Care', King's Fund). GP referral routing from Dixon et al. (2010, 'Patient Choice', King's Fund). 18-week target from Department of Health (2004, 'The NHS Improvement Plan').",
+      "explanatory_power": "Reframes the immigration court backlog as an NHS wait list crisis: both are systems where a massive capacity-demand mismatch combines with assignment-driven outcome variation to create a lottery, where the individual's outcome is determined more by the system's assignment mechanism than by their actual circumstances, and where nominal processing standards lack the enforcement mechanisms needed to achieve compliance."
+    },
+    {
+      "analogy_id": "legal_006_a2",
+      "source_domain": "education_systems",
+      "source_description": "Adjunct faculty quality variation and the student lottery. In US higher education, the quality of instruction varies dramatically depending on whether a student's section is taught by a tenure-track professor or an adjunct instructor. A 2013 study in the Journal of Labor Economics found that students assigned to adjunct instructors were 10% less likely to enroll in follow-up courses and had measurably lower learning outcomes. Section assignments are determined by scheduling algorithms and student registration order, meaning the student's educational outcome is significantly affected by a variable (instructor type) that the student cannot control or in many cases even observe at the time of registration. The university has an incentive to maximize adjunct sections because adjuncts cost approximately one-third as much as tenure-track faculty per course.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Student learning outcomes varying significantly depending on whether the assigned instructor is tenure-track or adjunct, with assignment determined by scheduling algorithms and registration order rather than by student characteristics or educational need",
+          "target_element": "Immigration case outcomes varying from 4% to 97% grant rates depending on the assigned judge, with assignment determined by case scheduling algorithms rather than by case characteristics or merits",
+          "relationship_type": "structural_position",
+          "explanation": "Both are systems where the assigned adjudicator (instructor, judge) is the dominant variable determining the individual's outcome, more powerful than the individual's own characteristics (academic preparation, case merits). The structural parallel is that both systems nominally provide individualized assessment while actually delivering an experience dominated by an assignment variable the individual cannot control."
+        },
+        {
+          "source_element": "Universities having a financial incentive to maximize adjunct sections (one-third the cost of tenure-track) despite the documented negative impact on student outcomes, because the cost savings accrue to the institution while the quality degradation is borne by students",
+          "target_element": "The DOJ having a political incentive to maintain immigration judges as executive-branch employees (controllable by the Attorney General) despite the documented variation in outcomes, because the policy control accrues to the executive while the adjudicative inconsistency is borne by respondents",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that the institution controlling the adjudicator pool has incentives misaligned with the individuals being adjudicated. Universities benefit from cheaper adjuncts; the DOJ benefits from controllable judges. In both cases, the institution captures the benefit of its staffing/structural choice while the quality cost is externalized to the individuals whose outcomes depend on the adjudicator they are assigned."
+        },
+        {
+          "source_element": "Students unable to observe the instructor type (adjunct vs. tenure-track) at registration time, meaning they cannot make informed enrollment decisions and the quality variation functions as hidden information",
+          "target_element": "Respondents unable to influence their judge assignment and in many cases unaware of judge-specific grant rate variation, meaning they cannot make informed legal strategy decisions and the outcome variation functions as hidden information",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate information asymmetry where the assignment variable that most determines the individual's outcome is invisible to the individual at the point of decision. Students cannot see who will teach their section; respondents cannot choose their judge. In both cases, making the variation transparent — publishing instructor evaluations, publishing judge grant rates — would enable individuals to account for the variable, but the institution has no incentive to make the information available."
+        }
+      ],
+      "documented_source": "Adjunct quality impact from Bettinger & Long (2010, 'Does Cheaper Mean Better?', Review of Economics and Statistics). Faculty type variation from Ehrenberg & Zhang (2005, 'Do Tenured and Tenure-Track Faculty Matter?', Journal of Human Resources). Cost incentive from AAUP (2020, 'Annual Report on the Economic Status of the Profession'). Student information asymmetry from Figlio et al. (2015, 'Are Tenure Track Professors Better Teachers?', Review of Economics and Statistics).",
+      "explanatory_power": "Reframes the immigration court judge lottery as an adjunct instructor lottery: both are systems where the assigned adjudicator is the dominant variable determining outcomes, the assigning institution has financial/political incentives misaligned with adjudication quality, and the individuals being adjudicated cannot observe the variable that most determines their outcome."
+    },
+    {
+      "analogy_id": "legal_006_a3",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "Container port congestion and the 2021 Los Angeles/Long Beach shipping crisis. In 2021, the ports of Los Angeles and Long Beach — which together handled approximately 40% of US containerized imports — experienced a backlog of over 100 container ships waiting at anchor for up to three weeks before docking. The congestion resulted from a surge in consumer demand (driven by pandemic stimulus and consumption pattern shifts) combined with port labor shortages and chassis availability constraints. The ports operated 24 hours per day but could not increase their physical throughput capacity (crane operations, berth availability, chassis pool size) fast enough to match the demand surge. Importers who needed goods urgently paid premium rates for priority processing, while smaller importers without the resources to pay premiums experienced longer waits and greater supply chain disruption.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Over 100 container ships waiting at anchor for up to three weeks because port throughput capacity (crane operations, berth availability) could not be expanded fast enough to match the demand surge, creating a queue whose length was determined by the gap between arrival rate and processing rate",
+          "target_element": "2.0 million immigration cases pending because court throughput capacity (600 judges) could not be expanded fast enough to match the filing rate, creating a backlog whose length was determined by the gap between case filing rate and judicial processing rate",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are physical capacity constraints where the processing infrastructure (port berths and cranes, courtrooms and judges) cannot be expanded on the timeline of the demand surge. Ships wait at anchor because the port has finite berths just as cases wait in the backlog because the court has finite judges, and in both cases the queue grows because the inflow rate exceeds the processing rate and the processing capacity is physically constrained."
+        },
+        {
+          "source_element": "Importers with resources paying premium rates for priority processing while smaller importers without resources experienced longer waits, creating a two-tier system where access to faster service depends on the ability to pay rather than on the urgency of the cargo",
+          "target_element": "Respondents with attorney representation being five times more likely to receive favorable outcomes while unrepresented respondents (63%) experienced worse outcomes, creating a two-tier system where the quality of adjudication depends on the ability to obtain counsel rather than on the merits of the case",
+          "relationship_type": "structural_position",
+          "explanation": "Both are congested systems where the entities in the queue are not treated equally: those with more resources (money for priority processing, ability to hire an attorney) receive better service, while those without resources bear the disproportionate burden of the system's congestion. The resource-based stratification within the queue means that the system's overload is not experienced equally — it falls heaviest on the least-resourced entities."
+        },
+        {
+          "source_element": "The LA/Long Beach ports handling 40% of US containerized imports, concentrating a critical national function in a physical infrastructure that became a single point of failure when demand exceeded capacity, with no alternative routing able to absorb the overflow on the timeline needed",
+          "target_element": "The immigration court system being the sole mechanism for adjudicating deportation cases, concentrating a critical adjudicative function in an institutional infrastructure that became a single point of failure when caseload exceeded capacity, with no alternative adjudicative pathway able to absorb the overflow",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that concentrating a critical function in a single infrastructure creates vulnerability to demand surges. The LA/Long Beach ports could not redirect ships to alternative infrastructure fast enough, just as the immigration court cannot redirect cases to alternative adjudicative pathways. In both cases, the concentration was an efficiency optimization that became a fragility when demand exceeded the single system's capacity."
+        }
+      ],
+      "documented_source": "LA/Long Beach port congestion from Notteboom et al. (2022, 'Disruptions and Resilience in Global Container Shipping and Ports', Maritime Policy and Management). Port capacity constraints from Rodrigue (2020, 'The Geography of Transport Systems', Routledge). Priority processing from Hummels & Schaur (2013, 'Time as a Trade Barrier', American Economic Review). Single-point-of-failure dynamics from Ducruet & Notteboom (2012, 'The Worldwide Maritime Network of Container Shipping', Global Networks).",
+      "explanatory_power": "Reframes the immigration court backlog as a container port congestion crisis: both are capacity-constrained processing systems where the queue grows because inflow exceeds throughput, resource-advantaged entities receive priority service while resource-disadvantaged entities bear disproportionate burden, and the concentration of a critical function in a single infrastructure creates vulnerability to demand surges."
+    }
+  ],
+  "source_notes": "Grounded in TRAC (2022, 'Immigration Court Backlog Tool', Syracuse University). Judge variation from Ramji-Nogales et al. (2007, 'Refugee Roulette', Stanford Law Review). Representation impact from Eagly & Shafer (2015, 'Access to Counsel in Immigration Court', University of Pennsylvania Law Review). AG certification authority from Marks (2019, 'An Urgent Priority', AILA)."
+}

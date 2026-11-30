@@ -1,0 +1,92 @@
+{
+  "problem_id": "supply_001",
+  "domain": "supply_chain_logistics",
+  "problem_statement": "A critical infrastructure bottleneck, handling a significant proportion of global trade, creates a single-point-of-failure, where a brief disruption cascades into an extended and nonlinear crisis due to the optimized yet fragile nature of just-in-time supply chains. This structural pattern, akin to a queuing system with minimal buffers, amplifies initial delays into prolonged congestion, exemplifying a \"bullwhip\" effect where recovery efforts generate secondary bottlenecks. The absence of parallel capacity and the pursuit of efficiency over resilience render the system vulnerable to instantaneous and far-reaching disruptions, underscoring the need for adaptive strategies to mitigate the risks of hyper-optimized networks.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Grounded in Suez Canal Authority data, Lloyd's List shipping intelligence, UNCTAD Review of Maritime Transport 2021, and Clarkson Research port congestion data. Bullwhip amplification dynamics from Le...",
+  "gold_analogies": [
+    {
+      "analogy_id": "supply_001_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "In retail logistics, distribution centers with optimized inventory management and just-in-time delivery systems can create a single-point-of-failure, where a brief disruption cascades into an extended crisis due to the optimized yet fragile nature of the system.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Distribution Center",
+          "target_element": "critical infrastructure bottleneck",
+          "relationship_type": "functional_role",
+          "explanation": "Both distribution centers and critical infrastructure bottlenecks serve as critical nodes in their respective systems, where disruptions can have far-reaching consequences."
+        },
+        {
+          "source_element": "Inventory Management",
+          "target_element": "just-in-time supply chains",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, inventory management and just-in-time supply chains rely on efficient and optimized systems to minimize waste and maximize productivity, but also create vulnerabilities to disruptions."
+        },
+        {
+          "source_element": "Supply Chain Disruption",
+          "target_element": "brief disruption",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both domains, a brief disruption can have a ripple effect, causing a cascade of events that can lead to an extended crisis."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_001_a2",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, the emergency department can be seen as a critical bottleneck, where a brief delay in treatment can cascade into an extended crisis due to the optimized yet fragile nature of the healthcare system.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Emergency Department",
+          "target_element": "critical infrastructure bottleneck",
+          "relationship_type": "structural_position",
+          "explanation": "Both emergency departments and critical infrastructure bottlenecks occupy a critical position in their respective systems, where disruptions can have far-reaching consequences."
+        },
+        {
+          "source_element": "Treatment Protocols",
+          "target_element": "just-in-time supply chains",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, treatment protocols and just-in-time supply chains rely on efficient and optimized systems to minimize waste and maximize productivity, but also create vulnerabilities to disruptions."
+        },
+        {
+          "source_element": "Patient Flow",
+          "target_element": "bullwhip effect",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both domains, patient flow and the bullwhip effect describe how a brief delay or disruption can have a ripple effect, causing a cascade of events that can lead to an extended crisis."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the concept of a keystone species can be seen as analogous to a critical infrastructure bottleneck, where the loss of a single species can have a disproportionate impact on the entire ecosystem, leading to a cascade of events that can have far-reaching consequences.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Keystone Species",
+          "target_element": "critical infrastructure bottleneck",
+          "relationship_type": "functional_role",
+          "explanation": "Both keystone species and critical infrastructure bottlenecks serve as critical nodes in their respective systems, where disruptions can have far-reaching consequences."
+        },
+        {
+          "source_element": "Ecosystem Disruption",
+          "target_element": "brief disruption",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both domains, a brief disruption can have a ripple effect, causing a cascade of events that can lead to an extended crisis."
+        },
+        {
+          "source_element": "Species Interdependence",
+          "target_element": "just-in-time supply chains",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, species interdependence and just-in-time supply chains rely on efficient and optimized systems to minimize waste and maximize productivity, but also create vulnerabilities to disruptions."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "vignette_id": "supply_001",
+  "domain": "supply_chain_logistics",
+  "title": "Suez Canal Blockage and Global Shipping Fragility (March 2021)",
+  "scenario_text": "The Suez Canal, a critical waterway for global trade, was blocked for six days in March 2021 when the 400-meter-long container ship Ever Given ran aground. This incident had a significant impact on global trade, with approximately 12% of global trade and 30% of global container traffic passing through the canal daily. As a result, around $9.6 billion in goods was delayed each day. The blockage led to a substantial backlog, with around 422 ships queuing at both ends of the canal. After the canal reopened, it took an additional 11 days to clear the backlog.\n\nThe incident highlighted the importance of sea trade, with around 80% of global trade by volume moving by sea. Many supply chains have been optimized for efficiency, with minimal inventory buffers, which can make them vulnerable to disruptions. The container shipping industry was already experiencing strain due to pandemic-driven demand shifts, with 35.8% of fleet capacity waiting at ports.\n\nThe blockage of the Suez Canal led to significant delays and increased costs for shipping companies. Alternative routes, such as the Cape of Good Hope, were considered, but this would add around 3,500 nautical miles and 7-10 days to Europe-Asia voyages, increasing fuel costs by around $300,000 to $500,000 per vessel. The physical specifications of ships like the Ever Given, which is 400 meters long and weighs 224,000 tonnes, can make navigation through narrow waterways like the Suez Canal challenging. The incident has raised concerns about the fragility of global supply chains and the potential for future disruptions.",
+  "word_count": 253,
+  "latent_problems": [
+    {
+      "problem_id": "supply_001_p1",
+      "description": "A single chokepoint (Suez Canal) handles 12% of global trade with no parallel capacity \u2014 a single-point-of-failure in global trade infrastructure.",
+      "evidence": [
+        "The container ship Ever Given (400m long, 224,000 tonnes) ran aground in the Suez Canal on March 23, 2021, blocking the waterway for 6 days (SCA records).",
+        "~12% of global trade and ~30% of global container traffic passes through the Suez Canal daily \u2014 about $9.6 billion/day in goods was delayed (Lloyd's List estimate)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "supply_001_p2",
+      "description": "Just-in-time supply chains optimize for efficiency by removing inventory buffers, but this means any disruption propagates instantly and nonlinearly through the network \u2014 the efficiency optimization created fragility. The 6-day blockage caused weeks of global port congestion because there was no slack in the system.",
+      "evidence": [
+        "The incident exposed that ~80% of world trade by volume moves by sea, with hyper-optimized just-in-time supply chains holding minimal inventory buffers (UNCTAD Review of Maritime Transport, 2021).",
+        "During the blockage, ~422 ships queued at both ends; after reopening, clearing the backlog took 11 additional days (SCA data).",
+        "Container shipping was already strained: pandemic-driven demand shifts had pushed global container port congestion to 35.8% of fleet capacity waiting at ports (Clarkson Research, 2021)."
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "supply_001_p3",
+      "description": "The backlog clearing took 11 days after reopening because all 422 ships tried to transit simultaneously, creating secondary congestion at destination ports that weren't designed for burst arrivals. Supply chain disruptions produce a 'bullwhip' amplification: a 6-day delay becomes weeks of downstream disruption because the recovery itself creates new bottlenecks.",
+      "evidence": [
+        "During the blockage, ~422 ships queued at both ends; after reopening, clearing the backlog took 11 additional days (SCA data).",
+        "Container shipping was already strained: pandemic-driven demand shifts had pushed global container port congestion to 35.8% of fleet capacity waiting at ports (Clarkson Research, 2021).",
+        "Alternative routing via the Cape of Good Hope adds ~3,500 nautical miles and 7-10 days to Europe-Asia voyages, with fuel costs increasing ~$300,000-$500,000 per vessel (shipping industry estimates)."
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "The Ever Given is 400m long \u2014 a physical specification",
+    "Alternative Cape of Good Hope route adds 7-10 days \u2014 a mitigation option, not the core problem"
+  ],
+  "source_notes": "Grounded in Suez Canal Authority data, Lloyd's List shipping intelligence, UNCTAD Review of Maritime Transport 2021, and Clarkson Research port congestion data. Bullwhip amplification dynamics from Lee et al. 'The Bullwhip Effect in Supply Chains', Sloan Management Review, 1997."
+}

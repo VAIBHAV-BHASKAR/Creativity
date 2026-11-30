@@ -1,0 +1,47 @@
+{
+  "vignette_id": "education_002",
+  "domain": "education_systems",
+  "title": "Atlanta Public Schools Cheating Scandal and High-Stakes Testing Incentives",
+  "scenario_text": "Between 2005 and 2013, educators across 44 of Atlanta Public Schools' 100 schools systematically altered student answer sheets on Georgia's Criterion-Referenced Competency Tests (CRCT). The Georgia Bureau of Investigation's 2011 report identified 178 educators, including principals, testing coordinators, and teachers, who participated in organized cheating. The cheating was concentrated in Title I schools serving predominantly low-income African American communities, where the pressure to meet Adequate Yearly Progress (AYP) targets under the No Child Left Behind Act was most intense.\n\nSuperintendent Beverly Hall implemented a performance management system that tied principal evaluations, school funding allocations, and teacher bonuses directly to year-over-year CRCT score gains. Schools that met targets received public recognition and financial rewards; schools that failed faced reconstitution — the replacement of staff and leadership. Under this system, Atlanta reported dramatic score improvements: between 2005 and 2009, the percentage of students meeting or exceeding standards in mathematics rose from 58% to 86%, earning Hall the American Association of School Administrators' National Superintendent of the Year award in 2009.\n\nStatistical analyses later revealed that the score gains were implausible. Researchers applying erasure analysis found that certain classrooms had wrong-to-right erasure rates exceeding 20 standard deviations above the state mean — a statistical impossibility under honest testing conditions. The Georgia Governor's Special Investigation found that the district's culture of fear and intimidation suppressed internal reporting: teachers who raised concerns about cheating were threatened with termination or transferred to less desirable positions. Of the 178 indicted educators, 35 were charged with racketeering under Georgia's RICO statute, and 11 were convicted in 2015.",
+  "word_count": 256,
+  "latent_problems": [
+    {
+      "problem_id": "education_002_p1",
+      "description": "The performance management system created a direct causal link between test score gains and career-critical outcomes (bonuses, recognition, termination), producing an incentive structure where the rational response for educators facing impossible improvement targets was to manipulate the metric rather than improve the underlying learning — a textbook Goodhart's Law failure where the measure became the target.",
+      "evidence": [
+        "Superintendent Beverly Hall implemented a performance management system that tied principal evaluations, school funding allocations, and teacher bonuses directly to year-over-year CRCT score gains",
+        "Schools that met targets received public recognition and financial rewards; schools that failed faced reconstitution — the replacement of staff and leadership",
+        "the percentage of students meeting or exceeding standards in mathematics rose from 58% to 86%"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "education_002_p2",
+      "description": "The district's hierarchical authority structure and culture of fear created an information suppression feedback loop: administrators who benefited from inflated scores had the power to silence those who might report manipulation, which removed the detection mechanism that would normally constrain cheating, which enabled more cheating, which created more administrators invested in maintaining the false narrative.",
+      "evidence": [
+        "the district's culture of fear and intimidation suppressed internal reporting: teachers who raised concerns about cheating were threatened with termination or transferred to less desirable positions",
+        "178 educators, including principals, testing coordinators, and teachers, who participated in organized cheating",
+        "The cheating was concentrated in Title I schools serving predominantly low-income African American communities"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "education_002_p3",
+      "description": "The statistical detection signals were present for years before intervention — erasure rates exceeding 20 standard deviations above the mean are detectable through routine data analysis — but the system's monitoring architecture was designed to celebrate score gains rather than audit their plausibility, creating an information asymmetry where the metric's consumers (parents, policymakers, award committees) had no mechanism to distinguish genuine improvement from fabricated results.",
+      "evidence": [
+        "earning Hall the American Association of School Administrators' National Superintendent of the Year award in 2009",
+        "erasure analysis found that certain classrooms had wrong-to-right erasure rates exceeding 20 standard deviations above the state mean — a statistical impossibility under honest testing conditions",
+        "between 2005 and 2009, the percentage of students meeting or exceeding standards in mathematics rose from 58% to 86%"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "35 were charged with racketeering under Georgia's RICO statute, and 11 were convicted in 2015 — a legal consequence, not a structural problem",
+    "The Georgia Bureau of Investigation's 2011 report identified 178 educators — an investigative finding"
+  ],
+  "source_notes": "Grounded in Georgia Bureau of Investigation Special Report (2011, 'Atlanta Public Schools Investigation'). Georgia Governor's Special Investigation Commission Final Report (2011). Prosecution details from Fulton County Superior Court, State v. Hall et al. (2015). Statistical detection methodology from Jacob & Levitt (2003, 'Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating', Quarterly Journal of Economics). Erasure analysis methodology from National Board on Educational Testing and Public Policy (2013). Incentive structure analysis from Nichols & Berliner (2007, 'Collateral Damage: How High-Stakes Testing Corrupts America's Schools', Harvard Education Press)."
+}

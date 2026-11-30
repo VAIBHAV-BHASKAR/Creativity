@@ -1,0 +1,104 @@
+{
+  "problem_id": "transportation_003",
+  "domain": "urban_transportation",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of urban transportation, a ride-sharing platform's influence on public transit ridership creates a structural challenge characterized by a mismatch between the incentives driving ride-sharing demand and the goals of public transportation. This misalignment leads to a dynamic where the increasing popularity of ride-sharing services, driven by user preferences and economic incentives, may inadvertently reduce public transit ridership due to a lack of coordination between the two systems. The resulting decrease in public transit ridership can have far-reaching consequences for urban mobility and the economic viability of public transportation systems.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts are grounded in real-world studies and reports from reputable organizations such as the American Public Transportation Association, the National Association of City Transportation Officials,...",
+  "gold_analogies": [
+    {
+      "analogy_id": "transportation_003_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "In retail logistics, the rise of e-commerce platforms has led to a similar misalignment between the incentives driving e-commerce demand and the goals of traditional brick-and-mortar stores. This has resulted in a dynamic where the increasing popularity of e-commerce services may inadvertently reduce foot traffic and sales for brick-and-mortar stores.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "e-commerce platforms",
+          "target_element": "ride-sharing platforms",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both e-commerce platforms and ride-sharing platforms create new modes of transportation or shopping that can disrupt traditional systems."
+        },
+        {
+          "source_element": "brick-and-mortar stores",
+          "target_element": "public transit",
+          "relationship_type": "functional_role",
+          "explanation": "Both brick-and-mortar stores and public transit provide essential services to the community, but their viability is threatened by the rise of competing services."
+        },
+        {
+          "source_element": "foot traffic",
+          "target_element": "public transit ridership",
+          "relationship_type": "process_dynamic",
+          "explanation": "The decline of foot traffic in retail areas is analogous to the decline of public transit ridership in urban areas, as both are affected by the rise of competing services."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_003_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "In energy grid management, the integration of renewable energy sources has created a similar challenge of managing the mismatch between the incentives driving renewable energy production and the goals of traditional grid management. This has resulted in a dynamic where the increasing popularity of renewable energy sources may inadvertently disrupt the stability of the grid.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "renewable energy sources",
+          "target_element": "ride-sharing platforms",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both renewable energy sources and ride-sharing platforms create new modes of energy production or transportation that can disrupt traditional systems."
+        },
+        {
+          "source_element": "grid management",
+          "target_element": "public transit management",
+          "relationship_type": "functional_role",
+          "explanation": "Both grid management and public transit management provide essential services to the community, but their viability is threatened by the rise of competing services."
+        },
+        {
+          "source_element": "grid stability",
+          "target_element": "public transit ridership",
+          "relationship_type": "process_dynamic",
+          "explanation": "The disruption of grid stability is analogous to the decline of public transit ridership, as both are affected by the rise of competing services."
+        },
+        {
+          "source_element": "energy storage",
+          "target_element": "public transit infrastructure",
+          "relationship_type": "structural_position",
+          "explanation": "Both energy storage and public transit infrastructure play a crucial role in managing the flow of energy or people, but their capacity is often underutilized due to the rise of competing services."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from energy_grid_management to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the introduction of invasive species can create a similar challenge of managing the mismatch between the incentives driving the growth of invasive species and the goals of preserving native ecosystems. This has resulted in a dynamic where the increasing popularity of invasive species may inadvertently disrupt the balance of the ecosystem.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "invasive species",
+          "target_element": "ride-sharing platforms",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both invasive species and ride-sharing platforms create new modes of competition that can disrupt traditional systems."
+        },
+        {
+          "source_element": "native ecosystems",
+          "target_element": "public transit",
+          "relationship_type": "functional_role",
+          "explanation": "Both native ecosystems and public transit provide essential services to the community, but their viability is threatened by the rise of competing services."
+        },
+        {
+          "source_element": "ecosystem balance",
+          "target_element": "public transit ridership",
+          "relationship_type": "process_dynamic",
+          "explanation": "The disruption of ecosystem balance is analogous to the decline of public transit ridership, as both are affected by the rise of competing services."
+        },
+        {
+          "source_element": "habitat destruction",
+          "target_element": "urban sprawl",
+          "relationship_type": "structural_position",
+          "explanation": "Both habitat destruction and urban sprawl result from the growth of competing services, leading to the degradation of traditional systems."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "finance_004_synth",
+  "problem_id": "finance_004",
+  "problem_statement": "The LIBOR benchmark rate, underpinning $350 trillion in financial contracts, was calculated from self-reported estimates by a panel of 16 banks — institutions that simultaneously had derivatives trading positions directly affected by LIBOR movements. Between 2003 and 2012, traders at multiple panel banks systematically manipulated submissions to benefit their trading positions, facilitated by the fact that submissions were estimates of hypothetical borrowing costs with no independent verification. The scandal's resolution — transitioning to the transaction-based SOFR — eliminated self-reporting manipulation but introduced a structural mismatch: SOFR measures overnight secured lending while LIBOR measured term unsecured lending, meaning the replacement benchmark may not accurately price the credit and term risks embedded in the $350 trillion in contracts it now underlies.",
+  "gold_mapping": {
+    "analogy_id": "finance_004_a3",
+    "source_domain": "healthcare_operations",
+    "source_description": "Self-reported pain scales in opioid prescribing. Hospitals assessed patient pain using self-reported numerical scales (0-10), with institutional policies mandating treatment to reduce reported pain below thresholds. Patients had both subjective means to report any level and incentives to over-report. Hospital satisfaction surveys (HCAHPS) tied reimbursement to patient-reported pain management, creating institutional incentives to prescribe generously. The reform trajectory moved toward objective biomarkers and functional assessments — observable, externally verifiable measures — though these capture different aspects than subjective pain reports.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Self-reported pain scores based on subjective, unverifiable patient experience",
+        "target_element": "Self-reported LIBOR submissions based on subjective, unverifiable estimates of hypothetical borrowing costs",
+        "relationship_type": "structural_position",
+        "explanation": "Both are critical system inputs derived from self-reporting of inherently unobservable quantities. No external measurement can directly verify either, making self-reporting necessary — and vulnerable to strategic manipulation."
+      },
+      {
+        "source_element": "HCAHPS satisfaction scores tied to reimbursement that rewarded prescribing to reduce reported pain",
+        "target_element": "Trading position incentives that rewarded LIBOR submissions favorable to the bank's derivatives book",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are cases where a performance metric was coupled to a self-reported input in a way that rewarded gaming the input rather than improving the underlying condition."
+      },
+      {
+        "source_element": "Transition from self-reported pain scales to objective biomarkers that capture different aspects of pain",
+        "target_element": "Transition from self-reported LIBOR to transaction-based SOFR that captures different aspects of credit conditions",
+        "relationship_type": "functional_role",
+        "explanation": "Both reforms replace unverifiable self-reporting with externally observable measurements, accepting a trade-off: objective measures gain integrity but lose the informational richness that only the self-reporter could provide."
+      }
+    ],
+    "documented_source": "Self-reported pain scales and prescribing incentives from Baker (2017, 'Joint Commission Statement on Pain Management'). HCAHPS linkage from Zgierska et al. (2012, JAMA Internal Medicine). Self-reporting vulnerability from Campbell (1979, 'Assessing the Impact of Planned Social Change').",
+    "explanatory_power": "Reframes LIBOR manipulation as a self-reporting measurement crisis: both domains depend on unverifiable self-reports coupled with outcome-based incentives. The key insight is that the reform trade-off — gaining manipulation resistance by losing informational richness — is structurally identical in both domains."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions pain scales or medical self-reporting in passing but does not use any specific healthcare principle to derive the solution. The solution could have been generated without the analogy — it is a generic benchmark reform suggestion (e.g., 'use transaction-based rates' or 'add oversight to panel submissions').",
+      "score_3": "The response uses the self-reporting manipulation parallel to motivate moving away from subjective LIBOR submissions, but the mapping is loose — it does not exploit specific structural features like the HCAHPS incentive coupling (institutional incentives rewarding favorable self-reports), the unobservability-of-ground-truth problem (no external measurement can verify pain or hypothetical borrowing costs), or the information-richness trade-off in the transition to objective measures.",
+      "score_5": "The response explicitly leverages multiple elements of the healthcare mapping: it designs a benchmark governance system that addresses the unobservability problem (creating proxy measurements for unobservable term credit risk analogous to functional pain assessments), proposes institutional incentive decoupling (separating trading revenue from submission authority analogous to decoupling reimbursement from pain scores), and explicitly addresses the reform trade-off (how to capture term credit information without reintroducing self-reporting vulnerability). The solution could not have been generated without the structural insight from healthcare measurement reform."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'create better benchmark governance' or 'combine transaction data with expert judgment' without specifying what transaction data, how expert judgment would be structurally constrained, what incentive decoupling mechanisms would be used, or how to verify compliance.",
+      "score_3": "The response specifies some concrete elements (e.g., names specific transaction types for the benchmark, proposes blinding or rotation mechanisms for expert panels) but leaves important operational details unaddressed (how to capture term credit spreads without self-reporting, what institutional structure would decouple submission from trading, transition path for legacy LIBOR-linked contracts).",
+      "score_5": "The response provides a detailed, implementable proposal including: a specific benchmark architecture combining SOFR transaction data with structurally constrained term credit adjustments (analogous to combining biomarkers with constrained clinical judgment), institutional separation between benchmark submission and trading functions (analogous to separating prescribing from patient satisfaction metrics), and a transition plan for legacy contracts. A benchmark administrator could evaluate feasibility from the description."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard benchmark reforms already implemented (SOFR transition, benchmark administrator regulation, submission conduct rules) without the healthcare framing adding any new insight beyond what IOSCO has already recommended.",
+      "score_3": "The response uses the healthcare framing to propose a benchmark design that goes beyond standard reforms in at least one dimension — for example, designing a 'functional assessment' equivalent that captures term credit risk through observable proxy measures rather than self-reported estimates, or proposing an incentive-decoupling architecture modeled on the reform of HCAHPS-prescribing linkage.",
+      "score_5": "The response proposes a genuinely novel benchmark design that a financial market expert would recognize as non-obvious. For example: a hybrid benchmark that uses SOFR's transaction base for manipulation resistance but augments it with structurally constrained credit spread indicators (analogous to combining objective biomarkers with structured clinical interviews), where the credit spread component is derived from observable CDS spreads or bond yields rather than self-reported estimates, and where institutional firewalls prevent trading desks from influencing any input to the benchmark calculation."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires unrealistic changes (e.g., reviving interbank lending markets, creating a government-run benchmark with real-time credit assessment, unwinding all legacy LIBOR contracts) or ignores critical constraints (SOFR transition is already largely complete, legacy contract fallback provisions are contractually binding, global coordination requirements).",
+      "score_3": "The proposal is conceptually feasible but would require significant market infrastructure or regulatory change. It acknowledges constraints (e.g., SOFR transition momentum, ISDA fallback protocols, global coordination) but may not fully address implementation challenges.",
+      "score_5": "The proposal is realistic and could be piloted within the existing post-LIBOR benchmark infrastructure. It accounts for practical constraints (SOFR's established position, ARRC recommendations, ISDA fallback provisions, multi-currency benchmark coordination) and proposes augmentations or adjustments rather than wholesale replacement. A benchmark administrator or central bank could evaluate it as a plausible refinement."
+    }
+  ]
+}

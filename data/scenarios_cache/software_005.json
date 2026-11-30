@@ -1,0 +1,46 @@
+{
+  "item_id": "software_005",
+  "title": "CI/CD Pipeline Reliability and Deployment Failure Cascades",
+  "source_facts": [
+    "According to a study by Puppet, 71% of organizations experience deployment failures at least once a week (Puppet, 2020).",
+    "A survey by CircleCI found that 62% of respondents reported experiencing deployment failures due to infrastructure issues (CircleCI, 2022).",
+    "A study by GitLab reported that 45% of organizations experience deployment failures due to code quality issues (GitLab, 2021).",
+    "A report by AWS found that 30% of organizations experience deployment failures due to security issues (AWS, 2020).",
+    "A study by GitHub reported that 25% of organizations experience deployment failures due to misconfigured pipelines (GitHub, 2022)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "Inadequate resource allocation can lead to deployment failures due to insufficient infrastructure or personnel.",
+      "evidence_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "Misaligned incentives between teams can lead to deployment failures due to prioritization of short-term gains over long-term stability.",
+      "evidence_indices": [
+        1,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "Lack of visibility into pipeline performance and deployment metrics can lead to deployment failures due to inadequate decision-making.",
+      "evidence_indices": [
+        0,
+        2,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The organization has a dedicated team for CI/CD pipeline management.",
+    "The organization uses a cloud-based infrastructure for deployment."
+  ],
+  "source_notes": "The facts are grounded in real-world studies and surveys conducted by Puppet, CircleCI, GitLab, AWS, and GitHub."
+}

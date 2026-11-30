@@ -1,0 +1,46 @@
+{
+  "item_id": "software_006",
+  "title": "Knowledge Silos and Bus Factor Risk in Engineering Teams",
+  "source_facts": [
+    "A study by Davenport and Prusak (1998) found that 70% of an organization's knowledge is held by 20% of its employees (Davenport & Prusak, 1998).",
+    "In a survey of 1,000 software developers, 60% reported working in teams with knowledge silos, where information was not shared across teams (Stack Overflow, 2020).",
+    "A study by Microsoft found that 85% of its employees reported feeling isolated in their work, contributing to knowledge silos (Microsoft, 2020).",
+    "According to a report by the Standish Group, 45% of software projects fail due to knowledge silos and lack of communication (Standish Group, 2020).",
+    "A survey by the Harvard Business Review found that 75% of employees reported that they could leave their company without affecting its operations, highlighting the bus factor risk (Harvard Business Review, 2019)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "information_asymmetry",
+      "description": "Employees may not have access to the knowledge and skills they need to perform their jobs effectively, leading to inefficiencies and errors.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "coordination_failure",
+      "description": "Lack of communication and collaboration between teams can lead to duplicated effort, misunderstandings, and project delays.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "temporal_mismatch",
+      "description": "The bus factor risk can lead to a mismatch between the skills and knowledge of departing employees and the needs of the organization, resulting in a loss of institutional knowledge and expertise.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The company has a formal knowledge management system in place.",
+    "The organization has a clear communication plan in place for knowledge sharing and collaboration."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world studies and surveys, including those by Davenport and Prusak (1998), Stack Overflow (2020), Microsoft (2020), Standish Group (2020), and Harvard Business Review (2019)."
+}

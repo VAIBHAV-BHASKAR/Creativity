@@ -1,0 +1,46 @@
+{
+  "vignette_id": "finance_003",
+  "domain": "financial_regulation",
+  "title": "Cryptocurrency Market Structure and Stablecoin Runs",
+  "scenario_text": "The cryptocurrency market, a ~$130 billion ecosystem in 2024, relies heavily on stablecoins as its primary settlement layer, facilitating an estimated $7 trillion in monthly trading volume. Approximately 75% of all crypto trades involve a stablecoin pair, making them the de facto unit of account. This reliance, however, operates within a regulatory vacuum; no stablecoin issuer is subject to the same disclosure, reserve, or capital requirements as traditional financial institutions like banks or money market funds.\n\nA stark illustration of this vulnerability occurred in May 2022 when the algorithmic stablecoin UST collapsed from its $1 peg to $0.10 over five days, erasing $40 billion in market value. UST's mechanism for maintaining its peg involved minting and burning its sister token, LUNA. When market confidence faltered, redemptions surged, crashing LUNA's price. This price decline further eroded UST's backing, triggering a rapid, self-reinforcing downward spiral.\n\nIn contrast, Tether (USDT), a stablecoin with over $80 billion in circulation, experienced $10 billion in redemptions over a ten-day period following UST's collapse. Tether maintained its peg, attributed to its holdings of reserve assets. Despite these differing outcomes, the market often treats stablecoins as fungible. This perception overlooks the fundamental differences in their underlying mechanisms, a distinction that proved critical during the UST event and could potentially lead to broader market instability if confidence erodes across the entire stablecoin landscape.",
+  "word_count": 224,
+  "latent_problems": [
+    {
+      "problem_id": "finance_003_p1",
+      "description": "Algorithmic stablecoins like UST create a reflexive death spiral: price decline triggers redemptions, redemptions crash the backing asset, crashed backing asset accelerates price decline. The mechanism designed to maintain stability becomes the mechanism of destruction.",
+      "evidence": [
+        "the algorithmic stablecoin UST collapsed from its $1 peg to $0.10 over five days, erasing $40 billion in market value",
+        "UST's mechanism for maintaining its peg involved minting and burning its sister token, LUNA. When market confidence faltered, redemptions surged, crashing LUNA's price. This price decline further eroded UST's backing, triggering a rapid, self-reinforcing downward spiral"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "finance_003_p2",
+      "description": "Stablecoins perform bank-like functions (deposits, payments, settlement) without bank-like regulation. With 75% of crypto trades using stablecoins and $130B outstanding, they are systemically important within crypto yet regulated as neither banks nor securities.",
+      "evidence": [
+        "The cryptocurrency market, a ~$130 billion ecosystem in 2024, relies heavily on stablecoins as its primary settlement layer, facilitating an estimated $7 trillion in monthly trading volume",
+        "no stablecoin issuer is subject to the same disclosure, reserve, or capital requirements as traditional financial institutions like banks or money market funds",
+        "Approximately 75% of all crypto trades involve a stablecoin pair, making them the de facto unit of account"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "finance_003_p3",
+      "description": "The distinction between asset-backed stablecoins (Tether) and algorithmic stablecoins (UST) is critical for run dynamics, but market participants often treat all stablecoins as equivalent. This information asymmetry means a run on one type (algorithmic) can trigger contagion to the other (asset-backed), even if the mechanisms are fundamentally different — the same 1:1 promise masks entirely different risk profiles.",
+      "evidence": [
+        "UST's mechanism for maintaining its peg involved minting and burning its sister token, LUNA. When market confidence faltered, redemptions surged, crashing LUNA's price",
+        "Tether (USDT), a stablecoin with over $80 billion in circulation, experienced $10 billion in redemptions over a ten-day period following UST's collapse. Tether maintained its peg, attributed to its holdings of reserve assets",
+        "the market often treats stablecoins as fungible. This perception overlooks the fundamental differences in their underlying mechanisms"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "Tether maintained its peg during UST collapse — a resilience observation, not a problem",
+    "$7T monthly crypto volume — a scale metric"
+  ],
+  "source_notes": "Grounded in SEC complaint (SEC v. Terraform Labs, 2023), FSB 'High-level Recommendations for the Regulation, Supervision and Oversight of Crypto-Asset Activities and Markets' (2023), and Gorton & Zhang, 'Taming Wildcat Stablecoins', University of Chicago Law Review, 2023."
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "retail_004_synth",
+  "problem_id": "retail_004",
+  "problem_statement": "**Problem Statement:**\n\nIn the retail logistics domain, the cold chain integrity failures for perishable goods pose a structural challenge characterized by a complex interplay between inadequate infrastructure, unclear accountability, and information asymmetry. Specifically, the lack of standardized data sharing protocols and clear incentives for cold chain providers to maintain optimal temperatures and handling practices creates a situation where temperature fluctuations and food spoilage can occur, resulting in significant economic losses and public health risks. This problem can be abstracted as a \"commons dilemma\" where multiple stakeholders with competing interests and limited information must coordinate to maintain a shared resource (the cold chain) that is critical to preventing food spoilage and ensuring public health.",
+  "gold_mapping": {
+    "analogy_id": "retail_004_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, maintaining the integrity of ecosystems is a critical challenge. Like the cold chain, ecosystems require careful management and coordination among multiple stakeholders to prevent disruptions and ensure the long-term survival of species.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "ecosystem integrity",
+        "target_element": "cold chain integrity",
+        "relationship_type": "functional_role",
+        "explanation": "Both ecosystem integrity and cold chain integrity serve as critical systems that enable the long-term survival of species or the integrity of perishable goods."
+      },
+      {
+        "source_element": "species extinction",
+        "target_element": "food spoilage",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both species extinction and food spoilage result from the failure of a critical system (ecosystem integrity or cold chain) and have significant consequences for the survival of species or human health."
+      },
+      {
+        "source_element": "multi-species coordination",
+        "target_element": "stakeholder coordination in retail logistics",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both require the coordination of multiple species or stakeholders with competing interests to maintain a shared resource (ecosystem integrity or cold chain)."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

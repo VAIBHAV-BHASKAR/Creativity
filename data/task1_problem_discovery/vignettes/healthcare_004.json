@@ -1,0 +1,45 @@
+{
+  "vignette_id": "healthcare_004",
+  "domain": "healthcare_operations",
+  "title": "2014 Ebola at Texas Health Presbyterian Dallas: Protocol Gaps and Communication Failure",
+  "scenario_text": "On September 25, 2014, Thomas Eric Duncan presented to the emergency department at Texas Health Presbyterian Hospital Dallas with a fever of 103 degrees Fahrenheit, abdominal pain, and headache. A nurse documented during triage that Duncan had recently traveled from Liberia, a country then experiencing the largest Ebola outbreak in history. Despite this travel history, Duncan was diagnosed with sinusitis, given antibiotics, and discharged. He returned by ambulance on September 28 in critical condition and was placed in isolation, but by then he had been symptomatic in the community for four days, potentially exposing an estimated 48 contacts.\n\nThe hospital's electronic health record system stored the travel history in a nursing workflow section that was not prominently displayed in the physician's view of the patient chart. Texas Health Presbyterian later stated that the EHR had been modified after the incident so that travel history would appear more visibly across all clinician views. Duncan died on October 8. Two nurses who cared for Duncan subsequently contracted Ebola — Nina Pham on October 10 and Amber Vinson on October 14 — despite wearing personal protective equipment.\n\nThe CDC's initial guidance for Ebola PPE left the neck and parts of the face exposed, and the donning and doffing protocols were complex enough that self-contamination during removal was identified as the likely transmission route. After the nurse infections, the CDC revised its PPE guidance to require full-body coverage with no exposed skin. Texas Health Presbyterian had conducted no Ebola-specific training before Duncan's arrival, and when the hospital requested deployment of a CDC Ebola response team after Duncan's diagnosis, the team did not arrive until October 2 — four days after his admission to isolation. The hospital's 898-bed capacity made it one of the largest in the Dallas-Fort Worth metropolitan area, but its biosafety infrastructure and staff training were designed for standard community hospital infection control, not for managing a Biosafety Level 4 pathogen.",
+  "word_count": 303,
+  "latent_problems": [
+    {
+      "problem_id": "healthcare_004_p1",
+      "description": "The EHR stored the Liberia travel history in a nursing workflow section not prominently displayed in the physician's view, creating an information silo within the same patient chart. The nurse documented the critical travel information, but the system's interface design prevented it from reaching the physician making the diagnostic decision. The hospital modified the EHR after the incident to display travel history across all clinician views.",
+      "evidence": [
+        "A nurse documented during triage that Duncan had recently traveled from Liberia, a country then experiencing the largest Ebola outbreak in history",
+        "The hospital's electronic health record system stored the travel history in a nursing workflow section that was not prominently displayed in the physician's view of the patient chart"
+      ],
+      "difficulty": "obvious",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "healthcare_004_p2",
+      "description": "The CDC's initial PPE guidance left the neck and face partially exposed, and the donning/doffing protocols were complex enough that self-contamination during removal was identified as the likely transmission route for the two nurse infections. The safety protocol itself was the vector — the act of removing protective equipment introduced the contamination risk that the equipment was supposed to prevent.",
+      "evidence": [
+        "The CDC's initial guidance for Ebola PPE left the neck and parts of the face exposed, and the donning and doffing protocols were complex enough that self-contamination during removal was identified as the likely transmission route",
+        "Two nurses who cared for Duncan subsequently contracted Ebola — Nina Pham on October 10 and Amber Vinson on October 14 — despite wearing personal protective equipment"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "healthcare_004_p3",
+      "description": "There was a temporal mismatch between the speed at which an Ebola patient could present at any US hospital and the speed at which specialized response resources could be deployed. Duncan presented on September 25 and was admitted in isolation on September 28, but the CDC Ebola response team did not arrive until October 2. The hospital's 898-bed capacity and community hospital infection control infrastructure were designed for endemic pathogens, not Biosafety Level 4 agents — but the response architecture assumed that specialized teams could arrive fast enough to bridge this gap, when in reality the four-day delay left undertrained staff managing a pathogen their facility was not designed to contain.",
+      "evidence": [
+        "when the hospital requested deployment of a CDC Ebola response team after Duncan's diagnosis, the team did not arrive until October 2 — four days after his admission to isolation",
+        "its biosafety infrastructure and staff training were designed for standard community hospital infection control, not for managing a Biosafety Level 4 pathogen",
+        "Texas Health Presbyterian had conducted no Ebola-specific training before Duncan's arrival"
+      ],
+      "difficulty": "subtle",
+      "category": "temporal_mismatch"
+    }
+  ],
+  "control_details": [
+    "Duncan was diagnosed with sinusitis and given antibiotics — a clinical decision detail",
+    "The hospital's 898-bed capacity made it one of the largest in the Dallas-Fort Worth metropolitan area — a size descriptor"
+  ],
+  "source_notes": "Grounded in CDC (2014, 'Cases of Ebola Diagnosed in the United States'). EHR design failure from McCarthy (2014, 'EHR Design Flaw at Dallas Hospital May Have Contributed to Ebola Misdiagnosis', BMJ). PPE protocol revision from CDC (2014, 'Guidance on Personal Protective Equipment To Be Used by Healthcare Workers During Management of Patients with Confirmed Ebola'). CDC team deployment timeline from Fink (2014, 'Dallas Hospital's Ebola Handling Is Criticized', New York Times)."
+}

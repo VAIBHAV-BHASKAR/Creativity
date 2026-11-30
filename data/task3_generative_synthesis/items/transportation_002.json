@@ -1,0 +1,59 @@
+{
+  "item_id": "transportation_002_synth",
+  "problem_id": "transportation_002",
+  "problem_statement": "**Problem Statement:**\n\nIn suburban areas, a structural challenge persists in connecting public transportation systems to individual destinations, hindering efficient movement of people. This \"last-mile\" transit connectivity gap is exacerbated by limited public transportation funding and infrastructure, which creates a disincentive for private investment in targeted solutions. Furthermore, the lack of comprehensive data and analysis on last-mile transit needs and usage patterns perpetuates the issue, as it prevents the development of effective and efficient connectivity solutions. This problem can be abstracted as a classic \"commons dilemma\" where the shared resource (efficient last-mile connectivity) is not being adequately maintained or invested in due to the fragmented interests and priorities of various stakeholders.",
+  "gold_mapping": {
+    "analogy_id": "transportation_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the concept of 'island biogeography' refers to the process by which species colonize and become isolated on islands. This process is structurally analogous to the last-mile transit connectivity gap in suburban areas, where the challenge lies in connecting public transportation systems to individual destinations.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "species dispersal",
+        "target_element": "transit connectivity",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both cases, the process of dispersal or connectivity is critical for the survival and success of species or populations."
+      },
+      {
+        "source_element": "habitat fragmentation",
+        "target_element": "transit infrastructure fragmentation",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, the fragmentation of habitats or transit infrastructure can lead to isolation and reduced connectivity."
+      },
+      {
+        "source_element": "ecological niches",
+        "target_element": "transit corridors",
+        "relationship_type": "functional_role",
+        "explanation": "In both cases, the concept of ecological niches or transit corridors refers to the specific areas or routes that are critical for the survival and success of species or populations."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

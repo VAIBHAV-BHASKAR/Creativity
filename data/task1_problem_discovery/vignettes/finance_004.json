@@ -1,0 +1,47 @@
+{
+  "vignette_id": "finance_004",
+  "domain": "financial_regulation",
+  "title": "LIBOR Manipulation and Benchmark Rate Governance",
+  "scenario_text": "For decades, the London Interbank Offered Rate (LIBOR) served as the world's most important financial benchmark, underpinning approximately $350 trillion in financial contracts including mortgages, corporate loans, and derivatives. LIBOR was calculated daily from submissions by a panel of 16 major banks, each reporting the interest rate at which it believed it could borrow unsecured funds from other banks. The British Bankers' Association (BBA) compiled these submissions, trimmed the highest and lowest quartiles, and averaged the remainder to produce the benchmark.\n\nBetween 2003 and 2012, traders at multiple panel banks routinely requested that their colleagues adjust LIBOR submissions to benefit the banks' derivatives trading positions. Internal communications revealed systematic coordination: traders at Barclays, UBS, Deutsche Bank, and other institutions exchanged messages explicitly requesting favorable rate submissions, sometimes across banks. One Barclays trader's email read: 'always happy to help, leave it with me.' The manipulation was facilitated by the fact that LIBOR submissions were estimates of hypothetical borrowing costs rather than records of actual transactions — there was no independent verification mechanism.\n\nRegulatory investigations across the United States, United Kingdom, European Union, and Japan ultimately resulted in fines exceeding $9 billion against 16 financial institutions. The scandal prompted a global transition away from LIBOR toward transaction-based alternatives. The Secured Overnight Financing Rate (SOFR), derived from approximately $1 trillion in daily overnight Treasury repurchase agreement transactions, replaced USD LIBOR in June 2023. Unlike LIBOR's subjective estimates from 16 banks, SOFR is calculated from observable market transactions. However, SOFR reflects overnight secured lending rates, whereas LIBOR captured term unsecured lending rates — a structural difference that has required significant adaptation in loan contracts and derivatives pricing.",
+  "word_count": 270,
+  "latent_problems": [
+    {
+      "problem_id": "finance_004_p1",
+      "description": "LIBOR was based on self-reported estimates rather than actual transactions, giving submitting banks both the means and the incentive to manipulate the rate — their own trading positions profited from movements in the benchmark they helped set.",
+      "evidence": [
+        "each reporting the interest rate at which it believed it could borrow unsecured funds from other banks",
+        "traders at multiple panel banks routinely requested that their colleagues adjust LIBOR submissions to benefit the banks' derivatives trading positions",
+        "LIBOR submissions were estimates of hypothetical borrowing costs rather than records of actual transactions — there was no independent verification mechanism"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "finance_004_p2",
+      "description": "A panel of only 16 banks set a rate underlying $350 trillion in contracts, and the trimming methodology (removing top and bottom quartiles) was insufficient to prevent coordinated manipulation — it could filter outliers but not systematic bias when multiple panel members colluded.",
+      "evidence": [
+        "LIBOR was calculated daily from submissions by a panel of 16 major banks",
+        "traders at Barclays, UBS, Deutsche Bank, and other institutions exchanged messages explicitly requesting favorable rate submissions, sometimes across banks",
+        "The British Bankers' Association (BBA) compiled these submissions, trimmed the highest and lowest quartiles, and averaged the remainder to produce the benchmark"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "finance_004_p3",
+      "description": "The transition from LIBOR to SOFR solves the manipulation problem but introduces a structural mismatch: SOFR measures overnight secured lending while LIBOR measured term unsecured lending. The new benchmark eliminates subjective gaming but may not accurately reflect the credit and term risks that LIBOR-linked contracts were designed to price, potentially creating a different class of systemic basis risk across the $350 trillion in legacy and new contracts.",
+      "evidence": [
+        "The Secured Overnight Financing Rate (SOFR), derived from approximately $1 trillion in daily overnight Treasury repurchase agreement transactions, replaced USD LIBOR in June 2023",
+        "SOFR reflects overnight secured lending rates, whereas LIBOR captured term unsecured lending rates — a structural difference that has required significant adaptation in loan contracts and derivatives pricing",
+        "underpinning approximately $350 trillion in financial contracts including mortgages, corporate loans, and derivatives"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "Fines exceeded $9 billion against 16 institutions — a consequence metric, not a structural problem",
+    "SOFR is derived from $1 trillion in daily transactions — a scale fact demonstrating the transaction base"
+  ],
+  "source_notes": "Grounded in FCA Final Notice to Barclays Bank (2012). CFTC and DOJ enforcement actions against UBS, Deutsche Bank, and others (2012-2015). Duffie & Stein (2015, 'Reforming LIBOR and Other Financial Market Benchmarks', Journal of Economic Perspectives). Schrimpf & Sushko (2019, 'Beyond LIBOR: A Primer on the New Benchmark Rates', BIS Quarterly Review). Alternative Reference Rates Committee (ARRC) SOFR transition documentation (2021)."
+}

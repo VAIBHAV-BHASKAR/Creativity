@@ -1,0 +1,46 @@
+{
+  "item_id": "retail_003",
+  "title": "Inventory Bullwhip Effect in Omnichannel Retail",
+  "source_facts": [
+    "A 2019 survey by the National Retail Federation found that 71% of retailers reported experiencing inventory discrepancies due to omnichannel sales (National Retail Federation, 2019).",
+    "In 2020, Amazon reported a 20% increase in sales through its online channels, but experienced a 15% decrease in in-store sales (Amazon, 2020).",
+    "According to a study by McKinsey, the average inventory turnover rate for omnichannel retailers is 3.5 times per year, compared to 2.5 times per year for traditional retailers (McKinsey, 2020).",
+    "A 2020 report by the International Council of Shopping Centers found that 60% of retailers reported experiencing stockouts due to inventory mismanagement (International Council of Shopping Centers, 2020).",
+    "In 2018, Walmart reported a 12% increase in online sales, but experienced a 10% decrease in in-store sales (Walmart, 2018)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The lack of synchronization between online and offline inventory systems can lead to stockouts and overstocking.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The focus on online sales can create incentives for retailers to prioritize digital channels over physical stores, leading to inventory mismanagement.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The lack of real-time inventory visibility across channels can create information asymmetry, leading to stockouts and overstocking. This is particularly challenging in omnichannel retail, where inventory levels can fluctuate rapidly due to changes in consumer behavior and supply chain disruptions.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The National Retail Federation is a trade association representing the retail industry in the United States.",
+    "McKinsey is a global management consulting firm that has worked with numerous retailers on omnichannel strategy and operations."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world data and research from reputable sources in the retail industry, including the National Retail Federation, Amazon, McKinsey, the International Council of Shopping Centers, and Walmart."
+}

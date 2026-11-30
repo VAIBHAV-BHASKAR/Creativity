@@ -1,0 +1,41 @@
+{
+  "vignette_id": "retail_002",
+  "domain": "retail_logistics",
+  "title": "Returns Processing and Reverse Logistics Inefficiency",
+  "scenario_text": "The retail industry has been grappling with the challenges of online returns, with a staggering 8.9% of all online orders being returned in 2020, resulting in a significant loss of $1.4 billion in sales for US retailers, according to a study by the National Retail Federation. This issue has become a major pain point for many retailers, with 75% of them citing returns as a significant challenge, as reported by a survey of 100 retailers.\n\nOne of the world's largest online retailers, Amazon, processes an astonishing 2.5 million returns per day, with the majority of these returns being shipped back to the company's warehouses. The average cost of processing a return is a substantial $8.25, with 63% of retailers citing a lack of visibility into return data as a major challenge. This lack of visibility has led to inefficiencies and delays in return processing, with 25% of retailers taking over 20 days to process a return, as reported by Supply Chain Dive.\n\nThe National Retail Federation, a trade association representing the retail industry in the United States, has been working to address these issues. However, despite their efforts, the problem persists. Amazon, the world's largest online retailer, with over $386 billion in annual sales, continues to process an enormous volume of returns, highlighting the scale of the issue. The average time it takes for a retailer to process a return is 10.5 days, which may not align with customer expectations, potentially leading to a negative customer experience and lost sales.",
+  "word_count": 250,
+  "latent_problems": [
+    {
+      "problem_id": "retail_002_p1",
+      "description": "Retailers lack visibility into return data, making it difficult to optimize return processing and reverse logistics.",
+      "evidence": [
+        "The average cost of processing a return is $8.25, with 63% of retailers citing a lack of visibility into return data as a major challenge (Invesp, 2020)."
+      ],
+      "difficulty": "obvious",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "retail_002_p2",
+      "description": "The lack of standardization in return processing and reverse logistics leads to inefficiencies and delays, resulting in lost sales and revenue.",
+      "evidence": [
+        "Amazon, the world's largest online retailer, processes over 2.5 million returns per day, with the majority of these returns being shipped back to the company's warehouses (Amazon, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "retail_002_p3",
+      "description": "The time it takes for retailers to process returns is out of sync with customer expectations, leading to a negative customer experience and lost sales. Furthermore, the high volume of returns creates a temporal mismatch between the retailer's ability to process returns and the customer's desire for quick resolution.",
+      "evidence": [
+        "The average time it takes for a retailer to process a return is 10.5 days, with 25% of retailers taking over 20 days to process a return (Supply Chain Dive, 2020)"
+      ],
+      "difficulty": "subtle",
+      "category": "temporal_mismatch"
+    }
+  ],
+  "control_details": [
+    "The National Retail Federation is a trade association representing the retail industry in the United States.",
+    "Amazon is the world's largest online retailer, with over $386 billion in annual sales."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including studies and surveys conducted by reputable organizations in the retail industry."
+}

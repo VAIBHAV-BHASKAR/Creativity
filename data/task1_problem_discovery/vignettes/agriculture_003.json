@@ -1,0 +1,45 @@
+{
+  "vignette_id": "agriculture_003",
+  "domain": "agricultural_supply_chains",
+  "title": "Banana Panama Disease (Tropical Race 4) Global Spread",
+  "scenario_text": "The global banana industry, worth $14 billion annually, relies heavily on a single variety, the Cavendish, which accounts for over 99% of exported bananas. This sterile clone, genetically identical in every commercial plant, has been the backbone of the industry since the 1950s, when the previously dominant Gros Michel was devastated by Panama disease. The Cavendish's rise to prominence was largely due to its resistance to the disease that wiped out its predecessor. However, this resistance has proven to be short-lived, as a new strain of the fungus, Fusarium oxysporum f. sp. cubense Tropical Race 4 (TR4), has emerged, killing Cavendish plants and persisting in soil for decades without a chemical treatment.\n\nFirst identified in Taiwan in the 1990s, TR4 has since spread to Southeast Asia, India, Colombia, and Peru, progressively reaching all major production regions. This has significant implications for the 400 million people who depend on bananas as a dietary staple. The FAO Banana Market Review notes that the industry's reliance on a single, genetically uniform variety makes it vulnerable to disease outbreaks. Researchers at CIRAD and IITA have developed resistant varieties, but these face significant barriers to adoption, including consumer acceptance and supply chain optimization. The familiar taste, texture, and ripening characteristics of Cavendish bananas have become the industry standard, making it challenging for new varieties to gain traction. As the global banana industry continues to grapple with the spread of TR4, it is clear that a long-term solution will require a fundamental shift in the way bananas are produced and consumed.",
+  "word_count": 255,
+  "latent_problems": [
+    {
+      "problem_id": "agriculture_003_p1",
+      "description": "A $14B global industry depends on a single genetically identical clone (Cavendish), making it maximally vulnerable to any pathogen that can infect that genotype — zero genetic diversity means zero defense-in-depth.",
+      "evidence": [
+        "the Cavendish, which accounts for over 99% of exported bananas. This sterile clone, genetically identical in every commercial plant",
+        "The global banana industry, worth $14 billion annually"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "agriculture_003_p2",
+      "description": "The industry already experienced this exact failure mode with Gros Michel in the 1950s, yet replicated the same monoculture strategy with Cavendish. The structural problem (genetic uniformity) was not solved, only deferred by switching cultivars — the same fragility was rebuilt.",
+      "evidence": [
+        "the previously dominant Gros Michel was devastated by Panama disease. The Cavendish's rise to prominence was largely due to its resistance to the disease that wiped out its predecessor. However, this resistance has proven to be short-lived",
+        "the Cavendish, which accounts for over 99% of exported bananas. This sterile clone, genetically identical in every commercial plant"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "agriculture_003_p3",
+      "description": "Resistant varieties exist but face market coordination failure: retailers demand uniform, familiar produce; consumers expect the specific taste/texture of Cavendish; supply chains are optimized for Cavendish ripening/shipping characteristics. The transition cost is borne individually by whoever switches first (lower prices, consumer rejection) while the benefit (disease resistance) is collective — a classic first-mover disadvantage.",
+      "evidence": [
+        "Researchers at CIRAD and IITA have developed resistant varieties, but these face significant barriers to adoption, including consumer acceptance and supply chain optimization",
+        "The familiar taste, texture, and ripening characteristics of Cavendish bananas have become the industry standard, making it challenging for new varieties to gain traction",
+        "the Cavendish, which accounts for over 99% of exported bananas. This sterile clone, genetically identical in every commercial plant"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "TR4 was first identified in Taiwan in the 1990s — a timeline fact",
+    "400 million people depend on bananas as a dietary staple — a dependency metric"
+  ],
+  "source_notes": "Grounded in Ploetz, 'Fusarium Wilt of Banana', Phytopathology, 105(12), 2015; FAO World Banana Forum TR4 tracking; Koeppel 'Banana: The Fate of the Fruit That Changed the World', 2008; and Bioversity International genetic diversity studies. The Gros Michel historical parallel is documented extensively in Soluri, 'Banana Cultures: Agriculture, Consumption, and Environmental Change in Honduras and the United States', 2005."
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "emergency_001_synth",
+  "problem_id": "emergency_001",
+  "problem_statement": "During Hurricane Katrina, five organizations operated under separate command structures with incompatible communication systems. The Stafford Act created a four-day federal response delay while the Coast Guard independently rescued 33,000 people because its authority bypassed the authorization chain. No centralized tracking system existed for evacuees, and families were separated across shelters in multiple states.",
+  "gold_mapping": {
+    "analogy_id": "emergency_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Ant colony emergency response and decentralized coordination without central authority. Fire ant colonies evacuate and relocate 100,000 individuals within hours using decentralized pheromone-based communication that persists independently of nest structure. Individual workers follow simple local rules (follow alarm pheromone, carry brood toward higher ground) without top-down instructions, and different castes self-sort into functional roles based on individual response thresholds to pheromone concentrations.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Thousands of ant workers responding to local pheromone gradients without central command, producing coordinated colony-level emergency response",
+        "target_element": "Five organizations with separate command structures failing to produce coordinated system-level response through centralized authority no entity possessed",
+        "relationship_type": "structural_position",
+        "explanation": "The ant colony achieves coordination without centralized authority by distributing decisions to agents following shared behavioral protocols."
+      },
+      {
+        "source_element": "Pheromone communication persisting independently of nest structure, allowing coordination to continue when physical infrastructure is destroyed",
+        "target_element": "Communication systems depending on failed infrastructure, collapsing when coordination was most needed",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Ant communication is architecturally independent of the infrastructure it coordinates, unlike Katrina's communication systems."
+      },
+      {
+        "source_element": "Different castes self-sorting into functional roles based on individual pheromone response thresholds without explicit role assignment",
+        "target_element": "Agencies with pre-defined roles unable to self-coordinate because role activation required authorization protocols the disaster disrupted",
+        "relationship_type": "functional_role",
+        "explanation": "Ant castes self-activate based on local conditions rather than waiting for central authorization."
+      }
+    ],
+    "documented_source": "Cassill & Tschinkel (1999, Behavioral Ecology and Sociobiology). Gordon (2010, Princeton). Holldobler & Wilson (1990, Harvard). Bonabeau et al. (1997, Trends in Ecology & Evolution).",
+    "explanatory_power": "Reframes the coordination failure as an evolutionary design problem: the ant colony achieves emergency coordination without centralized authority by using infrastructure-independent communication and self-activating role assignment."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ants or swarm intelligence in passing but proposes generic emergency coordination improvements (unified command, better radios) without deriving the solution from ant colony coordination dynamics — specifically the pheromone-independent-of-infrastructure principle, the self-activating-role principle, and the local-rule-global-behavior mechanism.",
+      "score_3": "The response uses ant colony principles to argue for decentralized coordination and infrastructure-independent communication, but does not design specific mechanisms — such as pre-authorized activation protocols that let agencies begin operating based on local conditions without Stafford Act approval, or communication systems architecturally independent of the electrical grid and cell tower infrastructure.",
+      "score_5": "The response designs an emergency coordination system derived from ant colony architecture: it includes infrastructure-independent communication (satellite-based mesh networks or radio systems that do not depend on the electrical grid or cell towers destroyed by the disaster), pre-authorized activation protocols for each agency (analogous to ant caste response thresholds, where the Coast Guard model of independent authority is extended to other responders), and simple shared behavioral rules (standardized triage protocols, evacuee tagging systems) that produce coordinated system-level responses without requiring a single unified commander. The system explicitly addresses the Stafford Act authorization bottleneck by proposing pre-authorized disaster triggers analogous to pheromone thresholds."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'use decentralized coordination' or 'improve communication' without specifying what communication technologies, what activation protocols, what inter-agency interfaces, or what evacuee tracking mechanisms would implement the ant-colony-derived principles in a hurricane response context.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular communication technologies, specific pre-authorization triggers, evacuee tagging systems) but leaves key details unaddressed — such as how pre-authorized activation interacts with existing Stafford Act requirements, how to maintain an evacuee registry across multiple states without centralized IT infrastructure, or how incompatible agency radio frequencies would be bridged.",
+      "score_5": "The response provides a detailed protocol including: specific infrastructure-independent communication technology (satellite communicators, mesh radio networks with specifications), pre-authorized activation triggers mapped to measurable disaster conditions (wind speed thresholds, levee breach indicators, flood depth sensors), an evacuee registry design using distributed data synchronization (offline-capable devices syncing when connectivity returns, RFID wristbands for evacuees), and inter-agency coordination protocols that function without unified command (shared situation boards, standardized resource request formats). A FEMA Region VI coordinator could evaluate the plan's feasibility for Gulf Coast hurricanes."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known emergency management improvements (Incident Command System improvements, better interoperability standards, National Incident Management System compliance) without the ant colony framework adding any principle beyond 'coordinate better.'",
+      "score_3": "The response uses the ant colony framework to propose at least one coordination feature that goes beyond standard emergency management — for example, pre-authorized disaster activation thresholds that allow agencies to self-activate without waiting for Stafford Act authorization, directly applying the ant caste self-sorting principle to emergency response.",
+      "score_5": "The response proposes a genuinely novel emergency coordination principle derived from ant colony dynamics that an emergency management specialist would recognize as non-obvious. For example: a 'pheromone gradient' information broadcasting system where each agency continuously broadcasts its current operational status (capacity, location, resource needs) on a shared frequency, allowing other agencies to self-coordinate by responding to the aggregated information landscape without requiring a central dispatcher — creating emergent coordination from local responses to shared information, exactly as ant colonies produce coordinated behavior from individual pheromone responses."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (existing Stafford Act legal framework, agency jurisdictional boundaries, radio frequency allocations, political resistance to pre-authorizing federal deployment, existing NIMS/ICS structure) or requires wholesale restructuring of federal emergency management law.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (Stafford Act, agency jurisdictions, existing ICS structure) but may require optimistic assumptions about willingness of agencies to accept pre-authorized activation or about the reliability of infrastructure-independent communication in severe weather conditions.",
+      "score_5": "The proposal works within realistic constraints: uses existing legal mechanisms (Emergency Management Assistance Compact for interstate mutual aid, Defense Production Act for federal pre-positioning), proposes pre-authorized activation through executive order amendments rather than Stafford Act revision, addresses communication interoperability through existing DHS SAFECOM standards, and phases implementation through FEMA's existing National Exercise Program. A DHS FEMA policy director could realistically consider piloting components during the next hurricane season exercise."
+    }
+  ]
+}

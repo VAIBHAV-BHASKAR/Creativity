@@ -1,0 +1,47 @@
+{
+  "vignette_id": "education_005",
+  "domain": "education_systems",
+  "title": "San Francisco Lowell High School Admissions Reform and Selection Effects",
+  "scenario_text": "In February 2021, the San Francisco Board of Education voted to replace Lowell High School's merit-based admissions system with a lottery for the 2021-2022 school year, making it the first time in the school's 165-year history that academic criteria would not determine enrollment. Lowell, consistently ranked among California's top public high schools with a 95% graduation rate and 85% UC/CSU eligibility rate, had traditionally admitted students based on a composite index of GPA, standardized test scores, and other academic factors, with a minimum GPA cutoff of 3.5.\n\nThe admissions change was motivated by documented racial disparities: while San Francisco Unified School District's student body was approximately 32% Asian, 27% Latino, 15% white, and 7% Black, Lowell's student body was approximately 51% Asian, 18% white, 12% Latino, and 2% Black prior to the change. Proponents argued that merit-based admissions perpetuated structural inequities rooted in unequal access to test preparation, enrichment programs, and educational resources across neighborhoods.\n\nFollowing the lottery implementation, Lowell's demographic composition shifted significantly: the proportion of Black and Latino students approximately doubled in the first lottery cohort. However, internal data from the 2022-2023 school year showed that the proportion of students earning D or F grades in core subjects increased from 7.8% to 24.4%, and the school's average mathematics performance on California Assessment of Student Performance and Progress declined. Teachers reported significant challenges managing classrooms with wider achievement variance, as students admitted through the lottery arrived with preparation levels ranging from advanced to below grade level. A community petition with over 8,000 signatures called for restoring some form of academic criteria.",
+  "word_count": 261,
+  "latent_problems": [
+    {
+      "problem_id": "education_005_p1",
+      "description": "The admissions change created a direct tension between two educational objectives — equity of access and academic preparation — by eliminating the selection mechanism without modifying the instructional environment. Students with widely varying preparation levels entered a curriculum designed for academically advanced students, producing a feedback loop where the widened achievement variance degraded outcomes for both under-prepared students (who faced material beyond their current level) and prepared students (whose pace was slowed by differentiated instruction needs).",
+      "evidence": [
+        "the proportion of students earning D or F grades in core subjects increased from 7.8% to 24.4%",
+        "students admitted through the lottery arrived with preparation levels ranging from advanced to below grade level",
+        "Teachers reported significant challenges managing classrooms with wider achievement variance"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "education_005_p2",
+      "description": "The merit-based admissions system's racial disparities were downstream effects of K-8 educational inequality: unequal access to test preparation, enrichment programs, and educational resources across neighborhoods produced disparate academic outcomes that the admissions filter then reflected. Removing the admissions filter addressed the symptom (disproportionate enrollment) without addressing the upstream cause (K-8 resource inequality), creating an intervention that redistributed access to a selective institution without changing the conditions that produced the selection disparity.",
+      "evidence": [
+        "Proponents argued that merit-based admissions perpetuated structural inequities rooted in unequal access to test preparation, enrichment programs, and educational resources across neighborhoods",
+        "Lowell's student body was approximately 51% Asian, 18% white, 12% Latino, and 2% Black prior to the change",
+        "San Francisco Unified School District's student body was approximately 32% Asian, 27% Latino, 15% white, and 7% Black"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "education_005_p3",
+      "description": "The debate framed admissions as a binary choice between merit-based selection and random lottery, obscuring the possibility of intermediate designs. This framing created a coordination failure where stakeholders optimized for their preferred pole (academic excellence or demographic representation) without exploring hybrid mechanisms that might address both objectives — such as conditional lotteries, neighborhood-weighted criteria, or tiered selection incorporating both academic preparation and socioeconomic factors.",
+      "evidence": [
+        "the San Francisco Board of Education voted to replace Lowell High School's merit-based admissions system with a lottery for the 2021-2022 school year",
+        "A community petition with over 8,000 signatures called for restoring some form of academic criteria",
+        "a composite index of GPA, standardized test scores, and other academic factors, with a minimum GPA cutoff of 3.5"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "Lowell's 95% graduation rate and 85% UC/CSU eligibility rate — baseline performance metrics, not structural problems",
+    "The school has a 165-year history — a context fact"
+  ],
+  "source_notes": "Grounded in San Francisco Board of Education Resolution 214-10A1 (February 2021). SFUSD Student Assignment data and demographics from California Department of Education DataQuest (2019-2023). D/F grade data from Lowell High School internal reports as reported by San Francisco Chronicle (Knight, 2023, 'Lowell High School Grades Dropped'). Community petition data from Change.org public records (2023). Academic selection theory from Abdulkadiroglu et al. (2014, 'The Welfare Effects of Coordinated Assignment', American Economic Review). Equity-excellence tension in selective admissions from Reardon et al. (2019, 'What Levels of Racial Diversity Can Be Achieved with Socioeconomic-Based Affirmative Action?', American Educational Research Journal)."
+}

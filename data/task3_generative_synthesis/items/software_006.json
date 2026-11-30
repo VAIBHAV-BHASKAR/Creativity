@@ -1,0 +1,59 @@
+{
+  "item_id": "software_006_synth",
+  "problem_id": "software_006",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, a core structural challenge arises from the coexistence of knowledge silos and the bus factor risk. This problem is characterized by a **Commons Dilemma**, where individual teams and employees prioritize their own interests over the collective well-being of the organization, leading to inefficient knowledge distribution and a lack of collaboration. As a result, critical knowledge and skills are concentrated among a small subset of employees, creating a **Queuing Problem** where the departure of these key individuals (the \"bus factor\") can severely disrupt the organization's operations, causing a **Feedback Loop** of inefficiencies, errors, and project delays. This structural challenge undermines the organization's ability to adapt, innovate, and maintain its competitive edge, ultimately threatening its survival.",
+  "gold_mapping": {
+    "analogy_id": "software_006_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the coexistence of knowledge silos and bus factor risk is analogous to the phenomenon of 'keystone species' and 'ecosystem resilience' in ecosystems. When a keystone species is lost, the ecosystem can experience a cascade of disruptions, leading to a loss of biodiversity and ecosystem function. Similarly, when critical knowledge and skills are concentrated among a small subset of individuals in software engineering organizations, the departure of these key individuals can severely disrupt the organization's operations, causing a feedback loop of inefficiencies, errors, and project delays.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Keystone Species",
+        "target_element": "Critical Knowledge and Skills",
+        "relationship_type": "functional_role",
+        "explanation": "Both keystone species and critical knowledge and skills refer to the critical components of an ecosystem or organization that maintain its function and resilience."
+      },
+      {
+        "source_element": "Ecosystem Resilience",
+        "target_element": "Organization's Adaptability",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both ecosystem resilience and an organization's adaptability refer to the ability of an ecosystem or organization to withstand and recover from disruptions and changes."
+      },
+      {
+        "source_element": "Cascade of Disruptions",
+        "target_element": "Feedback Loop of Inefficiencies",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both ecosystems and software engineering organizations experience a cascade of disruptions or a feedback loop of inefficiencies when critical components are lost or disrupted."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

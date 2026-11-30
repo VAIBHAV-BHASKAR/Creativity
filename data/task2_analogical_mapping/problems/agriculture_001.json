@@ -1,0 +1,93 @@
+{
+  "problem_id": "agriculture_001",
+  "domain": "agricultural_supply_chains",
+  "problem_statement": "The Ogallala Aquifer provides 30% of US irrigation groundwater across eight states, but pumping rates exceed recharge by 10-100x, depleting storage by 30% in heavily pumped areas and reducing well yields in western Kansas from over 1,000 to under 200 gallons per minute. Three different groundwater rights regimes (Kansas prior appropriation, Texas rule of capture, Nebraska Natural Resources Districts) create a tragedy of the commons across the shared aquifer, while declining well yields trigger farm consolidation that accelerates rather than conserves extraction.",
+  "context": "The Ogallala Aquifer spans 174,000 square miles and supports approximately $20 billion in annual agricultural production including 40% of US feedlot beef. The recharge rate of 0.5-1 inch per year means the aquifer is being mined as a non-renewable resource. As well yields decline, farmers transition from water-intensive corn to drought-resistant wheat and sorghum, but remaining large operations intensify pumping. Estimates suggest portions of the aquifer will be functionally depleted within 25-50 years at current rates.",
+  "gold_analogies": [
+    {
+      "analogy_id": "agriculture_001_a1",
+      "source_domain": "energy_grid_management",
+      "source_description": "Shared transmission grid congestion and jurisdictional coordination failures. In interconnected electricity grids, multiple utility service territories share transmission infrastructure with limited capacity. When one utility maximizes its own power exports through the shared grid (loop flows), it can congest transmission paths used by neighboring utilities, degrading their reliability and increasing their costs. The lack of unified grid governance across jurisdictions means each utility optimizes for its own ratepayers while imposing congestion costs on neighbors. The Federal Energy Regulatory Commission's efforts to create Regional Transmission Organizations faced resistance from utilities that benefited from the existing jurisdictional fragmentation, creating a coordination failure structurally identical to multi-state aquifer governance.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Multiple utility jurisdictions sharing a single transmission grid with limited capacity, each optimizing exports for its own ratepayers",
+          "target_element": "Multiple state groundwater regimes sharing a single aquifer with limited recharge, each allowing pumping according to its own rules",
+          "relationship_type": "structural_position",
+          "explanation": "Both are shared physical resources spanning multiple governance jurisdictions where the resource (transmission capacity, groundwater storage) flows physically across jurisdictional boundaries, but each jurisdiction manages its portion independently. The physical interconnection means that one jurisdiction's extraction decisions directly affect the resource available to neighbors, creating externalities that no single jurisdiction has incentive or authority to internalize."
+        },
+        {
+          "source_element": "Texas rule of capture equivalent: utility maximizing grid exports without regard to congestion imposed on neighboring systems",
+          "target_element": "Texas rule of capture allowing landowners to pump unlimited groundwater regardless of drawdown effects on neighboring states' aquifer levels",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate how a property rights regime that treats a shared flow resource as privately extractable creates a race to extract. The utility that maximizes exports captures private revenue while imposing congestion costs collectively; the Texas landowner who maximizes pumping captures private water while imposing drawdown costs on neighboring aquifer users. In both cases, the 'capture' doctrine makes restraint individually irrational."
+        },
+        {
+          "source_element": "FERC's Regional Transmission Organizations as attempted governance solutions that face resistance from beneficiaries of jurisdictional fragmentation",
+          "target_element": "Failed attempts at interstate aquifer compacts that face resistance from states (especially Texas) whose current rules maximize their extraction advantage",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that the governance solution (unified management of the shared resource) is blocked by jurisdictions that benefit from the coordination failure. The utility with advantageous grid position resists RTO formation; the state with advantageous water rights resists interstate compacts. In both cases, the efficient governance structure is known but politically unachievable because the beneficiaries of inefficiency have veto power."
+        }
+      ],
+      "documented_source": "Grid congestion and loop flow externalities from Hogan (1992, 'Contract Networks for Electric Power Transmission', Journal of Regulatory Economics). Jurisdictional coordination failures from Joskow & Tirole (2000, 'Transmission Rights and Market Power on Electric Power Networks', RAND Journal of Economics). RTO resistance from Mansur & White (2012, 'Market Organization and Efficiency in Electricity Markets', working paper). Interstate externalities from Borenstein et al. (2002, 'Measuring Market Inefficiencies in California's Restructured Wholesale Electricity Market', American Economic Review).",
+      "explanatory_power": "Reframes the Ogallala governance failure as a grid congestion problem: just as electricity loop flows create externalities across utility jurisdictions that shared grid governance (RTOs) could solve but political resistance prevents, groundwater drawdown creates externalities across state boundaries that interstate compacts could solve but political resistance prevents. The key insight is that the coordination failure persists because the jurisdictions benefiting from the status quo (Texas in water, congestion-exporting utilities in electricity) have structural advantages that make governance reform harder the longer the status quo persists."
+    },
+    {
+      "analogy_id": "agriculture_001_a2",
+      "source_domain": "healthcare_operations",
+      "source_description": "Antibiotic resistance as a common-pool resource depletion problem. Each physician who prescribes antibiotics for an individual patient captures a private benefit (treating the patient's infection) while imposing a collective cost (contributing to resistance that degrades antibiotic efficacy for all future patients). The antibiotic's efficacy is a shared resource that no single prescriber has incentive to conserve, because individual restraint provides negligible population-level benefit while imposing real patient-level costs. Hospitals and outpatient clinics operate under different prescribing governance, creating jurisdictional fragmentation analogous to the multi-state aquifer problem.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Antibiotic efficacy as a common-pool resource depleted by individual prescribing decisions that each capture private benefits (treating an infection) while imposing collective costs (increasing resistance)",
+          "target_element": "Ogallala groundwater as a common-pool resource depleted by individual pumping decisions that each capture private benefits (irrigation revenue) while imposing collective costs (aquifer drawdown)",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are classic common-pool resource tragedies where the resource (antibiotic efficacy, groundwater storage) is consumed faster than it regenerates, each individual extraction is individually rational, and the collective depletion makes the resource progressively less valuable for all users. The slow recharge rate of the Ogallala (0.5-1 inch/year) parallels the slow development of new antibiotic classes (approximately one per decade)."
+        },
+        {
+          "source_element": "Declining antibiotic efficacy forcing escalation to broader-spectrum, more expensive, and more toxic alternatives as first-line drugs lose effectiveness",
+          "target_element": "Declining well yields forcing transition from high-value corn to lower-value drought-resistant crops and eventually to dryland farming as water tables drop",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit a degradation cascade where resource depletion forces users to progressively less effective alternatives. Just as antibiotic resistance forces physicians from cheap narrow-spectrum drugs to expensive broad-spectrum ones and eventually to drugs of last resort, aquifer depletion forces farmers from profitable irrigated corn to less profitable wheat and eventually to dryland farming at a fraction of the yield."
+        },
+        {
+          "source_element": "Fragmented prescribing governance across hospitals, outpatient clinics, and agricultural use, with no unified stewardship authority over total antibiotic consumption",
+          "target_element": "Fragmented groundwater governance across Kansas (prior appropriation), Texas (rule of capture), and Nebraska (Natural Resources Districts), with no unified management authority",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that governance fragmentation across multiple institutional jurisdictions prevents coordinated resource stewardship. Each jurisdiction optimizes for its own users (patients, farmers) without accounting for its contribution to collective depletion, and no supra-jurisdictional authority exists to impose conservation targets or allocate the resource efficiently across users."
+        }
+      ],
+      "documented_source": "Antibiotic resistance as commons tragedy from Hollis & Maybarduk (2015, 'Antibiotic Resistance Is a Tragedy of the Commons That Necessitates Global Cooperation', Journal of Law, Medicine & Ethics). Degradation cascade in antibiotic options from Laxminarayan et al. (2013, 'Antibiotic Resistance: The Need for Global Solutions', The Lancet Infectious Diseases). Governance fragmentation from Outterson et al. (2015, 'Delinking Investment in Antibiotic Research and Development from Sales Revenues', Health Affairs).",
+      "explanatory_power": "Reframes the Ogallala crisis as an antibiotic resistance problem: both are common-pool resources being depleted by individually rational extraction decisions under fragmented governance. The key transferable insight is the degradation cascade — just as antibiotic resistance forces escalation to progressively worse alternatives, aquifer depletion forces transition to progressively less productive farming, and in both cases the resource's slow regeneration rate (new antibiotics, aquifer recharge) means that current extraction permanently narrows future options."
+    },
+    {
+      "analogy_id": "agriculture_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Predator-prey overshoot dynamics and population collapse in island ecosystems. When a predator population on an island overshoots the prey population's carrying capacity, prey numbers crash, which removes the predator's food base, causing a delayed predator collapse. The St. Matthew Island reindeer population is a classic case: 29 reindeer introduced in 1944 grew to 6,000 by 1963 by consuming the lichen base faster than it could regenerate, then crashed to 42 animals by 1966 when the lichen was depleted. The key dynamic is that the resource (lichen) has a very slow regeneration rate relative to the consumer's reproductive rate, making overshoot and collapse inevitable once consumption exceeds regeneration — and the collapse is irreversible on human timescales because the resource cannot recover fast enough to support even a reduced consumer population.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Consumer population (reindeer) growing by consuming a slowly regenerating resource (lichen) at rates far exceeding regeneration, with consumption rate 10-100x regeneration rate",
+          "target_element": "Agricultural extraction (irrigation pumping) growing by consuming a slowly recharging resource (aquifer) at rates far exceeding recharge, with pumping rate 10-100x recharge rate",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are resource extraction systems where the consumer-to-resource ratio is fundamentally unsustainable. The quantitative parallel is striking: pumping exceeds recharge by 10-100x, just as reindeer lichen consumption exceeded regrowth by orders of magnitude. In both cases, the resource's extremely slow regeneration rate (0.5-1 inch/year for aquifer, years for lichen) means that any consumption rate above regeneration draws down the stock irreversibly on the relevant timescale."
+        },
+        {
+          "source_element": "Overshoot phase where the consumer population grows rapidly because the resource stock masks the depletion — the island appears productive until the lichen is nearly gone",
+          "target_element": "Agricultural expansion phase where corn acreage and farm production grow because the aquifer stock masks the depletion — the region appears productive until well yields collapse",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit a characteristic overshoot pattern where the stock resource (lichen biomass, aquifer storage) creates a time lag between the onset of unsustainable extraction and the visible consequences. The reindeer population peaked at 6,000 just before collapse; agricultural output peaked just as the aquifer's depletion crossed thresholds where well yields dropped precipitously. In both cases, the lagging indicator (visible resource availability) masks the leading indicator (extraction-to-regeneration ratio)."
+        },
+        {
+          "source_element": "Farm consolidation where remaining larger operations intensify pumping as smaller farms exit, paralleling dominant individuals consuming a disproportionate share of the remaining resource as weaker competitors are excluded",
+          "target_element": "Competitive exclusion during resource decline: as lichen becomes scarce, dominant individuals consume disproportionately while weaker competitors starve, concentrating consumption among fewer individuals without reducing total extraction pressure",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that resource scarcity triggers consolidation rather than conservation. Competitive exclusion concentrates the remaining resource among fewer, larger consumers (dominant reindeer, large farms), but because each remaining consumer is larger and extracts more intensively, total extraction pressure may not decrease even as the number of consumers shrinks — making consolidation a mechanism that accelerates rather than mitigates collapse."
+        }
+      ],
+      "documented_source": "St. Matthew Island reindeer overshoot from Klein (1968, 'The Introduction, Increase, and Crash of Reindeer on St. Matthew Island', Journal of Wildlife Management). Overshoot dynamics from Scheffer et al. (2001, 'Catastrophic Shifts in Ecosystems', Nature). Consumer-resource overshoot theory from May (1974, 'Biological Populations with Nonoverlapping Generations: Stable Points, Stable Cycles, and Chaos', Science). Island population dynamics from Caughley (1970, 'Eruption of Ungulate Populations, with Emphasis on Himalayan Thar in New Zealand', Ecology).",
+      "explanatory_power": "Reframes the Ogallala depletion as a predator-prey overshoot on an island ecosystem: the agricultural economy is a consumer population that has overshot its resource base (the aquifer), and the extremely slow recharge rate means collapse is as inevitable as the St. Matthew Island reindeer crash. The key transferable insight is that overshoot is invisible until it's irreversible — the system appears productive and growing right up to the point where the resource stock drops below the threshold needed to sustain any level of extraction, and the consolidation of remaining users accelerates rather than prevents the collapse."
+    }
+  ],
+  "source_notes": "Grounded in USGS Ogallala Aquifer monitoring data. Steward et al. (2013, 'Tapping unsustainable groundwater stores for agricultural production in the High Plains Aquifer of Kansas, projections to 2110', PNAS). Kansas Geological Survey water level data. Texas Water Development Board reports. Regulatory fragmentation from Peck (2007, 'Groundwater Management in the High Plains Aquifer in the USA', International Journal of Water Resources Development)."
+}

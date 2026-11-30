@@ -1,0 +1,111 @@
+{
+  "problem_id": "healthcare_001",
+  "domain": "healthcare_operations",
+  "problem_statement": "Hospital emergency departments face a persistent throughput crisis driven by 'boarding' — admitted patients who remain in ED treatment bays for hours waiting for inpatient beds. When inpatient occupancy exceeds approximately 85%, boarding times increase nonlinearly, consuming ED capacity and creating cascading delays. Each boarding patient blocks a treatment bay, forcing new arrivals into hallway gurneys, increasing left-without-being-seen rates, and compelling ED nurses to simultaneously manage acute emergency patients and stable inpatients requiring different care protocols. The core structural challenge is managing a stochastic flow of heterogeneous-priority entities through a system of sequential processing stages with finite buffers, where downstream congestion propagates upstream to throttle intake capacity.",
+  "context": "This problem is characteristic of queuing systems where blocking occurs — when a downstream stage is full, it prevents the upstream stage from releasing processed entities, causing the upstream queue to grow. The healthcare manifestation is particularly complex because the entities (patients) vary dramatically in processing time, urgency, and downstream destination, and the cost of both delayed processing and premature release is high.",
+  "gold_analogies": [
+    {
+      "analogy_id": "healthcare_001_a1",
+      "source_domain": "airline_operations",
+      "source_description": "Airport ground operations manage aircraft turnaround at gates under stochastic arrival delays, variable service times, and finite gate capacity. When gates are full, arriving aircraft must hold on the taxiway or in the air, creating cascading delays. Airlines use gate assignment optimization, ground holds (controlling upstream flow), and common-use gates (flexible allocation) to manage throughput.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Aircraft arriving at gates with stochastic delays",
+          "target_element": "Patients arriving at ED bays with stochastic acuity and timing",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve stochastic arrivals of heterogeneous entities competing for finite processing positions, with arrival rates that vary over the day and cannot be precisely predicted."
+        },
+        {
+          "source_element": "Gate occupancy blocking taxiway movement",
+          "target_element": "Boarding patients blocking new ED patient placement",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, when the processing positions (gates/bays) are occupied by entities that have completed their primary processing but cannot move downstream, they block the intake of new entities, propagating congestion upstream."
+        },
+        {
+          "source_element": "Ground delay programs (holding departures at origin to prevent destination congestion)",
+          "target_element": "Ambulance diversion (redirecting incoming patients when ED is at capacity)",
+          "relationship_type": "functional_role",
+          "explanation": "Both are mechanisms that regulate upstream inflow when the downstream processing facility is congested — controlling the arrival rate at the bottleneck rather than expanding the bottleneck capacity."
+        },
+        {
+          "source_element": "Common-use flexible gate assignment",
+          "target_element": "Flexible bed assignment across hospital units",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent a shift from dedicated allocation (specific gates for specific airlines / specific beds for specific departments) to pooled allocation, which queuing theory shows reduces average wait times by a factor related to the square root of the number of servers pooled."
+        }
+      ],
+      "documented_source": "The airport gate management analogy for ED operations is explored in the operations research literature on blocking queues. Formally, both systems can be modeled as finite-buffer tandem queues where blocking occurs (see Perros, 'Queueing Networks with Blocking', Oxford, 1994). The specific parallel between ground delay programs and ambulance diversion is discussed in Kolker (2008, Health Care Management Science). The common-use gate pooling insight maps directly to the pooling theorem in queuing theory (Smith & Whitt, 1981).",
+      "explanatory_power": "Suggests that strategies proven in airport operations — particularly proactive flow control at the source (ground holds) and flexible resource pooling (common-use gates) — can be structurally transferred. The key insight is that managing inflow rate may be more effective than expanding capacity at the bottleneck."
+    },
+    {
+      "analogy_id": "healthcare_001_a2",
+      "source_domain": "telecommunications",
+      "source_description": "In packet-switched networks, routers manage finite buffer queues where heterogeneous packets with different priority levels (quality-of-service classes) compete for forwarding capacity. When buffers fill, packets are dropped or experience increasing latency. Active Queue Management algorithms like Random Early Detection preemptively manage queue depth before overflow occurs.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Packet priority classes (expedited forwarding, assured forwarding, best effort)",
+          "target_element": "Patient acuity levels (ESI 1-5)",
+          "relationship_type": "functional_role",
+          "explanation": "Both are systems for classifying heterogeneous entities into priority tiers that determine processing order and resource allocation, where higher-priority entities may preempt lower-priority ones."
+        },
+        {
+          "source_element": "Buffer overflow causing packet drops at the congested node",
+          "target_element": "ED overcrowding causing left-without-being-seen departures",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, when the buffer (waiting area) exceeds capacity, entities are lost from the system — packets are dropped, patients leave. This represents a direct cost of congestion measured as a loss rate."
+        },
+        {
+          "source_element": "Random Early Detection: probabilistically dropping packets before buffer is full to signal sources to reduce sending rate",
+          "target_element": "Early warning triggers to initiate inpatient discharge protocols or activate overflow capacity before ED reaches critical congestion",
+          "relationship_type": "causal_mechanism",
+          "explanation": "RED's key insight is that waiting until the buffer overflows is too late — preemptive action based on queue depth trends is more effective. The structural parallel is managing ED occupancy proactively before it reaches crisis levels."
+        },
+        {
+          "source_element": "Differentiated Services architecture separating traffic classes into different queues",
+          "target_element": "Splitting ED flow into separate tracks (fast-track for low-acuity, vertical patient flow for medium-acuity)",
+          "relationship_type": "structural_position",
+          "explanation": "Both use the insight that mixing heterogeneous entities with very different processing times in a single queue degrades performance for all classes — separation reduces variance and improves throughput."
+        }
+      ],
+      "documented_source": "The network queuing analogy for healthcare flow is discussed in Armony et al. (Manufacturing & Service Operations Management, 2015). The specific parallel between active queue management and proactive hospital capacity management is developed in Hall et al. (2006, 'Patient Flow: Reducing Delay in Healthcare Delivery', Springer). The DiffServ separation analogy maps to the documented benefit of ED split-flow models (Arya et al., Annals of Emergency Medicine, 2013).",
+      "explanatory_power": "Transfers the insight of proactive, threshold-based congestion management from networking. Rather than reacting to overcrowding after it occurs, the system should monitor occupancy trends and trigger graduated responses at lower thresholds — mirroring how RED manages network congestion before buffers overflow."
+    },
+    {
+      "analogy_id": "healthcare_001_a3",
+      "source_domain": "ecology",
+      "source_description": "In ecological niche theory, species with overlapping resource requirements compete for limited carrying capacity in a habitat. When the habitat approaches carrying capacity, interspecific competition intensifies, less-competitive species are displaced, and the system may undergo regime shifts. Ecological succession describes how the composition of species occupying a habitat changes over time as conditions change, with pioneer species eventually displaced by later-stage species that are more efficient at using the limited resources.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "The nonlinear relationship between population density relative to carrying capacity and the intensity of interspecific resource competition",
+          "target_element": "The nonlinear relationship between hospital occupancy rate relative to bed capacity and the severity of ED throughput degradation",
+          "relationship_type": "process_dynamic",
+          "explanation": "The mapped relation is not the capacity limit itself (which would be an attribute match) but the functional relationship between how close the system is to its limit and how severely entities compete for resources. In both systems, competition intensity is negligible at low density but escalates sharply and nonlinearly as the system approaches its bound. This density-competition function is the structural core of the analogy."
+        },
+        {
+          "source_element": "Competitive exclusion: species with longer resource-holding times outcompete species with shorter tenure",
+          "target_element": "Boarding patients (long resource-holding time) excluding new ED patients (short intended tenure) from treatment bays",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In ecology, species that hold territories longer eventually dominate the habitat even if they arrive less frequently. Similarly, boarding patients with multi-hour stays dominate ED bays over acute patients with shorter treatment times, not because they are more 'fit' but because their resource-holding period is longer."
+        },
+        {
+          "source_element": "Ecological niche partitioning: species evolving to specialize in different resource subsets to reduce competition",
+          "target_element": "Differentiating care spaces by patient type (ED bays, observation units, transition units) to reduce competition for the same resource pool",
+          "relationship_type": "structural_position",
+          "explanation": "Niche partitioning reduces interspecific competition by allowing species to specialize. Similarly, creating dedicated observation units or transition units partitions the 'habitat' so that boarding patients and acute patients are not competing for the same bays."
+        },
+        {
+          "source_element": "Regime shifts when ecosystems cross critical density thresholds",
+          "target_element": "Nonlinear deterioration of ED performance when occupancy crosses critical thresholds (~85%)",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both systems exhibit threshold-dependent behavior where gradual changes in density produce sudden, nonlinear shifts in system dynamics — ecosystems may flip between states, and EDs may flip from manageable to crisis mode."
+        }
+      ],
+      "documented_source": "The ecological niche partitioning analogy for hospital bed management is a novel structural mapping justified as follows: The competitive exclusion principle (Gause, 1934; Hardin, 1960) provides a formal framework for understanding how entities with overlapping resource needs but different resource-holding times will compete. The application to healthcare is structurally grounded because both systems involve: (1) finite carrying capacity, (2) heterogeneous entities competing for the same resource pool, (3) resource-holding time as the key competitive dimension, (4) threshold-driven regime shifts. The concept of observation units as niche partitioning is consistent with the operations research literature showing that dedicated observation units reduce ED boarding (Baugh et al., Annals of Emergency Medicine, 2012).",
+      "explanatory_power": "Reframes the boarding problem as a niche competition problem rather than a simple capacity problem. The key insight is that the solution is not just adding more bays (carrying capacity) but partitioning the habitat so that entities with different resource-holding times do not compete for the same niche. This shifts the intervention from capacity expansion to niche differentiation."
+    }
+  ],
+  "source_notes": "The ED boarding problem is one of the most studied phenomena in healthcare operations (Asplin et al., 2003; IOM, 2007). The airport operations analogy is well-established in the OR literature. The telecommunications analogy draws on documented parallels between network QoS and healthcare prioritization. The ecological analogy is a novel far-transfer mapping constructed using Gentner's structure-mapping theory, grounded in the formal parallels between competitive exclusion dynamics and bed competition dynamics."
+}

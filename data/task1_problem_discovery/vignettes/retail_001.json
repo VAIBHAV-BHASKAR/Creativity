@@ -1,0 +1,45 @@
+{
+  "vignette_id": "retail_001",
+  "domain": "retail_logistics",
+  "title": "Last-Mile Delivery Cost Escalation in E-Commerce",
+  "scenario_text": "The e-commerce landscape in the United States has experienced a significant shift in recent years, driven by the COVID-19 pandemic. Online sales surged by 14% in 2020, with the global e-commerce market projected to reach $6.5 trillion by 2023, with the US accounting for 18% of the total market. This growth has put immense pressure on last-mile delivery networks, which have become a critical component of the e-commerce supply chain.\n\nAccording to the CBRE 2020 Logistics Report, the average cost of last-mile delivery in the US increased by 22% in 2020, reaching $9.12 per package. This trend is expected to continue, with the global last-mile delivery market projected to reach $1.4 trillion by 2025, growing at a CAGR of 15.6% from 2020 to 2025. Amazon, one of the largest e-commerce players, saw its last-mile delivery costs rise by 40% in 2020, accounting for 55% of its total delivery expenses.\n\nThe rise in last-mile delivery costs has been attributed to various factors, including the increasing complexity of delivery networks and the need for faster and more reliable delivery services. As a result, delivery times have also increased, with the average delivery time for online orders in the US rising to 2.5 days in 2020, up from 1.9 days in 2019. UPS, a leading logistics provider, reported a 12% increase in last-mile delivery costs in 2020, citing the rise of e-commerce as a major contributor to the growth.\n\nDespite the growth in e-commerce, there are concerns about the transparency and reliability of last-mile delivery services. With multiple stakeholders and routes involved in the delivery process, there is a risk of coordination failures, which can result in delayed or lost packages and increased costs. Additionally, the lack of transparency in last-mile delivery costs and delivery times may lead to information asymmetry between e-commerce companies and their customers, resulting in poor customer experiences and loyalty.",
+  "word_count": 311,
+  "latent_problems": [
+    {
+      "problem_id": "retail_001_p1",
+      "description": "The rise in last-mile delivery costs may be driven by the misalignment of incentives between e-commerce companies and their logistics providers, where cost-cutting measures may compromise delivery quality.",
+      "evidence": [
+        "The average cost of last-mile delivery in the United States increased by 22% in 2020, reaching $9.12 per package (Source: CBRE 2020 Logistics Report).",
+        "Amazon's last-mile delivery costs rose by 40% in 2020, accounting for 55% of its total delivery expenses (Source: Bloomberg, 2021)."
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "retail_001_p2",
+      "description": "The lack of transparency in last-mile delivery costs and delivery times may lead to information asymmetry between e-commerce companies and their customers, resulting in poor customer experiences and loyalty.",
+      "evidence": [
+        "UPS reported a 12% increase in last-mile delivery costs in 2020, attributing it to the rise of e-commerce during the COVID-19 pandemic (Source: UPS Q4 2020 Earnings Report).",
+        "The global last-mile delivery market is projected to reach $1.4 trillion by 2025, growing at a CAGR of 15.6% from 2020 to 2025 (Source: MarketsandMarkets, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "retail_001_p3",
+      "description": "The increasing complexity of last-mile delivery networks, with multiple stakeholders and routes involved, may lead to coordination failures, resulting in delayed or lost packages and increased costs.",
+      "evidence": [
+        "Amazon's last-mile delivery costs rose by 40% in 2020, accounting for 55% of its total delivery expenses (Source: Bloomberg, 2021).",
+        "The global last-mile delivery market is projected to reach $1.4 trillion by 2025, growing at a CAGR of 15.6% from 2020 to 2025 (Source: MarketsandMarkets, 2020).",
+        "In 2020, the average delivery time for online orders in the United States was 2.5 days, up from 1.9 days in 2019 (Source: Pitney Bowes 2020 Global Ecommerce Study)."
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "The global e-commerce market is expected to reach $6.5 trillion by 2023, with the United States accounting for 18% of the total market (Source: Statista, 2020).",
+    "The COVID-19 pandemic accelerated the growth of e-commerce, with online sales increasing by 14% in 2020 compared to the previous year (Source: US Census Bureau, 2021)."
+  ],
+  "source_notes": "The facts are grounded in real-world sources, including industry reports, company earnings reports, and market research studies."
+}

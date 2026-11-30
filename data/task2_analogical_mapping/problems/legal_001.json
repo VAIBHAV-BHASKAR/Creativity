@@ -1,0 +1,93 @@
+{
+  "problem_id": "legal_001",
+  "domain": "legal_proceedings",
+  "problem_statement": "Kalief Browder spent 1,107 days at Rikers Island without trial after his family could not afford $3,000 bail. His case was adjourned 31 times — the prosecution bore no cost for each continuance while the defendant bore the full cost (continued detention). The Bronx had 44 judges handling 6,500 felony cases, public defenders carried 175 cases each (above the ABA maximum of 150), and defenders averaged 4.7 client interviews against a 9.2 minimum for adequate representation. Approximately 75% of Rikers inmates were pretrial detainees at $168,000 per person per year.",
+  "context": "The Bronx pretrial detention crisis illustrates a queuing system where the waiting entities (defendants) bear the full cost of waiting while the entities controlling throughput (prosecutors, judges) bear no cost of delay. The structural problem is a combination of under-resourced processing capacity, asymmetric delay incentives, and a bail system that converts processing time into incarceration time for defendants who cannot afford to buy their way out of the queue.",
+  "gold_analogies": [
+    {
+      "analogy_id": "legal_001_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "Emergency department boarding and inpatient bed blocking. When hospital inpatient occupancy exceeds approximately 85%, admitted ED patients wait in treatment bays for hours because no inpatient beds are available — a phenomenon called boarding. Boarding patients consume ED capacity that would otherwise serve new arrivals, causing hallway crowding and increased left-without-being-seen rates. The patient bears the full cost of the wait (deteriorating condition, discomfort) while the inpatient units that control bed availability face no direct consequence of the delay. The system's processing bottleneck (inpatient beds) is downstream of the intake point (ED), and the cost of the bottleneck is externalized upstream to the waiting population.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "ED patients waiting hours in treatment bays for inpatient beds, with the patient bearing the full cost of the delay while the downstream bottleneck (inpatient units) faces no direct consequence of the waiting time",
+          "target_element": "Defendants waiting months or years in pretrial detention for trial dates, with the defendant bearing the full cost of the delay while the downstream bottleneck (courts, prosecutors) faces no direct consequence of the continuance",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are queuing systems where the cost of delay is borne entirely by the waiting entity rather than by the entity controlling throughput. ED boarding patients deteriorate physically while inpatient units face no penalty for slow bed turnover, just as pretrial detainees lose years of freedom while prosecutors face no penalty for requesting continuances. The structural feature is asymmetric cost allocation: the party that controls the queue's processing rate does not experience the cost of the queue's length."
+        },
+        {
+          "source_element": "Hospital inpatient occupancy exceeding 85% causing nonlinear increases in ED boarding times, where the system functions adequately below the threshold but deteriorates rapidly above it because small increases in occupancy produce large increases in wait times",
+          "target_element": "Bronx court caseload of 148 cases per judge and 175 cases per public defender exceeding the ABA-recommended maximums, where the system functions adequately below caseload thresholds but deteriorates rapidly above them because each additional case adds disproportionately to processing time",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate nonlinear degradation: waiting times increase disproportionately as the system approaches or exceeds its capacity threshold. Below 85% hospital occupancy, boarding is manageable; above it, boarding times explode. Below 150 cases per defender, representation is adequate; above it, client interview rates collapse from 9.2 to 4.7. In both cases, the system's performance degrades sharply rather than linearly once the capacity threshold is crossed."
+        },
+        {
+          "source_element": "The left-without-being-seen rate (patients who leave the ED without treatment because the wait is too long) serving as the healthcare system's equivalent of case dismissal — the cost of an overloaded system manifesting as entities exiting the queue without receiving the service they came for",
+          "target_element": "Defendants accepting plea bargains not because they are guilty but because the wait for trial exceeds what they can endure in pretrial detention, serving as the justice system's equivalent of leaving without being seen — the cost of an overloaded system manifesting as defendants exiting the adjudication process without receiving the trial they are entitled to",
+          "relationship_type": "functional_role",
+          "explanation": "Both are system pressure valves where entities exit the queue before receiving the intended service — patients leave without treatment, defendants plead without trial. In both cases, the exit is driven not by the entity's preference but by the queue's length, and the exit rate is a metric of system failure rather than system success. The plea bargain functions structurally like the LWBS rate: it reduces queue length at the cost of unserved individuals."
+        }
+      ],
+      "documented_source": "ED boarding dynamics from Asplin et al. (2003, 'A Conceptual Model of Emergency Department Crowding', Annals of Emergency Medicine). Nonlinear occupancy effects from Bagust et al. (1999, 'Dynamics of Bed Use in Accommodating Emergency Admissions', BMJ). LWBS rates from Hsia et al. (2011, 'Factors Associated with Patient Left Without Being Seen', Academic Emergency Medicine). Queuing theory application from Green (2006, 'Queueing Analysis in Healthcare', Patient Flow).",
+      "explanatory_power": "Reframes pretrial detention as ED boarding: both are queuing systems where the waiting entity bears the full cost of delay, performance degrades nonlinearly above a capacity threshold, and the system manages its overload through a pressure valve (LWBS, plea bargains) that offloads entities from the queue without providing the service they needed."
+    },
+    {
+      "analogy_id": "legal_001_a2",
+      "source_domain": "transportation_systems",
+      "source_description": "Airport congestion pricing and the asymmetric cost of delay. At congested hub airports, each airline scheduling a flight during peak hours imposes delay costs on all other airlines using the airport, but bears only a fraction of the total delay it causes. A 2004 FAA study estimated that air traffic congestion cost US airlines $5.9 billion annually. Airlines schedule flights during profitable peak hours because they capture the revenue of the peak-hour slot but externalize the delay costs to other carriers and to passengers. Passengers bear delay costs (missed connections, lost time, overnight stays) that do not appear in the airline's cost structure. Congestion pricing proposals — charging higher landing fees during peak hours — attempt to internalize the delay externality by making the entity that causes congestion pay for the delay it imposes on others.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Airlines scheduling peak-hour flights and capturing slot revenue while externalizing delay costs to other carriers and passengers, because the scheduling entity does not bear the cost of the congestion it creates",
+          "target_element": "Prosecutors requesting continuances and maintaining caseload throughput while externalizing delay costs to detained defendants, because the requesting entity does not bear the cost of the detention time its requests create",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are systems where the entity that creates delay (airline scheduling, prosecutor requesting continuance) captures a benefit from its action (profitable slot, additional preparation time) while the cost of the resulting delay is borne by another party (passengers waiting, defendants detained). The structural mechanism is delay externality: the party that controls the queue's inflow rate does not pay the cost of the queue's length."
+        },
+        {
+          "source_element": "Congestion pricing proposals that charge airlines higher landing fees during peak hours to internalize the delay externality, making the entity that causes congestion bear a cost proportional to the delay it imposes",
+          "target_element": "Speedy trial rights and bail reform proposals that impose costs on the prosecution for delay (mandatory dismissal after a defined period) or remove the defendant from the queue (eliminating cash bail for non-violent offenses), internalizing the delay externality to the entity that controls the adjudication pace",
+          "relationship_type": "functional_role",
+          "explanation": "Both are policy mechanisms designed to solve the delay externality by making the delay-causing entity bear the delay cost. Congestion pricing makes airlines pay for peak-hour delay; speedy trial mandates make prosecutors face case dismissal if they delay too long. Both work by converting an externalized cost into an internalized one, changing the delay-causing entity's incentive from 'delay is free' to 'delay has a price.'"
+        },
+        {
+          "source_element": "Passengers bearing delay costs (missed connections, overnight stays) that are invisible to the airline's operational metrics because the airline measures its own on-time performance, not passenger-experienced delay from the entire journey",
+          "target_element": "Defendants bearing detention costs ($168,000/year, lost employment, family separation) that are invisible to the court's case management metrics because the court measures disposition rates, not defendant-experienced harm from the adjudication timeline",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that the system's performance metrics track the operator's throughput (flight completion, case disposition) rather than the waiting entity's experience (passenger delay, defendant detention time). This metric design makes the human cost of delay invisible to the system managers, because the metric that would create urgency — defendant-days of pretrial detention, passenger-hours of delay — is not the metric the system optimizes."
+        }
+      ],
+      "documented_source": "Airport congestion externalities from Morrison & Winston (2007, 'Fundamental Flaws of Social Regulation: The Case of Airplane Noise', Journal of Law and Economics). Congestion pricing from Daniel (1995, 'Congestion Pricing and Capacity of Large Hub Airports', Econometrica). Delay cost estimates from FAA (2004, 'Capacity Needs in the National Airspace System'). Passenger delay externality from Ball et al. (2010, 'Total Delay Impact Study', NEXTOR).",
+      "explanatory_power": "Reframes pretrial detention as airport congestion: both are systems where the delay-causing entity externalizes waiting costs to the entities in the queue, the system's performance metrics measure operator throughput rather than waiting-entity experience, and the policy solution involves internalizing the delay cost by making the delay causer pay."
+    },
+    {
+      "analogy_id": "legal_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Carrying capacity dynamics and density-dependent population stress. In ecology, when a population exceeds the carrying capacity of its habitat, individuals experience increasing competition for resources (food, shelter, territory), which produces density-dependent stress: elevated cortisol levels, reduced reproductive success, increased aggression, and eventually population decline through starvation, disease, or emigration. The critical dynamic is that the population overshoots carrying capacity before the negative effects become severe enough to halt growth, because there is a lag between population density reaching the threshold and the onset of resource depletion. During the overshoot period, each individual's condition deteriorates as the population exceeds the resource base, and the most vulnerable individuals — juveniles, elderly, and low-status individuals — are disproportionately affected because they are displaced from resources by more competitive individuals.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Population exceeding carrying capacity and each individual experiencing deteriorating conditions as density-dependent competition for finite resources intensifies, with the most vulnerable individuals — juveniles and low-status members — disproportionately displaced from resources",
+          "target_element": "Court caseload exceeding judicial capacity and each defendant experiencing deteriorating conditions (longer pretrial detention, fewer attorney interviews) as caseload pressure intensifies, with the most vulnerable defendants — those who cannot afford bail — disproportionately bearing the burden of the system's overcrowding",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are systems where exceeding the resource capacity threshold degrades outcomes for all entities in the system, but the degradation falls disproportionately on the most vulnerable. In ecology, low-status individuals are displaced from food sources; in the justice system, defendants who cannot afford bail are displaced from freedom. The structural parallel is that both systems have a capacity above which the resource (habitat, judicial attention) is insufficient for the population, and the population above capacity experiences progressively worse outcomes with the burden concentrated on those with the least competitive advantage."
+        },
+        {
+          "source_element": "Lag between population density exceeding carrying capacity and the onset of severe resource depletion, during which the population continues to grow even as conditions deteriorate because the feedback signal (resource scarcity) has not yet become strong enough to change behavior",
+          "target_element": "Lag between court caseloads exceeding judicial capacity and political action to increase judicial staffing, during which the backlog continues to grow because the feedback signal (defendant suffering) is not visible to the decision-makers who control judicial staffing levels",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate an overshoot dynamic where the system exceeds its capacity threshold before corrective feedback takes effect. In ecology, the population grows beyond carrying capacity before starvation slows growth; in the court system, the caseload grows beyond judicial capacity before the political system responds with more judges. In both cases, the entities suffering from the overshoot (stressed animals, detained defendants) are not the entities that control the inflow rate (reproductive population, case filing prosecutors), creating a feedback delay that allows the overshoot to continue."
+        },
+        {
+          "source_element": "Density-dependent stress producing measurable physiological effects (elevated cortisol, reduced immune function, behavioral changes) that serve as biomarkers of a population exceeding its carrying capacity before visible population decline occurs",
+          "target_element": "Caseload-dependent quality degradation producing measurable system effects (attorney interview rate declining from 9.2 to 4.7, plea bargain rate increasing, pretrial detention length increasing) that serve as indicators of a court system exceeding its capacity before visible system failure occurs",
+          "relationship_type": "functional_role",
+          "explanation": "Both systems produce measurable stress indicators before the system visibly collapses. Elevated cortisol precedes population die-off, just as declining attorney interview rates precede wrongful convictions. In both cases, the early indicators are available but are not the metrics the system managers monitor — wildlife managers may track population counts rather than cortisol levels, just as court administrators may track disposition rates rather than attorney interview frequency."
+        }
+      ],
+      "documented_source": "Carrying capacity and density-dependent stress from Krebs (2009, 'Ecology: The Experimental Analysis of Distribution and Abundance', Pearson). Overshoot dynamics from Catton (1982, 'Overshoot: The Ecological Basis of Revolutionary Change', University of Illinois Press). Density-dependent biomarkers from Creel et al. (2002, 'Snowmobile Activity and Glucocorticoid Stress Responses in Wolves and Elk', Conservation Biology). Vulnerability stratification from Clutton-Brock et al. (1999, 'Selfish Sentinels in Cooperative Mammals', Science).",
+      "explanatory_power": "Reframes the pretrial detention crisis as a carrying capacity overshoot: both are systems where exceeding a resource threshold degrades outcomes for all entities with disproportionate burden on the most vulnerable, where the overshoot continues because of a feedback delay between suffering and corrective action, and where early stress indicators (cortisol, attorney interview rates) are available but not monitored by the entities that control the system's capacity."
+    }
+  ],
+  "source_notes": "Grounded in Gonnerman (2014, 'Before the Law', The New Yorker). Bronx court statistics from New York State Unified Court System (2014, 'Annual Report'). Detention costs from NYC Independent Budget Office (2013, 'The Rising Cost of the Jail System'). Public defender caseloads from Legal Aid Society (2014, 'Annual Report'). Adequate representation from Rand Corporation (2009, 'Evaluation of the Public Defender in Philadelphia')."
+}

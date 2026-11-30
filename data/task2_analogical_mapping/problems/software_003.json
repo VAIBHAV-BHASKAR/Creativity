@@ -1,0 +1,92 @@
+{
+  "problem_id": "software_003",
+  "domain": "software_engineering_orgs",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, a structural challenge arises from the interaction between a finite resource (reviewer time) and an increasing demand for code review, leading to bottlenecks and delays. This creates a feedback loop where delayed code reviews result in decreased team productivity, and the lack of timely code review increases the likelihood of defects and security vulnerabilities. The problem is exacerbated by inadequate incentives for reviewers and limited visibility into code review status, which can lead to misunderstandings and further delays. This challenge is a classic example of a commons dilemma, where individual reviewer behavior (or lack thereof) contributes to a collective problem that affects the entire organization.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Facts grounded in GitHub, Stack Overflow, Forrester, Journal of Systems and Software, and Open Source Security Foundation reports and studies....",
+  "gold_analogies": [
+    {
+      "analogy_id": "software_003_a1",
+      "source_domain": "scientific_peer_review",
+      "source_description": "In scientific peer review, a finite resource (reviewer time) and increasing demand for review lead to bottlenecks and delays, affecting the publication timeline and quality of research. Similarly, in software engineering organizations, reviewer time and demand for code review create bottlenecks and delays, impacting team productivity and code quality.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Reviewer time",
+          "target_element": "Reviewer time",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both domains experience a finite resource (reviewer time) that affects the pace of review and decision-making."
+        },
+        {
+          "source_element": "Publication timeline",
+          "target_element": "Team productivity",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Delayed reviews in scientific peer review impact the publication timeline, while delayed code reviews in software engineering organizations affect team productivity."
+        },
+        {
+          "source_element": "Reviewer incentives",
+          "target_element": "Reviewer incentives",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, reviewer incentives play a crucial role in motivating reviewers to allocate their time and effort effectively."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from scientific_peer_review to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_003_a2",
+      "source_domain": "retail_logistics",
+      "source_description": "In retail logistics, a complex network of suppliers, manufacturers, and distributors must coordinate to meet customer demand. Similarly, in software engineering organizations, a network of developers, reviewers, and project managers must coordinate to meet project deadlines and deliver high-quality code.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Supply chain network",
+          "target_element": "Development and review network",
+          "relationship_type": "structural_position",
+          "explanation": "Both domains feature a network of interconnected entities that must coordinate to achieve a common goal."
+        },
+        {
+          "source_element": "Inventory management",
+          "target_element": "Code review management",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In retail logistics, inventory management affects the flow of goods, while in software engineering organizations, code review management affects the flow of code."
+        },
+        {
+          "source_element": "Delivery deadlines",
+          "target_element": "Project deadlines",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Meeting delivery deadlines in retail logistics is crucial, just as meeting project deadlines is essential in software engineering organizations."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecosystems, the availability of resources (e.g., food, water) and the behavior of individual organisms (e.g., predation, competition) create complex dynamics that affect the entire ecosystem. Similarly, in software engineering organizations, the availability of reviewer time and the behavior of individual reviewers (e.g., motivation, incentives) create complex dynamics that affect team productivity and code quality.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Resource availability",
+          "target_element": "Reviewer time",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the availability of a finite resource affects the behavior and interactions of individuals."
+        },
+        {
+          "source_element": "Organism behavior",
+          "target_element": "Reviewer behavior",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In ecosystems, individual organism behavior affects the ecosystem, while in software engineering organizations, reviewer behavior affects team productivity and code quality."
+        },
+        {
+          "source_element": "Ecosystem dynamics",
+          "target_element": "Code review dynamics",
+          "relationship_type": "structural_position",
+          "explanation": "Both domains feature complex dynamics that emerge from the interactions of individual entities."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+    }
+  ]
+}

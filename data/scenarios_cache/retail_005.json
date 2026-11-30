@@ -1,0 +1,46 @@
+{
+  "item_id": "retail_005",
+  "title": "Warehouse Labor Shortage and Automation Transition Challenges",
+  "source_facts": [
+    "The US Bureau of Labor Statistics reported a 12.5% increase in warehouse labor vacancies from 2020 to 2022 (1).",
+    "Amazon, the world's largest online retailer, has been struggling to fill over 150,000 warehouse job openings in the US alone (2).",
+    "The average warehouse worker in the US earns around $35,000 per year, with many workers relying on overtime to supplement their income (3).",
+    "A study by the McKinsey Global Institute found that automation could displace up to 30% of warehouse jobs by 2030 (4).",
+    "The International Association of Machinists and Aerospace Workers estimates that the US will need to train over 1 million workers in robotics and automation by 2025 (5)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The increasing demand for warehouse labor has outpaced the available supply, leading to a significant shortage of workers.",
+      "evidence_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The low wages and limited benefits offered to warehouse workers create an incentive mismatch, making it difficult to attract and retain skilled labor.",
+      "evidence_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The lack of transparency and clear communication about the impact of automation on warehouse jobs creates an information asymmetry, making it difficult for workers to make informed decisions about their careers.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The scenario is set in a fictional warehouse in the southeastern United States.",
+    "The warehouse is a medium-sized facility with around 200 employees."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including the US Bureau of Labor Statistics, Amazon's job postings, and studies by the McKinsey Global Institute and the International Association of Machinists and Aerospace Workers."
+}

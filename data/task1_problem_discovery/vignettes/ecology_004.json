@@ -1,0 +1,44 @@
+{
+  "vignette_id": "ecology_004",
+  "domain": "ecology_evolutionary_biology",
+  "title": "Great Barrier Reef 2016 Mass Bleaching and Coral-Algae Regime Shifts",
+  "scenario_text": "In 2016, the Great Barrier Reef experienced its most severe mass bleaching event on record, with aerial surveys showing that 93% of individual reefs exhibited some degree of bleaching and approximately 29% of shallow-water corals died. The northern third of the reef, spanning approximately 700 kilometers, suffered the most intense mortality, with some reefs losing over 80% of their coral cover within months. Sea surface temperatures in the affected region exceeded the long-term summer maximum by 1-2 degrees Celsius for eight consecutive weeks during the austral summer.\n\nCoral bleaching occurs when thermal stress causes corals to expel their symbiotic zooxanthellae algae, which normally provide up to 90% of the coral's energy through photosynthesis. Without these symbionts, the coral tissue becomes transparent, revealing the white skeleton beneath. If temperatures return to normal within approximately four weeks, corals can reacquire zooxanthellae and recover. However, prolonged thermal stress lasting eight weeks or more typically results in coral mortality.\n\nThe 2016 event was followed by additional mass bleaching in 2017, 2020, and 2022, creating a pattern of repeated thermal stress events with insufficient recovery time between episodes. Research published by Hughes et al. in Nature documented that the interval between severe bleaching events on the Great Barrier Reef had shortened from approximately 27 years in the 1980s to approximately 6 years by 2016. Reefs that lost their coral cover frequently underwent regime shifts to algae-dominated states, where macroalgae colonized the dead coral substrate and established dense canopies that prevented coral larvae from settling and recolonizing. The Great Barrier Reef Marine Park Authority estimated the reef's total economic value at approximately $56 billion, supporting 64,000 jobs in tourism and fisheries.",
+  "word_count": 274,
+  "latent_problems": [
+    {
+      "problem_id": "ecology_004_p1",
+      "description": "The shortening interval between bleaching events (from 27 years to 6 years) creates a temporal mismatch: coral recovery from severe bleaching requires approximately 10-15 years of thermal stability, but bleaching events now recur every 6 years, meaning the reef cannot complete recovery before the next disturbance hits - producing a ratchet effect where each event starts from a more degraded baseline.",
+      "evidence": [
+        "the interval between severe bleaching events on the Great Barrier Reef had shortened from approximately 27 years in the 1980s to approximately 6 years by 2016",
+        "The 2016 event was followed by additional mass bleaching in 2017, 2020, and 2022, creating a pattern of repeated thermal stress events with insufficient recovery time between episodes"
+      ],
+      "difficulty": "obvious",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "ecology_004_p2",
+      "description": "Dead coral substrate undergoes a regime shift to algae domination that is self-reinforcing: macroalgae colonize dead coral, establish dense canopies that block light and prevent coral larval settlement, which maintains the algal state and prevents coral recolonization - converting a temporary disturbance (bleaching) into a permanent state change (algal reef).",
+      "evidence": [
+        "Reefs that lost their coral cover frequently underwent regime shifts to algae-dominated states, where macroalgae colonized the dead coral substrate and established dense canopies that prevented coral larvae from settling and recolonizing",
+        "approximately 29% of shallow-water corals died"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_004_p3",
+      "description": "The coral-zooxanthellae symbiosis creates a fragile dependency: corals receive 90% of their energy from symbiotic algae, meaning the thermal tolerance threshold is effectively set by the symbiont's heat sensitivity rather than the coral's structural robustness. The system's vulnerability is concentrated in a single mutualistic relationship that breaks down at temperature anomalies of just 1-2 degrees Celsius, making the entire reef ecosystem's survival contingent on maintaining conditions within a narrow thermal band.",
+      "evidence": [
+        "thermal stress causes corals to expel their symbiotic zooxanthellae algae, which normally provide up to 90% of the coral's energy through photosynthesis",
+        "Sea surface temperatures in the affected region exceeded the long-term summer maximum by 1-2 degrees Celsius for eight consecutive weeks"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "The Great Barrier Reef Marine Park Authority estimated the reef's total economic value at approximately $56 billion - an economic metric",
+    "supporting 64,000 jobs in tourism and fisheries - an employment statistic"
+  ],
+  "source_notes": "Grounded in Hughes et al. (2017, 'Global Warming and Recurrent Mass Bleaching of Corals', Nature, 543, 373-377). Bleaching interval analysis from Hughes et al. (2018, 'Spatial and Temporal Patterns of Mass Bleaching of Corals in the Anthropocene', Science, 359, 80-83). Coral-algae regime shifts from Norström et al. (2009, 'Alternative States on Coral Reefs: Beyond Coral-Macroalgal Phase Shifts', Marine Ecology Progress Series). Zooxanthellae symbiosis from Baker et al. (2008, 'Climate Change and Coral Reef Bleaching', Ecological Applications). Economic valuation from Deloitte Access Economics (2017, 'At What Price? The Economic, Social and Icon Value of the Great Barrier Reef')."
+}

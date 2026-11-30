@@ -1,0 +1,45 @@
+{
+  "vignette_id": "supply_003",
+  "domain": "supply_chain_logistics",
+  "title": "Cold Chain Fragility in Vaccine Distribution",
+  "scenario_text": "In the global effort to distribute COVID-19 vaccines, the Pfizer-BioNTech vaccine posed a unique challenge, requiring storage at -70\u00b0C, a temperature colder than an Antarctic winter. This ultra-cold chain requirement was a significant hurdle, particularly in sub-Saharan Africa, where only 10-28% of health facilities had functioning cold chain equipment in 2021. The World Health Organization estimated that up to 50% of vaccines are wasted each year due to cold chain failures, largely caused by temperature excursions during transport and storage.\n\nIn India, the Universal Immunization Program operated over 27,000 cold chain points, and during the COVID-19 pandemic, the country tracked 2.2 billion vaccine doses through the CoWIN platform, a notable digital tracking achievement. However, rural \"last mile\" delivery still relied on ice-lined refrigerators with a 2-day holdover capacity, which raised concerns about the vaccine's potency. mRNA vaccines, like the Pfizer-BioNTech vaccine, degrade at higher temperatures through hydrolysis, resulting in a gradual and invisible drop in efficacy.\n\nThe global cold chain logistics market was valued at $262 billion in 2022 and was projected to reach $647 billion by 2030, highlighting the significant investment in this critical infrastructure. Despite this investment, the challenge of maintaining the cold chain, particularly in resource-constrained settings, remained a significant concern. In these settings, the lack of functioning cold chain equipment and the reliance on less effective storage solutions, such as ice-lined refrigerators, threatened the efficacy of the vaccines. The consequences of temperature excursions, which could go undetected, were a pressing concern, as a partially degraded vaccine would look, smell, and handle identically to a fully potent one.",
+  "word_count": 261,
+  "latent_problems": [
+    {
+      "problem_id": "supply_003_p1",
+      "description": "Ultra-cold chain requirements (-70\u00b0C) are incompatible with existing health infrastructure in most of the developing world, where only 10-28% of facilities have basic cold chain \u2014 the technology demands exceed ground-level capacity.",
+      "evidence": [
+        "Pfizer-BioNTech COVID-19 vaccine required storage at -70\u00b0C (ultra-cold chain) \u2014 a temperature colder than Antarctic winter (Pfizer product monograph).",
+        "In sub-Saharan Africa, only 10-28% of health facilities had functioning cold chain equipment in 2021 (Gavi cold chain data)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "supply_003_p2",
+      "description": "mRNA vaccine degradation is invisible \u2014 a partially degraded vaccine looks, smells, and handles identically to a fully potent one. This information asymmetry means temperature excursions can go undetected, and patients receive vaccines of unknown efficacy without any visible indicator of quality loss.",
+      "evidence": [
+        "mRNA vaccines degrade at higher temperatures through hydrolysis \u2014 efficacy drops are gradual and invisible (no color change, no odor), so a temperature-excursion vaccine may be administered without anyone knowing it's degraded (Crommelin et al., Journal of Pharmaceutical Sciences, 2021).",
+        "WHO estimated that globally, up to 50% of vaccines are wasted each year, largely due to cold chain failures \u2014 temperature excursions during transport and storage (WHO immunization dashboard data)."
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "supply_003_p3",
+      "description": "The cold chain is an end-to-end system where the weakest link determines overall efficacy: a vaccine maintained at -70\u00b0C for 4,000 miles then left at room temperature for 2 hours at the last-mile clinic loses effectiveness regardless of the upstream investment. The disproportionate investment in upstream logistics vs last-mile cold chain creates precisely the wrong allocation of resources.",
+      "evidence": [
+        "India's Universal Immunization Program operates 27,000+ cold chain points; during COVID-19, the CoWIN platform tracked 2.2 billion vaccine doses, but rural 'last mile' delivery still relied on ice-lined refrigerators with 2-day holdover capacity (India MoHFW data).",
+        "In sub-Saharan Africa, only 10-28% of health facilities had functioning cold chain equipment in 2021 (Gavi cold chain data).",
+        "Pfizer-BioNTech COVID-19 vaccine required storage at -70\u00b0C (ultra-cold chain) \u2014 a temperature colder than Antarctic winter (Pfizer product monograph)."
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "India tracked 2.2 billion doses through CoWIN \u2014 a digital tracking achievement",
+    "Cold chain logistics market is $262B \u2014 a market size metric"
+  ],
+  "source_notes": "Grounded in WHO Global Vaccine Action Plan data, Gavi cold chain equipment inventory, Crommelin et al. 'Addressing the Cold Reality of mRNA Vaccine Stability', Journal of Pharmaceutical Sciences, 110(3), 2021, and India MoHFW Universal Immunization Program reports."
+}

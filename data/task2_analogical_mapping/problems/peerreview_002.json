@@ -1,0 +1,92 @@
+{
+  "problem_id": "peerreview_002",
+  "domain": "scientific_peer_review",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of scientific peer review, a structural challenge arises from the interplay between conflicting incentives and information asymmetry, leading to a distorted representation of research findings. Specifically, the publication bias and replication crisis in biomedical research can be attributed to a **commons dilemma**, where researchers and sponsors prioritize positive results over accuracy, driven by **incentivization** and **conflicting interests**. This creates a **feedback loop**, where the pursuit of publishable results perpetuates a cycle of biased research, further exacerbating the problem. The challenge lies in reconciling the competing interests of researchers, sponsors, and the scientific community, while ensuring the integrity and transparency of the research process.",
+  "context": "This problem exemplifies incentive_misalignment dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including meta-analyses, systematic reviews, and reports from government agencies and medical journals....",
+  "gold_analogies": [
+    {
+      "analogy_id": "peerreview_002_a1",
+      "source_domain": "legal_proceedings",
+      "source_description": "In the context of legal proceedings, a similar challenge arises from the interplay between conflicting incentives and information asymmetry, leading to a distorted representation of evidence. Specifically, the pursuit of favorable verdicts can be attributed to a 'trial by jury' dilemma, where lawyers and clients prioritize winning over accuracy, driven by incentivization and conflicting interests.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "lawyers and clients",
+          "target_element": "researchers and sponsors",
+          "relationship_type": "functional_role",
+          "explanation": "Both lawyers and clients, as well as researchers and sponsors, have conflicting interests that drive their actions, leading to a distorted representation of evidence or research findings."
+        },
+        {
+          "source_element": "incentivization",
+          "target_element": "publication bias",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The pursuit of favorable verdicts or publishable results can lead to a distortion of evidence or research findings, resulting in a biased representation."
+        },
+        {
+          "source_element": "trial by jury dilemma",
+          "target_element": "commons dilemma",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both the trial by jury dilemma and the commons dilemma involve a situation where individual actions lead to a collective outcome that is detrimental to the group as a whole."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from legal_proceedings to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_002_a2",
+      "source_domain": "education_systems",
+      "source_description": "In the context of education systems, a similar challenge arises from the interplay between conflicting incentives and information asymmetry, leading to a distorted representation of student performance. Specifically, the emphasis on standardized testing can be attributed to a 'teaching to the test' dilemma, where educators prioritize test preparation over critical thinking, driven by incentivization and conflicting interests.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "educators",
+          "target_element": "researchers",
+          "relationship_type": "functional_role",
+          "explanation": "Both educators and researchers have a responsibility to provide accurate information, but are often driven by conflicting interests that lead to a distorted representation of student performance or research findings."
+        },
+        {
+          "source_element": "standardized testing",
+          "target_element": "publication bias",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The emphasis on standardized testing can lead to a focus on test preparation, resulting in a biased representation of student performance, similar to how publication bias can lead to a biased representation of research findings."
+        },
+        {
+          "source_element": "teaching to the test dilemma",
+          "target_element": "commons dilemma",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both the teaching to the test dilemma and the commons dilemma involve a situation where individual actions lead to a collective outcome that is detrimental to the group as a whole."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from education_systems to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In the context of ecological systems, a similar challenge arises from the interplay between conflicting incentives and information asymmetry, leading to a distorted representation of species populations. Specifically, the 'tragedy of the commons' in overfishing can be attributed to a 'predator-prey' dilemma, where fishermen prioritize short-term gains over long-term sustainability, driven by incentivization and conflicting interests.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "fishermen",
+          "target_element": "researchers and sponsors",
+          "relationship_type": "functional_role",
+          "explanation": "Both fishermen and researchers and sponsors have a responsibility to manage resources sustainably, but are often driven by conflicting interests that lead to a distorted representation of species populations or research findings."
+        },
+        {
+          "source_element": "overfishing",
+          "target_element": "publication bias",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The overfishing of species can lead to a decline in population numbers, similar to how publication bias can lead to a biased representation of research findings."
+        },
+        {
+          "source_element": "predator-prey dilemma",
+          "target_element": "commons dilemma",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both the predator-prey dilemma and the commons dilemma involve a situation where individual actions lead to a collective outcome that is detrimental to the group as a whole."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+    }
+  ]
+}

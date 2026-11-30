@@ -1,0 +1,92 @@
+{
+  "problem_id": "software_001",
+  "domain": "software_engineering_orgs",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, a structural challenge arises from the accumulation of technical debt, which is exacerbated by inadequate resource allocation, misaligned incentives, and lack of visibility into its impact on development velocity. This leads to a self-reinforcing cycle where the accumulation of technical debt slows down development velocity, making it increasingly difficult to address the debt, and further slowing down velocity. This pattern of behavior is characteristic of a commons dilemma, where individual teams and stakeholders prioritize short-term gains over long-term benefits, resulting in a collective loss of efficiency and productivity.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts are grounded in real-world studies and surveys conducted by reputable organizations in the software development industry....",
+  "gold_analogies": [
+    {
+      "analogy_id": "software_001_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, the accumulation of medical debt and inefficient workflows can lead to a decline in patient care quality and increased costs. Similarly, in software engineering organizations, technical debt accumulation and development velocity decline can result in decreased productivity and efficiency.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Medical debt",
+          "target_element": "Technical debt",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both medical debt and technical debt are forms of deferred costs that can have a compounding effect on the overall system, leading to decreased efficiency and productivity."
+        },
+        {
+          "source_element": "Inefficient workflows",
+          "target_element": "Inadequate resource allocation",
+          "relationship_type": "functional_role",
+          "explanation": "In both cases, inefficient workflows and inadequate resource allocation can lead to a decline in quality and productivity."
+        },
+        {
+          "source_element": "Decline in patient care quality",
+          "target_element": "Development velocity decline",
+          "relationship_type": "process_dynamic",
+          "explanation": "The decline in patient care quality and development velocity are both symptoms of a larger problem, where the accumulation of debt and inefficiencies can create a self-reinforcing cycle."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_001_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the phenomenon of 'traffic congestion' can be seen as analogous to technical debt accumulation in software engineering organizations. Both involve the buildup of obstacles that slow down the flow of traffic (or development velocity) and require periodic 'clearing' to maintain efficiency.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Traffic congestion",
+          "target_element": "Technical debt accumulation",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both traffic congestion and technical debt accumulation can lead to decreased efficiency and increased costs."
+        },
+        {
+          "source_element": "Clearing traffic congestion",
+          "target_element": "Addressing technical debt",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both cases, clearing traffic congestion and addressing technical debt require a concerted effort to remove obstacles and restore efficiency."
+        },
+        {
+          "source_element": "Infrastructure maintenance",
+          "target_element": "Resource allocation",
+          "relationship_type": "functional_role",
+          "explanation": "In urban transportation, infrastructure maintenance is crucial to preventing traffic congestion, while in software engineering organizations, resource allocation is essential to preventing technical debt accumulation."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the concept of 'ecological debt' can be seen as analogous to technical debt accumulation in software engineering organizations. Both involve the buildup of 'debt' that can have a compounding effect on the overall system, leading to decreased resilience and increased vulnerability.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Ecological debt",
+          "target_element": "Technical debt",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both ecological debt and technical debt are forms of deferred costs that can have a compounding effect on the overall system, leading to decreased efficiency and productivity."
+        },
+        {
+          "source_element": "Loss of biodiversity",
+          "target_element": "Development velocity decline",
+          "relationship_type": "process_dynamic",
+          "explanation": "The loss of biodiversity and development velocity decline are both symptoms of a larger problem, where the accumulation of debt and inefficiencies can create a self-reinforcing cycle."
+        },
+        {
+          "source_element": "Ecosystem resilience",
+          "target_element": "Development velocity",
+          "relationship_type": "functional_role",
+          "explanation": "In ecology and evolutionary biology, ecosystem resilience is crucial to preventing the buildup of ecological debt, while in software engineering organizations, development velocity is essential to preventing technical debt accumulation."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+    }
+  ]
+}

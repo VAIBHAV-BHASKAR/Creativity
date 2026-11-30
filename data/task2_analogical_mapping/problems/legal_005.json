@@ -1,0 +1,93 @@
+{
+  "problem_id": "legal_005",
+  "domain": "legal_proceedings",
+  "problem_statement": "Federal prosecutors in the Ted Stevens case withheld exculpatory evidence including a witness statement contradicting trial testimony. Brady compliance depends on prosecutorial self-regulation — the prosecutor who holds the evidence decides whether to disclose it — with no independent verification. Of 707 cases with prosecutorial misconduct findings in California, state bar action was taken in less than 1%, and courts classified 548 as harmless error (conviction stands). Brady violations are inherently undetectable because the defense cannot know undisclosed evidence exists.",
+  "context": "The Brady disclosure problem is a principal-agent problem where the agent (prosecutor) has private information that the principal (the justice system) cannot independently verify. The structural challenge is designing an enforcement mechanism for an obligation whose violations are invisible to everyone except the violator.",
+  "gold_analogies": [
+    {
+      "analogy_id": "legal_005_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "Physician self-reporting of surgical complications and the underreporting problem. Hospital quality improvement programs that rely on physician self-reporting of surgical complications consistently capture only a fraction of actual adverse events. A 2011 study in the Journal of the American College of Surgeons compared self-reported surgical complications with independently abstracted chart reviews and found that surgeons voluntarily reported only 30-40% of complications that chart review identified. The underreporting was not random — surgeons were less likely to report complications that might be attributed to surgical technique, and more likely to report complications attributable to patient factors. No independent audit mechanism routinely verified self-reports against medical records, and the surgeons who possessed the information about complications were the same individuals deciding whether to report them.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Surgeons voluntarily reporting only 30-40% of complications, with underreporting biased toward complications attributable to surgical technique rather than patient factors, because the reporting party decides what to disclose about their own performance",
+          "target_element": "Prosecutors disclosing exculpatory evidence at their own discretion, with non-disclosure biased toward evidence that would undermine their case, because the disclosing party decides what is material about their own evidence collection",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are self-reporting systems where the person who possesses the information is the same person who decides whether to report it, and both show systematic underreporting biased toward information that reflects negatively on the reporter's performance. Surgeons underreport complications attributable to their technique; prosecutors underreport evidence favorable to the defense. The structural feature is that self-regulation in disclosure creates an inherent conflict of interest."
+        },
+        {
+          "source_element": "No independent audit mechanism routinely verifying self-reported surgical complications against medical records, meaning the gap between reported and actual complication rates was invisible to hospital quality systems",
+          "target_element": "No independent mechanism for verifying whether all material exculpatory evidence has been disclosed, meaning the gap between disclosed and actual evidence was invisible to the judicial system",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that the absence of independent verification makes the self-reporting gap structurally undetectable. Hospital quality systems cannot measure the difference between self-reported and actual complication rates without chart review, just as courts cannot measure the difference between disclosed and actual evidence without independent evidence audit. In both cases, the system's quality metrics are only as accurate as the self-reporters choose to make them."
+        },
+        {
+          "source_element": "Independent chart review as the mechanism that revealed the 60-70% underreporting gap, providing an external verification method that did not depend on the surgeon's willingness to self-report",
+          "target_element": "Post-conviction case review (as in the Stevens case) or Innocence Project reinvestigation as the mechanism that reveals withheld evidence, providing an external verification method that does not depend on the prosecutor's willingness to disclose",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that the self-reporting gap can only be detected by an independent review that examines the underlying records rather than relying on the reporter's output. Chart review reveals unreported complications just as post-conviction review reveals withheld evidence, and in both cases the independent review is the only mechanism capable of bridging the gap between what was reported and what actually occurred."
+        }
+      ],
+      "documented_source": "Surgical complication underreporting from Veen et al. (2011, 'Recording of Adverse Events and Complications in Surgical Practice', Journal of the American College of Surgeons). Self-reporting bias from Regenbogen et al. (2007, 'Patterns of Technical Error Among Surgical Malpractice Claims', Annals of Surgery). Chart review methodology from Hayward & Hofer (2001, 'Estimating Hospital Deaths Due to Medical Errors', JAMA). Quality reporting gaps from Levinson (2010, 'Adverse Events in Hospitals', HHS Office of Inspector General).",
+      "explanatory_power": "Reframes Brady violations as surgical complication underreporting: both are self-reporting systems where the reporter has an inherent conflict of interest, underreporting is systematic and biased toward information reflecting poorly on the reporter, and the gap is structurally undetectable without independent review of underlying records."
+    },
+    {
+      "analogy_id": "legal_005_a2",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Code review effectiveness and the blind spot of author-selected review scope. In software development, code review is the primary quality assurance mechanism before code is merged into production. However, the author of the code typically selects which files to include in the review request, and reviewers see only the code the author presents. A 2013 study at Microsoft Research found that approximately 15% of bugs in production code existed in files that were modified by the developer but not included in the review request. When the developer omits files from the review — whether intentionally or through oversight — the reviewer cannot detect the omission because the reviewer does not know what was changed outside the review scope. The code review process provides quality assurance only for the code the author chooses to expose to review, and the quality of the unexposed code is unknown.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Code review where the author selects which files to include in the review request, meaning the reviewer can only evaluate code the author chooses to expose and cannot detect omitted files because the reviewer does not know what was changed outside the review scope",
+          "target_element": "Brady disclosure where the prosecutor selects which evidence to disclose to the defense, meaning the defense can only evaluate evidence the prosecutor chooses to hand over and cannot detect undisclosed material because the defense does not know what evidence the investigation produced",
+          "relationship_type": "structural_position",
+          "explanation": "Both are quality control systems where the entity being reviewed controls the scope of what is reviewed. The code author decides what enters the review just as the prosecutor decides what enters disclosure, and in both cases the reviewer/defense cannot assess the quality of the unreviewed/undisclosed material because its existence is unknown to them."
+        },
+        {
+          "source_element": "Approximately 15% of production bugs existing in files modified but not included in the review request, representing a measurable quality gap attributable to author-controlled review scope",
+          "target_element": "Approximately 30 detected Brady violations in the Ninth Circuit over five years acknowledged as a fraction of actual occurrences, representing an unmeasurable quality gap attributable to prosecutor-controlled disclosure scope",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that author/prosecutor-controlled scope creates a measurable or inferable quality gap. The 15% of bugs in unreviewed files is the code review analog of Brady violations in undisclosed evidence — both represent failures that occur precisely because the quality control mechanism covers only what the controlled party chooses to expose."
+        },
+        {
+          "source_element": "Automated commit-level review systems (like mandatory CI checks on all changed files) that remove the author's ability to select review scope by automatically including all modified code in the review pipeline",
+          "target_element": "Open-file discovery policies or independent evidence review mechanisms that remove the prosecutor's ability to select disclosure scope by requiring all evidence in the investigation file to be available to the defense",
+          "relationship_type": "functional_role",
+          "explanation": "Both are systemic reforms that address the author/prosecutor-controlled scope problem by removing the discretion to omit. Automated CI checks ensure all changed code is reviewed regardless of the author's preferences; open-file policies ensure all evidence is disclosed regardless of the prosecutor's materiality judgment. Both replace the controlled party's judgment about what needs review with a structural guarantee that everything is reviewed."
+        }
+      ],
+      "documented_source": "Code review scope from Bacchelli & Bird (2013, 'Expectations, Outcomes, and Challenges of Modern Code Review', IEEE International Conference on Software Engineering). Author-controlled scope from Rigby & Bird (2013, 'Convergent Contemporary Software Peer Review Practices', ESEC/FSE). Bug rates in unreviewed code from McIntosh et al. (2016, 'An Empirical Study of the Impact of Modern Code Review Practices', Empirical Software Engineering). CI automation from Vasilescu et al. (2015, 'Quality and Productivity Outcomes Relating to Continuous Integration in GitHub', ESEC/FSE).",
+      "explanatory_power": "Reframes Brady violations as author-controlled code review scope: both are quality control systems where the entity being reviewed controls what enters the review, the reviewer cannot detect omissions because the omitted material's existence is unknown, and systemic reform requires removing the controlled party's discretion by making all material subject to review regardless of the party's selection."
+    },
+    {
+      "analogy_id": "legal_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Cheater detection in cooperative animal societies and the policing problem. In cooperative breeding systems such as naked mole-rat colonies, worker individuals suppress their own reproduction to support the breeding queen. However, some workers 'cheat' by secretly reproducing. The colony's enforcement mechanism is behavioral policing — dominant individuals detect and punish cheaters by destroying their eggs or expelling them. The effectiveness of policing depends on the detectability of cheating: in species where reproductive cheating produces visible physiological signs (enlarged abdomen, behavioral changes), policing is effective. But in species where cheating is behaviorally cryptic — where the cheater shows no external signs of reproduction — the policing system fails because the enforcement mechanism depends on observation of the very behavior that the cheater is concealing. The success of cooperative systems depends on whether cheating is detectable by the policing mechanism.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Worker individuals in cooperative breeding colonies secretly reproducing while appearing to cooperate, with the colony's policing mechanism unable to detect cheating when it produces no visible physiological or behavioral signs",
+          "target_element": "Prosecutors withholding exculpatory evidence while appearing to comply with disclosure obligations, with the judicial system's enforcement mechanism unable to detect violations when the undisclosed evidence produces no visible signs in the trial record",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are cooperative systems where individual actors have an incentive to defect (secretly reproduce, secretly withhold evidence) while maintaining the appearance of cooperation, and where the enforcement mechanism depends on detecting the defection through observable signals. When the defection is cryptic — producing no external signs — the policing system fails structurally because it can only punish what it can see."
+        },
+        {
+          "source_element": "The effectiveness of colony policing depending on whether reproductive cheating produces detectable physiological signals, with policing succeeding in species with visible signs and failing in species with cryptic reproduction",
+          "target_element": "The effectiveness of Brady enforcement depending on whether evidence withholding produces detectable trial record signals, with enforcement succeeding in rare cases where the violation becomes apparent through other evidence channels and failing in the majority of cases where the violation remains invisible",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that enforcement effectiveness is a function of violation detectability, not enforcement severity. Harsh punishment (colony expulsion, bar discipline) is irrelevant if the violation cannot be detected, and both systems show that the real variable determining compliance is the probability of detection rather than the magnitude of the sanction — because a harsh sanction applied with near-zero probability provides near-zero deterrence."
+        },
+        {
+          "source_element": "Evolutionary transition from individual policing to structural enforcement mechanisms: some species evolved from behavioral policing (individual detection) to chemical policing (queen pheromones that suppress worker reproduction physiologically), replacing individual detection of cheating with a systemic mechanism that prevents cheating regardless of individual detection",
+          "target_element": "Legal reform transition from individual enforcement (post-hoc prosecution of Brady violators) to structural mechanisms (open-file discovery policies that eliminate prosecutorial discretion over what to disclose), replacing individual detection of withholding with a systemic mechanism that prevents withholding regardless of individual detection",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that when individual policing fails because defection is cryptic, the system must evolve from detection-based enforcement to prevention-based structure. Chemical policing makes cheating physiologically impossible rather than merely detectable; open-file discovery makes withholding structurally impossible rather than merely sanctionable. Both bypass the detection problem entirely by redesigning the system so that the individual cannot defect rather than trying to catch them when they do."
+        }
+      ],
+      "documented_source": "Cheater detection in cooperative breeders from Ratnieks & Wenseleers (2008, 'Altruism in Insect Societies and Beyond: Voluntary or Enforced?', Trends in Ecology & Evolution). Policing effectiveness from Wenseleers & Ratnieks (2006, 'Enforced Altruism in Insect Societies', Nature). Cryptic reproduction from Monnin & Ratnieks (2001, 'Policing in Queenless Ponerine Ants', Behavioral Ecology and Sociobiology). Chemical vs behavioral policing from Keller & Nonacs (1993, 'The Role of Queen Pheromones in Social Insects', Animal Behaviour).",
+      "explanatory_power": "Reframes Brady enforcement as a cooperative policing problem: both are systems where defectors (reproductive cheaters, evidence withholders) can only be controlled if the defection is detectable, where detection-based enforcement fails when defection is cryptic, and where the evolutionary/institutional solution is replacing individual detection with structural prevention — making the defection impossible rather than merely punishable."
+    }
+  ],
+  "source_notes": "Grounded in Schuelke (2012, 'Report to Hon. Emmet G. Sullivan'). Brady violation rates from Kozinski (2013, 'Criminal Law 2.0', Georgetown Law Journal). Prosecutorial misconduct discipline from Northern California Innocence Project (2010, 'Preventable Error'). Harmless error doctrine from Bibas (2004, 'The Right to Remain Silent', Iowa Law Review)."
+}

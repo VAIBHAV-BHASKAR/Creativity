@@ -1,0 +1,92 @@
+{
+  "problem_id": "transportation_002",
+  "domain": "urban_transportation",
+  "problem_statement": "**Problem Statement:**\n\nIn suburban areas, a structural challenge persists in connecting public transportation systems to individual destinations, hindering efficient movement of people. This \"last-mile\" transit connectivity gap is exacerbated by limited public transportation funding and infrastructure, which creates a disincentive for private investment in targeted solutions. Furthermore, the lack of comprehensive data and analysis on last-mile transit needs and usage patterns perpetuates the issue, as it prevents the development of effective and efficient connectivity solutions. This problem can be abstracted as a classic \"commons dilemma\" where the shared resource (efficient last-mile connectivity) is not being adequately maintained or invested in due to the fragmented interests and priorities of various stakeholders.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including reports and surveys from reputable organizations in the transportation sector....",
+  "gold_analogies": [
+    {
+      "analogy_id": "transportation_002_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "In retail logistics, the 'last-mile' challenge refers to the difficulty in delivering products to individual customers efficiently. This problem is structurally similar to the last-mile transit connectivity gap in suburban areas, where the challenge lies in connecting public transportation systems to individual destinations.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "delivery routes",
+          "target_element": "public transportation routes",
+          "relationship_type": "functional_role",
+          "explanation": "Both delivery routes and public transportation routes serve as the primary means of connecting customers or passengers to their destinations."
+        },
+        {
+          "source_element": "last-mile delivery costs",
+          "target_element": "last-mile transit costs",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, the costs associated with the last-mile challenge can be a significant disincentive for investment in targeted solutions."
+        },
+        {
+          "source_element": "data on customer behavior",
+          "target_element": "data on transit usage patterns",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the availability and analysis of data on customer behavior or transit usage patterns are crucial for developing effective and efficient solutions to the last-mile challenge."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_002_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "In energy grid management, the challenge of connecting remote or isolated areas to the main grid is structurally analogous to the last-mile transit connectivity gap in suburban areas. Both problems involve the need to extend infrastructure to reach underserved populations or areas.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "grid extension costs",
+          "target_element": "last-mile transit infrastructure costs",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, the costs associated with extending infrastructure to reach underserved areas can be a significant barrier to investment."
+        },
+        {
+          "source_element": "data on energy demand",
+          "target_element": "data on transit needs",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the availability and analysis of data on energy demand or transit needs are crucial for developing effective and efficient solutions to the connectivity challenge."
+        },
+        {
+          "source_element": "grid resilience",
+          "target_element": "transit system resilience",
+          "relationship_type": "functional_role",
+          "explanation": "In both cases, the resilience of the grid or transit system is critical for ensuring reliable and efficient service to underserved areas."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from energy_grid_management to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the concept of 'island biogeography' refers to the process by which species colonize and become isolated on islands. This process is structurally analogous to the last-mile transit connectivity gap in suburban areas, where the challenge lies in connecting public transportation systems to individual destinations.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "species dispersal",
+          "target_element": "transit connectivity",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, the process of dispersal or connectivity is critical for the survival and success of species or populations."
+        },
+        {
+          "source_element": "habitat fragmentation",
+          "target_element": "transit infrastructure fragmentation",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the fragmentation of habitats or transit infrastructure can lead to isolation and reduced connectivity."
+        },
+        {
+          "source_element": "ecological niches",
+          "target_element": "transit corridors",
+          "relationship_type": "functional_role",
+          "explanation": "In both cases, the concept of ecological niches or transit corridors refers to the specific areas or routes that are critical for the survival and success of species or populations."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+    }
+  ]
+}

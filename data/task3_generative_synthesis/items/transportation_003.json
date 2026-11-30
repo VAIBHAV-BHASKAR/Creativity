@@ -1,0 +1,65 @@
+{
+  "item_id": "transportation_003_synth",
+  "problem_id": "transportation_003",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of urban transportation, a ride-sharing platform's influence on public transit ridership creates a structural challenge characterized by a mismatch between the incentives driving ride-sharing demand and the goals of public transportation. This misalignment leads to a dynamic where the increasing popularity of ride-sharing services, driven by user preferences and economic incentives, may inadvertently reduce public transit ridership due to a lack of coordination between the two systems. The resulting decrease in public transit ridership can have far-reaching consequences for urban mobility and the economic viability of public transportation systems.",
+  "gold_mapping": {
+    "analogy_id": "transportation_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the introduction of invasive species can create a similar challenge of managing the mismatch between the incentives driving the growth of invasive species and the goals of preserving native ecosystems. This has resulted in a dynamic where the increasing popularity of invasive species may inadvertently disrupt the balance of the ecosystem.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "invasive species",
+        "target_element": "ride-sharing platforms",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both invasive species and ride-sharing platforms create new modes of competition that can disrupt traditional systems."
+      },
+      {
+        "source_element": "native ecosystems",
+        "target_element": "public transit",
+        "relationship_type": "functional_role",
+        "explanation": "Both native ecosystems and public transit provide essential services to the community, but their viability is threatened by the rise of competing services."
+      },
+      {
+        "source_element": "ecosystem balance",
+        "target_element": "public transit ridership",
+        "relationship_type": "process_dynamic",
+        "explanation": "The disruption of ecosystem balance is analogous to the decline of public transit ridership, as both are affected by the rise of competing services."
+      },
+      {
+        "source_element": "habitat destruction",
+        "target_element": "urban sprawl",
+        "relationship_type": "structural_position",
+        "explanation": "Both habitat destruction and urban sprawl result from the growth of competing services, leading to the degradation of traditional systems."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

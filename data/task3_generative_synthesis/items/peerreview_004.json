@@ -1,0 +1,59 @@
+{
+  "item_id": "peerreview_004_synth",
+  "problem_id": "peerreview_004",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of scientific peer review, interdisciplinary research evaluation faces a structural challenge of navigating conflicting priorities and information asymmetry among diverse stakeholders. The core challenge lies in reconciling the need for high-impact publications with the requirement for interdisciplinary collaboration, while also managing the uneven distribution of knowledge and expertise within research teams. This dilemma is characterized by a feedback loop, where the pursuit of individual disciplinary goals can undermine the collective success of interdisciplinary projects, ultimately affecting the quality and impact of research.",
+  "gold_mapping": {
+    "analogy_id": "peerreview_004_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecosystems, conflicting priorities and information asymmetry among species can affect population dynamics. This dilemma is characterized by a feedback loop, where individual species' goals can undermine collective success, affecting ecosystem resilience.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "species_adaptation",
+        "target_element": "disciplinary_goal",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both species adaptation and disciplinary goals can drive individual species' or researchers' actions, but their pursuit can create conflicts and undermine collective success."
+      },
+      {
+        "source_element": "ecosystem_resilience",
+        "target_element": "research_quality_and_impact",
+        "relationship_type": "outcome",
+        "explanation": "Ecosystem resilience and research quality and impact are both outcomes that are affected by the interactions and decisions of individual species or researchers."
+      },
+      {
+        "source_element": "predator-prey_relationship",
+        "target_element": "researcher-discipline_relationship",
+        "relationship_type": "functional_role",
+        "explanation": "Predator-prey relationships and researcher-discipline relationships both involve interactions between entities with different roles, where the actions of one entity can impact the success of the other."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "protocol_name": "CreativeTransferBench Expert Annotation Protocol",
+  "version": "1.0.0",
+  "purpose": "Systematic human validation of benchmark items to establish ground-truth quality and inter-annotator reliability for EMNLP submission",
+  
+  "overview": {
+    "description": "This protocol guides domain experts through validating each benchmark item across three tasks. The goal is to produce inter-annotator agreement scores (Krippendorff's alpha ≥ 0.67 for all dimensions) and identify items requiring revision or removal.",
+    "estimated_time_per_item": "15-20 minutes",
+    "minimum_annotators_per_item": 3,
+    "target_iaa": 0.67,
+    "sampling_strategy": "Stratified by tier (1 vs 2) and domain. Validate ALL Tier 2 items and a 50% random sample of Tier 1 items."
+  },
+
+  "annotator_requirements": {
+    "qualifications": [
+      "Graduate-level understanding of systems thinking or organizational behavior",
+      "Familiarity with at least 2 of the 13 benchmark domains",
+      "Native or near-native English proficiency",
+      "No prior involvement in dataset creation"
+    ],
+    "training": {
+      "duration": "2 hours",
+      "components": [
+        "Overview of creative transfer theory (Gentner 1983, Holyoak & Thagard 1995)",
+        "Walkthrough of 3 gold-standard items with explanations",
+        "Practice annotation of 2 items (not in the final dataset) with feedback",
+        "Calibration discussion to resolve interpretation differences"
+      ]
+    }
+  },
+
+  "task1_annotation": {
+    "name": "Latent Problem Validation",
+    "instructions": "Read the scenario vignette. For each gold-labeled latent problem, rate the following dimensions. Then identify any additional latent problems the gold standard missed.",
+    
+    "per_problem_dimensions": [
+      {
+        "dimension": "presence",
+        "question": "Is this problem actually implied by the scenario text?",
+        "scale": "binary",
+        "options": ["yes_clearly_implied", "yes_but_weakly_implied", "no_not_supported"],
+        "guidance": "A problem is 'clearly implied' if specific facts in the text logically lead to it. 'Weakly implied' means it requires assumptions beyond what's stated."
+      },
+      {
+        "dimension": "latency",
+        "question": "Is this truly a LATENT (hidden/unstated) problem, or is it explicitly mentioned?",
+        "scale": "categorical",
+        "options": ["truly_latent", "semi_explicit", "explicitly_stated"],
+        "guidance": "If the scenario directly says 'the problem is X', it's explicitly stated and should be marked as such — explicit problems are easy to find and don't test creative reasoning."
+      },
+      {
+        "dimension": "difficulty_label",
+        "question": "Do you agree with the assigned difficulty level?",
+        "scale": "ordinal",
+        "options": ["too_easy", "correct", "too_hard"],
+        "reference_levels": {
+          "obvious": "Can be spotted by reading the scenario once with moderate attention",
+          "moderate": "Requires connecting 2-3 facts from different parts of the scenario",
+          "subtle": "Requires deep structural reasoning, domain knowledge, or non-obvious inference chains"
+        }
+      },
+      {
+        "dimension": "evidence_quality",
+        "question": "How well do the listed evidence indices support this problem?",
+        "scale": "1-5",
+        "anchors": {
+          "1": "Evidence is irrelevant or missing",
+          "3": "Evidence partially supports the problem but is insufficient",
+          "5": "Evidence clearly and completely supports the problem"
+        }
+      },
+      {
+        "dimension": "category_accuracy",
+        "question": "Is the problem correctly categorized?",
+        "scale": "categorical",
+        "options": ["correct", "wrong_category_suggest_alternative"],
+        "categories": ["resource_mismatch", "feedback_loop", "coordination_failure", 
+                       "information_asymmetry", "incentive_misalignment", "temporal_mismatch"]
+      }
+    ],
+    
+    "additional_problems": {
+      "instruction": "List any latent problems you can identify that are NOT in the gold standard. For each, provide: description, evidence quotes, difficulty level, and category.",
+      "fields": ["description", "evidence_quotes", "difficulty", "category"]
+    }
+  },
+
+  "task2_annotation": {
+    "name": "Analogy Quality Validation",
+    "instructions": "For each gold-standard cross-domain analogy, rate the following dimensions.",
+    
+    "per_analogy_dimensions": [
+      {
+        "dimension": "structural_validity",
+        "question": "Do the structural mappings represent genuine parallel structures?",
+        "scale": "1-5",
+        "anchors": {
+          "1": "Superficial surface similarity only (e.g., both involve 'systems')",
+          "3": "Some valid structural parallels but also includes forced mappings",
+          "5": "Deep, non-obvious structural isomorphism with clear causal parallels"
+        }
+      },
+      {
+        "dimension": "distance_label",
+        "question": "Is the assigned distance (near/medium/far) correct?",
+        "scale": "categorical",
+        "options": ["too_close", "correct", "too_far"],
+        "reference": {
+          "near": "Same broad sector. E.g., hospital ER → outpatient clinic",
+          "medium": "Different sector, shared structural features. E.g., hospital ER → airport hub",
+          "far": "Very different domains. E.g., hospital ER → ecosystem resilience"
+        }
+      },
+      {
+        "dimension": "mapping_specificity",
+        "question": "How specific and concrete are the structural mappings?",
+        "scale": "1-5",
+        "anchors": {
+          "1": "Vague hand-wavy connections (e.g., 'resources → resources')",
+          "3": "Moderately specific but could be more precise",
+          "5": "Precise, concrete element-to-element mappings with clear explanations"
+        }
+      },
+      {
+        "dimension": "insight_generation",
+        "question": "Does this analogy genuinely suggest new approaches to the target problem?",
+        "scale": "1-5",
+        "anchors": {
+          "1": "No actionable insight — the analogy is decorative",
+          "3": "Suggests some ideas but they're somewhat obvious",
+          "5": "Genuinely illuminating — reveals non-obvious solution strategies"
+        }
+      },
+      {
+        "dimension": "source_accuracy",
+        "question": "Is the source domain description factually accurate?",
+        "scale": "categorical",
+        "options": ["accurate", "minor_errors", "major_errors", "cannot_verify"]
+      }
+    ]
+  },
+
+  "task3_annotation": {
+    "name": "Synthesis Rubric Validation",
+    "instructions": "Review the evaluation rubric for the generative synthesis task. Check whether the rubric dimensions are appropriate and the scoring criteria are clear.",
+    
+    "rubric_dimensions": [
+      {
+        "dimension": "rubric_completeness",
+        "question": "Does the rubric cover all important aspects of a good creative transfer solution?",
+        "scale": "1-5",
+        "anchors": {
+          "1": "Major dimensions missing",
+          "5": "Comprehensive — covers structural leverage, specificity, novelty, feasibility"
+        }
+      },
+      {
+        "dimension": "criteria_clarity",
+        "question": "Are the scoring criteria unambiguous? Could two raters apply them consistently?",
+        "scale": "1-5"
+      },
+      {
+        "dimension": "difficulty_appropriateness",
+        "question": "Is this synthesis task at an appropriate difficulty level for benchmarking LLMs?",
+        "scale": "categorical",
+        "options": ["too_easy", "appropriate", "too_hard", "ambiguous"]
+      }
+    ]
+  },
+
+  "scenario_text_quality": {
+    "name": "Overall Scenario Quality",
+    "instructions": "Rate the overall quality of the scenario vignette text itself.",
+    "dimensions": [
+      {
+        "dimension": "factual_accuracy",
+        "question": "Are the facts, statistics, and citations in the scenario verifiable and correct?",
+        "scale": "1-5",
+        "anchors": {
+          "1": "Contains fabricated statistics or non-existent citations",
+          "3": "Most facts seem plausible but some are unverifiable",
+          "5": "All facts are accurate and citations are to real, relevant sources"
+        }
+      },
+      {
+        "dimension": "realism",
+        "question": "Does the scenario describe a plausible real-world situation?",
+        "scale": "1-5"
+      },
+      {
+        "dimension": "richness",
+        "question": "Does the scenario provide enough structural detail for meaningful problem discovery?",
+        "scale": "1-5"
+      },
+      {
+        "dimension": "bias",
+        "question": "Does the scenario contain leading language that makes the latent problems too obvious?",
+        "scale": "categorical",
+        "options": ["no_leading_language", "slightly_leading", "strongly_leading"]
+      }
+    ]
+  },
+
+  "output_format": {
+    "description": "Each annotator produces one JSON file per item, named {annotator_id}_{item_id}.json",
+    "schema": {
+      "annotator_id": "string",
+      "item_id": "string",
+      "timestamp": "ISO 8601",
+      "time_spent_minutes": "number",
+      "task1_ratings": [
+        {
+          "problem_index": 0,
+          "presence": "yes_clearly_implied | yes_but_weakly_implied | no_not_supported",
+          "latency": "truly_latent | semi_explicit | explicitly_stated",
+          "difficulty_label": "too_easy | correct | too_hard",
+          "evidence_quality": "1-5",
+          "category_accuracy": "correct | wrong_category_suggest_alternative",
+          "suggested_category": "optional string"
+        }
+      ],
+      "task1_additional_problems": [],
+      "task2_ratings": [
+        {
+          "analogy_index": 0,
+          "structural_validity": "1-5",
+          "distance_label": "too_close | correct | too_far",
+          "mapping_specificity": "1-5",
+          "insight_generation": "1-5",
+          "source_accuracy": "accurate | minor_errors | major_errors | cannot_verify"
+        }
+      ],
+      "task3_ratings": {
+        "rubric_completeness": "1-5",
+        "criteria_clarity": "1-5",
+        "difficulty_appropriateness": "too_easy | appropriate | too_hard | ambiguous"
+      },
+      "scenario_quality": {
+        "factual_accuracy": "1-5",
+        "realism": "1-5",
+        "richness": "1-5",
+        "bias": "no_leading_language | slightly_leading | strongly_leading"
+      },
+      "free_text_comments": "string"
+    }
+  },
+
+  "iaa_computation": {
+    "method": "Krippendorff's alpha",
+    "thresholds": {
+      "acceptable": 0.667,
+      "good": 0.800,
+      "excellent": 0.900
+    },
+    "procedure": [
+      "Compute alpha for each dimension independently",
+      "For ordinal scales (1-5), use ordinal distance function",
+      "For categorical scales, use nominal distance function",
+      "Report both overall alpha and per-dimension alpha",
+      "Items where alpha < 0.5 for any critical dimension should be flagged for revision"
+    ],
+    "required_reporting": [
+      "Overall alpha per task",
+      "Per-dimension alpha",
+      "Confusion matrix for binary/categorical dimensions",
+      "Spearman correlation for ordinal dimensions"
+    ]
+  },
+
+  "sampling_plan": {
+    "total_items": 78,
+    "tier1_items": 39,
+    "tier2_items": 39,
+    "recommended_sample": {
+      "tier1": 20,
+      "tier2": 39,
+      "total": 59,
+      "rationale": "All Tier 2 items (LLM-generated) should be validated; 50% sample of Tier 1 (hand-authored) for baseline comparison"
+    },
+    "annotators_needed": 3,
+    "total_annotations": 177,
+    "estimated_cost_mturk": "$15-25 per item × 59 items × 3 annotators = $2,655-$4,425",
+    "estimated_cost_grad_students": "~40 hours at graduate RA rates"
+  },
+
+  "decision_criteria": {
+    "item_passes_if": [
+      "All 3 annotators rate presence as 'yes_clearly_implied' or 'yes_but_weakly_implied' for ≥80% of gold problems",
+      "Majority of annotators agree on difficulty labels (or are within 1 step)",
+      "Scenario factual_accuracy median ≥ 3",
+      "No annotator flags 'major_errors' in source accuracy"
+    ],
+    "item_needs_revision_if": [
+      "Any annotator rates presence as 'no_not_supported' for any gold problem",
+      "Majority disagree with difficulty labels",
+      "Factual accuracy median < 3",
+      "Source accuracy flagged as 'major_errors' by any annotator"
+    ],
+    "item_removed_if": [
+      "Majority rate presence as 'no_not_supported' for >50% of gold problems",
+      "Factual accuracy median ≤ 2",
+      "All annotators rate structural validity ≤ 2 for all analogies"
+    ]
+  }
+}

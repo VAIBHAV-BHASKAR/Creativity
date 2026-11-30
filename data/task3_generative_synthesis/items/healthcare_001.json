@@ -1,0 +1,65 @@
+{
+  "item_id": "healthcare_001_synth",
+  "problem_id": "healthcare_001",
+  "problem_statement": "Hospital emergency departments face a persistent throughput crisis driven by 'boarding' — admitted patients who remain in ED treatment bays for hours waiting for inpatient beds. When inpatient occupancy exceeds approximately 85%, boarding times increase nonlinearly, consuming ED capacity and creating cascading delays. Each boarding patient blocks a treatment bay, forcing new arrivals into hallway gurneys, increasing left-without-being-seen rates, and compelling ED nurses to simultaneously manage acute emergency patients and stable inpatients requiring different care protocols.",
+  "gold_mapping": {
+    "analogy_id": "healthcare_001_a3",
+    "source_domain": "ecology",
+    "source_description": "In ecological niche theory, species with overlapping resource requirements compete for limited carrying capacity in a habitat. When the habitat approaches carrying capacity, interspecific competition intensifies, less-competitive species are displaced, and the system may undergo regime shifts. Ecological niche partitioning — where species evolve to specialize in different resource subsets — reduces competition and allows more total species to coexist within the same habitat.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "The nonlinear relationship between population density relative to carrying capacity and the intensity of interspecific resource competition",
+        "target_element": "The nonlinear relationship between hospital occupancy rate relative to bed capacity and the severity of ED throughput degradation",
+        "relationship_type": "process_dynamic",
+        "explanation": "The mapped relation is not the capacity limit itself (which would be an attribute match) but the functional relationship between how close the system is to its limit and how severely entities compete for resources. In both systems, competition intensity escalates sharply and nonlinearly as the system approaches its bound."
+      },
+      {
+        "source_element": "Competitive exclusion: species with longer resource-holding times outcompete species with shorter tenure",
+        "target_element": "Boarding patients (long resource-holding time) excluding new ED patients (short intended tenure) from treatment bays",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In ecology, species that hold territories longer eventually dominate the habitat even if they arrive less frequently. Similarly, boarding patients with multi-hour stays dominate ED bays over acute patients with shorter treatment times."
+      },
+      {
+        "source_element": "Ecological niche partitioning: species evolving to specialize in different resource subsets to reduce competition",
+        "target_element": "Differentiating care spaces by patient type (ED bays, observation units, transition units) to reduce competition for the same resource pool",
+        "relationship_type": "structural_position",
+        "explanation": "Niche partitioning reduces interspecific competition by allowing species to specialize. Similarly, creating dedicated observation units or transition units partitions the habitat so that boarding patients and acute patients are not competing for the same bays."
+      },
+      {
+        "source_element": "Regime shifts when ecosystems cross critical density thresholds",
+        "target_element": "Nonlinear deterioration of ED performance when occupancy crosses critical thresholds (~85%)",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both systems exhibit threshold-dependent behavior where gradual changes in density produce sudden, nonlinear shifts in system dynamics."
+      }
+    ],
+    "documented_source": "Structural mapping grounded in the competitive exclusion principle (Gause, 1934; Hardin, 1960) applied to hospital bed competition. The niche partitioning concept maps to observation unit literature (Baugh et al., Annals of Emergency Medicine, 2012).",
+    "explanatory_power": "Reframes the boarding problem as a niche competition problem rather than a simple capacity problem. The key insight is that the solution is not just adding more bays (carrying capacity) but partitioning the habitat so that entities with different resource-holding times do not compete for the same niche."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecology or niche partitioning in passing but does not use any specific ecological principle to derive the solution. The solution could have been generated without the analogy — it is a generic ED improvement suggestion (e.g., 'hire more staff' or 'build more beds').",
+      "score_3": "The response uses the niche partitioning concept to motivate creating separate patient categories or care spaces, but the mapping is loose — the response does not exploit specific structural features like competitive exclusion dynamics, carrying capacity thresholds, or the relationship between resource-holding time and competitive dominance.",
+      "score_5": "The response explicitly leverages multiple elements of the ecological mapping: it designs patient flow pathways based on resource-holding time differences (competitive exclusion), identifies the critical occupancy threshold where regime shifts occur and designs interventions triggered at that threshold, and proposes niche differentiation (distinct care environments) that directly parallels ecological niche partitioning. The solution could not have been generated without the structural insight from ecology."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'create different zones for different patients' without specifying what the zones are, how patients are assigned, what staffing model each requires, or how the transition between zones works.",
+      "score_3": "The response specifies some concrete elements (e.g., names specific unit types, proposes criteria for patient assignment) but leaves important operational details unaddressed (staffing ratios, physical location, transition protocols, capacity allocation across niches).",
+      "score_5": "The response provides a detailed, implementable proposal including: specific patient categories and assignment criteria based on resource-holding time, physical layout or bed allocation ratios, staffing models for each niche, transition protocols between niches, and threshold-based activation triggers. A hospital administrator could evaluate feasibility from the description."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard, well-known ED interventions (observation units, fast-track areas, discharge lounges) without the ecological framing adding any new insight or design principle beyond what is already practiced.",
+      "score_3": "The response uses the ecological framing to propose an intervention structure that goes beyond standard practice in at least one dimension — for example, designing niche allocation based on resource-holding time distributions rather than acuity levels, or proposing threshold-triggered regime changes in bed allocation policy.",
+      "score_5": "The response proposes a genuinely novel intervention design that a practitioner would recognize as non-obvious. For example: a dynamic niche allocation system that shifts the proportion of beds assigned to each patient type based on real-time occupancy (analogous to ecological succession under changing conditions), or a competitive exclusion prevention mechanism that automatically triggers when boarding patients begin displacing acute patients."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires unrealistic changes (e.g., complete hospital redesign, doubling of staff, technology that does not exist) or ignores critical constraints (regulatory requirements, nurse scope of practice, physical layout limitations).",
+      "score_3": "The proposal is conceptually feasible but would require significant investment or organizational change. It acknowledges some constraints but may not fully address regulatory, staffing, or implementation challenges.",
+      "score_5": "The proposal is realistic and could be piloted within existing hospital infrastructure. It accounts for practical constraints (available space, staffing models, regulatory requirements) and suggests a phased implementation approach. A hospital operations director would consider it a plausible pilot project."
+    }
+  ]
+}

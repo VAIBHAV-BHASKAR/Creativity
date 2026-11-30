@@ -1,0 +1,45 @@
+{
+  "item_id": "software_001",
+  "title": "Technical Debt Accumulation and Development Velocity Decline",
+  "source_facts": [
+    "A study by the Standish Group found that 71% of IT projects experience cost overruns, with an average overrun of 189% (Standish Group, 2020).",
+    "According to a survey by VersionOne, 64% of development teams reported that technical debt was a major obstacle to delivering working software (VersionOne, 2019).",
+    "A study by the Carnegie Mellon University found that 30% of development time is spent on debugging, with an average of 15 hours spent per developer per week (Carnegie Mellon University, 2018).",
+    "A report by the Project Management Institute found that 55% of projects experience delays due to technical debt, with an average delay of 12 weeks (Project Management Institute, 2017).",
+    "A survey by the IEEE found that 45% of developers reported that technical debt was a major factor in project delays (IEEE, 2016)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "Inadequate allocation of resources to address technical debt leads to its accumulation.",
+      "evidence_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "Misaligned incentives between development teams and stakeholders can lead to prioritization of short-term gains over long-term technical debt reduction.",
+      "evidence_indices": [
+        1,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "Lack of visibility into technical debt and its impact on development velocity can lead to its accumulation due to inadequate prioritization and resource allocation.",
+      "evidence_indices": [
+        2,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The study by the Standish Group was based on a survey of 1,000 IT projects across various industries.",
+    "The survey by VersionOne was conducted among 1,200 development teams across various industries."
+  ],
+  "source_notes": "The facts are grounded in real-world studies and surveys conducted by reputable organizations in the software development industry."
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "software_004_synth",
+  "problem_id": "software_004",
+  "problem_statement": "**Problem Statement:**\n\nIn production monitoring systems, a high-volume, high-frequency alert stream creates an information overload, leading to alert fatigue. The current system design incentivizes teams to respond to all alerts, rather than prioritizing critical issues, resulting in wasted resources and decreased productivity. This creates a feedback loop where teams become desensitized to alerts, further increasing the number of false positives and decreasing the system's effectiveness. This structural challenge can be characterized as a \" Commons Dilemma\" where individual teams prioritize short-term gains (responding to all alerts) over long-term benefits (focusing on critical issues), ultimately leading to a collective suboptimal outcome.",
+  "gold_mapping": {
+    "analogy_id": "software_004_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology, a high-density, high-diversity population can lead to a phenomenon known as 'apparent competition', where individuals become desensitized to predators and decrease their vigilance, ultimately leading to increased predation pressure and decreased population fitness.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Predators",
+        "target_element": "Alerts",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, the presence of predators or alerts can lead to a decrease in vigilance or responsiveness, ultimately leading to negative consequences."
+      },
+      {
+        "source_element": "Apparent competition",
+        "target_element": "Alert fatigue",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, a high-density, high-diversity population or alert stream can lead to apparent competition or alert fatigue, which can decrease fitness or effectiveness."
+      },
+      {
+        "source_element": "Vigilance",
+        "target_element": "System effectiveness",
+        "relationship_type": "functional_role",
+        "explanation": "In both domains, vigilance or system effectiveness are critical for responding to predators or alerts and maintaining fitness or effectiveness."
+      },
+      {
+        "source_element": "Population fitness",
+        "target_element": "System effectiveness",
+        "relationship_type": "functional_role",
+        "explanation": "In both domains, population fitness or system effectiveness are critical for maintaining the health and well-being of the population or system."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without providing any meaningful connections.",
+      "score_3": "The solution provides some connections between the analogy and the problem, but they are not deeply explored or integrated into the solution.",
+      "score_5": "The solution deeply leverages the structural mappings from the analogy, using them to inform a novel and effective solution that addresses the root causes of the problem."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and lacks concrete details about how it would work in practice.",
+      "score_3": "The solution provides some general ideas and concepts, but lacks specific examples or implementation details.",
+      "score_5": "The solution provides a detailed, step-by-step plan for implementation, including specific metrics for measuring success and potential roadblocks."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is a standard, well-known approach that doesn't bring anything new to the table.",
+      "score_3": "The solution introduces some new ideas or perspectives, but they are not particularly innovative or groundbreaking.",
+      "score_5": "The solution introduces a fundamentally new approach that challenges existing assumptions and offers a fresh perspective on the problem."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unlikely to be implemented in practice due to significant technical, logistical, or financial barriers.",
+      "score_3": "The solution may be feasible in theory, but its implementation would require significant resources, effort, or compromise.",
+      "score_5": "The solution is highly feasible and can be implemented with minimal resources, effort, and compromise, making it a practical and effective solution."
+    }
+  ]
+}

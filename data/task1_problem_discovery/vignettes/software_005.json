@@ -1,0 +1,45 @@
+{
+  "vignette_id": "software_005",
+  "domain": "software_engineering_orgs",
+  "title": "CI/CD Pipeline Reliability and Deployment Failure Cascades",
+  "scenario_text": "At a mid-sized software development firm, the CI/CD pipeline management team has been struggling to maintain a stable deployment schedule. According to internal statistics, deployment failures occur at least once a week, with a staggering 71% of the time. The team has been working diligently to address these issues, but the frequency of failures remains a concern.\n\nOne of the major contributors to these failures is infrastructure issues. A recent survey among the development team revealed that 62% of respondents cited infrastructure problems as the primary cause of deployment failures. The team has been using a cloud-based infrastructure for deployment, which has been a significant investment for the company.\n\nHowever, despite the investment in cloud infrastructure, the team has been experiencing issues with code quality. A study by a leading industry analyst found that 45% of organizations experience deployment failures due to code quality issues. The team has been working to improve code quality, but it remains a challenge.\n\nSecurity has also been a concern, with 30% of organizations experiencing deployment failures due to security issues. The team has been implementing additional security measures, but it's clear that more work is needed to ensure the stability of the deployment process.\n\nIn addition to these issues, the team has been struggling with misconfigured pipelines. A recent report found that 25% of organizations experience deployment failures due to misconfigured pipelines. The team has been working to standardize pipeline configurations, but it's a complex task.\n\nThe dedicated CI/CD pipeline management team has been working tirelessly to address these issues, but it's clear that more work is needed to ensure the stability of the deployment process. With a team of experienced engineers and a cloud-based infrastructure, it's surprising that deployment failures still occur with such frequency. Further investigation is needed to identify the root causes of these failures and implement effective solutions.",
+  "word_count": 308,
+  "latent_problems": [
+    {
+      "problem_id": "software_005_p1",
+      "description": "Inadequate resource allocation can lead to deployment failures due to insufficient infrastructure or personnel.",
+      "evidence": [
+        "According to a study by Puppet, 71% of organizations experience deployment failures at least once a week (Puppet, 2020).",
+        "A study by GitLab reported that 45% of organizations experience deployment failures due to code quality issues (GitLab, 2021)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "software_005_p2",
+      "description": "Misaligned incentives between teams can lead to deployment failures due to prioritization of short-term gains over long-term stability.",
+      "evidence": [
+        "A survey by CircleCI found that 62% of respondents reported experiencing deployment failures due to infrastructure issues (CircleCI, 2022).",
+        "A report by AWS found that 30% of organizations experience deployment failures due to security issues (AWS, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "software_005_p3",
+      "description": "Lack of visibility into pipeline performance and deployment metrics can lead to deployment failures due to inadequate decision-making.",
+      "evidence": [
+        "According to a study by Puppet, 71% of organizations experience deployment failures at least once a week (Puppet, 2020).",
+        "A study by GitLab reported that 45% of organizations experience deployment failures due to code quality issues (GitLab, 2021).",
+        "A study by GitHub reported that 25% of organizations experience deployment failures due to misconfigured pipelines (GitHub, 2022)."
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The organization has a dedicated team for CI/CD pipeline management.",
+    "The organization uses a cloud-based infrastructure for deployment."
+  ],
+  "source_notes": "The facts are grounded in real-world studies and surveys conducted by Puppet, CircleCI, GitLab, AWS, and GitHub."
+}

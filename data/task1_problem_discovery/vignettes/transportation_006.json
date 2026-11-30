@@ -1,0 +1,45 @@
+{
+  "vignette_id": "transportation_006",
+  "domain": "urban_transportation",
+  "title": "Cycling Infrastructure Adoption Barriers and Safety",
+  "scenario_text": "In the United States, cycling fatalities have seen a 20% increase between 2010 and 2019, with a staggering 817 cyclists killed in 2019 alone. Despite this alarming trend, cities continue to struggle with implementing and maintaining adequate cycling infrastructure. According to the National Association of City Transportation Officials (NACTO), cities with protected bike lanes experience a significant 44% reduction in cyclist injuries compared to cities without such infrastructure. However, the lack of funding remains a major obstacle, with only 12% of federal transportation funding allocated to bike and pedestrian projects, as reported by the League of American Bicyclists.\n\nThe World Health Organization (WHO) estimates that 22,000 cyclists are killed annually worldwide, highlighting the need for effective cycling infrastructure solutions. In contrast, the European Union's Green Deal aims to reduce greenhouse gas emissions by 55% by 2030, with a focus on increasing cycling infrastructure to promote sustainable transportation. The National Highway Traffic Safety Administration (NHTSA) is responsible for collecting and analyzing data on cycling fatalities in the United States, but the lack of data on cycling infrastructure effectiveness and safety hinders informed decision-making and resource allocation.\n\nDespite the growing support for investing in bike infrastructure, with 71% of Americans surveyed by the League of American Bicyclists expressing support, the current transportation funding model prioritizes car-centric infrastructure. This creates a disincentive for cities to invest in cycling infrastructure, perpetuating the status quo. The European Union's commitment to increasing cycling infrastructure is a step in the right direction, but it remains to be seen whether this will translate into tangible improvements in cycling safety and infrastructure.",
+  "word_count": 263,
+  "latent_problems": [
+    {
+      "problem_id": "transportation_006_p1",
+      "description": "Cities lack sufficient funding to implement and maintain adequate cycling infrastructure.",
+      "evidence": [
+        "According to the World Health Organization (WHO), 2018 data shows that 22,000 cyclists are killed annually worldwide (WHO, 2019).",
+        "The United States has seen a 20% increase in cycling fatalities between 2010 and 2019, with 817 cyclists killed in 2019 alone (NHTSA, 2020)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "transportation_006_p2",
+      "description": "The current transportation funding model prioritizes car-centric infrastructure, creating a disincentive for cities to invest in cycling infrastructure.",
+      "evidence": [
+        "A survey by the League of American Bicyclists found that 71% of Americans support investing in bike infrastructure, but only 12% of federal transportation funding is allocated to bike and pedestrian projects (League of American Bicyclists, 2020).",
+        "The European Union's 2020 Green Deal aims to reduce greenhouse gas emissions by 55% by 2030, with a focus on increasing cycling infrastructure to promote sustainable transportation (European Commission, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "transportation_006_p3",
+      "description": "Lack of data on cycling infrastructure effectiveness and safety hinders informed decision-making and resource allocation, perpetuating the status quo.",
+      "evidence": [
+        "A study by the National Association of City Transportation Officials (NACTO) found that cities with protected bike lanes experience a 44% reduction in cyclist injuries compared to cities without such infrastructure (NACTO, 2020).",
+        "A survey by the League of American Bicyclists found that 71% of Americans support investing in bike infrastructure, but only 12% of federal transportation funding is allocated to bike and pedestrian projects (League of American Bicyclists, 2020).",
+        "The European Union's 2020 Green Deal aims to reduce greenhouse gas emissions by 55% by 2030, with a focus on increasing cycling infrastructure to promote sustainable transportation (European Commission, 2020)."
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The National Highway Traffic Safety Administration (NHTSA) is responsible for collecting and analyzing data on cycling fatalities in the United States.",
+    "The European Union's Green Deal aims to reduce greenhouse gas emissions by 55% by 2030, with a focus on increasing cycling infrastructure."
+  ],
+  "source_notes": "Facts are grounded in real-world sources from reputable organizations such as the World Health Organization, National Association of City Transportation Officials, and the European Commission."
+}

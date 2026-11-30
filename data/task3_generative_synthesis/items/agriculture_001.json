@@ -1,0 +1,59 @@
+{
+  "item_id": "agriculture_001_synth",
+  "problem_id": "agriculture_001",
+  "problem_statement": "The Ogallala Aquifer provides 30% of US irrigation groundwater across eight states, but pumping rates exceed recharge by 10-100x, depleting storage by 30% in heavily pumped areas and reducing well yields in western Kansas from over 1,000 to under 200 gallons per minute. Three different groundwater rights regimes create a tragedy of the commons across the shared aquifer, while declining well yields trigger farm consolidation that accelerates rather than conserves extraction.",
+  "gold_mapping": {
+    "analogy_id": "agriculture_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Predator-prey overshoot dynamics and population collapse in island ecosystems. When a consumer population overshoots its resource base's carrying capacity (as with the St. Matthew Island reindeer that grew from 29 to 6,000 then crashed to 42), the resource is degraded during the overshoot period, making the eventual collapse worse than natural equilibrium would have been. Consolidation during decline concentrates consumption among fewer, larger individuals without reducing total extraction pressure.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Consumer population growing by consuming a slowly regenerating resource at rates 10-100x regeneration",
+        "target_element": "Agricultural extraction pumping aquifer at rates 10-100x the 0.5-1 inch/year recharge rate",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are resource extraction systems where the consumer-to-resource ratio is fundamentally unsustainable, with the resource's extremely slow regeneration meaning any consumption above regeneration draws down the stock irreversibly."
+      },
+      {
+        "source_element": "Overshoot phase where the resource stock masks depletion until collapse threshold is reached",
+        "target_element": "Agricultural expansion phase where aquifer storage masks depletion until well yields collapse",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both exhibit characteristic overshoot where the stock resource creates a time lag between unsustainable extraction onset and visible consequences."
+      },
+      {
+        "source_element": "Competitive exclusion during decline: dominant individuals consume disproportionately while weaker competitors are excluded, concentrating consumption without reducing total extraction",
+        "target_element": "Farm consolidation where remaining large operations intensify pumping as smaller farms exit, concentrating extraction without reducing total water use",
+        "relationship_type": "functional_role",
+        "explanation": "Both demonstrate that resource scarcity triggers consolidation rather than conservation, as competitive exclusion concentrates the remaining resource among fewer, larger consumers."
+      }
+    ],
+    "documented_source": "St. Matthew Island reindeer from Klein (1968, Journal of Wildlife Management). Overshoot dynamics from Scheffer et al. (2001, Nature). Consumer-resource theory from May (1974, Science). Island dynamics from Caughley (1970, Ecology).",
+    "explanatory_power": "Reframes Ogallala depletion as predator-prey overshoot: the agricultural economy has overshot its resource base, the slow recharge means collapse is inevitable, and consolidation accelerates rather than prevents the crash."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecology or population dynamics in passing but proposes generic water conservation measures (drip irrigation, water pricing) without deriving the solution from overshoot dynamics — specifically the stock-vs-flow distinction, the consolidation-acceleration mechanism, and the threshold-collapse prediction.",
+      "score_3": "The response uses the overshoot model to argue that current extraction rates will produce collapse and that consolidation is counterproductive, but does not design specific mechanisms exploiting the model's features — such as distinguishing stock depletion from flow depletion, designing consolidation rules that reduce rather than maintain total extraction, or identifying the collapse threshold (the well-yield level below which agriculture becomes unviable).",
+      "score_5": "The response designs a water governance system derived from overshoot dynamics: it distinguishes between stock management (total aquifer volume) and flow management (annual extraction limits), includes mechanisms to prevent consolidation-driven extraction acceleration (e.g., requiring that acquired water rights be partially retired rather than fully transferred), and identifies the collapse threshold for the Ogallala (the well yield below which irrigation is uneconomical) to set extraction targets that prevent crossing it. The solution could not have been generated without the overshoot framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'reduce pumping' or 'manage the commons' without specifying what extraction limits, what governance mechanisms, what crop transition pathways, or what timeline would implement the overshoot-derived principles across eight states.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular extraction rate targets, specific crop transitions from corn to sorghum, water market designs) but leaves key implementation details unaddressed — such as how to coordinate across three different state rights regimes, what the specific collapse threshold is, or how to compensate farmers whose extraction rights are curtailed.",
+      "score_5": "The response provides a detailed governance design including: specific annual extraction targets calibrated to keep the aquifer above collapse threshold (referencing the 200 gal/min minimum yield), mechanisms to address jurisdictional fragmentation (interstate compact design, federal incentive structure), crop transition pathways with specific economic analysis (corn vs. sorghum revenue at different water availability levels), and a 25-50 year implementation timeline matching the depletion forecast. A Kansas water commissioner could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known water management interventions (water pricing, irrigation efficiency, conservation easements) without the overshoot framework adding any new principle beyond 'use less water.'",
+      "score_3": "The response uses the overshoot framework to propose at least one governance feature that goes beyond standard water management — for example, a consolidation-retirement rule requiring that some fraction of acquired water rights be permanently retired when farms are consolidated, directly addressing the consolidation-acceleration mechanism.",
+      "score_5": "The response proposes a genuinely novel water governance principle derived from overshoot dynamics that a water policy specialist would recognize as non-obvious. For example: a 'carrying capacity budget' that sets total aquifer extraction as a function of stock level rather than annual recharge (the ecological insight that carrying capacity depends on stock, not flow), or an 'anti-competitive-exclusion' mechanism that prevents consolidation from accelerating extraction by requiring proportional extraction reduction as the number of users decreases."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of US water law (state sovereignty over groundwater, prior appropriation doctrine, rule of capture in Texas, political resistance to interstate compacts) or requires constitutional-level changes to water rights doctrine.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (state sovereignty, existing water rights, political resistance from Texas) but may require optimistic assumptions about interstate cooperation or federal authority over state groundwater.",
+      "score_5": "The proposal works within realistic constraints of US water law: uses existing federal incentive mechanisms (farm bill conservation programs, CRP), proposes voluntary interstate frameworks with federal financial incentives rather than mandated compacts, addresses Texas's rule of capture through economic instruments rather than regulatory override, and phases implementation over the 25-50 year depletion timeline. A USDA water policy official could realistically consider piloting it."
+    }
+  ]
+}

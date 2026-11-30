@@ -1,0 +1,46 @@
+{
+  "item_id": "education_006",
+  "title": "Special Education Resource Allocation and Identification Bias",
+  "source_facts": [
+    "A 2020 study by the National Center for Education Statistics found that 12.6% of public school students in the United States received special education services (NCES, 2020).",
+    "According to the U.S. Department of Education, in 2019, 62% of special education students were identified as having a disability in the learning disability category (USDE, 2019).",
+    "A 2018 report by the Government Accountability Office found that 75% of special education students were placed in general education classrooms for at least 80% of the school day (GAO, 2018).",
+    "The Individuals with Disabilities Education Act (IDEA) requires that 95% of students with disabilities be served in the least restrictive environment (IDEA, 2004).",
+    "A 2015 study published in the Journal of Special Education found that students from low-income backgrounds were 2.5 times more likely to be identified as having a disability than their peers from higher-income backgrounds (Losen & Orfield, 2015)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The allocation of special education resources may not match the needs of students with disabilities, leading to inadequate support.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The incentives for teachers and administrators may not align with the needs of students with disabilities, leading to inconsistent support.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "identification_bias",
+      "description": "The identification of students with disabilities may be influenced by biases, such as socioeconomic status, leading to unequal access to special education services.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The Individuals with Disabilities Education Act (IDEA) was reauthorized in 2004.",
+    "The No Child Left Behind Act of 2001 required states to develop accountability systems for special education students."
+  ],
+  "source_notes": "The facts are grounded in real-world sources, including government reports, academic studies, and federal legislation."
+}

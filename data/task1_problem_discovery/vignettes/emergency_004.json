@@ -1,0 +1,45 @@
+{
+  "vignette_id": "emergency_004",
+  "domain": "emergency_disaster_response",
+  "title": "2010 Haiti Earthquake: International Humanitarian Coordination Collapse",
+  "scenario_text": "On January 12, 2010, a magnitude 7.0 earthquake struck Haiti approximately 25 kilometers southwest of Port-au-Prince, killing an estimated 220,000 people and displacing 1.5 million. The disaster attracted one of the largest international humanitarian responses in history, with over 12,000 non-governmental organizations eventually registering to operate in the country, earning Haiti the designation as the 'Republic of NGOs.'\n\nThe humanitarian response encountered immediate logistical bottlenecks. The Port-au-Prince airport had a single runway that could accommodate only approximately 140 flights per day under normal operations, and post-earthquake damage reduced capacity further. The US Air Force assumed air traffic control and prioritized military flights, turning away chartered planes carrying medical supplies from Doctors Without Borders on at least five occasions during the first week. The port was severely damaged, with the main wharf collapsing entirely, and road access from the Dominican Republic was limited to a single major highway that became congested with aid convoys.\n\nWith no functioning Haitian government ministry to coordinate the response, the United Nations Office for the Coordination of Humanitarian Affairs activated the cluster system, assigning lead agencies to sectors such as shelter, health, and water. However, the cluster system had no authority to compel participation or direct resources, and many large NGOs operated independently based on their own assessments rather than cluster priorities. Funding flowed disproportionately toward organizations with the strongest media presence and fundraising capacity rather than toward those operating in the most underserved areas. Within six months, approximately $3.5 billion had been pledged in international aid, but an estimated 40% was spent on coordination costs, expatriate staff, and imported goods rather than reaching Haitian communities directly.",
+  "word_count": 275,
+  "latent_problems": [
+    {
+      "problem_id": "emergency_004_p1",
+      "description": "Over 12,000 NGOs operated in Haiti without a centralized authority to coordinate them. The UN cluster system had no power to compel participation or direct resources, meaning each organization made independent decisions about where to work and what to provide. The result was duplication of services in visible, accessible areas and neglect of harder-to-reach communities.",
+      "evidence": [
+        "over 12,000 non-governmental organizations eventually registering to operate in the country",
+        "the cluster system had no authority to compel participation or direct resources, and many large NGOs operated independently based on their own assessments rather than cluster priorities"
+      ],
+      "difficulty": "obvious",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "emergency_004_p2",
+      "description": "Funding flowed to organizations with the strongest media presence and fundraising capacity rather than to those operating in the most underserved areas. Approximately 40% of aid was spent on coordination costs, expatriate staff, and imported goods rather than reaching Haitian communities. The incentive structure rewarded visibility and donation volume, not impact or need — organizations that attracted more media coverage received more donations, regardless of whether they were serving the hardest-hit populations.",
+      "evidence": [
+        "Funding flowed disproportionately toward organizations with the strongest media presence and fundraising capacity rather than toward those operating in the most underserved areas",
+        "approximately $3.5 billion had been pledged in international aid, but an estimated 40% was spent on coordination costs, expatriate staff, and imported goods rather than reaching Haitian communities directly"
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "emergency_004_p3",
+      "description": "All sea, air, and overland access to Haiti funneled through severe bottlenecks: a single airport runway with reduced capacity, a collapsed main port wharf, and a single highway from the Dominican Republic. The US military's prioritization of military flights over medical supply flights meant that the bottleneck allocation decisions were made by an entity (US Air Force) whose priorities did not align with the humanitarian agencies whose supplies were being turned away.",
+      "evidence": [
+        "The Port-au-Prince airport had a single runway that could accommodate only approximately 140 flights per day under normal operations, and post-earthquake damage reduced capacity further",
+        "The US Air Force assumed air traffic control and prioritized military flights, turning away chartered planes carrying medical supplies from Doctors Without Borders on at least five occasions during the first week",
+        "The port was severely damaged, with the main wharf collapsing entirely, and road access from the Dominican Republic was limited to a single major highway that became congested with aid convoys"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "A magnitude 7.0 earthquake struck 25 kilometers southwest of Port-au-Prince — a geophysical event descriptor",
+    "Haiti earned the designation as the 'Republic of NGOs' — a characterization, not a structural problem"
+  ],
+  "source_notes": "Grounded in Katz (2013, 'The Big Truck That Went By: How the World Came to Save Haiti and Left Behind a Disaster', Palgrave Macmillan). Logistics bottleneck from Kovacs & Spens (2011, 'Humanitarian Logistics and Supply Chain Management', International Journal of Physical Distribution & Logistics Management). Cluster system limitations from Stumpenhorst et al. (2011, 'Cluster Approach to Complex Emergencies', Journal of Humanitarian Logistics and Supply Chain Management). Funding distribution from Ramachandran & Walz (2015, 'Haiti: Where Has All the Money Gone?', Center for Global Development)."
+}

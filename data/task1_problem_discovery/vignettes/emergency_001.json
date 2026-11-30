@@ -1,0 +1,45 @@
+{
+  "vignette_id": "emergency_001",
+  "domain": "emergency_disaster_response",
+  "title": "Hurricane Katrina 2005: Superdome Evacuation and Multi-Agency Coordination Collapse",
+  "scenario_text": "When Hurricane Katrina made landfall near New Orleans on August 29, 2005, the city's emergency plan designated the Louisiana Superdome as the shelter of last resort for residents who could not evacuate. Approximately 26,000 people gathered in the Superdome before the storm, but the facility had been provisioned with food and water for only 15,000 people for three days. When the levees failed and 80% of the city flooded, the Superdome population swelled to over 30,000 as stranded residents were brought in by rescue teams, while conditions inside deteriorated rapidly due to loss of electrical power, failed plumbing, and overwhelmed medical capacity.\n\nThe federal response was delayed by a jurisdictional gap between state and federal authority. Under the Stafford Act, the federal government cannot deploy resources without a formal request from the state governor, but Louisiana Governor Kathleen Blanco's emergency declaration on August 26 did not specifically request federal military assistance. FEMA Director Michael Brown did not arrive in the disaster zone until two days after landfall, and the first significant federal supply convoy did not reach the Superdome until September 2, four days after the hurricane struck. Meanwhile, the US Coast Guard independently rescued over 33,000 people during the first week because its search-and-rescue authority did not require the same state-federal authorization chain.\n\nThe evacuation of the Superdome itself took three additional days once buses finally arrived, in part because there was no unified manifest or tracking system for evacuees. Families were separated across shelters in Texas, Arkansas, and Tennessee with no centralized registry. The National Guard, FEMA, the Red Cross, the city of New Orleans, and the state of Louisiana operated under separate command structures with incompatible communication systems, and no single entity had authority to direct the overall response.",
+  "word_count": 285,
+  "latent_problems": [
+    {
+      "problem_id": "emergency_001_p1",
+      "description": "Five separate organizations (National Guard, FEMA, Red Cross, city, state) operated under separate command structures with incompatible communication systems and no unified authority, meaning each agency optimized its own operations without visibility into what others were doing or needed.",
+      "evidence": [
+        "The National Guard, FEMA, the Red Cross, the city of New Orleans, and the state of Louisiana operated under separate command structures with incompatible communication systems, and no single entity had authority to direct the overall response"
+      ],
+      "difficulty": "obvious",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "emergency_001_p2",
+      "description": "The Stafford Act created a temporal bottleneck: the federal government could not deploy resources without a formal state request, but the state's emergency declaration did not specifically request federal military assistance. The authorization chain introduced a multi-day delay between disaster onset and federal resource arrival, during which conditions at the Superdome deteriorated from manageable to catastrophic. The Coast Guard bypassed this bottleneck because its search-and-rescue authority operated outside the Stafford Act framework.",
+      "evidence": [
+        "Under the Stafford Act, the federal government cannot deploy resources without a formal request from the state governor, but Louisiana Governor Kathleen Blanco's emergency declaration on August 26 did not specifically request federal military assistance",
+        "the first significant federal supply convoy did not reach the Superdome until September 2, four days after the hurricane struck",
+        "the US Coast Guard independently rescued over 33,000 people during the first week because its search-and-rescue authority did not require the same state-federal authorization chain"
+      ],
+      "difficulty": "moderate",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "emergency_001_p3",
+      "description": "No centralized tracking system existed for evacuees: families were separated across shelters in multiple states without a registry linking them. Responders at the Superdome could not determine how many people were inside, what medical conditions they had, or who had already been evacuated — the lack of a unified manifest meant that no decision-maker had the information needed to allocate buses, medical resources, or shelter capacity efficiently.",
+      "evidence": [
+        "there was no unified manifest or tracking system for evacuees",
+        "Families were separated across shelters in Texas, Arkansas, and Tennessee with no centralized registry",
+        "the facility had been provisioned with food and water for only 15,000 people for three days"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "Approximately 26,000 people gathered in the Superdome before the storm — a population metric",
+    "The US Coast Guard rescued over 33,000 people — a successful response statistic, not a structural problem"
+  ],
+  "source_notes": "Grounded in US House of Representatives Select Bipartisan Committee (2006, 'A Failure of Initiative: Final Report of the Select Bipartisan Committee to Investigate the Preparation for and Response to Hurricane Katrina'). Cooper & Block (2006, 'Disaster: Hurricane Katrina and the Failure of Homeland Security', Times Books). Brinkley (2006, 'The Great Deluge: Hurricane Katrina, New Orleans, and the Mississippi Gulf Coast', William Morrow). Coast Guard response from US Coast Guard After Action Report (2006)."
+}

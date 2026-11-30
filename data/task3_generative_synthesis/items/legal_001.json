@@ -1,0 +1,59 @@
+{
+  "item_id": "legal_001_synth",
+  "problem_id": "legal_001",
+  "problem_statement": "Kalief Browder spent 1,107 days at Rikers Island without trial after his family could not afford $3,000 bail. His case was adjourned 31 times — the prosecution bore no cost for each continuance while the defendant bore the full cost (continued detention). The Bronx had 44 judges handling 6,500 felony cases, public defenders carried 175 cases each (above the ABA maximum of 150), and defenders averaged 4.7 client interviews against a 9.2 minimum for adequate representation. Approximately 75% of Rikers inmates were pretrial detainees at $168,000 per person per year.",
+  "gold_mapping": {
+    "analogy_id": "legal_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Carrying capacity dynamics and density-dependent population stress. When a population exceeds the carrying capacity of its habitat, individuals experience increasing competition for resources, producing density-dependent stress: elevated cortisol, reduced reproductive success, and eventual population decline. The population overshoots carrying capacity before negative effects become severe enough to halt growth, due to a lag between density reaching threshold and onset of resource depletion. During overshoot, the most vulnerable individuals are disproportionately affected.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Population exceeding carrying capacity and each individual experiencing deteriorating conditions as density-dependent competition for finite resources intensifies, with the most vulnerable individuals — juveniles and low-status members — disproportionately displaced from resources",
+        "target_element": "Court caseload exceeding judicial capacity and each defendant experiencing deteriorating conditions (longer pretrial detention, fewer attorney interviews) as caseload pressure intensifies, with the most vulnerable defendants — those who cannot afford bail — disproportionately bearing the burden of the system's overcrowding",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are systems where exceeding the resource capacity threshold degrades outcomes for all entities in the system, but the degradation falls disproportionately on the most vulnerable. In ecology, low-status individuals are displaced from food sources; in the justice system, defendants who cannot afford bail are displaced from freedom."
+      },
+      {
+        "source_element": "Lag between population density exceeding carrying capacity and the onset of severe resource depletion, during which the population continues to grow even as conditions deteriorate because the feedback signal has not yet become strong enough to change behavior",
+        "target_element": "Lag between court caseloads exceeding judicial capacity and political action to increase judicial staffing, during which the backlog continues to grow because the feedback signal (defendant suffering) is not visible to the decision-makers who control judicial staffing levels",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate an overshoot dynamic where the system exceeds its capacity threshold before corrective feedback takes effect. The entities suffering from the overshoot are not the entities that control the inflow rate, creating a feedback delay that allows the overshoot to continue."
+      },
+      {
+        "source_element": "Density-dependent stress producing measurable physiological effects (elevated cortisol, reduced immune function) that serve as biomarkers of a population exceeding its carrying capacity before visible population decline occurs",
+        "target_element": "Caseload-dependent quality degradation producing measurable system effects (attorney interview rate declining from 9.2 to 4.7, plea bargain rate increasing) that serve as indicators of a court system exceeding its capacity before visible system failure occurs",
+        "relationship_type": "functional_role",
+        "explanation": "Both systems produce measurable stress indicators before the system visibly collapses. Elevated cortisol precedes population die-off, just as declining attorney interview rates precede wrongful convictions. The early indicators are available but are not the metrics the system managers monitor."
+      }
+    ],
+    "documented_source": "Krebs (2009, 'Ecology: The Experimental Analysis of Distribution and Abundance', Pearson). Catton (1982, 'Overshoot', University of Illinois Press). Creel et al. (2002, 'Snowmobile Activity and Glucocorticoid Stress Responses', Conservation Biology). Clutton-Brock et al. (1999, 'Selfish Sentinels in Cooperative Mammals', Science).",
+    "explanatory_power": "Reframes the pretrial detention crisis as a carrying capacity overshoot: both are systems where exceeding a resource threshold degrades outcomes disproportionately for the most vulnerable, the overshoot continues due to a feedback delay between suffering and corrective action, and early stress indicators are available but not monitored by the entities that control system capacity."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecology or carrying capacity in passing but proposes generic criminal justice reforms (hire more judges, raise public defender salaries, reform bail) without deriving the solution from carrying capacity dynamics — specifically the overshoot-lag mechanism, the vulnerability stratification, and the stress-indicator monitoring framework.",
+      "score_3": "The response uses the carrying capacity analogy to argue that the court system has exceeded its processing threshold and that vulnerable defendants bear disproportionate burden, but does not design specific mechanisms — such as 'carrying capacity indicators' that trigger automatic responses when caseload thresholds are crossed, or 'vulnerability stratification' protocols that prioritize resources toward defendants experiencing the greatest density-dependent harm.",
+      "score_5": "The response designs a criminal justice capacity management system derived from ecological carrying capacity principles: it includes 'density-dependent stress indicators' for courts (attorney interview rates, pretrial detention duration, plea-to-trial ratios) that are monitored as population-level health metrics analogous to cortisol levels, with automatic triggers when indicators cross defined thresholds, a 'vulnerability-weighted resource allocation' system that directs additional judicial and defense resources to defendant populations experiencing the greatest caseload-driven harm (analogous to ecological management directing resources to the most affected subpopulations during overshoot), and an 'overshoot prevention' mechanism that caps prosecution-initiated continuances by imposing a cost on the prosecution for each adjournment (analogous to internalizing density-dependent competition costs). The system could not have been generated without the ecological framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'monitor caseload stress' or 'protect vulnerable defendants' without specifying what indicators, what thresholds, what automatic responses, or what institutional mechanisms would implement the carrying-capacity-derived principles in a Bronx criminal court context.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., specific caseload thresholds, indicator metrics, vulnerability scoring criteria) but leaves key implementation details unaddressed — such as how to fund the automatic capacity expansion triggered by threshold crossing, how to overcome prosecutorial resistance to continuance costs, or how to implement vulnerability-weighted allocation within the existing Bronx court administrative structure.",
+      "score_5": "The response provides a detailed capacity management protocol including: specific stress indicators (attorney interview rate per case below 5.0 triggers Level 1 response; pretrial detention median exceeding 180 days triggers Level 2; plea-to-trial ratio exceeding 95% triggers Level 3), graduated automatic responses at each level (Level 1: mandatory case reassignment to reduce individual judge caseload; Level 2: emergency judicial appointment under existing NY Unified Court System authority; Level 3: automatic bail review for all detained defendants awaiting trial beyond 90 days), vulnerability scoring based on bail status, detention duration, and case complexity, and implementation through the existing NY Office of Court Administration data systems. A Bronx criminal court administrator could evaluate the protocol's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known criminal justice reforms (more judges, bail reform, speedy trial enforcement) without the ecological framework adding any principle beyond 'reduce the caseload.'",
+      "score_3": "The response uses the ecological framework to propose at least one justice system feature beyond standard approaches — for example, applying the 'density-dependent stress indicator' concept to courts, monitoring attorney interview rates as a population-health metric that detects system degradation before wrongful convictions occur, analogous to monitoring cortisol as a population-health metric that detects ecological degradation before population crash.",
+      "score_5": "The response proposes a genuinely novel criminal justice reform principle derived from carrying capacity dynamics that a court administrator would recognize as non-obvious. For example: a 'carrying capacity certification' for court jurisdictions (analogous to wildlife management carrying capacity assessments) that calculates the maximum caseload each court can sustain before quality indicators cross stress thresholds, and publishes this capacity alongside the actual caseload — making the overshoot visible as a quantified gap between capacity and demand, which creates political pressure for capacity expansion by converting invisible defendant suffering into a measurable system metric."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (judicial appointment processes requiring legislative action, prosecutorial independence from judicial caseload management, public defender office funding dependence on city budgets subject to competing priorities, and the political dynamics where criminal justice reform competes with other municipal funding needs).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (appointment processes, prosecutorial independence, funding competition) but may require optimistic assumptions about the speed of judicial staffing increases, about prosecutors' willingness to accept continuance costs, or about the availability of data infrastructure to monitor stress indicators in real time.",
+      "score_5": "The proposal works within realistic constraints: implements stress monitoring through existing NY Unified Court System case management data (no new data collection), uses the existing Chief Administrative Judge's authority to reassign cases and appoint acting judges for capacity management, funds emergency judicial capacity through the existing Indigent Legal Services fund (already appropriated), and phases implementation starting with the indicator monitoring (requiring no new authority) before the automatic responses (requiring administrative rule changes). A NY Office of Court Administration official could realistically pilot the monitoring component."
+    }
+  ]
+}

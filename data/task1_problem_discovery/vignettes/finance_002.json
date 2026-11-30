@@ -1,0 +1,46 @@
+{
+  "vignette_id": "finance_002",
+  "domain": "financial_regulation",
+  "title": "Basel III Risk-Weighted Capital Requirements and Shadow Banking Growth",
+  "scenario_text": "Following the 2010 implementation of Basel III, global banking regulators mandated significantly higher capital buffers. The minimum Common Equity Tier 1 ratio for banks rose from 2% to 4.5%, supplemented by a 2.5% conservation buffer. This policy successfully prompted banks to strengthen their balance sheets; average capital ratios across the global banking sector increased from 7.5% in 2009 to 12.7% by 2022, making individual institutions demonstrably safer.\n\nHowever, over the same period, the non-bank financial intermediation (NBFI) sector, often referred to as shadow banking, experienced explosive growth. From $62 trillion in 2008, the sector expanded to $218 trillion by 2022, now accounting for 49.2% of global financial assets. Activities that incurred high capital charges within regulated banks, such as leveraged loans, Collateralized Loan Obligations (CLOs), and certain derivatives, increasingly migrated to these less-regulated entities. For instance, the private credit market alone swelled from $700 billion in 2015 to $1.7 trillion in 2023.\n\nNBFI entities operate with less transparency and typically maintain lower liquidity buffers compared to regulated banks. Crucially, they lack direct access to central bank lender-of-last-resort facilities. This structural difference was starkly illustrated during the March 2020 \"dash for cash,\" when widespread asset sales by NBFI firms, seeking liquidity, necessitated over $6 trillion in central bank intervention to stabilize broader financial markets.",
+  "word_count": 213,
+  "latent_problems": [
+    {
+      "problem_id": "finance_002_p1",
+      "description": "Higher bank capital requirements made individual banks safer but pushed risky activities into a less-regulated shadow banking sector that grew from $62T to $218T — the risk migrated rather than being reduced.",
+      "evidence": [
+        "The minimum Common Equity Tier 1 ratio for banks rose from 2% to 4.5%, supplemented by a 2.5% conservation buffer",
+        "the non-bank financial intermediation (NBFI) sector, often referred to as shadow banking, experienced explosive growth. From $62 trillion in 2008, the sector expanded to $218 trillion by 2022, now accounting for 49.2% of global financial assets",
+        "Activities that incurred high capital charges within regulated banks, such as leveraged loans, Collateralized Loan Obligations (CLOs), and certain derivatives, increasingly migrated to these less-regulated entities"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "finance_002_p2",
+      "description": "Regulation creates a Goodhart's Law dynamic: the metric being optimized (bank capital ratios) improves, but the underlying risk (systemic leverage) moves outside the measurement boundary, making the system appear safer while total systemic risk may have increased.",
+      "evidence": [
+        "average capital ratios across the global banking sector increased from 7.5% in 2009 to 12.7% by 2022, making individual institutions demonstrably safer",
+        "the non-bank financial intermediation (NBFI) sector, often referred to as shadow banking, experienced explosive growth. From $62 trillion in 2008, the sector expanded to $218 trillion by 2022, now accounting for 49.2% of global financial assets",
+        "the private credit market alone swelled from $700 billion in 2015 to $1.7 trillion in 2023"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "finance_002_p3",
+      "description": "NBFI entities lack lender-of-last-resort access, theoretically making them market-disciplined. But the March 2020 episode showed that when NBFI entities are systemically important, central banks intervene anyway — creating implicit guarantees without the regulatory requirements that would justify them. This produces the worst outcome: risk-taking with implicit backstops but no prudential oversight.",
+      "evidence": [
+        "NBFI entities operate with less transparency and typically maintain lower liquidity buffers compared to regulated banks. Crucially, they lack direct access to central bank lender-of-last-resort facilities",
+        "widespread asset sales by NBFI firms, seeking liquidity, necessitated over $6 trillion in central bank intervention to stabilize broader financial markets"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "Banks increased capital ratios from 7.5% to 12.7% — this is the intended policy outcome, a success metric",
+    "Basel III was implemented in 2010 — a timeline fact"
+  ],
+  "source_notes": "Grounded in BIS Basel III framework documents, FSB Global Monitoring Report on Non-Bank Financial Intermediation (2023), and Pozsar et al. 'Shadow Banking', Federal Reserve Bank of New York Staff Reports, 2013. The Goodhart's Law framing is from Danielsson et al., 'Why Risk Is So Hard to Measure', CEPR Discussion Paper, 2016."
+}

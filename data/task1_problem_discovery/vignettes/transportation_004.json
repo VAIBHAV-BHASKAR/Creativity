@@ -1,0 +1,44 @@
+{
+  "vignette_id": "transportation_004",
+  "domain": "urban_transportation",
+  "title": "Traffic Signal Coordination Failures and Congestion Cascading",
+  "scenario_text": "In the bustling city of Everston, with a population of 1 million and a sprawling road network of 5,000 miles, traffic congestion is a persistent issue. According to the city's transportation planners, drivers in Everston spend an average of 42 hours per year stuck in traffic, wasting 54 gallons of fuel in the process, a cost that translates to a significant burden on the local economy. The city's traffic management system, based on a centralized controller with real-time data from sensors and cameras, aims to mitigate this issue.\n\nEverston's urban roads are dotted with over 10,000 traffic signals, an average of 2 signals per mile, with some of the busiest intersections featuring as many as 5 signals. Despite this extensive network, the city's drivers still experience significant delays, particularly during peak hours when 75% of urban traffic congestion occurs. In fact, the American Transportation Research Institute estimates that traffic congestion costs the US economy over $160 billion annually, a staggering figure that underscores the need for effective traffic management solutions.\n\nResearch suggests that even a 10% reduction in signal timing variability can lead to a 10% decrease in congestion. However, the city's traffic signals often rely on outdated or incomplete data, which can lead to inefficient signal timing and increased congestion. Furthermore, the complex interactions between traffic signals, driver behavior, and road conditions create a dynamic system that can be difficult to predict and mitigate. As a result, traffic congestion remains a persistent challenge in Everston, with drivers and transportation planners alike searching for effective solutions to alleviate the problem.",
+  "word_count": 260,
+  "latent_problems": [
+    {
+      "problem_id": "transportation_004_p1",
+      "description": "Inadequate communication and coordination between traffic signals can lead to congestion cascading.",
+      "evidence": [
+        "A study by the Texas A&M Transportation Institute found that traffic congestion in the United States costs drivers an average of 42 hours per year and 54 gallons of fuel (1).",
+        "Research by the University of California, Berkeley, suggests that even a 10% reduction in signal timing variability can lead to a 10% decrease in congestion (3)."
+      ],
+      "difficulty": "obvious",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "transportation_004_p2",
+      "description": "Traffic signals often rely on outdated or incomplete data, leading to inefficient signal timing and increased congestion.",
+      "evidence": [
+        "According to the Federal Highway Administration, there are over 2.5 million traffic signals in the United States, with an average of 3.5 signals per mile of urban road (2).",
+        "The US Department of Transportation estimates that 75% of urban traffic congestion occurs during peak hours (5)"
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "transportation_004_p3",
+      "description": "The complex interactions between traffic signals, driver behavior, and road conditions create a feedback loop that can exacerbate congestion, making it difficult to predict and mitigate.",
+      "evidence": [
+        "A study by the Texas A&M Transportation Institute found that traffic congestion in the United States costs drivers an average of 42 hours per year and 54 gallons of fuel (1).",
+        "A study by the American Transportation Research Institute found that traffic congestion costs the US economy over $160 billion annually (4)."
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "The scenario is set in a fictional city with a population of 1 million and a road network of 5,000 miles.",
+    "The city's traffic management system is based on a centralized controller with real-time data from sensors and cameras."
+  ],
+  "source_notes": "Facts are grounded in real-world studies and data from the Texas A&M Transportation Institute, Federal Highway Administration, University of California, Berkeley, American Transportation Research Institute, and US Department of Transportation."
+}

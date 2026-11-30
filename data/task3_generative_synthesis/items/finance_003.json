@@ -1,0 +1,65 @@
+{
+  "item_id": "finance_003_synth",
+  "problem_id": "finance_003",
+  "problem_statement": "The cryptocurrency market's reliance on stablecoins as its primary settlement layer (75% of all crypto trades, $7 trillion monthly volume) creates a concentrated infrastructure dependency operating in a regulatory vacuum. The May 2022 collapse of the algorithmic stablecoin UST demonstrated a reflexive death spiral: UST's peg-maintenance mechanism (minting and burning its sister token LUNA) became the destruction mechanism when confidence faltered, as redemptions crashed LUNA's price, which further eroded UST's backing, producing a self-reinforcing downward spiral that erased $40 billion in five days. The subsequent $10 billion in Tether (USDT) redemptions revealed a contagion dynamic: despite Tether's fundamentally different mechanism (reserve-backed rather than algorithmic), market participants treated all stablecoins as fungible, triggering runs on structurally sound instruments based on failures in structurally different ones.",
+  "gold_mapping": {
+    "analogy_id": "finance_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Coral reef bleaching cascades with mutualism breakdown and cross-reef-type contagion. Coral reef ecosystems depend on a mutualistic relationship between coral polyps and symbiotic zooxanthellae algae. Under thermal stress, this mutualism breaks down in a self-reinforcing spiral — stressed coral expels algae, losing its energy source, which further weakens the coral, causing more expulsion. Different reef types have structurally different resilience mechanisms: massive barrier reefs maintain stability through deep-water thermal buffering, while shallow fringing reefs depend on rapid recolonization. Mass bleaching events affecting fringing reefs trigger ecosystem-wide responses: herbivorous fish migrate away from all reef types indiscriminately, and grazer loss accelerates macroalgae overgrowth on barrier reefs that were not thermally stressed.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Coral-zooxanthellae mutualism breakdown under thermal stress (expulsion → energy loss → weakening → more expulsion)",
+        "target_element": "UST-LUNA algorithmic relationship breakdown under selling pressure (depegging → LUNA crash → backing erosion → further depegging)",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are self-reinforcing collapses of a mutualistic relationship where each partner's distress amplifies the other's. The relationship that provides stability under normal conditions becomes the destruction channel under stress."
+      },
+      {
+        "source_element": "Barrier reefs with deep-water thermal buffering (structural resilience independent of recolonization)",
+        "target_element": "Asset-backed stablecoins like Tether (reserve-based resilience independent of algorithmic mechanism)",
+        "relationship_type": "structural_position",
+        "explanation": "Both derive resilience from an inherent structural property rather than a dynamic biological/market process, making them immune to the specific failure mode that destroyed their counterpart."
+      },
+      {
+        "source_element": "Herbivorous fish migrating away from all reef types after detecting bleaching signals on fringing reefs",
+        "target_element": "Market participants redeeming from all stablecoins ($10B from Tether) after observing UST's collapse",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both are contagion events where mobile participants respond to a category-level distress signal by withdrawing from all instances, including those with structurally different and unaffected resilience mechanisms."
+      },
+      {
+        "source_element": "Macroalgae overgrowth on barrier reefs following grazer departure — secondary collapse from loss of maintenance function",
+        "target_element": "Crypto market liquidity crisis following broad stablecoin redemptions — secondary dysfunction from settlement layer withdrawal",
+        "relationship_type": "functional_role",
+        "explanation": "Both are secondary collapses where the withdrawal of a maintenance function damages systems that survived the primary stress. The contagion damage exceeds the direct damage in both cases."
+      }
+    ],
+    "documented_source": "Coral bleaching and mutualism breakdown from Hoegh-Guldberg (1999, 'Climate Change, Coral Bleaching and the Future of the World's Coral Reefs', Marine and Freshwater Research). Reef type differentiation from Bellwood et al. (2004, 'Confronting the Coral Reef Crisis', Nature). Herbivore-mediated cross-reef contagion from Hughes et al. (2007, 'Phase Shifts, Herbivory, and the Resilience of Coral Reefs to Climate Change', Current Biology). Macroalgae phase shifts from Mumby et al. (2007, 'Thresholds and the Resilience of Caribbean Coral Reefs', Nature).",
+    "explanatory_power": "Reframes the stablecoin crisis as a coral reef bleaching event: UST's collapse mirrors mutualism breakdown, while Tether's contagion mirrors barrier reef secondary collapse when grazers flee. The critical insight is that the most destructive consequence was the secondary contagion (grazer departure / broad redemptions), not the primary failure (fringing bleaching / UST death spiral), implying solutions must maintain ecosystem-wide confidence through visible differentiation between mechanism types."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions coral reefs or bleaching in passing but does not use any specific ecological principle to derive the solution. The solution could have been generated without the analogy — it is a generic suggestion to 'regulate stablecoins' or 'require reserves for algorithmic stablecoins'.",
+      "score_3": "The response uses the mutualism breakdown concept to explain UST's death spiral or the contagion concept to explain Tether's redemptions, but the mapping is loose — the response does not exploit specific structural features like the distinction between structural versus dynamic resilience mechanisms (barrier reef thermal mass vs. fringing reef recolonization), the secondary collapse through grazer departure (settlement layer withdrawal being more destructive than the primary failure), or the category-level versus mechanism-level signal distinction.",
+      "score_5": "The response explicitly leverages multiple elements of the reef ecology mapping: it designs a differentiation mechanism that makes stablecoin resilience architectures visible to market participants (preventing category-level contagion by distinguishing 'barrier reef' from 'fringing reef' stablecoins), addresses the secondary collapse problem by proposing mechanisms to maintain settlement participation even during individual stablecoin stress (preserving 'grazer populations'), and distinguishes between preventing primary failures (strengthening individual peg mechanisms) and preventing contagion (maintaining ecosystem-wide confidence). The solution could not have been generated without the structural insight from reef ecology."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'differentiate between stablecoin types' or 'improve transparency' without specifying what information to disclose, through what mechanism, to which participants, or how the differentiation would be enforced and maintained during stress conditions.",
+      "score_3": "The response specifies some concrete elements (e.g., proposes specific disclosure requirements for reserve composition versus algorithmic mechanism type, names regulatory categories for different stablecoin architectures) but leaves important operational details unaddressed (how to communicate differentiation credibly during a crisis when trust is low, how to prevent regulatory label gaming, settlement continuity mechanisms during individual stablecoin stress).",
+      "score_5": "The response provides a detailed, implementable proposal including: specific classification criteria distinguishing reserve-backed from algorithmic stablecoins (analogous to reef type identification), real-time reserve attestation or mechanism transparency requirements, a settlement continuity mechanism that maintains crypto market function even during individual stablecoin runs (analogous to preserving grazer populations through marine protected areas), and crisis communication protocols that prevent category-level panic from spreading to structurally unaffected stablecoin types. A crypto market regulator or stablecoin issuer could evaluate feasibility from the description."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard, well-known stablecoin policy recommendations (require full reserves, ban algorithmic stablecoins, impose bank-like regulation) without the reef ecology framing adding any new insight beyond what the FSB or SEC has already proposed.",
+      "score_3": "The response uses the reef ecology framing to propose a regulatory or market structure that goes beyond standard recommendations in at least one dimension — for example, designing a 'reef type labeling' system that communicates resilience architecture rather than just reserve adequacy, or proposing a 'grazer preservation' mechanism that maintains settlement layer function during stablecoin-specific stress.",
+      "score_5": "The response proposes a genuinely novel intervention that a crypto market expert would recognize as non-obvious. For example: a tiered stablecoin classification system where different resilience architectures carry different usage rights and disclosure obligations (analogous to reef-type-specific conservation protocols), combined with a 'settlement ecosystem maintenance' mechanism — such as an inter-stablecoin settlement backstop or automatic diversification requirement for settlement layer dependency — designed to prevent the secondary contagion (settlement disruption) that the reef ecology mapping identifies as more destructive than the primary failure."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires unrealistic changes (e.g., banning all algorithmic stablecoins globally, requiring government-issued stablecoins, full banking regulation for all crypto entities) or ignores critical constraints (cross-jurisdictional regulatory gaps, crypto market decentralization, DeFi protocol composability, resistance to regulation from crypto-native participants).",
+      "score_3": "The proposal is conceptually feasible but would require significant regulatory or market infrastructure change. It acknowledges some constraints (e.g., global regulatory coordination challenges, DeFi's permissionless nature, stablecoin issuer compliance incentives) but may not fully address implementation challenges.",
+      "score_5": "The proposal is realistic and could be piloted within existing or near-term regulatory and market frameworks. It accounts for practical constraints (SEC/CFTC jurisdictional ambiguity, offshore stablecoin issuers, DeFi protocol composability, the need for voluntary adoption in decentralized markets) and suggests a phased approach starting with the largest centralized stablecoin issuers. A financial regulator or major stablecoin issuer would consider it a plausible pilot project."
+    }
+  ]
+}

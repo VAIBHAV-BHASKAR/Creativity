@@ -1,0 +1,59 @@
+{
+  "item_id": "supply_003_synth",
+  "problem_id": "supply_003",
+  "problem_statement": "The core structural challenge in vaccine distribution is the fragility of the cold chain, where ultra-low temperature requirements and invisible degradation of mRNA vaccines create an information asymmetry, making it difficult to detect temperature excursions and ensure vaccine efficacy. This problem exhibits a \"weakest link\" pattern, where the end-to-end system's overall effectiveness is determined by the most vulnerable segment, often the last-mile delivery. The abstract structural pattern at play is a \"common-pool resource\" dilemma, where the cold chain's integrity is a shared resource that requires collective investment and maintenance, but individual actors may not have the incentive or capacity to prioritize its preservation, leading to a tragedy of the commons. This challenge is further complicated by the mismatch between the technology demands of ultra-cold chain logistics and the existing infrastructure in developing regions, creating a capacity-exceeding problem that requires innovative solutions to ensure equitable access to effective vaccines.",
+  "gold_mapping": {
+    "analogy_id": "supply_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the cold chain is analogous to the coral reef ecosystem, where the integrity of the ecosystem is a shared resource that requires collective investment and maintenance. The mismatch between the technology demands of ultra-cold chain logistics and the existing infrastructure in developing regions is similar to the mismatch between the resilience of coral reefs and the impacts of climate change.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "coral reef ecosystem",
+        "target_element": "cold chain",
+        "relationship_type": "common-pool resource",
+        "explanation": "Both the coral reef ecosystem and the cold chain are shared resources that require collective investment and maintenance to ensure their integrity."
+      },
+      {
+        "source_element": "climate change",
+        "target_element": "temperature excursions",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Climate change can lead to the degradation of coral reefs, just as temperature excursions can lead to the degradation of vaccines."
+      },
+      {
+        "source_element": "resilience of coral reefs",
+        "target_element": "vaccine efficacy",
+        "relationship_type": "causal_mechanism",
+        "explanation": "The resilience of coral reefs is crucial for the health of the ecosystem, just as the efficacy of vaccines is crucial for public health."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without applying its structural mappings.",
+      "score_3": "The solution uses the analogy's structural mappings to inform a partial redesign of the cold chain, but does not fully leverage its insights.",
+      "score_5": "The solution deeply integrates the structural mappings from the analogy, leading to a fundamentally new approach to cold chain logistics that addresses the 'weakest link' and 'tragedy of the commons' challenges."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and lacks concrete details about how it would work in practice.",
+      "score_3": "The solution provides some concrete details about its implementation, but lacks a clear plan for scaling and deployment.",
+      "score_5": "The solution provides a detailed, step-by-step plan for implementation, including specific technologies, infrastructure upgrades, and training programs for end-users."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is a standard, well-known approach to addressing the cold chain challenge.",
+      "score_3": "The solution introduces some new ideas, but they are largely incremental improvements on existing approaches.",
+      "score_5": "The solution introduces a fundamentally new approach to cold chain logistics that combines insights from ecology and evolutionary biology with cutting-edge technologies and innovative business models."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unlikely to be implemented due to significant technical, financial, or logistical barriers.",
+      "score_3": "The solution is possible to implement, but would require significant resources and investment to overcome existing challenges.",
+      "score_5": "The solution is highly feasible and can be implemented with moderate resources and investment, leveraging existing technologies and infrastructure."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "retail_002_synth",
+  "problem_id": "retail_002",
+  "problem_statement": "**Returns Processing and Reverse Logistics Inefficiency Problem Statement**\n\nRetailers face a core structural challenge in managing returns, characterized by a **temporal mismatch** between the high volume of returns and the ability to process them efficiently. This mismatch is driven by a **lack of visibility** into return data, **inadequate standardization** in return processing and reverse logistics, and **incongruent processing times** that fail to meet customer expectations. As a result, retailers incur significant costs ($1.4 billion in lost sales in 2020), experience delays (average 10.5 days to process a return), and struggle to provide a satisfactory customer experience. This problem is a classic example of a **commons dilemma**, where the collective action of multiple stakeholders (retailers, customers, logistics providers) is required to address the inefficiencies and delays in returns processing and reverse logistics.",
+  "gold_mapping": {
+    "analogy_id": "retail_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the problem of returns processing and reverse logistics inefficiency is analogous to the issue of 'invasive species' disrupting ecosystem balance, where non-native species outcompete native species for resources, leading to population decline and ecosystem disruption.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "invasive species",
+        "target_element": "returns with no value",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both invasive species and returns without value contribute to inefficiencies in the system, driving up costs and delays."
+      },
+      {
+        "source_element": "ecosystem disruption",
+        "target_element": "retailers experience delays and incur significant costs in processing returns",
+        "relationship_type": "functional_role",
+        "explanation": "In both domains, ecosystem disruption and delays/costs are the functional consequences of inefficiencies in the system, driving the need for improvement."
+      },
+      {
+        "source_element": "population decline",
+        "target_element": "lost sales and customer dissatisfaction",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both cases, population decline and lost sales are the causal consequences of inefficiencies in the system, driving the need for improvement."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

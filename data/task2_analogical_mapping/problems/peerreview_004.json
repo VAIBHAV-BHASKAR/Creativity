@@ -1,0 +1,92 @@
+{
+  "problem_id": "peerreview_004",
+  "domain": "scientific_peer_review",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of scientific peer review, interdisciplinary research evaluation faces a structural challenge of navigating conflicting priorities and information asymmetry among diverse stakeholders. The core challenge lies in reconciling the need for high-impact publications with the requirement for interdisciplinary collaboration, while also managing the uneven distribution of knowledge and expertise within research teams. This dilemma is characterized by a feedback loop, where the pursuit of individual disciplinary goals can undermine the collective success of interdisciplinary projects, ultimately affecting the quality and impact of research.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including studies and surveys conducted by reputable organizations such as the National Science Foundation, the American Association for ...",
+  "gold_analogies": [
+    {
+      "analogy_id": "peerreview_004_a1",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "In software development, conflicting priorities and information asymmetry among team members can hinder project success. This dilemma is characterized by a feedback loop, where individual goals can undermine collective success, affecting project quality and impact.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "feature_request",
+          "target_element": "disciplinary_goal",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both feature requests and disciplinary goals can drive individual team members' actions, but their pursuit can create conflicts and undermine collective success."
+        },
+        {
+          "source_element": "team_member",
+          "target_element": "research_team_member",
+          "relationship_type": "functional_role",
+          "explanation": "Team members and research team members both have roles within a collective entity, and their individual actions can impact the overall success of the project or research."
+        },
+        {
+          "source_element": "project_success",
+          "target_element": "research_quality_and_impact",
+          "relationship_type": "outcome",
+          "explanation": "Project success and research quality and impact are both outcomes that are affected by the interactions and decisions of individual team members or research team members."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from software_engineering_orgs to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_004_a2",
+      "source_domain": "emergency_disaster_response",
+      "source_description": "In emergency response situations, conflicting priorities and information asymmetry among responders can hinder effective response. This dilemma is characterized by a feedback loop, where individual goals can undermine collective success, affecting response effectiveness.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "emergency_response_plan",
+          "target_element": "research_protocol",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both emergency response plans and research protocols can drive individual responders' or researchers' actions, but their pursuit can create conflicts and undermine collective success."
+        },
+        {
+          "source_element": "response_team_member",
+          "target_element": "research_team_member",
+          "relationship_type": "functional_role",
+          "explanation": "Response team members and research team members both have roles within a collective entity, and their individual actions can impact the overall success of the response or research."
+        },
+        {
+          "source_element": "response_effectiveness",
+          "target_element": "research_quality_and_impact",
+          "relationship_type": "outcome",
+          "explanation": "Response effectiveness and research quality and impact are both outcomes that are affected by the interactions and decisions of individual responders or researchers."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from emergency_disaster_response to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecosystems, conflicting priorities and information asymmetry among species can affect population dynamics. This dilemma is characterized by a feedback loop, where individual species' goals can undermine collective success, affecting ecosystem resilience.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "species_adaptation",
+          "target_element": "disciplinary_goal",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both species adaptation and disciplinary goals can drive individual species' or researchers' actions, but their pursuit can create conflicts and undermine collective success."
+        },
+        {
+          "source_element": "ecosystem_resilience",
+          "target_element": "research_quality_and_impact",
+          "relationship_type": "outcome",
+          "explanation": "Ecosystem resilience and research quality and impact are both outcomes that are affected by the interactions and decisions of individual species or researchers."
+        },
+        {
+          "source_element": "predator-prey_relationship",
+          "target_element": "researcher-discipline_relationship",
+          "relationship_type": "functional_role",
+          "explanation": "Predator-prey relationships and researcher-discipline relationships both involve interactions between entities with different roles, where the actions of one entity can impact the success of the other."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "education_005_synth",
+  "problem_id": "education_005",
+  "problem_statement": "San Francisco's Lowell High School replaced its 165-year-old merit-based admissions system with a random lottery in 2021, motivated by documented racial disparities (51% Asian vs. 2% Black enrollment against district demographics of 32% Asian and 7% Black). The lottery successfully doubled Black and Latino enrollment in the first cohort, but students admitted through the lottery arrived with preparation levels ranging from advanced to below grade level, and the proportion earning D or F grades in core subjects tripled from 7.8% to 24.4%. Teachers reported significant challenges managing classrooms with wider achievement variance. The reform addressed the demographic symptom of unequal enrollment without modifying the instructional environment or addressing the upstream K-8 resource inequality that produced the preparation gap, and the binary framing of merit-vs-lottery obscured intermediate designs that might have served both equity and preparation objectives.",
+  "gold_mapping": {
+    "analogy_id": "education_005_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Competitive exclusion and niche partitioning in ecological communities. The competitive exclusion principle holds that species competing for identical resources in the same niche cannot stably coexist — one will outcompete the other. Natural communities support biodiversity through niche partitioning: species differentiate resource use along multiple dimensions, reducing direct competition. When a habitat barrier is removed and species from different communities are suddenly mixed without niche differentiation, competitive exclusion intensifies. Conservation biology has learned that managed introductions produce more stable communities than abrupt barrier removal.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Habitat barrier separating ecological communities with different competitive characteristics",
+        "target_element": "Merit-based admissions barrier separating academically advanced students from the general student population",
+        "relationship_type": "structural_position",
+        "explanation": "Both barriers function as ecological filters maintaining community homogeneity by preventing mixing of populations with different competitive characteristics. The barrier in both cases produces stable but exclusionary communities."
+      },
+      {
+        "source_element": "Abrupt barrier removal causing competitive exclusion as species with different strategies are mixed without niche differentiation mechanisms",
+        "target_element": "Abrupt lottery implementation causing academic difficulty as students with widely different preparation levels are mixed without curricular differentiation mechanisms",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate that the rate and conditions of mixing matter as much as the mixing itself. Abrupt barrier removal forces populations into direct competition for identical resources (same food sources, same undifferentiated curriculum) without time for niche partitioning to develop."
+      },
+      {
+        "source_element": "Niche partitioning mechanisms enabling stable coexistence of species with different competitive characteristics",
+        "target_element": "Curricular differentiation mechanisms that could enable productive coexistence of students with different preparation levels",
+        "relationship_type": "functional_role",
+        "explanation": "Both systems require differentiation mechanisms to enable stable coexistence of populations with different characteristics. The absence of these mechanisms converts diversity from a source of community resilience into a source of competitive stress."
+      },
+      {
+        "source_element": "Conservation biology's managed introduction protocols controlling the rate and conditions of species mixing",
+        "target_element": "Hybrid admissions designs — conditional lotteries, phased implementation with simultaneous curricular adaptation — that could have allowed institutional adaptation before full demographic mixing",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both fields have learned through failure that structured, gradual mixing produces more stable outcomes than abrupt barrier removal. The insight is that the intervention's success depends on matching the rate of mixing to the rate of niche/curricular differentiation development."
+      }
+    ],
+    "documented_source": "Competitive exclusion from Hardin (1960, Science). Niche partitioning from Schoener (1974, Science). Managed introductions from Armstrong & Seddon (2008, Trends in Ecology and Evolution). Community assembly from HilleRisLambers et al. (2012, Annual Review of Ecology, Evolution, and Systematics).",
+    "explanatory_power": "Reframes the Lowell admissions reform as an ecological barrier-removal problem: the merit-based system maintained a competitively homogeneous community, and the lottery removed this barrier without establishing niche partitioning. The key insight is that diversity and stability require differentiation mechanisms — curricular differentiation rather than undifferentiated placement into a single academic track."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecological concepts or biodiversity in passing but proposes generic admissions reform (e.g., 'use a hybrid system' or 'add support services') without deriving the solution from competitive exclusion and niche partitioning dynamics — specifically the need for resource differentiation as a prerequisite for stable coexistence under diversity.",
+      "score_3": "The response uses the niche partitioning framework to argue that admissions reform requires simultaneous curricular differentiation, but does not design specific mechanisms exploiting the ecological model's features — such as identifying the resource dimensions along which niche partitioning should occur (pace, depth, scaffolding), specifying managed introduction protocols (phased enrollment changes), or designing coexistence conditions that prevent competitive exclusion in classrooms.",
+      "score_5": "The response designs an admissions-plus-instruction system derived from niche partitioning dynamics: it specifies the resource dimensions along which students should differentiate (e.g., pace tracks, scaffolded vs. independent work, project-based vs. lecture-based), designs a managed introduction protocol that phases demographic diversification in parallel with curricular differentiation development, and includes coexistence monitoring (tracking whether wider preparation variance produces competitive exclusion or stable niche partitioning in classrooms). The solution could not have been generated without the competitive exclusion / niche partitioning framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'differentiate the curriculum' or 'phase the transition' without specifying what differentiation structures, what pace tracks, what support mechanisms, or what phasing timeline would implement the ecological principles at Lowell High School's scale (2,700 students).",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular pace tracks, specific support scaffolding, a phased enrollment timeline) but leaves key implementation details unaddressed — such as how to prevent niche partitioning from recreating de facto tracking, how many 'niches' to create, or how to measure whether stable coexistence is occurring.",
+      "score_5": "The response provides a detailed school design including: specific niche dimensions for curricular differentiation (e.g., mathematics pace tracks with 3-4 levels, literacy scaffolding with specific entry criteria, flexible grouping that allows students to occupy different niches in different subjects), a phased enrollment plan (e.g., 20% lottery seats in year one, 40% in year two, with corresponding instructional adaptations), coexistence metrics (D/F rates by admissions pathway, classroom engagement measures, peer interaction indices), and mechanisms to prevent niche partitioning from recreating segregated tracking. A Lowell principal could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known differentiated instruction strategies (flexible grouping, scaffolded support, tiered assignments) without the ecological framework adding any new design principle beyond 'accommodate different preparation levels.'",
+      "score_3": "The response uses the ecological framework to propose at least one intervention feature that goes beyond standard differentiated instruction — for example, a 'community assembly' approach that deliberately designs the sequence and conditions of student mixing to promote stable coexistence (analogous to conservation biology's managed introduction protocols).",
+      "score_5": "The response proposes a genuinely novel school design principle derived from competitive exclusion and niche partitioning that an education policy specialist would recognize as non-obvious. For example: a 'niche breadth' admissions system where the lottery is conditional on the school having sufficient niche differentiation infrastructure to support the diversity of the incoming cohort (analogous to habitat assessment before species introduction), or a 'facilitation-based' integration model where higher-prepared students serve as niche constructors that create microhabitats for less-prepared peers (analogous to ecological facilitation cascades where established species modify habitats to enable colonization by other species)."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of San Francisco public schools (teachers' union contracts, class scheduling logistics, parent expectations, Lowell's existing course catalog, political polarization around the admissions debate) or requires resources far beyond SFUSD's budget.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (teachers' union rules, scheduling complexity, community expectations, existing course structures) but may require optimistic assumptions about teacher capacity for differentiated instruction or about political willingness to adopt a phased rather than immediate approach.",
+      "score_5": "The proposal works within realistic constraints of SFUSD: uses Lowell's existing departmental structure to create niche differentiation within subjects, proposes teacher professional development in differentiated instruction that fits within existing PD budgets, phases enrollment changes over 2-3 years to allow institutional adaptation, and addresses the political dynamics by framing the approach as neither merit-only nor pure lottery but as a structured integration designed for student success. The SFUSD Board of Education could realistically consider it."
+    }
+  ]
+}

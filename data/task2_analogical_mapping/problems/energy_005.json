@@ -1,0 +1,99 @@
+{
+  "problem_id": "energy_005",
+  "domain": "energy_grid_management",
+  "problem_statement": "South Australia's 2016 statewide blackout exposed three interlocking structural vulnerabilities: (1) wind farm software protection settings disconnected 456 MW in less than seven seconds — not from physical damage but from exceeding ride-through event limits during rapid cascading faults; (2) the state's sole AC interconnector to Victoria was a single point of failure that, when overloaded beyond 850 MW, severed the entire state from the national grid; and (3) AEMO's generator performance standards contained a regulatory gap — specifying ride-through for individual events but not for the rapid sequential disturbances characteristic of cascading faults in systems with inverter-based generation and low rotational inertia.",
+  "context": "South Australia's electricity system had the highest wind penetration of any mainland Australian state, with wind supplying approximately 48% of electricity at the time of the event. This high renewable share had displaced synchronous generators, reducing the system's rotational inertia — the physical resistance to frequency change provided by spinning turbine mass. The Heywood interconnector (275 kV, two circuits) was the only AC connection between South Australia and the rest of the National Electricity Market. AEMO's generator performance standards were originally written for synchronous generators whose fault ride-through behavior is governed by physics, not software configuration.",
+  "gold_analogies": [
+    {
+      "analogy_id": "energy_005_a1",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Distributed software systems (microservices architectures) use circuit breakers — software components that disconnect a failing service after a threshold number of errors within a time window, preventing cascade propagation. When circuit breaker settings are too aggressive across many services simultaneously, a transient error storm can trigger widespread disconnection, causing a system-wide outage far worse than the original fault. The phenomenon is analogous to 'thundering herd' problems in computing, where many clients simultaneously retry after a failure, amplifying the original disruption.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Software circuit breaker: a component that monitors error rates and trips (disconnects the downstream service) after a configurable threshold of failures within a time window, to protect the calling service from cascading errors",
+          "target_element": "Wind turbine ride-through protection: a software feature that monitors voltage events and trips (disconnects the turbine from the grid) after a configurable threshold of low-voltage events within a time window, to protect turbine equipment from cascading electrical stress",
+          "relationship_type": "structural_position",
+          "explanation": "Both are software-defined protection mechanisms that use the same pattern: count threshold violations within a sliding time window, and disconnect when the count exceeds a limit. Both were designed to protect the individual component (microservice / wind turbine) but create system-level fragility when many instances share the same threshold settings and encounter the same stimulus."
+        },
+        {
+          "source_element": "Thundering herd: when a central service recovers from a brief outage, all client services simultaneously attempt to reconnect, overwhelming the recovered service and causing a second, often worse, failure",
+          "target_element": "Interconnector overload: when wind farms simultaneously disconnect, the generation deficit surges through the interconnector, overwhelming its capacity and causing a second failure (interconnector trip) that severs the entire state",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are cascade amplification patterns where the protective response of many individual components to a common disturbance creates a secondary overload on the shared infrastructure (central service / interconnector) that is worse than the original fault. The mechanism is structurally identical: individual protection events that are locally rational produce a collective surge that overloads the single point of shared dependency."
+        },
+        {
+          "source_element": "Configuration drift: in large distributed systems, circuit breaker thresholds are often set by individual development teams without system-wide coordination, leading to inconsistent settings that produce unpredictable collective behavior under stress",
+          "target_element": "Manufacturer-default protection settings: wind farm ride-through limits were configured by turbine manufacturers for equipment protection without system-wide coordination by AEMO, leading to inconsistent settings that produced unpredictable collective behavior under cascading faults",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both reflect a governance gap where individually reasonable configuration decisions, made without system-level coordination, produce emergent fragility. In both systems, the absence of a central authority that specifies how the population of protection thresholds should be configured means that the collective fault response is an unplanned emergent property rather than a designed behavior."
+        }
+      ],
+      "documented_source": "Circuit breaker pattern formalized in Nygard (2007, 'Release It! Design and Deploy Production-Ready Software', Pragmatic Bookshelf). Thundering herd and cascade amplification analyzed in Dean (2009, 'Designs, Lessons and Advice from Building Large Distributed Systems', Google). Configuration drift in microservices discussed in Newman (2015, 'Building Microservices: Designing Fine-Grained Systems', O'Reilly).",
+      "explanatory_power": "Reframes the wind farm disconnection as a circuit breaker cascade in a distributed system. The key transferable insight is that the 'thundering herd' pattern — where individual protective disconnections produce a collective surge that overloads the single shared dependency — is a known failure mode in distributed computing with established mitigation strategies (jitter, backoff, bulkheading) that can be directly translated to grid protection design."
+    },
+    {
+      "analogy_id": "energy_005_a2",
+      "source_domain": "emergency_disaster_response",
+      "source_description": "In emergency evacuation planning, a single evacuation route from a coastal community creates catastrophic vulnerability. When a hurricane triggers simultaneous evacuation of all residents, the single route becomes gridlocked, trapping evacuees. The failure mode is worsened when evacuation trigger criteria are set identically for all zones — everyone attempts to leave simultaneously rather than in staged waves. Post-Katrina analysis revealed that evacuation plans assumed independent, staggered departures but actual behavior was synchronized, overwhelming the infrastructure.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Single evacuation route from a coastal community: when the sole exit corridor is overwhelmed by synchronized departures, the entire community is trapped regardless of the severity of the incoming hazard",
+          "target_element": "Single Heywood interconnector from South Australia: when the sole grid connection is overwhelmed by synchronized generation loss, the entire state's grid collapses regardless of whether remaining in-state generation could have met demand with interconnector support",
+          "relationship_type": "structural_position",
+          "explanation": "Both are single points of egress whose failure mode is total (complete evacuation blockage / complete grid disconnection) rather than partial. The structural vulnerability is identical: dependence on a single corridor means that any event causing demand on that corridor to exceed capacity produces complete system isolation, not proportional degradation."
+        },
+        {
+          "source_element": "Uniform evacuation triggers causing synchronized departure: when all zones receive the same evacuation order simultaneously, the resulting traffic surge overwhelms the route capacity that was designed for staggered departures",
+          "target_element": "Uniform ride-through limits causing synchronized disconnection: when all wind turbines share the same protection threshold, the resulting generation loss surge overwhelms the interconnector capacity that was designed for staggered or independent failures",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are synchronization-induced overload where uniform triggers across a population produce a simultaneous response that was not anticipated by infrastructure sized for staggered events. The evacuation route can handle sequential zone evacuations; the interconnector can handle sequential generator trips. Neither can handle the entire population responding simultaneously."
+        },
+        {
+          "source_element": "Staged evacuation plans: assigning different trigger times or criteria to different zones to prevent synchronized departure and distribute the load on evacuation corridors over time",
+          "target_element": "Staggered ride-through settings: mandating different protection thresholds or reconnection timers for different wind farms to prevent synchronized disconnection and distribute the generation loss over time",
+          "relationship_type": "functional_role",
+          "explanation": "Both are population-level desynchronization strategies that address the root cause (synchronized individual responses) rather than the symptom (infrastructure overload). The functional principle is the same: if you cannot expand the corridor capacity (build more roads / add more interconnectors), you must stagger the demand on the corridor by diversifying the triggers across the population."
+        }
+      ],
+      "documented_source": "Evacuation route vulnerability and synchronized departure analysis from Wolshon (2006, 'Evacuation Planning and Engineering for Hurricane Katrina', The Bridge). Single-route failure modes in emergency planning from Cutter & Emrich (2006, 'Moral Hazard, Social Catastrophe', Annals of the American Academy of Political and Social Science). Staged evacuation design from Chen & Zhan (2008, 'Agent-Based Modelling and Simulation of Urban Evacuation', Journal of Natural Disasters).",
+      "explanatory_power": "Highlights that South Australia's grid had the same structural vulnerability as a coastal community with a single evacuation route: uniform triggers producing synchronized load on a sole corridor. The transferable insight is that staged/staggered triggering is the established mitigation for single-corridor bottlenecks, applicable to both evacuation planning and grid protection design."
+    },
+    {
+      "analogy_id": "energy_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In immunology, the innate immune system responds to pathogens through inflammation — a generalized defense that recruits immune cells to the site of infection. However, when the immune response is disproportionate to the threat, it produces a cytokine storm: a positive feedback loop where inflammatory signals recruit more immune cells, which release more inflammatory signals, escalating until the immune response itself causes more tissue damage than the pathogen. Autoimmune cascades occur when protective systems optimized for individual pathogen defense produce collective harm that exceeds the original threat.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Individual immune cell activation threshold: each immune cell has a sensitivity threshold for detecting pathogen-associated signals, below which it remains quiescent and above which it activates and releases inflammatory cytokines",
+          "target_element": "Individual wind turbine protection threshold: each turbine has a voltage-event sensitivity threshold, below which it rides through disturbances and above which it disconnects from the grid",
+          "relationship_type": "structural_position",
+          "explanation": "Both are individual protective response thresholds where the defender (immune cell / wind turbine) responds to perceived threat signals with a binary protective action (inflammation / disconnection). In both cases, the threshold was calibrated for individual protection — the immune cell protects local tissue from a pathogen, the turbine protects equipment from electrical damage — without accounting for the collective consequence of mass simultaneous activation across the population."
+        },
+        {
+          "source_element": "Cytokine storm positive feedback: activated immune cells release cytokines that recruit more immune cells, which release more cytokines, escalating the inflammatory response far beyond what the original pathogen warranted — the defense system's response causes more damage than the infection",
+          "target_element": "Cascading overload feedback: wind farm disconnections increase power flow through the interconnector, which triggers interconnector protection, which severs the state from the national grid, causing a total system collapse far beyond what the original transmission tower damage warranted — the protection system's response causes more damage than the storm",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are protective-response-amplification cascades where each stage of the defense triggers a larger stage, until the defensive response itself is the primary cause of system damage. The structural insight is identical: the protection system is more dangerous than the threat. The cytokine storm kills more tissue than the pathogen; the protection cascade blacked out more customers than the tower collapses would have affected directly."
+        },
+        {
+          "source_element": "Immune tolerance mechanisms: regulatory T cells and anti-inflammatory cytokines that dampen excessive immune responses, preventing the defense system from overshooting and causing autoimmune damage",
+          "target_element": "Grid tolerance mechanisms: synthetic inertia, fast frequency response, and coordinated protection settings that dampen excessive generation disconnection, preventing the protection system from overshooting and causing system-wide collapse",
+          "relationship_type": "functional_role",
+          "explanation": "Both are regulatory dampening mechanisms that prevent the protective system from overshooting its target. Regulatory T cells prevent immune cascades by suppressing excessive activation; synthetic inertia and coordinated protection prevent grid cascades by slowing frequency decline and limiting synchronized disconnection. Both serve the same functional role: they are the system's brakes on its own defense mechanisms."
+        },
+        {
+          "source_element": "Autoimmune vulnerability in immunocompromised patients: when baseline immune function is reduced (low white blood cell count), any pathogen encounter triggers a more violent compensatory response because fewer cells must respond more aggressively, increasing the risk of cytokine storm",
+          "target_element": "Grid vulnerability under low inertia: when synchronous generation is reduced (low rotational inertia), any frequency disturbance produces a more rapid and severe frequency deviation because less spinning mass resists the change, increasing the risk of cascading protection trips",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit the paradox of reduced baseline capacity amplifying the severity of defensive responses. In immunology, fewer immune cells means each must respond more aggressively, risking overshoot; in grid engineering, less inertia means each frequency disturbance produces larger deviations, making protection trips more likely. The deeper structural insight is that the transition to a 'lighter' system (fewer synchronous generators / lower immune cell count) amplifies the very cascading risks the protection system was designed to prevent."
+        }
+      ],
+      "documented_source": "Cytokine storm dynamics and immune overshoot analyzed in Tisoncik et al. (2012, 'Into the Eye of the Cytokine Storm', Microbiology and Molecular Biology Reviews). Immune tolerance and regulatory mechanisms discussed in Sakaguchi et al. (2008, 'Regulatory T Cells and Immune Tolerance', Cell). Autoimmune amplification under immunocompromised states reviewed in Fajgenbaum & June (2020, 'Cytokine Storm', New England Journal of Medicine). The concept of defense-system-induced harm applied to engineered systems discussed in Perrow (1984, 'Normal Accidents: Living with High-Risk Technologies', Basic Books).",
+      "explanatory_power": "Reframes South Australia's blackout as an 'autoimmune cascade' where the grid's protection system caused more damage than the original storm. The key transferable insight is that systems transitioning to lower baseline capacity (less inertia / fewer immune cells) need stronger tolerance mechanisms (synthetic inertia, coordinated protection / regulatory T cells) to prevent their defense responses from overshooting. The immune analogy highlights that adding more protection (more aggressive ride-through limits) makes the problem worse, not better — the solution is better regulation of the protection response itself."
+    }
+  ],
+  "source_notes": "Grounded in AEMO's 'Black System South Australia 28 September 2016 — Integrated Final Report' (March 2017). Wind farm ride-through behavior from AEMO's third preliminary report (December 2016) and AER investigation. Heywood interconnector data from AEMO. The inertia-vulnerability relationship is analyzed in AEMO's 'Renewable Integration Study' (2020) and in Eto et al. (2018, 'Frequency Control Requirements for Reliable Interconnection Frequency Response', LBNL)."
+}

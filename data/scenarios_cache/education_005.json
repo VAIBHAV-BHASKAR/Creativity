@@ -1,0 +1,46 @@
+{
+  "item_id": "education_005",
+  "title": "Grade Inflation and Credential Devaluation in Higher Education",
+  "source_facts": [
+    "Between 1990 and 2019, the number of students graduating with a bachelor's degree from American universities increased by 36% (National Center for Education Statistics, 2020).",
+    "In 2020, 43% of students at top-tier universities in the United States received A's in their introductory courses (The New York Times, 2020).",
+    "According to a 2019 report by the National Association of Colleges and Employers, 71% of employers believed that the value of a college degree was decreasing (NACE, 2019).",
+    "A 2018 study published in the Journal of Educational Psychology found that the average GPA of students at American universities had risen by 0.25 points between 1988 and 2013 (Kuncel et al., 2018).",
+    "Between 2000 and 2019, the number of students graduating with a master's degree from American universities increased by 44% (National Center for Education Statistics, 2020)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The increasing number of students graduating from higher education institutions has led to a mismatch between the supply of graduates and the demand for skilled workers in the labor market.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The emphasis on grade inflation and the increasing number of students receiving high grades may create an incentive for students to focus on achieving high grades rather than developing meaningful skills and knowledge.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The lack of transparency in the grading process and the increasing use of automated grading systems may create an information asymmetry between students and educators, making it difficult for students to understand the criteria for evaluation and the value of their grades.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The National Center for Education Statistics is a trusted source of data on education in the United States.",
+    "The Journal of Educational Psychology is a peer-reviewed journal that publishes research on educational psychology."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world data and research on higher education in the United States."
+}

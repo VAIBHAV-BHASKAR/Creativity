@@ -1,0 +1,93 @@
+{
+  "problem_id": "agriculture_006",
+  "domain": "agricultural_supply_chains",
+  "problem_statement": "The 2012-2014 coffee leaf rust (La Roya) outbreak infected 70% of Central American farms, reducing production 20% and causing $3 billion in losses. The crisis was amplified by three interacting factors: genetic uniformity of traditional Arabica varieties susceptible to rust, a market coordination failure where specialty buyers penalized rust-resistant varieties with 10-20% price discounts for perceived inferior flavor, and a temporal feedback loop where years of low rust pressure led farmers to reduce fungicide applications, creating conditions for explosive pathogen growth when rising temperatures expanded the pathogen's viable range into highland areas.",
+  "context": "Smallholder farmers constitute approximately 90% of Central American coffee producers, cultivating averages under five hectares. Traditional Arabica varieties (Bourbon, Typica, Caturra) are prized for cup quality but highly susceptible to Hemileia vastatrix. Rust-resistant varieties from Cenicafe and World Coffee Research (Castillo, Catimor hybrids) exist but face specialty market resistance. The outbreak's severity was amplified by a decade of rising temperatures at traditional growing altitudes (1,200-1,800 meters). The International Coffee Organization estimated 1.7 million seasonal jobs lost during the peak crisis.",
+  "gold_analogies": [
+    {
+      "analogy_id": "agriculture_006_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "Antibiotic stewardship failure and hospital-acquired infection outbreaks. In hospital settings, antibiotic stewardship programs aim to maintain antibiotic efficacy by restricting overuse. However, when infection rates are low, clinicians reduce stewardship vigilance because the immediate threat appears minimal. This creates conditions for resistant organism populations to build silently. When an outbreak occurs, the reduced stewardship (fewer effective antibiotics in reserve) amplifies the outbreak's severity. Additionally, hospital formulary committees may resist adding newer antibiotics because they perceive the existing drugs as adequate based on recent low resistance rates — a coordination failure identical to the specialty coffee market's resistance to resistant varieties based on current low rust pressure.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Clinicians reducing antibiotic stewardship vigilance during low-infection periods because the immediate threat appears minimal",
+          "target_element": "Farmers reducing fungicide applications during low-rust-pressure years because the immediate threat appeared minimal",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that rational cost-saving during low-threat periods creates the conditions for catastrophic outbreaks. The decision to reduce prophylactic treatment (stewardship, fungicide) is individually rational when the pathogen is not visibly present, but the pathogen population is building silently, and the reduced treatment allows it to reach explosive threshold levels before becoming clinically/agronomically visible."
+        },
+        {
+          "source_element": "Hospital formulary committees resisting newer antibiotics based on current low resistance rates, creating a coordination failure where the decision to maintain the status quo is individually rational for each committee but collectively creates system-wide vulnerability",
+          "target_element": "Specialty coffee buyers penalizing resistant varieties based on current low rust incidence, creating a coordination failure where each buyer's flavor preference is individually rational but collectively maintains the industry's vulnerability to rust",
+          "relationship_type": "functional_role",
+          "explanation": "Both are coordination failures driven by decision-makers evaluating current rather than projected threat levels. The formulary committee judges antibiotic need by current resistance rates; the buyer judges variety merit by current taste standards. Neither accounts for the catastrophic risk they collectively enable by maintaining the vulnerable status quo."
+        },
+        {
+          "source_element": "Rising temperatures expanding pathogen habitat range from ICU-endemic to hospital-wide as climate control failures allow warm, moist conditions in previously sterile areas",
+          "target_element": "Rising temperatures expanding rust habitat from lowland to highland growing areas (1,200-1,800 meters), enabling the pathogen to reach previously unaffected farms",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that environmental change expands pathogen range into previously safe zones. Temperature rise functions as a habitat expansion mechanism in both cases, converting areas that were naturally resistant (cool highland farms, climate-controlled hospital wings) into viable pathogen territory, dramatically increasing the exposed population without any change in the pathogen's virulence."
+        }
+      ],
+      "documented_source": "Antibiotic stewardship failure during low-infection periods from Davey et al. (2017, 'Interventions to Improve Antibiotic Prescribing Practices for Hospital Inpatients', Cochrane Database of Systematic Reviews). Formulary committee resistance from Doron & Davidson (2011, 'Antimicrobial Stewardship', Mayo Clinic Proceedings). Temperature and hospital infection from Fisman (2007, 'Seasonality of Infectious Diseases', Annual Review of Public Health).",
+      "explanatory_power": "Reframes the coffee rust crisis as a stewardship failure: both are systems where prophylactic treatment is rationally reduced during low-threat periods, creating conditions for catastrophic outbreaks amplified by coordination failures among decision-makers evaluating current rather than projected threat. The key insight is that the crisis was predictable from the stewardship model — reduced treatment during low-threat periods inevitably produces population buildup that explodes when conditions change."
+    },
+    {
+      "analogy_id": "agriculture_006_a2",
+      "source_domain": "financial_regulation",
+      "source_description": "Minsky's financial instability hypothesis and the paradox of stability. Economist Hyman Minsky argued that financial stability is inherently destabilizing: during prolonged periods of stability, economic agents rationally increase risk-taking because recent experience suggests risk is low. Leverage ratios rise, safety margins shrink, and speculative positions replace conservative ones. The stability itself creates the conditions for instability by encouraging behavior that accumulates hidden fragility. The 2008 financial crisis exemplified the Minsky moment: decades of stable housing markets led to progressively riskier mortgage products that appeared safe based on recent price history.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Prolonged financial stability encouraging progressive risk-taking as economic agents extrapolate recent stability into the future and reduce safety margins",
+          "target_element": "Several years of low rust pressure encouraging farmers to reduce fungicide applications as they extrapolated recent low disease incidence into the future and reduced protective inputs",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate the Minsky paradox: stability breeds instability because rational agents respond to low recent risk by reducing protective measures, which accumulates hidden fragility. The farmer reducing fungicide during low-rust years is making the same error as the bank reducing loan loss reserves during a housing boom — both are optimizing for recent conditions while unknowingly building exposure to the next crisis."
+        },
+        {
+          "source_element": "Hidden fragility accumulating during the stability period as leverage ratios rise and safety margins shrink, invisible to standard risk metrics that use recent volatility as the risk measure",
+          "target_element": "Pathogen population building during the low-pressure years, invisible to farmers who measured risk by recent rust incidence rather than by the underlying conditions (reduced fungicide, rising temperatures) that were enabling population growth",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are accumulation-of-hidden-fragility dynamics where the risk metric (recent volatility, recent rust incidence) is a lagging indicator that provides false reassurance while the leading indicator (leverage ratio, pathogen population, temperature trend) signals increasing danger. The Minsky insight is that the stability metric is itself the danger signal — prolonged calm means risk is accumulating, not dissipating."
+        },
+        {
+          "source_element": "The Minsky moment: a sudden regime change from stability to crisis when accumulated fragility exceeds a threshold, producing a crash disproportionate to the triggering event",
+          "target_element": "The 2012-2014 outbreak: a sudden regime change from manageable rust levels to 70% infection when accumulated pathogen population and temperature changes exceeded the epidemic threshold",
+          "relationship_type": "functional_role",
+          "explanation": "Both exhibit threshold dynamics where the transition from stability to crisis is abrupt and nonlinear. The triggering event (a single loan default, a single favorable weather season for rust) is small relative to the crisis it precipitates, because the crisis reflects the accumulated hidden fragility of the entire stability period, not just the triggering event. This explains why the outbreak infected 70% of farms — the severity reflected years of accumulated conditions, not a single bad season."
+        }
+      ],
+      "documented_source": "Minsky's financial instability hypothesis from Minsky (1986, 'Stabilizing an Unstable Economy', Yale University Press). Stability-breeds-instability dynamics from Kindleberger & Aliber (2011, 'Manias, Panics, and Crashes', Palgrave Macmillan). The Minsky moment concept from Lahart (2007, 'In Time of Tumult, Obscure Economist Gains Currency', Wall Street Journal). Application to agricultural risk from Clapp (2014, 'Financialization, Distance and Global Food Politics', Journal of Peasant Studies).",
+      "explanatory_power": "Reframes the coffee rust crisis as a Minsky moment: prolonged periods of low disease pressure led to progressive reduction of protective measures (fungicide, variety diversification), which accumulated hidden fragility until a threshold was crossed and the system shifted abruptly from stability to catastrophe. The critical insight is the paradox that the years of low rust pressure were not evidence of safety but evidence of accumulating danger — the stability itself was the leading indicator of the coming crisis."
+    },
+    {
+      "analogy_id": "agriculture_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Bark beetle outbreak dynamics and forest management feedback loops. In western North American forests, bark beetle populations are naturally controlled by winter cold that kills overwintering larvae. As temperatures warm, beetle survival increases and populations build during multi-year warm periods. Meanwhile, decades of fire suppression created dense, stressed forests with reduced tree defenses. When beetle populations cross an outbreak threshold, they overwhelm healthy trees' pitch defenses through mass attack coordination (pheromone-mediated aggregation), producing landscape-scale tree mortality. The crisis reflects the interaction of three factors: climate change expanding beetle habitat, management practices (fire suppression) weakening host defenses, and a threshold dynamic where below-threshold beetle populations appear harmless until the population crosses the mass-attack threshold.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Warming temperatures increasing bark beetle survival by reducing winter larval mortality, expanding the beetle's viable habitat range to higher elevations",
+          "target_element": "Rising temperatures expanding coffee rust's viable habitat from lowland to highland growing altitudes (1,200-1,800 meters), enabling the pathogen to infect previously unaffected farms",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate climate change as a range-expansion mechanism for a pre-existing pathogen/pest. The beetle and the rust fungus were both present and managed at historical temperature ranges; warming expanded their viable habitat into previously protected zones (high-elevation forests, highland coffee farms), dramatically increasing the vulnerable host population without any change in the pest/pathogen's biology."
+        },
+        {
+          "source_element": "Decades of fire suppression creating dense, stressed forests with reduced tree defenses (lower resin production, weaker pitch responses), weakening hosts' capacity to resist beetle attack",
+          "target_element": "Years of reduced fungicide application during low rust pressure weakening farms' prophylactic protection, creating conditions where the crop had minimal chemical defense when the outbreak occurred",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are management practice feedback loops where well-intentioned decisions during the low-threat period (suppress fire to protect timber, reduce fungicide to save costs) inadvertently weaken the host population's defenses, amplifying the eventual outbreak. The management practice and the climate change interact synergistically: neither alone would produce a catastrophe, but together they create a population with expanded range AND weakened defenses."
+        },
+        {
+          "source_element": "Mass-attack threshold dynamic: below-threshold beetle populations cause negligible damage, but above-threshold populations overwhelm even healthy trees through coordinated pheromone-mediated attack",
+          "target_element": "Epidemic threshold dynamic: below-threshold rust spore loads cause manageable infection, but above-threshold loads overwhelm even well-maintained farms through exponential multiplication across genetically uniform susceptible hosts",
+          "relationship_type": "functional_role",
+          "explanation": "Both exhibit nonlinear threshold dynamics where the pest/pathogen appears harmless below a critical population density and then becomes catastrophically destructive above it. The transition is abrupt because both systems use positive feedback above the threshold: beetle pheromones recruit more beetles, rust spores from infected plants infect more plants. This threshold explains why the outbreak surprised farmers — the system appeared stable until it crossed the threshold and then collapsed rapidly."
+        }
+      ],
+      "documented_source": "Bark beetle outbreak dynamics from Raffa et al. (2008, 'Cross-Scale Drivers of Natural Disturbances Prone to Anthropogenic Amplification: The Dynamics of Bark Beetle Eruptions', BioScience). Climate-beetle interaction from Bentz et al. (2010, 'Climate Change and Bark Beetles of the Western United States and Canada', BioScience). Fire suppression and forest vulnerability from Fettig et al. (2007, 'The Effectiveness of Vegetation Management Practices for Prevention and Control of Bark Beetle Infestations', Forest Ecology and Management). Threshold dynamics from Berryman (1982, 'Biological Control, Thresholds, and Pest Outbreaks', Environmental Entomology).",
+      "explanatory_power": "Reframes the coffee rust crisis as a bark beetle outbreak: both are pathogen/pest systems where climate change expands range, management practices weaken host defenses, and threshold dynamics produce abrupt transitions from stability to catastrophe. The key insight is the three-factor interaction model — climate change, management-weakened defenses, and threshold dynamics each contribute but the catastrophe requires all three. This predicts that addressing any single factor (resistant varieties alone, fungicide alone, or temperature adaptation alone) will be insufficient; effective management requires addressing all three simultaneously."
+    }
+  ],
+  "source_notes": "Grounded in Avelino et al. (2015, 'The Coffee Rust Crises in Colombia and Central America', Food Security). International Coffee Organization Annual Review (2014). Cenicafe and World Coffee Research technical reports. Bertrand et al. (2012, Euphytica). Jaramillo et al. (2011, PLoS ONE). USAID (2014, 'Latin America Coffee Monitoring and Evaluation Report')."
+}

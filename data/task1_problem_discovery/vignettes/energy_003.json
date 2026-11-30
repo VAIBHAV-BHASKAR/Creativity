@@ -1,0 +1,46 @@
+{
+  "vignette_id": "energy_003",
+  "domain": "energy_grid_management",
+  "title": "German Energiewende Grid Balancing Challenges",
+  "scenario_text": "Germany's ambitious Energiewende policy aims for 80% renewable electricity by 2030, with renewables reaching 52% of gross consumption in 2023. This transition, however, presents significant grid balancing challenges. Abundant wind generation in the north contrasts with major industrial load centers located in the south, such as Bavaria and Baden-Württemberg. Insufficient north-south transmission capacity leads to persistent grid congestion, a problem highlighted by the Bundesnetzagentur. Consequently, redispatch costs, incurred by paying generators to curtail output in congested areas and increase it elsewhere, surged to €4.2 billion in 2023, a twenty-fold increase from €0.2 billion a decade prior.\n\nCompounding these issues is the management of 'Dunkelflaute,' extended periods of low wind and solar output, typically occurring in winter. During a 48+ hour Dunkelflaute in January 2024, wind and solar combined produced less than 5% of the national demand. This intermittency is exacerbated by the retirement of 8.1 GW of nuclear capacity between 2011 and 2023, removing a source of dispatchable, low-carbon baseload power. Furthermore, Germany's energy surplus during high renewable output can create cross-border congestion. Neighboring countries like Austria, Switzerland, Poland, and the Czech Republic experience unplanned loop flows of German wind power through their grids, significantly impacting their own system stability.",
+  "word_count": 200,
+  "latent_problems": [
+    {
+      "problem_id": "energy_003_p1",
+      "description": "Spatial mismatch between wind generation in the north and industrial demand in the south creates chronic grid congestion. With insufficient north-south transmission capacity, the grid must pay generators to curtail output in congested areas and increase it elsewhere â€” redispatch costs that have grown twenty-fold in a decade, from â‚¬0.2 billion to â‚¬4.2 billion, effectively a hidden tax on the energy transition.",
+      "evidence": [
+        "Abundant wind generation in the north contrasts with major industrial load centers located in the south",
+        "Insufficient north-south transmission capacity leads to persistent grid congestion",
+        "redispatch costs, incurred by paying generators to curtail output in congested areas and increase it elsewhere, surged to €4.2 billion in 2023, a twenty-fold increase from €0.2 billion a decade prior"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "energy_003_p2",
+      "description": "Germany's surplus wind power during high-output periods doesn't stop at national borders â€” it flows through neighboring countries' grids as unplanned loop flows, imposing congestion costs on nations that did not choose Germany's energy mix. This is a tragedy of the commons in interconnected infrastructure: Germany captures the benefits of wind generation while externalizing the congestion costs to Poland, Czech Republic, Austria, and Switzerland.",
+      "evidence": [
+        "Neighboring countries like Austria, Switzerland, Poland, and the Czech Republic experience unplanned loop flows of German wind power through their grids",
+        "significantly impacting their own system stability"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "energy_003_p3",
+      "description": "Retiring 8.1 GW of dispatchable nuclear before building sufficient transmission, storage, or alternative clean firm power creates a temporal sequencing paradox: the low-carbon generation needed to back up renewables during Dunkelflaute was removed before replacements were available, forcing increased reliance on fossil gas as the bridge fuel. The energy transition is undermining its own decarbonization goals by removing clean dispatchable capacity faster than it deploys clean flexible capacity.",
+      "evidence": [
+        "retirement of 8.1 GW of nuclear capacity between 2011 and 2023, removing a source of dispatchable, low-carbon baseload power",
+        "During a 48+ hour Dunkelflaute in January 2024, wind and solar combined produced less than 5% of the national demand",
+        "Germany's ambitious Energiewende policy aims for 80% renewable electricity by 2030"
+      ],
+      "difficulty": "subtle",
+      "category": "temporal_mismatch"
+    }
+  ],
+  "control_details": [
+    "52% renewable electricity in 2023 — a milestone achievement, not a problem",
+    "80% target by 2030 — an ambitious policy goal"
+  ],
+  "source_notes": "Grounded in Bundesnetzagentur monitoring reports, BMWi energy statistics, ENTSO-E cross-border flow data, and Fraunhofer ISE electricity generation data. The sequencing paradox is analyzed in Strunz, 'The German energy transition as a regime shift', Ecological Economics, 2014, and the loop flow problem in Kunz & Zerrahn, 'The effect of German wind capacity expansion on congestion', The Energy Journal, 2016."
+}

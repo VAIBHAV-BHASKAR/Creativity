@@ -1,0 +1,92 @@
+{
+  "problem_id": "peerreview_003",
+  "domain": "scientific_peer_review",
+  "problem_statement": "**Problem Statement:**\n\nThe proliferation of predatory journals in the scientific peer review domain has created a structural challenge characterized by a **commons dilemma**. The increasing number of journals requiring peer review has outpaced the available resources for review, leading to a **mismatch between supply and demand**. This mismatch is exacerbated by the **incentive misalignment** between journal owners, who prioritize profit over quality, and authors, who may be unaware of or misled by the journal's legitimacy. Furthermore, the **information asymmetry** created by the lack of transparency in journal metrics and the difficulty in distinguishing between legitimate and predatory journals allows both authors and journal owners to exploit this uncertainty, perpetuating the proliferation of predatory journals.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including the work of Jeffrey Beall, who was a prominent critic of predatory journals, and the research of Kleinert and Wieser, who have ...",
+  "gold_analogies": [
+    {
+      "analogy_id": "peerreview_003_a1",
+      "source_domain": "legal_proceedings",
+      "source_description": "In the legal proceedings domain, the proliferation of predatory law firms and unqualified attorneys has created a structural challenge similar to the proliferation of predatory journals in the scientific peer review domain. This challenge is characterized by a mismatch between the supply of legal services and the demand for them, as well as an incentive misalignment between law firms and clients.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "predatory law firms",
+          "target_element": "predatory journals",
+          "relationship_type": "functional_role",
+          "explanation": "Both predatory law firms and journals exploit vulnerable individuals or organizations for financial gain, often without providing quality services or products."
+        },
+        {
+          "source_element": "unqualified attorneys",
+          "target_element": "unqualified authors",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The presence of unqualified attorneys in the legal domain contributes to a lack of trust in the legal system, similar to how unqualified authors contribute to a lack of trust in the scientific peer review process."
+        },
+        {
+          "source_element": "mismatch between supply and demand",
+          "target_element": "mismatch between supply and demand of peer review",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both domains, the increasing demand for services or products outpaces the available supply, leading to a structural challenge."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from legal_proceedings to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_003_a2",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "In the software engineering domain, the proliferation of low-quality open-source software has created a structural challenge similar to the proliferation of predatory journals in the scientific peer review domain. This challenge is characterized by a mismatch between the supply of software and the demand for it, as well as an incentive misalignment between software developers and users.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "low-quality open-source software",
+          "target_element": "predatory journals",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The presence of low-quality open-source software in the software engineering domain contributes to a lack of trust in the software development process, similar to how predatory journals contribute to a lack of trust in the scientific peer review process."
+        },
+        {
+          "source_element": "mismatch between supply and demand",
+          "target_element": "mismatch between supply and demand of peer review",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both domains, the increasing demand for software or peer review outpaces the available supply, leading to a structural challenge."
+        },
+        {
+          "source_element": "incentive misalignment",
+          "target_element": "incentive misalignment",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, the incentive misalignment between developers/users and software/journal owners contributes to the proliferation of low-quality software/journals."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from software_engineering_orgs to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In the ecological domain, the proliferation of invasive species has created a structural challenge similar to the proliferation of predatory journals in the scientific peer review domain. This challenge is characterized by a mismatch between the supply of ecological niches and the demand for them, as well as an incentive misalignment between species and ecosystems.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "invasive species",
+          "target_element": "predatory journals",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The presence of invasive species in the ecological domain disrupts the balance of ecosystems, similar to how predatory journals disrupt the balance of the scientific peer review process."
+        },
+        {
+          "source_element": "mismatch between supply and demand",
+          "target_element": "mismatch between supply and demand of peer review",
+          "relationship_type": "process_dynamic",
+          "explanation": "In both domains, the increasing demand for ecological niches or peer review outpaces the available supply, leading to a structural challenge."
+        },
+        {
+          "source_element": "incentive misalignment",
+          "target_element": "incentive misalignment",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, the incentive misalignment between species/ecosystems and journal owners/consumers contributes to the proliferation of invasive species/journals."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+    }
+  ]
+}

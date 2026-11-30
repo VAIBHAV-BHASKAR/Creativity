@@ -1,0 +1,92 @@
+{
+  "problem_id": "peerreview_001",
+  "domain": "scientific_peer_review",
+  "problem_statement": "A self-reinforcing cycle of declining quality and increasing demand characterizes a critical structural challenge in academic publishing, where an exponential growth in submissions outpaces a stagnant or declining pool of volunteer reviewers. This creates a labor shortage, exacerbated by the fact that reviewing, a crucial collective benefit, is uncompensated and competes with publishing, the primary mechanism for individual career advancement. The resulting decline in review quality fuels a feedback loop, where increased variance in publication decisions incentivizes more submissions, further straining reviewer resources and degrading review quality, exemplifying a tragedy of the commons dilemma.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Grounded in NeurIPS/ICML submission statistics, Publons/Web of Science Global State of Peer Review survey, STM Report 2023 (International Association of STM Publishers), Research on Research Institute...",
+  "gold_analogies": [
+    {
+      "analogy_id": "peerreview_001_a1",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "In software development, an exponential growth in bug reports outpaces a stagnant pool of volunteer testers, creating a labor shortage and degrading test quality. This fuels a feedback loop where increased variance in release decisions incentivizes more bug reports, further straining tester resources and degrading test quality.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "bug reports",
+          "target_element": "submissions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both submissions and bug reports represent an influx of work that outpaces the available resources, leading to a labor shortage and decreased quality."
+        },
+        {
+          "source_element": "volunteer testers",
+          "target_element": "volunteer reviewers",
+          "relationship_type": "functional_role",
+          "explanation": "Both testers and reviewers provide crucial collective benefits, but are uncompensated and compete with individual career advancement."
+        },
+        {
+          "source_element": "test quality",
+          "target_element": "review quality",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Decreased test quality and review quality both fuel a feedback loop, where increased variance in release decisions and publication decisions incentivizes more bug reports and submissions."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from software_engineering_orgs to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_001_a2",
+      "source_domain": "emergency_disaster_response",
+      "source_description": "In disaster response, a surge in demand for aid outpaces a limited supply of volunteers, creating a labor shortage and degrading the quality of aid distribution. This fuels a feedback loop where increased variance in aid allocation incentivizes more requests for aid, further straining volunteer resources and degrading aid quality.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "surge in demand for aid",
+          "target_element": "exponential growth in submissions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent an influx of work that outpaces the available resources, leading to a labor shortage and decreased quality."
+        },
+        {
+          "source_element": "limited supply of volunteers",
+          "target_element": "stagnant or declining pool of volunteer reviewers",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent a constraint on the system, limiting the available resources and contributing to the labor shortage."
+        },
+        {
+          "source_element": "aid distribution",
+          "target_element": "review quality",
+          "relationship_type": "functional_role",
+          "explanation": "Both represent a crucial collective benefit, but are subject to degradation due to the labor shortage and decreased quality."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from emergency_disaster_response to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In the evolution of a species, a rapid increase in population outpaces the available resources, leading to a decline in population quality and a feedback loop where increased variance in survival rates incentivizes more reproduction, further straining resource availability and degrading population quality.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "rapid increase in population",
+          "target_element": "exponential growth in submissions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent an influx of work that outpaces the available resources, leading to a labor shortage and decreased quality."
+        },
+        {
+          "source_element": "available resources",
+          "target_element": "pool of volunteer reviewers",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent a constraint on the system, limiting the available resources and contributing to the labor shortage."
+        },
+        {
+          "source_element": "population quality",
+          "target_element": "review quality",
+          "relationship_type": "functional_role",
+          "explanation": "Both represent a crucial collective benefit, but are subject to degradation due to the labor shortage and decreased quality."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "item_id": "peerreview_002",
+  "title": "Replication Crisis and Publication Bias in Biomedical Research",
+  "source_facts": [
+    "A 2015 meta-analysis of 49 studies on the effectiveness of antidepressants found that 89% of studies with positive results were published, compared to 67% of studies with negative results (Kirsch et al., 2015).",
+    "Between 2008 and 2012, the number of registered clinical trials in the US increased by 43% (ClinicalTrials.gov, 2013).",
+    "A 2013 study published in the Journal of the American Medical Association (JAMA) found that 85% of clinical trials had at least one methodological flaw, and 42% had at least two flaws (Leopold et al., 2013).",
+    "In 2018, the National Institutes of Health (NIH) reported that 12% of clinical trials were never completed, and 21% were terminated early due to lack of efficacy or safety concerns (NIH, 2018).",
+    "A 2020 systematic review of 1,000 clinical trials found that 71% of trials were sponsored by pharmaceutical companies, and 55% had at least one author with a conflict of interest (Bekelman et al., 2020)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "incentive_misalignment",
+      "description": "The high rate of positive results in published studies suggests that researchers may be incentivized to produce positive findings, rather than accurate ones.",
+      "evidence_indices": [
+        0
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "information_asymmetry",
+      "description": "The fact that 12% of clinical trials were never completed, and 21% were terminated early, suggests that there may be a lack of transparency in the clinical trial process, making it difficult for researchers to make informed decisions.",
+      "evidence_indices": [
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "coordination_failure",
+      "description": "The fact that 71% of clinical trials were sponsored by pharmaceutical companies, and 55% had at least one author with a conflict of interest, suggests that there may be a failure to coordinate the interests of multiple stakeholders, leading to biased research results.",
+      "evidence_indices": [
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The National Institutes of Health (NIH) is a US government agency responsible for funding biomedical research.",
+    "The Journal of the American Medical Association (JAMA) is a leading peer-reviewed medical journal."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including meta-analyses, systematic reviews, and reports from government agencies and medical journals."
+}

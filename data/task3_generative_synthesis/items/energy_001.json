@@ -1,0 +1,65 @@
+{
+  "item_id": "energy_001_synth",
+  "problem_id": "energy_001",
+  "problem_statement": "California's electricity grid faces a structural temporal mismatch driven by the 'duck curve': solar generation floods the grid midday — causing curtailment and negative prices — then vanishes within three hours as evening demand peaks, forcing a 13,000 MW ramp from gas plants. Battery storage partially bridges this gap through price arbitrage, but the arbitrage itself is self-undermining: as storage flattens the midday-evening price differential, it erodes the economic incentive for further storage investment. The core challenge is a system where the mitigation mechanism's success destroys the market signal that funds it, potentially stalling at a partial solution.",
+  "gold_mapping": {
+    "analogy_id": "energy_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Organisms facing predictable daily or seasonal energy mismatches — between when sunlight or food is available and when metabolic demand peaks — evolved storage mechanisms (glycogen, fat reserves, starch granules) and behavioral adaptations (crepuscular activity, hibernation). The co-evolution of storage capacity and behavioral timing represents a stable evolutionary solution to temporal resource mismatch under the constraint that storage has metabolic costs.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Glycogen and fat reserves that organisms accumulate during energy-surplus periods (daytime photosynthesis, post-feeding) and metabolize during deficit periods (nighttime, between meals)",
+        "target_element": "Battery storage that charges during midday solar surplus and discharges during evening demand peaks",
+        "relationship_type": "functional_role",
+        "explanation": "Both are chemically-mediated temporal energy buffers evolved/designed to bridge a predictable mismatch between energy availability and energy demand. The structural parallel extends to capacity limits: organisms cannot store unlimited fat (metabolic cost of carrying weight), and grids cannot deploy unlimited batteries (capital cost, degradation). Both systems must optimize buffer size against the cost of maintaining it."
+      },
+      {
+        "source_element": "Crepuscular behavioral adaptation: organisms shifting peak activity to dawn/dusk when competition for resources is lower and predation risk is balanced against foraging yield",
+        "target_element": "Demand response programs shifting electricity consumption from evening peaks to midday solar surplus through time-of-use pricing and smart appliance scheduling",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both represent demand-side adaptation where the consumer of energy shifts its activity pattern to align with supply availability, rather than relying solely on storage to bridge the gap. The ecological insight is that behavior change and storage co-evolve as complementary strategies — neither alone is sufficient."
+      },
+      {
+        "source_element": "Metabolic cost of storage: fat reserves require energy to synthesize, maintain, and carry, creating a diminishing-returns curve for storage investment",
+        "target_element": "The self-undermining economics of battery arbitrage: each additional MW of storage flattens the price spread, reducing returns on the next MW of investment",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both exhibit diminishing returns to storage investment driven by different mechanisms but with the same structural outcome: the marginal value of additional storage declines as storage capacity grows. In organisms, it is the metabolic overhead; in grids, it is the price-flattening feedback. Both systems converge on a storage level below the theoretical maximum needed to fully bridge the mismatch."
+      },
+      {
+        "source_element": "Photoperiodism: organisms using day-length signals to anticipate seasonal resource shifts and pre-emptively adjust metabolism weeks before the shift occurs",
+        "target_element": "Predictive grid scheduling using day-ahead solar forecasts and seasonal ramp-rate projections to pre-position storage and schedule generation before the evening ramp begins",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both use predictive signals (photoperiod / solar forecasts) to anticipate and prepare for predictable resource transitions rather than reacting in real-time. The ecological insight is that anticipatory response is energetically cheaper and more reliable than reactive response — suggesting that investing in forecasting infrastructure may yield higher returns than investing in additional storage capacity."
+      }
+    ],
+    "documented_source": "Biological energy storage optimization analyzed in Pond (1978, 'Morphological Aspects and the Ecological and Mechanical Consequences of Fat Deposition in Wild Vertebrates', Annual Review of Ecology and Systematics). Photoperiodism and anticipatory metabolism reviewed in Bradshaw & Holzapfel (2007, 'Evolution of Animal Photoperiodism', Annual Review of Ecology, Evolution, and Systematics). The co-evolution of storage and behavior as dual adaptation strategies is a central theme in Stephens & Krebs (1986, 'Foraging Theory', Princeton University Press).",
+    "explanatory_power": "Reframes the duck curve as a temporal resource mismatch problem that biology solved through co-optimizing storage and behavior — not storage alone. The key transferable insight is that grid strategy should explicitly co-optimize battery deployment and demand response as complementary adaptations, and that the diminishing returns of storage (analogous to metabolic cost of fat) predict a natural equilibrium storage level below full mismatch resolution, making behavioral demand-shifting essential rather than optional."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions biology or circadian rhythms in passing but proposes a standard grid solution (more batteries, more gas peakers, generic demand response) that could have been generated without the ecological analogy. No mapping between biological storage-behavior co-evolution and grid strategy is evident.",
+      "score_3": "The response uses the biological storage analogy to motivate battery deployment and mentions demand response as a complement, but treats them as independent strategies rather than explicitly co-optimizing them. Does not leverage the metabolic-cost/diminishing-returns mapping to explain why storage alone will stall, or the photoperiodism mapping to motivate predictive scheduling.",
+      "score_5": "The response explicitly designs a co-optimization of storage and demand-shifting (paralleling the biological co-evolution of fat reserves and behavioral adaptation), identifies a natural storage equilibrium point based on diminishing arbitrage returns (paralleling metabolic cost of fat), and proposes anticipatory scheduling triggered by solar forecasts (paralleling photoperiodism). The solution structurally requires the ecological framework — removing the analogy would collapse the design logic."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'use batteries and demand response together' without specifying MW targets, ramp-rate requirements, pricing mechanisms, forecast horizons, or how the co-optimization would be implemented within CAISO's existing market structure.",
+      "score_3": "The response specifies some concrete elements — e.g., target storage capacity in MW, time-of-use pricing tiers, or forecast-based pre-positioning schedules — but leaves key operational details unaddressed such as how the 13,000 MW evening ramp would be partitioned between storage discharge, demand reduction, and remaining gas generation.",
+      "score_5": "The response provides a detailed implementation plan: specific MW allocations for storage vs. demand response vs. gas across the 5-8 PM ramp window, a pricing mechanism that preserves investment incentives as price spreads narrow (addressing the arbitrage feedback loop), forecast-triggered scheduling protocols with specific lead times, and integration with CAISO's existing day-ahead and real-time markets."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known interventions — more battery deployment, time-of-use rates, or gas peaker plants — without the ecological framing adding any design principle beyond current CAISO practice.",
+      "score_3": "The response uses the ecological framing to propose at least one non-standard design feature — such as explicitly modeling an optimal storage plateau based on diminishing-returns analysis, or designing a 'behavioral adaptation' program that goes beyond standard demand response by targeting specific consumption patterns.",
+      "score_5": "The response proposes a genuinely novel grid management architecture derived from the ecological mapping — for example, a dual-adaptation system where storage capacity and demand-response penetration are jointly optimized using a fitness-landscape model (from evolutionary theory), or a photoperiodism-inspired anticipatory dispatch protocol that pre-commits storage and demand-response resources based on multi-day solar forecasts rather than day-ahead markets. A grid engineer would recognize this as a non-obvious approach."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires changes incompatible with CAISO's market structure (e.g., eliminating wholesale markets, mandating specific technologies), assumes unlimited storage deployment, or ignores the 60 Hz frequency stability constraint during the evening ramp.",
+      "score_3": "The proposal is conceptually feasible within California's regulatory framework but would require significant market redesign (e.g., new capacity payment mechanisms to address the arbitrage feedback loop) or infrastructure that does not yet exist at the required scale. Acknowledges some constraints but does not fully address how the 13,000 MW ramp would be reliably covered during the transition.",
+      "score_5": "The proposal can be piloted within CAISO's existing market and grid infrastructure. It specifies how frequency stability is maintained during the evening ramp, addresses the arbitrage feedback loop through a concrete market mechanism (e.g., capacity payments, storage mandates, or reformed scarcity pricing), and proposes a phased rollout that builds on California's existing 5,800 MW storage base and time-of-use rate structures."
+    }
+  ]
+}

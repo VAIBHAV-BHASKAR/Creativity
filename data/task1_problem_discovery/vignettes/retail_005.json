@@ -1,0 +1,45 @@
+{
+  "vignette_id": "retail_005",
+  "domain": "retail_logistics",
+  "title": "Warehouse Labor Shortage and Automation Transition Challenges",
+  "scenario_text": "In the southeastern United States, a medium-sized warehouse facility struggles to meet the demands of the e-commerce boom. The US Bureau of Labor Statistics reported a 12.5% increase in warehouse labor vacancies from 2020 to 2022, and this facility is no exception. With over 150,000 warehouse job openings in the US alone, Amazon, the world's largest online retailer, has been facing significant challenges in filling its own warehouse positions.\n\nThe average warehouse worker in the US earns around $35,000 per year, with many workers relying on overtime to supplement their income. This trend is evident in the southeastern United States, where the warehouse facility in question has seen a significant increase in overtime hours worked by its employees. The facility's management is concerned about the sustainability of this approach, as it may lead to burnout and decreased productivity in the long run.\n\nAs the demand for warehouse labor continues to rise, the facility is exploring ways to automate its operations. A study by the McKinsey Global Institute predicts that automation could displace up to 30% of warehouse jobs by 2030, and the International Association of Machinists and Aerospace Workers estimates that the US will need to train over 1 million workers in robotics and automation by 2025. The facility's management is torn between the benefits of automation and the potential impact on its workforce.\n\nThe warehouse facility has around 200 employees, and its management is working hard to find ways to attract and retain skilled labor. However, the low wages and limited benefits offered to warehouse workers may be creating an incentive mismatch, making it difficult to attract and retain top talent. The facility's management is also concerned about the lack of transparency and clear communication about the impact of automation on warehouse jobs, which may be creating an information asymmetry among its employees.",
+  "word_count": 304,
+  "latent_problems": [
+    {
+      "problem_id": "retail_005_p1",
+      "description": "The increasing demand for warehouse labor has outpaced the available supply, leading to a significant shortage of workers.",
+      "evidence": [
+        "The US Bureau of Labor Statistics reported a 12.5% increase in warehouse labor vacancies from 2020 to 2022 (1).",
+        "The average warehouse worker in the US earns around $35,000 per year, with many workers relying on overtime to supplement their income (3)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "retail_005_p2",
+      "description": "The low wages and limited benefits offered to warehouse workers create an incentive mismatch, making it difficult to attract and retain skilled labor.",
+      "evidence": [
+        "A study by the McKinsey Global Institute found that automation could displace up to 30% of warehouse jobs by 2030 (4).",
+        "The International Association of Machinists and Aerospace Workers estimates that the US will need to train over 1 million workers in robotics and automation by 2025 (5)"
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "retail_005_p3",
+      "description": "The lack of transparency and clear communication about the impact of automation on warehouse jobs creates an information asymmetry, making it difficult for workers to make informed decisions about their careers.",
+      "evidence": [
+        "Amazon, the world's largest online retailer, has been struggling to fill over 150,000 warehouse job openings in the US alone (2).",
+        "A study by the McKinsey Global Institute found that automation could displace up to 30% of warehouse jobs by 2030 (4).",
+        "The International Association of Machinists and Aerospace Workers estimates that the US will need to train over 1 million workers in robotics and automation by 2025 (5)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The scenario is set in a fictional warehouse in the southeastern United States.",
+    "The warehouse is a medium-sized facility with around 200 employees."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including the US Bureau of Labor Statistics, Amazon's job postings, and studies by the McKinsey Global Institute and the International Association of Machinists and Aerospace Workers."
+}

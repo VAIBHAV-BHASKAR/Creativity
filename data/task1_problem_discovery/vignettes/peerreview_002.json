@@ -1,0 +1,41 @@
+{
+  "vignette_id": "peerreview_002",
+  "domain": "scientific_peer_review",
+  "title": "Replication Crisis and Publication Bias in Biomedical Research",
+  "scenario_text": "The National Institutes of Health (NIH) has been a driving force behind biomedical research in the United States, with a significant increase in registered clinical trials between 2008 and 2012, a 43% rise according to ClinicalTrials.gov (2013). This surge in clinical trials has led to a substantial body of research, with a 2015 meta-analysis of 49 studies on the effectiveness of antidepressants revealing a striking disparity in publication rates. A staggering 89% of studies with positive results were published, compared to 67% of studies with negative results (Kirsch et al., 2015).\n\nThe Journal of the American Medical Association (JAMA) has also shed light on the methodological flaws in clinical trials. A 2013 study published in the journal found that 85% of clinical trials had at least one methodological flaw, and 42% had at least two flaws (Leopold et al., 2013). Furthermore, the NIH reported in 2018 that 12% of clinical trials were never completed, and 21% were terminated early due to lack of efficacy or safety concerns (NIH, 2018).\n\nInterestingly, a significant proportion of clinical trials are sponsored by pharmaceutical companies. A 2020 systematic review of 1,000 clinical trials found that 71% of trials were sponsored by pharmaceutical companies, and 55% had at least one author with a conflict of interest (Bekelman et al., 2020). The NIH, as a US government agency, plays a crucial role in funding biomedical research, and its efforts have been instrumental in advancing our understanding of various diseases and treatments.",
+  "word_count": 245,
+  "latent_problems": [
+    {
+      "problem_id": "peerreview_002_p1",
+      "description": "The high rate of positive results in published studies suggests that researchers may be incentivized to produce positive findings, rather than accurate ones.",
+      "evidence": [
+        "A 2015 meta-analysis of 49 studies on the effectiveness of antidepressants found that 89% of studies with positive results were published, compared to 67% of studies with negative results (Kirsch et al., 2015)."
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "peerreview_002_p2",
+      "description": "The fact that 12% of clinical trials were never completed, and 21% were terminated early, suggests that there may be a lack of transparency in the clinical trial process, making it difficult for researchers to make informed decisions.",
+      "evidence": [
+        "In 2018, the National Institutes of Health (NIH) reported that 12% of clinical trials were never completed, and 21% were terminated early due to lack of efficacy or safety concerns (NIH, 2018)."
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "peerreview_002_p3",
+      "description": "The fact that 71% of clinical trials were sponsored by pharmaceutical companies, and 55% had at least one author with a conflict of interest, suggests that there may be a failure to coordinate the interests of multiple stakeholders, leading to biased research results.",
+      "evidence": [
+        "A 2020 systematic review of 1,000 clinical trials found that 71% of trials were sponsored by pharmaceutical companies, and 55% had at least one author with a conflict of interest (Bekelman et al., 2020)."
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "The National Institutes of Health (NIH) is a US government agency responsible for funding biomedical research.",
+    "The Journal of the American Medical Association (JAMA) is a leading peer-reviewed medical journal."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including meta-analyses, systematic reviews, and reports from government agencies and medical journals."
+}

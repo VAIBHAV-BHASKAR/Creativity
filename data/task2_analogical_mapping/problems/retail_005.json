@@ -1,0 +1,92 @@
+{
+  "problem_id": "retail_005",
+  "domain": "retail_logistics",
+  "problem_statement": "**Problem Statement:**\n\nA structural challenge is emerging in the retail logistics domain, characterized by a mismatch between labor supply and demand, driven by increasing automation and changing workforce dynamics. The core issue lies in a queuing problem, where a growing demand for warehouse labor (customers seeking to fill positions) is met with a limited supply of skilled workers (job applicants), resulting in a persistent labor shortage. This shortage is exacerbated by an information asymmetry, where workers lack clear communication about the impact of automation on their job prospects, and an incentive mismatch, where low wages and limited benefits make it difficult to attract and retain skilled labor. As automation transitions forward, this structural challenge may worsen, requiring a coordinated effort to address the underlying dynamics driving the labor shortage.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including the US Bureau of Labor Statistics, Amazon's job postings, and studies by the McKinsey Global Institute and the International As...",
+  "gold_analogies": [
+    {
+      "analogy_id": "retail_005_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, a similar challenge arises when a shortage of skilled medical professionals (e.g., nurses, doctors) coincides with an increasing demand for healthcare services. This mismatch is often exacerbated by information asymmetry and incentive mismatches, such as low wages and limited benefits.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "shortage of skilled medical professionals",
+          "target_element": "labor shortage in retail logistics",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve a mismatch between supply and demand, leading to a shortage of skilled workers."
+        },
+        {
+          "source_element": "information asymmetry",
+          "target_element": "information asymmetry in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, a lack of clear communication contributes to the shortage."
+        },
+        {
+          "source_element": "incentive mismatch",
+          "target_element": "incentive mismatch in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Low wages and limited benefits in both domains make it difficult to attract and retain skilled workers."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_005_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the introduction of autonomous vehicles has created a structural challenge similar to the warehouse labor shortage. As autonomous vehicles replace human drivers, a mismatch arises between the supply of skilled drivers and the demand for transportation services.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "autonomous vehicles replacing human drivers",
+          "target_element": "automation transitioning forward in retail logistics",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve a shift in the workforce, leading to a shortage of skilled workers."
+        },
+        {
+          "source_element": "mismatch between supply and demand",
+          "target_element": "labor shortage in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, a mismatch between supply and demand leads to a shortage of skilled workers."
+        },
+        {
+          "source_element": "information asymmetry",
+          "target_element": "information asymmetry in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, a lack of clear communication contributes to the shortage."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the concept of 'niche construction' can be applied to the warehouse labor shortage. When a species (in this case, skilled workers) is displaced by a changing environment (automation), a mismatch arises between the supply of that species and the demand for its services.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "niche construction",
+          "target_element": "warehouse labor shortage in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both involve a change in the environment (automation) leading to a shortage of skilled workers."
+        },
+        {
+          "source_element": "mismatch between supply and demand",
+          "target_element": "labor shortage in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, a mismatch between supply and demand leads to a shortage of skilled workers."
+        },
+        {
+          "source_element": "information asymmetry",
+          "target_element": "information asymmetry in retail logistics",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, a lack of clear communication contributes to the shortage."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+    }
+  ]
+}

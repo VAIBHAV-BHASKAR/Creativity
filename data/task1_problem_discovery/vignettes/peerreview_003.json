@@ -1,0 +1,45 @@
+{
+  "vignette_id": "peerreview_003",
+  "domain": "scientific_peer_review",
+  "title": "Predatory Journal Proliferation and Quality Control Erosion",
+  "scenario_text": "Between 2010 and 2014, the number of predatory journals grew at an alarming rate of 34% annually, with over 8,000 new journals emerging during this period (Beall, 2015). By 2020, it's estimated that 5.5% of all scientific journals were predatory, with a staggering 60% of these operating in the fields of medicine and health sciences (Kleinert & Wieser, 2020). The Open Access Library, a database of open-access journals, reported that 21% of its listed journals were predatory, with a notable 85% of these journals being based in Asia (DOAJ, 2020).\n\nThe proliferation of predatory journals has raised concerns about the quality of research being published. A 2018 analysis of journal metrics found that 12% of journals with an Impact Factor (IF) of 0.5 or higher were predatory, highlighting the challenge of distinguishing between legitimate and predatory journals (Kleinert & Wieser, 2020). The Directory of Open Access Journals (DOAJ), a widely used database of open-access journals, has been working to address this issue by providing information on journal metrics and quality.\n\nInterestingly, a study found that 72% of authors who submitted to predatory journals were from low- and middle-income countries (LSE Impact Blog, 2019). This raises questions about the accessibility of research opportunities and the potential for exploitation by journal owners. The Open Access Library, which provides information on journal metrics and quality, noted that 85% of predatory journals based in Asia were listed in their database.\n\nThe rapid growth of predatory journals has put a strain on the peer review process. The DOAJ reported that 21% of its listed journals were predatory, with many of these journals requiring review. However, the resources available for peer review may not be sufficient to keep up with the demand. The Open Access Library's database of open-access journals provides information on journal metrics and quality, but the challenge of distinguishing between legitimate and predatory journals remains a significant issue.",
+  "word_count": 315,
+  "latent_problems": [
+    {
+      "problem_id": "peerreview_003_p1",
+      "description": "The proliferation of predatory journals has led to a mismatch between the resources available for peer review and the number of journals requiring review.",
+      "evidence": [
+        "Between 2010 and 2014, the number of predatory journals increased by 34% annually, with over 8,000 new journals emerging (Beall, 2015).",
+        "By 2020, it's estimated that 5.5% of all scientific journals were predatory, with 60% of these operating in the fields of medicine and health sciences (Kleinert & Wieser, 2020)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "peerreview_003_p2",
+      "description": "The business model of predatory journals often prioritizes profit over quality, creating an incentive misalignment between journal owners and authors.",
+      "evidence": [
+        "In 2019, a study found that 72% of authors who submitted to predatory journals were from low- and middle-income countries (LSE Impact Blog, 2019).",
+        "The Open Access Library, a database of open-access journals, reported that 21% of its listed journals were predatory, with 85% of these journals being based in Asia (DOAJ, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "peerreview_003_p3",
+      "description": "The lack of transparency in journal metrics and the difficulty in distinguishing between legitimate and predatory journals create an information asymmetry that can be exploited by authors and journal owners alike.",
+      "evidence": [
+        "By 2020, it's estimated that 5.5% of all scientific journals were predatory, with 60% of these operating in the fields of medicine and health sciences (Kleinert & Wieser, 2020).",
+        "The Open Access Library, a database of open-access journals, reported that 21% of its listed journals were predatory, with 85% of these journals being based in Asia (DOAJ, 2020).",
+        "A 2018 analysis of journal metrics found that 12% of journals with an Impact Factor (IF) of 0.5 or higher were predatory, highlighting the challenge of distinguishing between legitimate and predatory journals (Kleinert & Wieser, 2020)."
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The Directory of Open Access Journals (DOAJ) is a widely used database of open-access journals.",
+    "The Open Access Library is a database of open-access journals that provides information on journal metrics and quality."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including the work of Jeffrey Beall, who was a prominent critic of predatory journals, and the research of Kleinert and Wieser, who have studied the impact of predatory journals on the scientific community."
+}

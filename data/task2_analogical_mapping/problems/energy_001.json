@@ -1,0 +1,99 @@
+{
+  "problem_id": "energy_001",
+  "domain": "energy_grid_management",
+  "problem_statement": "California's electricity grid faces a structural temporal mismatch driven by the 'duck curve': solar generation floods the grid midday — causing curtailment and negative prices — then vanishes within three hours as evening demand peaks, forcing a 13,000 MW ramp from gas plants. Battery storage partially bridges this gap through price arbitrage, but the arbitrage itself is self-undermining: as storage flattens the midday-evening price differential, it erodes the economic incentive for further storage investment. The core challenge is a system where the mitigation mechanism's success destroys the market signal that funds it, potentially stalling at a partial solution.",
+  "context": "CAISO manages the largest renewable-penetrated grid in the U.S., with solar comprising over 25% of generation. The duck curve creates three linked operational problems: (1) a steep evening ramp requiring fast-start gas turbines, (2) midday oversupply causing curtailment and negative wholesale prices, and (3) a price-arbitrage feedback loop where battery storage investment reduces the price spread that justifies it. The grid must maintain frequency at 60 Hz ± 0.05 Hz throughout these swings, with any deviation risking automatic load shedding.",
+  "gold_analogies": [
+    {
+      "analogy_id": "energy_001_a1",
+      "source_domain": "urban_transportation",
+      "source_description": "Urban road networks experience predictable daily demand peaks (rush hours) where traffic volume exceeds road capacity, causing congestion. Congestion pricing attempts to shift demand to off-peak periods, but induced demand and mode shift dynamics complicate the response. The infrastructure sits idle during off-peak hours, and building more capacity paradoxically attracts more demand (Downs-Thomson paradox).",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Rush-hour congestion where road demand exceeds capacity at predictable daily times, while roads are underutilized off-peak",
+          "target_element": "Evening ramp where electricity demand exceeds renewable supply at predictable daily times, while midday solar surplus goes curtailed",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both systems exhibit a predictable daily cycle where demand dramatically exceeds effective supply during a narrow peak window, while the same infrastructure sits underutilized for the rest of the day. The structural parallel is the temporal concentration of demand against temporally inflexible supply."
+        },
+        {
+          "source_element": "Congestion pricing that charges higher tolls during peak hours to incentivize off-peak travel",
+          "target_element": "Time-of-use electricity pricing that charges higher rates during evening peak to incentivize midday consumption",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are price-based demand-shifting mechanisms that attempt to flatten the demand curve by making peak usage expensive and off-peak usage cheap. The causal logic is identical: price signal → behavioral shift → reduced peak-to-trough ratio. Both face the same limitation that price elasticity of demand is low for essential activities."
+        },
+        {
+          "source_element": "Induced demand: new road capacity attracts latent demand, partially negating congestion relief (Downs-Thomson paradox)",
+          "target_element": "Storage arbitrage success flattening prices, partially negating the economic signal that drives further storage investment",
+          "relationship_type": "feedback_loop",
+          "explanation": "Both exhibit a self-undermining feedback loop where the intervention's success reduces its own effectiveness. Adding road capacity induces demand that refills the road; adding storage capacity flattens the price spread that funded the storage. In both cases, the system equilibrium shifts but the fundamental mismatch persists at a new level."
+        }
+      ],
+      "documented_source": "The Downs-Thomson paradox is formalized in Mogridge (1997, 'The self-defeating nature of urban road capacity policy', Transport Policy). Induced demand elasticity estimates from Duranton & Turner (2011, 'The Fundamental Law of Road Congestion', American Economic Review). Congestion pricing effectiveness reviewed in Small & Verhoef (2007, 'The Economics of Urban Transportation', Routledge).",
+      "explanatory_power": "Suggests that simply adding storage capacity (analogous to adding road lanes) will not fully resolve the duck curve because the mitigation success undermines its own economic driver. Implies that complementary demand-shifting mechanisms (time-of-use pricing, behavioral nudges) are needed alongside storage — just as congestion pricing is needed alongside road capacity — to break the self-defeating loop."
+    },
+    {
+      "analogy_id": "energy_001_a2",
+      "source_domain": "retail_logistics",
+      "source_description": "Retail supply chains face predictable seasonal demand spikes (Black Friday, holiday season) where demand far exceeds normal warehouse throughput. Retailers pre-position inventory in anticipation, but demand forecast errors propagate upstream as the bullwhip effect — small demand fluctuations at the retail level cause amplified order swings at the wholesale and manufacturing levels.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Pre-positioned warehouse inventory built up before seasonal demand spikes to buffer the gap between steady production and burst demand",
+          "target_element": "Battery storage charged during midday solar surplus to buffer the gap between variable renewable generation and evening demand peaks",
+          "relationship_type": "functional_role",
+          "explanation": "Both are temporal buffers that decouple the timing of production from the timing of consumption. The structural role is identical: absorb surplus during low-demand/high-supply periods and release during high-demand/low-supply periods. The key constraint in both cases is that buffer capacity is finite and expensive relative to the peak-trough gap."
+        },
+        {
+          "source_element": "Bullwhip effect: small demand signal fluctuations at the retail level amplify into large order oscillations upstream in the supply chain",
+          "target_element": "Price signal amplification: moderate changes in solar output or demand create extreme wholesale price swings from negative to $1,000+/MWh, distorting investment signals",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both exhibit signal amplification where a modest underlying variation is magnified through system dynamics into extreme swings. In retail, forecast uncertainty compounds at each supply chain tier; in energy, the near-zero marginal cost of renewables creates a cliff effect in the merit-order dispatch, amplifying small supply-demand shifts into extreme price swings."
+        },
+        {
+          "source_element": "Excess inventory carrying costs after seasonal peak: unsold inventory ties up capital and storage space, creating post-peak inefficiency",
+          "target_element": "Excess midday generation that must be curtailed when storage is full, wasting clean energy and reducing solar producers' revenue",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent the cost of the temporal mismatch's residual: the surplus that the buffering system cannot absorb. Unsold inventory and curtailed solar are structurally equivalent — they are the portion of pre-peak surplus that exceeds buffer capacity and must be written off."
+        }
+      ],
+      "documented_source": "The bullwhip effect is formalized in Lee, Padmanabhan & Whang (1997, 'The Bullwhip Effect in Supply Chains', Sloan Management Review). Inventory pre-positioning under demand uncertainty analyzed in Cachon & Fisher (2000, 'Supply Chain Inventory Management and the Value of Shared Information', Management Science). Seasonal demand management in Simchi-Levi et al. (2008, 'Designing and Managing the Supply Chain', McGraw-Hill).",
+      "explanatory_power": "Highlights that price signal distortion in energy markets is structurally analogous to the bullwhip effect — suggesting that information-sharing and demand-smoothing strategies from supply chain management (vendor-managed inventory, collaborative forecasting) could inform energy grid solutions such as coordinated demand response programs and real-time renewable output sharing with storage operators."
+    },
+    {
+      "analogy_id": "energy_001_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Organisms facing predictable daily or seasonal energy mismatches — between when sunlight or food is available and when metabolic demand peaks — evolved storage mechanisms (glycogen, fat reserves, starch granules) and behavioral adaptations (crepuscular activity, hibernation). The co-evolution of storage capacity and behavioral timing represents a stable evolutionary solution to temporal resource mismatch under the constraint that storage has metabolic costs.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Glycogen and fat reserves that organisms accumulate during energy-surplus periods (daytime photosynthesis, post-feeding) and metabolize during deficit periods (nighttime, between meals)",
+          "target_element": "Battery storage that charges during midday solar surplus and discharges during evening demand peaks",
+          "relationship_type": "functional_role",
+          "explanation": "Both are chemically-mediated temporal energy buffers evolved/designed to bridge a predictable mismatch between energy availability and energy demand. The structural parallel extends to capacity limits: organisms cannot store unlimited fat (metabolic cost of carrying weight), and grids cannot deploy unlimited batteries (capital cost, degradation). Both systems must optimize buffer size against the cost of maintaining it."
+        },
+        {
+          "source_element": "Crepuscular behavioral adaptation: organisms shifting peak activity to dawn/dusk when competition for resources is lower and predation risk is balanced against foraging yield",
+          "target_element": "Demand response programs shifting electricity consumption from evening peaks to midday solar surplus through time-of-use pricing and smart appliance scheduling",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent demand-side adaptation where the consumer of energy shifts its activity pattern to align with supply availability, rather than relying solely on storage to bridge the gap. The ecological insight is that behavior change and storage co-evolve as complementary strategies — neither alone is sufficient."
+        },
+        {
+          "source_element": "Metabolic cost of storage: fat reserves require energy to synthesize, maintain, and carry, creating a diminishing-returns curve for storage investment",
+          "target_element": "The self-undermining economics of battery arbitrage: each additional MW of storage flattens the price spread, reducing returns on the next MW of investment",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit diminishing returns to storage investment driven by different mechanisms but with the same structural outcome: the marginal value of additional storage declines as storage capacity grows. In organisms, it is the metabolic overhead; in grids, it is the price-flattening feedback. Both systems converge on a storage level below the theoretical maximum needed to fully bridge the mismatch."
+        },
+        {
+          "source_element": "Photoperiodism: organisms using day-length signals to anticipate seasonal resource shifts and pre-emptively adjust metabolism weeks before the shift occurs",
+          "target_element": "Predictive grid scheduling using day-ahead solar forecasts and seasonal ramp-rate projections to pre-position storage and schedule generation before the evening ramp begins",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both use predictive signals (photoperiod / solar forecasts) to anticipate and prepare for predictable resource transitions rather than reacting in real-time. The ecological insight is that anticipatory response is energetically cheaper and more reliable than reactive response — suggesting that investing in forecasting infrastructure may yield higher returns than investing in additional storage capacity."
+        }
+      ],
+      "documented_source": "Biological energy storage optimization analyzed in Pond (1978, 'Morphological Aspects and the Ecological and Mechanical Consequences of Fat Deposition in Wild Vertebrates', Annual Review of Ecology and Systematics). Photoperiodism and anticipatory metabolism reviewed in Bradshaw & Holzapfel (2007, 'Evolution of Animal Photoperiodism', Annual Review of Ecology, Evolution, and Systematics). The co-evolution of storage and behavior as dual adaptation strategies is a central theme in Stephens & Krebs (1986, 'Foraging Theory', Princeton University Press), which formalizes the optimal allocation between time spent foraging (supply-side) and stored reserves (buffer) under stochastic resource availability.",
+      "explanatory_power": "Reframes the duck curve as a temporal resource mismatch problem that biology solved through co-optimizing storage and behavior — not storage alone. The key transferable insight is that grid strategy should explicitly co-optimize battery deployment and demand response as complementary adaptations, and that the diminishing returns of storage (analogous to metabolic cost of fat) predict a natural equilibrium storage level below full mismatch resolution, making behavioral demand-shifting essential rather than optional."
+    }
+  ],
+  "source_notes": "The duck curve phenomenon is documented in CAISO, 'Fast Facts: What the Duck Curve Tells Us About Managing Solar' (2016). Curtailment data from CAISO renewable curtailment reports. The 13,000 MW ramp rate is documented in EIA, 'California is curtailing record amounts of solar electricity as the state adds more solar capacity' (2023). The storage arbitrage feedback loop is analyzed in Denholm et al., 'The Value of Energy Storage for Grid Applications', NREL Technical Report NREL/TP-6A20-58440 (2013, updated 2021). Price volatility data from CAISO OASIS market data portal."
+}

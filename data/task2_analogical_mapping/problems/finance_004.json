@@ -1,0 +1,111 @@
+{
+  "problem_id": "finance_004",
+  "domain": "financial_regulation",
+  "problem_statement": "The LIBOR benchmark rate, underpinning $350 trillion in financial contracts, was calculated from self-reported estimates by a panel of 16 banks — institutions that simultaneously had derivatives trading positions directly affected by LIBOR movements. Between 2003 and 2012, traders at multiple panel banks systematically manipulated submissions to benefit their trading positions, facilitated by the fact that submissions were estimates of hypothetical borrowing costs with no independent verification. The scandal's resolution — transitioning to the transaction-based SOFR — eliminated self-reporting manipulation but introduced a structural mismatch: SOFR measures overnight secured lending while LIBOR measured term unsecured lending, meaning the replacement benchmark may not accurately price the credit and term risks embedded in the $350 trillion in contracts it now underlies.",
+  "context": "Financial benchmarks are reference rates used to price variable-rate financial contracts. LIBOR was established in the 1980s when interbank lending was active and observable, but by the 2000s the actual unsecured interbank lending market had largely dried up, meaning LIBOR submissions were increasingly hypothetical estimates rather than reflections of real transactions. The British Bankers' Association oversaw the benchmark under a self-regulatory model with minimal external oversight. The benchmark's integrity depended on the assumption that panel banks would report honestly despite having financial interests in the rate's level — a governance structure that assigned rate-setting authority to the same institutions that traded on the rate. SOFR, by contrast, is based on approximately $1 trillion in daily observable repo transactions, making it resistant to manipulation but structurally different from the term unsecured credit rate that LIBOR was designed to capture.",
+  "gold_analogies": [
+    {
+      "analogy_id": "finance_004_a1",
+      "source_domain": "scientific_peer_review",
+      "source_description": "Self-assessment bias in academic peer review. Scientific journals rely on peer reviewers — active researchers in the same field — to evaluate submitted manuscripts. Reviewers have direct professional interests in the papers they evaluate: a favorable review of a competitor's paper may disadvantage the reviewer's own pending publications, while rejection may benefit the reviewer's career prospects. Despite ethical norms against self-interested reviewing, studies consistently show systematic biases: reviewers are more likely to reject papers that contradict their own published work and more likely to accept papers that cite them extensively. The system depends on the assumption that professional norms will override personal incentives, but the conflict of interest is structural — the people most qualified to evaluate a paper are precisely the people with the most at stake in its publication outcome.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Peer reviewers who are active researchers in the same field they evaluate, creating a structural conflict between evaluator objectivity and professional self-interest",
+          "target_element": "Panel banks that both submit LIBOR estimates and hold derivatives positions affected by LIBOR's level, creating a structural conflict between benchmark accuracy and trading profit",
+          "relationship_type": "structural_position",
+          "explanation": "Both systems assign evaluation authority to participants who are simultaneously competitors in the domain they evaluate. The structural flaw is identical: the people best positioned to provide accurate assessment (researchers in the field / banks active in interbank lending) are also the people with the strongest incentives to provide biased assessment, because their own outcomes depend on the evaluation they produce."
+        },
+        {
+          "source_element": "Professional norms and ethical guidelines assumed to override self-interested reviewing behavior",
+          "target_element": "Self-regulatory model and honor system assumed to produce honest LIBOR submissions despite trading incentives",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both systems rely on normative constraints (scientific integrity / banking professionalism) rather than structural constraints (blinding, verification, audit) to manage conflicts of interest. The assumption that professionals will self-regulate despite clear financial or career incentives to defect is the identical governance failure in both systems — norms work until the stakes are high enough to overwhelm them."
+        },
+        {
+          "source_element": "Small reviewer pool in specialized subfields where researchers know each other and can coordinate or reciprocate favorable reviews",
+          "target_element": "Small panel of 16 banks whose traders communicated directly and coordinated submissions across institutions",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are small-number coordination problems where the limited size of the evaluator pool makes collusion feasible. In niche academic fields with 20-30 active researchers, reciprocal reviewing is common; among 16 panel banks with traders who regularly interact, coordinated submissions were straightforward. The small pool size transforms the free-rider problem (each evaluator tempted to defect independently) into a coordination opportunity (evaluators can explicitly cooperate for mutual benefit)."
+        },
+        {
+          "source_element": "Reform toward blinded review, registered reports, and open peer review to structurally separate evaluation from self-interest",
+          "target_element": "Reform toward transaction-based SOFR that removes subjective self-reporting from the benchmark entirely",
+          "relationship_type": "functional_role",
+          "explanation": "Both are structural reforms that eliminate the conflict of interest by removing the subjective judgment that enabled manipulation. The parallel reform principle is replacing trust-based self-assessment with mechanically observable outcomes: blinded review removes the reviewer's knowledge of the author's identity, and SOFR removes the bank's discretion over rate submissions. Both sacrifice some informational richness (reviewer expertise about the specific author's work / banks' knowledge of term credit conditions) to gain manipulation resistance."
+        }
+      ],
+      "documented_source": "Peer review bias and conflicts of interest from Lee et al. (2013, 'Bias in Peer Review', Journal of the American Society for Information Science and Technology). Reviewer self-interest effects from Mahoney (1977, 'Publication Prejudices: An Experimental Study of Confirmatory Bias in the Peer Review System', Cognitive Therapy and Research). Small-pool coordination in peer review from Bornmann & Daniel (2010, 'Reliability of Reviewers' Ratings When Using Public Peer Review', Scientometrics). Registered reports as structural reform from Chambers (2013, 'Registered Reports: A New Publishing Initiative at Cortex', Cortex).",
+      "explanatory_power": "Reframes LIBOR manipulation as a peer review bias problem: both systems assign evaluation authority to participants with direct stakes in the evaluation outcome, and both rely on professional norms rather than structural safeguards to manage the conflict. The key transferable insight is that the reform trajectory — from trust-based expert judgment toward mechanically observable outcomes — sacrifices informational richness for manipulation resistance, suggesting that the SOFR transition's loss of term credit information is the predictable cost of eliminating the structural conflict, not an unexpected side effect."
+    },
+    {
+      "analogy_id": "finance_004_a2",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "Quality certification fraud in global supply chains. Manufacturing quality certifications (ISO 9001, food safety HACCP) are issued by third-party auditors who are hired and paid by the companies they certify. Auditing firms compete for clients, creating pressure to maintain favorable certification outcomes or risk losing business to less rigorous competitors. Major supply chain scandals — from the 2013 European horsemeat scandal to the 2008 Chinese milk contamination — revealed that certifiers had issued favorable reports despite evidence of non-compliance. The auditors' role as both paid service providers to the companies and trusted gatekeepers for the broader market creates the same dual-mandate conflict. Reform efforts have focused on shifting auditor selection and payment away from the audited firm — for example, having industry associations or government bodies assign auditors randomly and fund them independently, so that the certifier's revenue is decoupled from the certified firm's satisfaction.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Third-party auditors hired and paid by the companies they certify, creating economic dependence on favorable outcomes",
+          "target_element": "Panel banks submitting LIBOR rates that directly affect the profitability of their own trading positions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both create a structural dependency where the evaluator's economic outcome is coupled to the evaluation it produces. The auditor who certifies honestly may lose the client; the bank that submits honestly may lose trading profits. The conflict is not individual bad behavior but a system architecture that couples the evaluator's revenue to the evaluation's favorability, making honest assessment the economically disadvantaged strategy."
+        },
+        {
+          "source_element": "Competition among auditing firms creating a 'race to the bottom' where less rigorous certifiers attract more clients",
+          "target_element": "Implicit competition among panel banks where those not manipulating LIBOR are disadvantaged relative to those who do",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit adverse selection dynamics where the system selects for the least honest participants. Rigorous auditors lose clients to lenient ones; honest LIBOR submitters generate less trading profit than manipulative ones. The competitive environment transforms honest behavior from a neutral default into a competitive disadvantage, creating systematic pressure toward degraded integrity even without explicit coordination."
+        },
+        {
+          "source_element": "Certification as a proxy trusted by downstream buyers who cannot independently verify product quality",
+          "target_element": "LIBOR as a benchmark trusted by millions of contract holders who cannot independently verify interbank lending rates",
+          "relationship_type": "functional_role",
+          "explanation": "Both are information intermediaries that the broader market trusts precisely because independent verification is impractical. Downstream buyers cannot test every product for compliance, just as mortgage holders cannot observe interbank lending rates. The intermediary's value lies in its assumed independence, which makes the betrayal of that independence systematically harmful — not just to individual transactions but to the entire market's information infrastructure."
+        },
+        {
+          "source_element": "Reform toward independent auditor assignment and decoupled payment (auditor paid by industry association, not by the certified firm)",
+          "target_element": "Reform toward SOFR (benchmark derived from observable transactions, eliminating self-reporting entirely)",
+          "relationship_type": "functional_role",
+          "explanation": "Both are structural decoupling reforms that break the link between the evaluator's economic interest and the evaluation outcome. The supply chain reform decouples auditor revenue from client satisfaction; the LIBOR reform decouples the benchmark from bank discretion entirely. Both accept a trade-off: independent audit assignment may reduce auditor expertise about the specific client, just as SOFR loses the term credit information that LIBOR's expert submissions contained."
+        }
+      ],
+      "documented_source": "Auditor-client conflicts in supply chain certification from Short et al. (2016, 'Monitoring Global Supply Chains', Strategic Management Journal). The 'race to the bottom' in auditing quality from Dranove & Jin (2010, 'Quality Disclosure and Certification: Theory and Practice', Journal of Economic Literature). Certification as information intermediary from Akerlof (1970, 'The Market for Lemons', Quarterly Journal of Economics). Independent auditor assignment reforms from Moody (2020, 'The Rules of the Game: A New Look at US Higher Education', Johns Hopkins University Press).",
+      "explanatory_power": "Reframes LIBOR manipulation as a supply chain certification fraud problem: both are information intermediary failures where the evaluator's economic dependency on the evaluated entity corrupts the evaluation. The key transferable insight is the 'race to the bottom' dynamic — competition among evaluators doesn't improve quality but degrades it, because the competitive advantage accrues to the least rigorous participant. This implies that the LIBOR problem was not individual bank misconduct but a predictable system-level outcome of coupling evaluation authority with economic self-interest in a competitive environment."
+    },
+    {
+      "analogy_id": "finance_004_a3",
+      "source_domain": "healthcare_operations",
+      "source_description": "Self-reported pain scales in opioid prescribing. For decades, hospitals assessed patient pain using self-reported numerical scales (0-10), with institutional policies mandating treatment to reduce reported pain below specific thresholds. Patients had both the subjective means to report any pain level and, in some cases, incentives to over-report (to receive desired medications). The prescribing physician had to trust patient self-reporting because pain is inherently unobservable by external measurement. This self-reporting architecture contributed to the opioid crisis: hospital satisfaction surveys (HCAHPS) that tied reimbursement to patient-reported pain management created institutional incentives to prescribe generously. The reform trajectory has moved toward objective biomarkers and functional assessments — observable, externally verifiable measures — though these capture different aspects of the patient experience than subjective pain reports, sacrificing patient-centered nuance for measurement objectivity.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Self-reported pain scores based on subjective, unverifiable patient experience",
+          "target_element": "Self-reported LIBOR submissions based on subjective, unverifiable estimates of hypothetical borrowing costs",
+          "relationship_type": "structural_position",
+          "explanation": "Both are critical system inputs derived from self-reporting of inherently unobservable quantities. No external measurement can directly verify a patient's pain level, just as no external measurement could verify what rate a bank 'could' borrow at in a hypothetical market. The unobservability of the underlying quantity is what makes self-reporting necessary — and what makes it vulnerable to strategic manipulation, because there is no ground truth against which to audit the report."
+        },
+        {
+          "source_element": "Institutional incentives (HCAHPS satisfaction scores tied to reimbursement) that rewarded prescribing to reduce reported pain, regardless of clinical appropriateness",
+          "target_element": "Trading position incentives that rewarded LIBOR submissions favorable to the bank's derivatives book, regardless of benchmark accuracy",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are cases where a performance metric (patient satisfaction / trading profit) was coupled to a self-reported input (pain score / LIBOR submission) in a way that rewarded gaming the input rather than improving the underlying condition. The metric optimization pressure transforms self-reporting from an information channel into a strategic tool, because the reporter's incentive shifts from accuracy to outcome optimization."
+        },
+        {
+          "source_element": "Transition from self-reported pain scales to objective biomarkers and functional assessments that are externally observable",
+          "target_element": "Transition from self-reported LIBOR to transaction-based SOFR that is derived from observable market activity",
+          "relationship_type": "functional_role",
+          "explanation": "Both reforms replace unverifiable self-reporting with externally observable measurements, accepting a fundamental trade-off: objective biomarkers capture different aspects of pain than subjective reports (functional capacity vs. experienced suffering), just as SOFR captures different aspects of credit conditions than LIBOR (overnight secured rates vs. term unsecured rates). The reform gains measurement integrity but loses the informational richness that only the self-reporter could provide."
+        },
+        {
+          "source_element": "Small number of hospital systems whose prescribing practices disproportionately shaped opioid distribution patterns across the healthcare system",
+          "target_element": "Panel of 16 banks whose submissions disproportionately determined a benchmark affecting $350 trillion in global contracts",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are concentrated-authority problems where a small number of institutional actors exercise outsized influence over a system-wide outcome. The narrow base of rate-setters (16 banks) and the narrow base of high-volume prescribers both created leverage points where manipulation by a few participants could distort outcomes across the entire system, because the system's architecture concentrated pricing authority rather than distributing it."
+        }
+      ],
+      "documented_source": "Self-reported pain scales and prescribing incentives from Baker (2017, 'Joint Commission Statement on Pain Management', The Joint Commission). HCAHPS linkage to opioid prescribing from Zgierska et al. (2012, 'Patient Satisfaction, Prescription Drug Abuse, and Potential Unintended Consequences', JAMA Internal Medicine). Transition to objective pain assessment from Mackey & Kao (2019, 'Quantitative Multimodal Brain MRI and Chronic Pain', Neurobiology of Pain). Self-reporting vulnerability in measurement systems from Campbell (1979, 'Assessing the Impact of Planned Social Change', Evaluation and Program Planning).",
+      "explanatory_power": "Reframes LIBOR manipulation as a self-reporting measurement crisis analogous to pain scale gaming in the opioid crisis: both are systems where critical decisions ($350T in contracts / opioid prescriptions) depend on self-reported measurements of inherently unobservable quantities (hypothetical borrowing costs / subjective pain), coupled with institutional incentives that reward favorable reporting. The key transferable insight is that the reform trade-off — replacing self-reporting with objective measurement — is structurally identical in both domains: you gain manipulation resistance but lose the informational content that only the self-reporter could provide, suggesting that SOFR's inability to capture term credit risk is not a design flaw but the inherent cost of eliminating self-reporting from any measurement system."
+    }
+  ],
+  "source_notes": "Grounded in FCA Final Notice to Barclays Bank (2012). CFTC and DOJ enforcement actions against UBS, Deutsche Bank, and others (2012-2015). Duffie & Stein (2015, 'Reforming LIBOR and Other Financial Market Benchmarks', Journal of Economic Perspectives). Schrimpf & Sushko (2019, 'Beyond LIBOR: A Primer on the New Benchmark Rates', BIS Quarterly Review). Alternative Reference Rates Committee (ARRC) SOFR transition documentation (2021). Vaughan & Finch (2017, 'The Fix: How Bankers Lied, Cheated and Colluded to Rig the World's Most Important Number', Bloomberg/Wiley)."
+}

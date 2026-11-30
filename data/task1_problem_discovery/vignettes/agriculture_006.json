@@ -1,0 +1,44 @@
+{
+  "vignette_id": "agriculture_006",
+  "domain": "agricultural_supply_chains",
+  "title": "Coffee Leaf Rust (La Roya) Crisis in Central America",
+  "scenario_text": "Between 2012 and 2014, a severe outbreak of coffee leaf rust (Hemileia vastatrix), known locally as La Roya, devastated coffee production across Central America and southern Mexico. The fungal pathogen, which thrives at temperatures between 21-25 degrees Celsius, infected an estimated 70% of coffee farms in the region, reducing production by approximately 20% and causing over $3 billion in economic losses. Guatemala's coffee output fell 25%, Honduras lost approximately 30% of its harvest, and El Salvador experienced a 50% production decline in affected areas.\n\nThe crisis was particularly devastating for smallholder farmers, who constitute approximately 90% of coffee producers in the region and cultivate an average of less than five hectares each. Many had planted traditional Arabica varieties (Bourbon, Typica, Caturra) prized for their cup quality but highly susceptible to rust. Rust-resistant varieties developed by the Centro de Investigaciones del Cafe (Cenicafe) and World Coffee Research, including Castillo and various Catimor hybrids, existed but faced resistance from specialty coffee buyers who perceived them as producing inferior flavor profiles, creating a quality premium penalty of approximately 10-20% for farmers who adopted resistant varieties.\n\nThe outbreak's severity was amplified by a decade of rising temperatures at traditional growing altitudes (1,200-1,800 meters), which expanded the pathogen's viable range into previously unaffected highland areas. Prior to the outbreak, many farmers had reduced fungicide applications due to high input costs and several years of low rust pressure, creating conditions for explosive pathogen population growth when weather conditions became favorable. The International Coffee Organization estimated that approximately 1.7 million seasonal agricultural jobs were lost across Central America during the peak of the crisis.",
+  "word_count": 268,
+  "latent_problems": [
+    {
+      "problem_id": "agriculture_006_p1",
+      "description": "The region's dependence on a narrow set of genetically similar Arabica varieties (Bourbon, Typica, Caturra) that are highly susceptible to rust created systemic vulnerability identical to the monoculture fragility pattern: when the pathogen spread, 70% of farms were infected because the genetic uniformity meant that conditions enabling infection of one plant enabled infection of virtually all plants in the region.",
+      "evidence": [
+        "The fungal pathogen, which thrives at temperatures between 21-25 degrees Celsius, infected an estimated 70% of coffee farms in the region",
+        "Many had planted traditional Arabica varieties (Bourbon, Typica, Caturra) prized for their cup quality but highly susceptible to rust"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "agriculture_006_p2",
+      "description": "Rust-resistant varieties existed but a market coordination failure prevented adoption: specialty buyers penalized resistant varieties with 10-20% lower prices due to perceived inferior flavor, meaning individual farmers who switched to resistant varieties bore the cost (lower revenue) while the benefit (reduced regional pathogen pressure) was distributed collectively across all producers - a first-mover disadvantage that kept the region locked into susceptible varieties.",
+      "evidence": [
+        "Rust-resistant varieties developed by the Centro de Investigaciones del Cafe (Cenicafe) and World Coffee Research, including Castillo and various Catimor hybrids, existed but faced resistance from specialty coffee buyers",
+        "who perceived them as producing inferior flavor profiles, creating a quality premium penalty of approximately 10-20% for farmers who adopted resistant varieties"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "agriculture_006_p3",
+      "description": "A temporal feedback loop amplified the outbreak: several years of low rust pressure led farmers to reduce fungicide applications to save costs, which allowed the pathogen population to build without visible symptoms until conditions became favorable, at which point the pathogen population exploded across a largely unprotected crop. The cost-saving behavior during low-pressure years created the conditions for catastrophic loss during the outbreak year.",
+      "evidence": [
+        "many farmers had reduced fungicide applications due to high input costs and several years of low rust pressure, creating conditions for explosive pathogen population growth when weather conditions became favorable",
+        "The outbreak's severity was amplified by a decade of rising temperatures at traditional growing altitudes (1,200-1,800 meters), which expanded the pathogen's viable range into previously unaffected highland areas"
+      ],
+      "difficulty": "subtle",
+      "category": "temporal_mismatch"
+    }
+  ],
+  "control_details": [
+    "approximately 1.7 million seasonal agricultural jobs were lost across Central America - a labor market consequence",
+    "over $3 billion in economic losses - an aggregate cost metric"
+  ],
+  "source_notes": "Grounded in Avelino et al. (2015, 'The Coffee Rust Crises in Colombia and Central America (2008-2013): Impacts, Plausible Causes, and Proposed Solutions', Food Security). Production loss data from International Coffee Organization Annual Review (2014). Resistant variety development from Cenicafe and World Coffee Research technical reports. Quality premium penalty from Bertrand et al. (2012, 'Performance of Coffea arabica F1 Hybrids', Euphytica). Climate-rust interaction from Jaramillo et al. (2011, 'Some Like It Hot: The Influence and Implications of Climate Change on Coffee Berry Borer', PLoS ONE). Smallholder impact from USAID (2014, 'Latin America Coffee Monitoring and Evaluation Report')."
+}

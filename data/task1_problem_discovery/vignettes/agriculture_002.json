@@ -1,0 +1,45 @@
+{
+  "vignette_id": "agriculture_002",
+  "domain": "agricultural_supply_chains",
+  "title": "Global Food Price Crisis and Fertilizer Market Concentration",
+  "scenario_text": "The global fertilizer market has been facing significant challenges, particularly since the Russia-Ukraine conflict in February 2022. Prior to the conflict, Russia and Belarus together exported around 40% of the world's potash, a key fertilizer, while Russia also exported approximately 15% of global nitrogen fertilizer. However, following the conflict, global fertilizer prices skyrocketed, with diammonium phosphate (DAP) rising from $400/ton to $1,100/ton, a 300-400% increase from pre-COVID levels. This price spike has had far-reaching consequences, including reduced fertilizer application, which is estimated to have decreased grain production by 5-10% in affected countries, potentially pushing 250 million people toward food insecurity.\n\nThe impact of the price increase is particularly pronounced in regions with limited fertilizer use, such as sub-Saharan Africa, where smallholder farmers use around 17 kg of fertilizer per hectare, compared to 137 kg/ha in South Asia and over 200 kg/ha in East Asia. This significant gap in fertilizer application rates is exacerbated by the fact that Africa imports approximately 90% of its fertilizer, despite having around 60% of the world's uncultivated arable land.\n\nThe production of nitrogen fertilizer, which relies on natural gas as both a feedstock and energy input, has been severely affected by the spike in gas prices. In Europe, nitrogen fertilizer production dropped by 70% in 2022, as gas prices soared. This decline in production capacity has further amplified the price shocks, making it even more challenging for farmers to access the fertilizers they need. As a result, the global food system is facing significant pressure, with the reduced fertilizer application and resulting decrease in grain production threatening the food security of millions of people.",
+  "word_count": 269,
+  "latent_problems": [
+    {
+      "problem_id": "agriculture_002_p1",
+      "description": "Extreme geographic concentration of fertilizer production (Russia+Belarus: 40% potash) creates supply chain vulnerability where geopolitical events in one region can destabilize food production globally.",
+      "evidence": [
+        "Russia and Belarus together exported around 40% of the world's potash, a key fertilizer, while Russia also exported approximately 15% of global nitrogen fertilizer",
+        "global fertilizer prices skyrocketed, with diammonium phosphate (DAP) rising from $400/ton to $1,100/ton, a 300-400% increase from pre-COVID levels"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "agriculture_002_p2",
+      "description": "Natural gas is both energy and feedstock for fertilizer. When gas prices spike, fertilizer production costs rise (input cost) AND production capacity falls (European plants shut down). This double exposure amplifies price shocks beyond what either factor alone would cause.",
+      "evidence": [
+        "The production of nitrogen fertilizer, which relies on natural gas as both a feedstock and energy input, has been severely affected by the spike in gas prices",
+        "In Europe, nitrogen fertilizer production dropped by 70% in 2022, as gas prices soared"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "agriculture_002_p3",
+      "description": "Africa has 60% of the world's uncultivated arable land but imports 90% of its fertilizer and uses 10× less per hectare than Asia. The economic geography of fertilizer production was optimized for 20th-century energy access (gas-rich countries), not for 21st-century food demand geography. The continent most needing agricultural intensification is most dependent on the most vulnerable supply chains.",
+      "evidence": [
+        "Africa imports approximately 90% of its fertilizer, despite having around 60% of the world's uncultivated arable land",
+        "smallholder farmers use around 17 kg of fertilizer per hectare, compared to 137 kg/ha in South Asia and over 200 kg/ha in East Asia",
+        "Russia and Belarus together exported around 40% of the world's potash, a key fertilizer, while Russia also exported approximately 15% of global nitrogen fertilizer"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "250 million pushed toward food insecurity — a humanitarian consequence",
+    "Fertilizer prices spiked 300-400% — a price metric"
+  ],
+  "source_notes": "Grounded in FAO Fertilizer by Nutrient data, World Bank Commodity Markets outlook, WFP Global Report on Food Crises 2023, Fertilizers Europe production data, and AfDB Africa Fertilizer Financing Mechanism reports."
+}

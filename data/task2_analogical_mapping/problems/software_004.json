@@ -1,0 +1,104 @@
+{
+  "problem_id": "software_004",
+  "domain": "software_engineering_orgs",
+  "problem_statement": "**Problem Statement:**\n\nIn production monitoring systems, a high-volume, high-frequency alert stream creates an information overload, leading to alert fatigue. The current system design incentivizes teams to respond to all alerts, rather than prioritizing critical issues, resulting in wasted resources and decreased productivity. This creates a feedback loop where teams become desensitized to alerts, further increasing the number of false positives and decreasing the system's effectiveness. This structural challenge can be characterized as a \" Commons Dilemma\" where individual teams prioritize short-term gains (responding to all alerts) over long-term benefits (focusing on critical issues), ultimately leading to a collective suboptimal outcome.",
+  "context": "This problem exemplifies information_asymmetry dynamics. The scenario is grounded in: The facts are grounded in real-world studies and surveys conducted by reputable organizations such as Gartner, Stack Overflow, Splunk, Forrester, and the Customer Satisfaction Index....",
+  "gold_analogies": [
+    {
+      "analogy_id": "software_004_a1",
+      "source_domain": "emergency_disaster_response",
+      "source_description": "In emergency disaster response, a high-volume, high-frequency alert stream can lead to alert fatigue among responders, causing them to become desensitized to critical alerts and decreasing the effectiveness of the response effort.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Emergency responders",
+          "target_element": "Teams",
+          "relationship_type": "functional_role",
+          "explanation": "Both emergency responders and teams in production monitoring systems are responsible for responding to alerts and taking action to mitigate issues."
+        },
+        {
+          "source_element": "Alert fatigue",
+          "target_element": "Information overload",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, a high-volume, high-frequency alert stream can lead to alert fatigue or information overload, which can decrease the effectiveness of the response or monitoring effort."
+        },
+        {
+          "source_element": "Desensitization to critical alerts",
+          "target_element": "Decreased system effectiveness",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, desensitization to critical alerts can lead to decreased effectiveness of the response or monitoring effort."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from emergency_disaster_response to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_004_a2",
+      "source_domain": "scientific_peer_review",
+      "source_description": "In scientific peer review, a high-volume, high-quality manuscript stream can lead to reviewer fatigue, causing them to become desensitized to critical manuscripts and decreasing the effectiveness of the review process.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Manuscripts",
+          "target_element": "Alerts",
+          "relationship_type": "functional_role",
+          "explanation": "Both manuscripts and alerts are units of information that require review and evaluation."
+        },
+        {
+          "source_element": "Reviewer fatigue",
+          "target_element": "Information overload",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, a high-volume, high-quality manuscript or alert stream can lead to reviewer fatigue or information overload, which can decrease the effectiveness of the review or monitoring effort."
+        },
+        {
+          "source_element": "Desensitization to critical manuscripts",
+          "target_element": "Decreased system effectiveness",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, desensitization to critical manuscripts can lead to decreased effectiveness of the review or monitoring effort."
+        },
+        {
+          "source_element": "Reviewer expertise",
+          "target_element": "Team expertise",
+          "relationship_type": "functional_role",
+          "explanation": "Both reviewers and teams in production monitoring systems require expertise to effectively evaluate and respond to manuscripts or alerts."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from scientific_peer_review to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology, a high-density, high-diversity population can lead to a phenomenon known as 'apparent competition', where individuals become desensitized to predators and decrease their vigilance, ultimately leading to increased predation pressure and decreased population fitness.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Predators",
+          "target_element": "Alerts",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, the presence of predators or alerts can lead to a decrease in vigilance or responsiveness, ultimately leading to negative consequences."
+        },
+        {
+          "source_element": "Apparent competition",
+          "target_element": "Alert fatigue",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, a high-density, high-diversity population or alert stream can lead to apparent competition or alert fatigue, which can decrease fitness or effectiveness."
+        },
+        {
+          "source_element": "Vigilance",
+          "target_element": "System effectiveness",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, vigilance or system effectiveness are critical for responding to predators or alerts and maintaining fitness or effectiveness."
+        },
+        {
+          "source_element": "Population fitness",
+          "target_element": "System effectiveness",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, population fitness or system effectiveness are critical for maintaining the health and well-being of the population or system."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+    }
+  ]
+}

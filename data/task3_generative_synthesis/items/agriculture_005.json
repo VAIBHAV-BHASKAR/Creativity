@@ -1,0 +1,59 @@
+{
+  "item_id": "agriculture_005_synth",
+  "problem_id": "agriculture_005",
+  "problem_statement": "India's 2020 farm laws attempted to liberalize agricultural markets by allowing sales outside mandis where intermediary commissions consume 15-25% of sale prices. However, mandis also provide the only marketplace with government-set Minimum Support Prices for 86% of farmers cultivating under two hectares. The reform triggered 250,000 farmers blockading New Delhi for over a year and was repealed in 2021, demonstrating that the constituencies who suffer most from the mandi system's inefficiencies are also those who most resist reform because the mandis provide their only protection against buyer exploitation.",
+  "gold_mapping": {
+    "analogy_id": "agriculture_005_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Mutualism-parasitism continuum and the endosymbiont dependency trap. Many obligate mutualisms began as parasitic relationships. Mitochondria originated as parasitic bacteria but became essential once host cells lost independent metabolic pathways. The dependency trap means that even if the endosymbiont extracts significant costs, the host cannot eliminate it because doing so would remove essential functions. The relationship persists not because it is optimal but because the host's loss of independent capability makes exit lethal.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Endosymbiont extracting metabolic resources while providing essential functions the host lost ability to perform",
+        "target_element": "Mandi system extracting 15-25% commissions while providing essential price discovery and MSP procurement that farmers cannot independently perform",
+        "relationship_type": "structural_position",
+        "explanation": "Both are relationships on the mutualism-parasitism continuum that persist because the host/farmer has lost or never developed independent capacity for the essential function."
+      },
+      {
+        "source_element": "Host having lost metabolic pathways, making dependency irreversible even though the endosymbiont imposes significant costs",
+        "target_element": "Smallholders having no independent market access or transport capacity, making mandi dependency irreversible even though commissions are exploitative",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both demonstrate the dependency trap: exit is impossible because the partner performs functions the dependent party is structurally unable to perform independently."
+      },
+      {
+        "source_element": "Removing the endosymbiont killing the host because independent metabolic capacity has been lost",
+        "target_element": "Removing the mandi system threatening smallholder livelihoods because independent market access has never been developed",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both predict that eliminating the costly intermediary without first restoring independent capacity is lethal/catastrophic."
+      }
+    ],
+    "documented_source": "Mutualism-parasitism continuum from Sachs & Simms (2006, Trends in Ecology and Evolution). Endosymbiont dependency from Moran (2006, Current Biology). Mitochondrial origin from Margulis (1970, Yale University Press). Obligate mutualism from Sachs et al. (2011, PNAS).",
+    "explanatory_power": "Reframes the farm law paradox as a dependency trap: the mandi is an endosymbiont that simultaneously parasitizes and sustains its host. The reform pathway requires building independent capacity (cooperatives, digital platforms, transport) before reducing the intermediary's role — the biological equivalent of gene transfer restoring host autonomy."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions biology or symbiosis in passing but proposes generic market reform (remove regulations, build alternative markets) without deriving the solution from the dependency trap model — specifically the host-capacity-restoration-before-symbiont-removal principle, the mutualism-parasitism continuum analysis, and the gradual gene-transfer analogy for capability building.",
+      "score_3": "The response uses the dependency trap framework to argue that farmer capability must be built before mandis can be reformed, but does not design specific mechanisms — such as identifying which 'metabolic pathways' (market access, price discovery, transport, storage) farmers need to develop independently, specifying the capability threshold at which mandi dependency can safely be reduced, or designing the gradual 'gene transfer' process.",
+      "score_5": "The response designs a phased market reform derived from endosymbiont dynamics: it identifies the specific capabilities farmers lack (market information, transport, storage, price negotiation), designs a capability-building sequence analogous to gene transfer (starting with digital price discovery, then cooperative transport, then collective bargaining power), specifies the capability threshold at which mandi commissions can safely decline (the point at which the 'host' can perform the 'metabolic function' independently), and proposes a gradual reform pathway where mandi reform tracks farmer capability development. The solution could not have been generated without the endosymbiont framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'build farmer cooperatives' or 'develop digital markets' without specifying which capabilities, what institutional forms, what technology platforms, or what timeline would restore farmer independence from the mandi system.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular digital platform designs, specific cooperative structures, farmer training programs) but leaves key details unaddressed — such as how to reach 86% of farmers on holdings under two hectares, how to maintain MSP protection during the transition, or how to sequence reforms across states with different mandi dependencies (Punjab at 90% procurement vs. other states).",
+      "score_5": "The response provides a detailed reform plan including: specific capability-building interventions (mobile-based price discovery platforms, farmer producer organizations with minimum membership thresholds, cold storage infrastructure at village level), a phased timeline that sequences capability building before mandi reform (e.g., 3-year capability phase, then gradual commission reduction), MSP transition mechanisms that maintain price floors while shifting procurement from mandis to direct channels, and differentiated approaches for Punjab/Haryana (90% MSP dependency) vs. other states. An Indian agricultural ministry official could evaluate the proposal."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known agricultural market interventions (farmer cooperatives, digital platforms, warehouse receipts) without the dependency trap framework adding any principle beyond 'build alternatives before removing mandis.'",
+      "score_3": "The response uses the dependency trap framework to propose at least one reform feature that goes beyond standard market reform — for example, a 'dependency index' measuring farmer readiness for mandi reform (analogous to measuring host metabolic independence from endosymbiont) that determines when and how much mandi deregulation is safe in each region.",
+      "score_5": "The response proposes a genuinely novel market reform principle derived from the endosymbiont model that an agricultural economist would recognize as non-obvious. For example: a 'gradual gene transfer' mechanism where specific mandi functions (price discovery, quality grading, dispute resolution) are individually transferred to farmer-controlled institutions one at a time over a multi-year period, rather than attempting to reform the entire mandi system simultaneously — modeled on the evolutionary process where individual genes gradually transfer from endosymbiont to host genome, each transfer tested for viability before the next."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of Indian agricultural politics (state-level APMC legislation, mandi commission agent lobbies, farmer union political power, upcoming election cycles, caste and landholding size dynamics) or requires politically impossible centralized reform.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (state-level legislation, commission agent resistance, farmer union dynamics) but may require optimistic assumptions about state governments' willingness to reform mandi legislation or about the scalability of digital platforms to 100+ million smallholders.",
+      "score_5": "The proposal works within realistic constraints of Indian federalism: proposes state-level pilot programs in reform-receptive states rather than national legislation, uses existing digital agriculture infrastructure (eNAM, PM-KISAN), designs farmer producer organizations compatible with existing cooperative legislation, phases reform to avoid triggering MSP-dependency anxieties in Punjab/Haryana, and addresses the commission agent lobby through gradual role transformation rather than elimination. A NITI Aayog agriculture policy advisor could realistically consider piloting it."
+    }
+  ]
+}

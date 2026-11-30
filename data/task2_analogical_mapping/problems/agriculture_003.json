@@ -1,0 +1,93 @@
+{
+  "problem_id": "agriculture_003",
+  "domain": "agricultural_supply_chains",
+  "problem_statement": "The global banana industry ($14 billion annually) depends on a single genetically identical clone (Cavendish, >99% of exports) now threatened by Fusarium TR4, which has spread from Taiwan to all major production regions and persists in soil for decades without chemical treatment. The industry previously experienced identical destruction of the Gros Michel variety in the 1950s but rebuilt the same monoculture vulnerability with Cavendish. Resistant varieties exist but face a coordination failure: specialty buyers penalize them for perceived flavor inferiority, creating a first-mover disadvantage where individual farmers who switch bear private costs while generating collective benefits.",
+  "context": "The Cavendish banana is a sterile clone — every commercial plant is genetically identical, providing zero genetic defense-in-depth against any pathogen that can infect the genotype. TR4 was first identified in Taiwan in the 1990s and has since spread to Southeast Asia, India, Colombia, and Peru. Approximately 400 million people depend on bananas as a dietary staple. Resistant varieties from CIRAD, IITA, and World Coffee Research (including Castillo and Catimor hybrids) face consumer acceptance barriers related to taste, texture, and ripening characteristics that differ from Cavendish.",
+  "gold_analogies": [
+    {
+      "analogy_id": "agriculture_003_a1",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Software monoculture vulnerability and the Windows XP end-of-life crisis. When a single operating system dominates an enterprise ecosystem (Windows XP held approximately 75% market share at peak), any vulnerability in that system becomes a universal attack vector. The 2017 WannaCry ransomware attack exploited a Windows vulnerability to infect over 200,000 computers across 150 countries within days, specifically because the genetic uniformity of the software environment meant that a single exploit could propagate across every installation. Organizations had known about the monoculture risk for years, and alternatives existed, but switching costs (application compatibility, retraining, IT infrastructure) created a coordination failure identical to the Cavendish problem.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Windows XP dominating enterprise computing (75% market share) as a single, identical software genotype deployed universally",
+          "target_element": "Cavendish dominating commercial banana production (99% of exports) as a single, identical plant genotype deployed universally",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent extreme monocultures where a single genotype (software or biological) dominates because of network effects and switching costs. The dominance was not inevitable but emerged from efficiency optimization: Cavendish ships well and consumers recognize it, Windows XP ran legacy applications and users knew it. In both cases, the monoculture was recognized as vulnerable but alternatives were blocked by the installed base's inertia."
+        },
+        {
+          "source_element": "WannaCry exploit propagating universally because every Windows XP installation had the identical vulnerability — zero diversity in the defense surface",
+          "target_element": "TR4 propagating universally because every Cavendish plant has the identical susceptibility — zero genetic diversity in the defense surface",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that monoculture transforms a single point of vulnerability into a universal attack vector. The pathogen/exploit needs to solve only one problem (infect Cavendish, exploit Windows) to gain access to the entire global population, because genetic/software uniformity means that any individual vulnerability is simultaneously a systemic vulnerability."
+        },
+        {
+          "source_element": "Alternative operating systems existing but facing coordination failure: switching costs (application compatibility, retraining, IT infrastructure) create first-mover disadvantage for individual organizations that migrate",
+          "target_element": "Resistant banana varieties existing but facing coordination failure: switching costs (flavor penalty, supply chain retooling, consumer retraining) create first-mover disadvantage for individual farmers who adopt them",
+          "relationship_type": "functional_role",
+          "explanation": "Both face identical coordination failures where the private cost of switching (borne by the individual organization/farmer) is high and immediate while the collective benefit (reduced monoculture vulnerability) is diffuse and delayed. Each actor rationally waits for others to switch first, maintaining the monoculture until the pathogen/exploit forces catastrophic simultaneous migration under crisis conditions."
+        }
+      ],
+      "documented_source": "Windows monoculture vulnerability from Geer et al. (2003, 'CyberInsecurity: The Cost of Monopoly', Computer and Communications Industry Association). WannaCry propagation from Berr (2017, 'WannaCry Ransomware Attack Cost the NHS 92 Million Pounds', BBC News). Software monoculture and security from Schneier (2003, 'Beyond Fear: Thinking Sensibly About Security in an Uncertain World', Copernicus Books). Switching cost coordination failures from Farrell & Saloner (1985, 'Standardization, Compatibility, and Innovation', RAND Journal of Economics).",
+      "explanatory_power": "Reframes the banana TR4 crisis as a software monoculture security failure: the Cavendish banana is WannaCry and the commercial banana industry is the Windows XP enterprise ecosystem. The key insight is that monoculture vulnerability is a coordination problem, not a knowledge problem — everyone knows the risk but nobody switches because the switching costs are private while the risk reduction is collective. This predicts that voluntary adoption of resistant varieties will remain negligible until the crisis forces simultaneous catastrophic migration, just as Windows XP migration accelerated only after WannaCry."
+    },
+    {
+      "analogy_id": "agriculture_003_a2",
+      "source_domain": "financial_regulation",
+      "source_description": "Too-big-to-fail bank concentration and systemic financial risk. When a banking system concentrates assets in a small number of institutions (the 2008 crisis involved institutions holding over 60% of US banking assets), any shock to those institutions becomes a systemic crisis. Regulators knew the concentration risk existed, and alternative architectures (distributed banking, community banks, credit unions) were available, but the efficiency gains of scale (lower transaction costs, global reach, standardized products) maintained the concentration. When the crisis hit, the concentrated architecture meant that individual bank failures cascaded into system-wide collapse, requiring $700 billion in emergency intervention (TARP).",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Banking assets concentrated in a few institutions holding 60%+ of total assets, creating too-big-to-fail systemic risk",
+          "target_element": "Banana production concentrated in a single variety holding 99%+ of export market, creating too-big-to-fail systemic risk",
+          "relationship_type": "structural_position",
+          "explanation": "Both are systems where efficiency optimization (scale economies in banking, uniformity in banana logistics) produced extreme concentration that makes any individual failure systemic. The Cavendish banana is literally too-big-to-fail: its failure would collapse the entire $14 billion export industry and endanger the food security of 400 million people, just as Lehman's failure threatened to collapse the entire financial system."
+        },
+        {
+          "source_element": "The Gros Michel crisis of the 1950s already demonstrated the monoculture failure mode, yet the industry rebuilt the same concentrated architecture with Cavendish",
+          "target_element": "The 2008 financial crisis demonstrated the concentration failure mode, yet the banking system reconcentrated post-crisis (the five largest US banks now hold a larger share of total assets than in 2007)",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that systemic crises caused by concentration do not permanently solve the concentration problem — the system reconcentrates after each crisis because the efficiency incentives that produced the original concentration remain. The banana industry rebuilt its monoculture with Cavendish after Gros Michel; the banking system reconcentrated after 2008 after Dodd-Frank. Both are examples of 'lessons unlearned' where structural incentives overpower historical memory."
+        },
+        {
+          "source_element": "Alternative architectures (distributed banking, community banks) existing but losing market share because they cannot match the scale efficiencies of concentrated institutions",
+          "target_element": "Alternative banana varieties existing but unable to compete because they cannot match Cavendish's supply chain compatibility and consumer familiarity",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that the fragile concentrated architecture persists because the resilient distributed alternative is less efficient on any single performance dimension. Community banks can't offer global services; resistant banana varieties don't taste or ship like Cavendish. The market selects for efficiency, not resilience, until the crisis reveals that efficiency without resilience is ultimately more expensive."
+        }
+      ],
+      "documented_source": "Too-big-to-fail concentration from Stern & Feldman (2004, 'Too Big to Fail: The Hazards of Bank Bailouts', Brookings Institution Press). Post-crisis reconcentration from Goldstein & Veron (2011, 'Too Big to Fail: The Transatlantic Debate', Peterson Institute for International Economics). Scale efficiency vs. systemic risk from Haldane (2010, 'The $100 Billion Question', Bank of England speech). Concentration as systemic risk from Brunnermeier et al. (2009, 'The Fundamental Principles of Financial Regulation', Geneva Reports on the World Economy).",
+      "explanatory_power": "Reframes the banana monoculture as a too-big-to-fail problem: the Cavendish banana is the 'Lehman Brothers of agriculture' — too dominant to be replaced through market mechanisms, too vulnerable to survive the pathogen it's exposed to, and too essential to be allowed to fail without catastrophic consequences. The critical insight is that the industry is on track to repeat the Gros Michel crisis because the structural incentives for concentration are unchanged, just as banking reconcentrated after 2008 because the incentives for scale remained."
+    },
+    {
+      "analogy_id": "agriculture_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Genetic bottleneck and cheetah vulnerability. The cheetah population passed through an extreme genetic bottleneck approximately 10,000 years ago, reducing genetic diversity to the point where any two cheetahs are as genetically similar as identical twins in most species. This genetic uniformity means that cheetahs have virtually no immunological diversity — a pathogen that can infect one cheetah can potentially infect all cheetahs. Cheetah populations have experienced devastating disease outbreaks (feline infectious peritonitis) with near-100% mortality in affected groups, precisely because the bottleneck eliminated the genetic variation that would allow some individuals to resist. Conservation biologists recognize that low genetic diversity is a time bomb: the population may appear healthy until a novel pathogen arrives, at which point the entire population is simultaneously vulnerable.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Extreme genetic bottleneck reducing cheetah diversity to near-clone uniformity, eliminating immunological variation",
+          "target_element": "Commercial banana industry reducing to a single sterile clone (Cavendish), eliminating all genetic variation in the production base",
+          "relationship_type": "structural_position",
+          "explanation": "Both populations are genetic monocultures where extreme reduction in diversity (evolutionary bottleneck, commercial selection) has produced a population functionally composed of identical individuals. The cheetah bottleneck was involuntary (environmental catastrophe); the banana bottleneck was deliberate (commercial standardization). But the consequence is identical: zero genetic defense-in-depth against any pathogen adapted to the dominant genotype."
+        },
+        {
+          "source_element": "Feline infectious peritonitis spreading through cheetah populations with near-100% mortality because no individuals carry resistance alleles",
+          "target_element": "TR4 spreading through Cavendish plantations with near-100% susceptibility because no plants carry resistance genes",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that genetic uniformity converts individual vulnerability into population-level catastrophe. In a genetically diverse population, a pathogen adapted to one genotype would spread slowly as it encounters resistant individuals, creating a natural firebreak. In a genetic monoculture, the pathogen faces no resistance variation and spreads as fast as the environment allows — explaining why TR4 infected 70% of Central American coffee farms and why cheetah disease outbreaks have near-100% attack rates."
+        },
+        {
+          "source_element": "Conservation biology's recognition that apparent population health during pathogen-free periods masks the genetic time bomb — the vulnerability exists before the pathogen arrives",
+          "target_element": "Banana industry's decades of profitable Cavendish cultivation masking the genetic vulnerability — the susceptibility existed before TR4 spread globally",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are latent vulnerabilities invisible during stable conditions. The cheetah population appeared healthy for decades; the Cavendish industry was highly profitable. In both cases, the low-diversity population was a loaded weapon — stable until the right pathogen arrived, at which point the population's apparent health was revealed to have been a fragile equilibrium depending on the absence of a specific threat."
+        }
+      ],
+      "documented_source": "Cheetah genetic bottleneck from O'Brien et al. (1985, 'Genetic Basis for Species Vulnerability in the Cheetah', Science). Immunological uniformity and disease vulnerability from O'Brien & Evermann (1988, 'Interactive Influence of Infectious Disease and Genetic Diversity in Natural Populations', Trends in Ecology and Evolution). Genetic diversity as disease buffer from Altizer et al. (2003, 'Social Group Dynamics and Disease Susceptibility', Ecology). Conservation genetics and bottleneck consequences from Frankham (2005, 'Genetics and Extinction', Biological Conservation).",
+      "explanatory_power": "Reframes the Cavendish vulnerability as a genetic bottleneck problem: the commercial banana industry deliberately created the same genetic monoculture that the cheetah experienced involuntarily, and is now facing the same consequence — catastrophic susceptibility to a single pathogen. The critical insight from conservation biology is that genetic diversity is itself a resource that provides population-level disease resistance, and that eliminating this diversity for short-term efficiency (uniformity of product, ease of supply chain) is equivalent to eliminating the population's immune system. This predicts that the only durable solution is restoring genetic diversity in the production base — not finding another single resistant variety to replace Cavendish, which would simply recreate the bottleneck."
+    }
+  ],
+  "source_notes": "Grounded in Ploetz (2015, 'Fusarium Wilt of Banana', Phytopathology). FAO World Banana Forum TR4 tracking. Koeppel (2008, 'Banana: The Fate of the Fruit That Changed the World'). Bioversity International genetic diversity studies. Soluri (2005, 'Banana Cultures', University of Texas Press)."
+}

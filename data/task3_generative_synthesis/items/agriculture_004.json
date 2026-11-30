@@ -1,0 +1,59 @@
+{
+  "item_id": "agriculture_004_synth",
+  "problem_id": "agriculture_004",
+  "problem_statement": "The 2012 US drought triggered the largest federal crop insurance payout in history ($17.3 billion against $11.8 billion in premiums), revealing that the insurance program's 62% premium subsidy creates moral hazard: farmers expanded corn acreage 30% into drought-prone marginal land despite declining aquifer levels, and counties with higher insurance participation showed less crop diversification. The program subsidizes the risk concentration it should discourage while accelerating long-term aquifer depletion.",
+  "gold_mapping": {
+    "analogy_id": "agriculture_004_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Supplemental feeding programs and wildlife population overshoot. Supplemental feeding removes the natural population check (winter mortality), enabling population growth beyond habitat carrying capacity. The enlarged population degrades the natural food base through overgrazing during the feeding-supported overshoot period. When feeding is reduced or removed, the population crashes worse than natural mortality would have produced because the habitat's carrying capacity has been permanently degraded.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Supplemental feeding removing winter mortality as the natural population check, enabling growth beyond carrying capacity",
+        "target_element": "Federal crop insurance removing crop failure losses as the natural check on marginal farming, enabling agricultural expansion beyond the aquifer's sustainable yield",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are support programs that remove the natural feedback signal (starvation, drought losses) that would constrain the population/activity to sustainable levels."
+      },
+      {
+        "source_element": "Ungulate populations overgrazing and degrading the natural food base during the feeding-supported overshoot",
+        "target_element": "Farmers depleting the Ogallala Aquifer during the insurance-supported expansion period, reducing future agricultural capacity",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate that the support program actively degrades the resource base during overshoot — the eventual correction is worse than it would have been without intervention."
+      },
+      {
+        "source_element": "Population crash when feeding is removed producing a bust worse than the natural die-off the program was designed to prevent",
+        "target_element": "Projected agricultural collapse when the aquifer is depleted in 25-50 years, producing a crisis worse than the drought losses the insurance was designed to smooth",
+        "relationship_type": "functional_role",
+        "explanation": "Both predict that the support program's eventual failure produces a worse outcome than the problem it was designed to solve."
+      }
+    ],
+    "documented_source": "Supplemental feeding overshoot from Putman & Staines (2004, Mammal Review). Population-habitat dynamics from McCullough (1979, University of Michigan Press). Feeding consequences from Milner et al. (2014, Journal of Wildlife Management). Overshoot from Caughley (1970, Ecology).",
+    "explanatory_power": "Reframes crop insurance as supplemental feeding: both remove natural resource constraints, enable expansion beyond carrying capacity, degrade the resource base during overshoot, and make the eventual correction catastrophic rather than gradual."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions wildlife management or ecology in passing but proposes generic insurance reform (reduce subsidies, increase premiums) without deriving the solution from overshoot dynamics — specifically the carrying-capacity concept, the resource-degradation-during-overshoot mechanism, and the distinction between supporting production at sustainable levels vs. enabling expansion beyond carrying capacity.",
+      "score_3": "The response uses the overshoot model to argue that crop insurance should be redesigned to prevent exceeding the aquifer's carrying capacity, but does not design specific mechanisms — such as insurance premiums indexed to aquifer stock levels, coverage exclusions for farming above sustainable extraction rates, or a 'carrying capacity ceiling' on insured acreage in aquifer-dependent regions.",
+      "score_5": "The response designs a crop insurance system derived from carrying capacity dynamics: it ties insurance availability or premium rates to aquifer stock levels (insurance becomes more expensive as the aquifer approaches depletion threshold, mimicking the natural feedback that supplemental feeding removes), excludes coverage for acreage expansion into areas below sustainable water tables, and includes a 'habitat restoration' component (premium discounts for farmers who retire marginal land or transition to dryland crops, analogous to wildlife managers who taper supplemental feeding to allow habitat recovery). The solution could not have been generated without the overshoot framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'reform insurance to reduce moral hazard' or 'align premiums with risk' without specifying what premium formulas, what coverage exclusions, what aquifer thresholds, or what crop transition incentives would implement the overshoot-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular premium adjustments for drought-prone counties, specific acreage retirement targets, water-use-indexed coverage levels) but leaves key details unaddressed — such as how to transition from current corn to sorghum without bankrupting farmers, what aquifer level triggers premium increases, or how to implement within USDA Risk Management Agency structures.",
+      "score_5": "The response provides a detailed insurance reform plan including: specific premium formulas indexed to county-level aquifer depletion (referencing the 200 gal/min well yield threshold), coverage exclusion criteria for corn planted on land with water tables below specified depths, crop transition payment schedules (corn to sorghum revenue gap compensation over 5-year phase), acreage retirement targets for the most depleted western Kansas counties, and a budget-neutral mechanism where savings from reduced corn insurance payouts fund crop transition payments. A USDA Risk Management Agency director could evaluate the proposal."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known insurance reform measures (risk-based premiums, reduced subsidies, coverage limits) without the overshoot framework adding any principle beyond 'make insurance more expensive for risky planting decisions.'",
+      "score_3": "The response uses the overshoot framework to propose at least one insurance design feature that goes beyond standard actuarial reform — for example, a 'carrying capacity budget' that caps total insured acreage in aquifer-dependent regions at the acreage supportable by sustainable extraction rates, rather than merely adjusting premiums.",
+      "score_5": "The response proposes a genuinely novel insurance design principle derived from overshoot dynamics that an agricultural economist would recognize as non-obvious. For example: an 'adaptive carrying capacity' insurance model where the insured acreage ceiling automatically decreases as aquifer stock declines (analogous to wildlife managers reducing supplemental feeding proportional to habitat degradation), creating a self-correcting mechanism that gradually transitions the region from irrigated to dryland agriculture at a pace matching aquifer depletion rather than allowing overshoot followed by crash."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of US agricultural policy (farm state political power, existing insurance contracts, USDA bureaucratic inertia, corn lobby resistance, farmer reliance on current subsidy structure) or requires politically impossible changes to the Farm Bill.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (farm bill politics, existing contracts, farmer dependence on subsidies) but may require optimistic assumptions about political willingness to reduce corn subsidies or about the speed of crop transition in drought-dependent regions.",
+      "score_5": "The proposal works within realistic constraints of US agricultural policy: phases reforms through Farm Bill reauthorization cycles, uses existing conservation program authorities (CRP, EQIP) to fund crop transitions, proposes grandfathering for current insurance contracts while applying carrying-capacity rules to new coverage, and leverages the 2012 drought's political salience as a window for reform. A Senate Agriculture Committee staffer could draft legislation based on the proposal."
+    }
+  ]
+}

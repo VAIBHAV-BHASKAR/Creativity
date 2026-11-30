@@ -1,0 +1,48 @@
+{
+  "vignette_id": "transportation_001",
+  "domain": "urban_transportation",
+  "title": "Metropolitan Highway Expansion and Commuter Dynamics",
+  "scenario_text": "The Greenfield Metropolitan Planning Organization recently completed a five-year, $820 million project to widen the Central Expressway from four lanes to six lanes in each direction across a 14-mile corridor. The project was approved after traffic studies showed average speeds during the morning commute had dropped to 18 miles per hour, with daily vehicle throughput of 142,000. The widened highway, which opened 14 months ago, features modern LED signage, improved drainage systems, and new sound barriers for adjacent residential neighborhoods.\n\nIn the first three months after opening, average commute speeds rose to 38 miles per hour and commuter satisfaction surveys showed strong approval. However, data from the most recent quarter shows average morning commute speeds have declined to 24 miles per hour, with daily vehicle counts now at 168,000 — an 18 percent increase over pre-expansion volumes. Several new residential developments have broken ground in previously less-accessible suburbs along the corridor, and two commercial parks have announced expansion plans.\n\nThe metropolitan region also operates a bus rapid transit line that runs parallel to the Central Expressway. Prior to the highway expansion, the BRT line carried 23,000 daily riders with an average on-time performance of 81 percent. Current ridership has dropped to 17,500 daily riders. The transit authority has responded by reducing service frequency on this line from every 8 minutes to every 12 minutes during peak hours, citing the need to reallocate buses to other underserved routes. The BRT line's current on-time performance is 79 percent.\n\nThe region's long-range transportation plan calls for reducing single-occupancy vehicle trips by 20 percent over the next decade to meet greenhouse gas reduction targets. The plan also includes provisions for a regional bicycle network, three new park-and-ride facilities, and a study of potential light rail corridors. Regional fuel tax revenues, which fund 40 percent of transportation maintenance, have been declining by 3 percent annually due to improving fleet fuel efficiency. The planning organization uses a traditional four-step travel demand model for forecasting, calibrated on data from 2017.",
+  "word_count": 333,
+  "latent_problems": [
+    {
+      "problem_id": "transportation_001_p1",
+      "description": "The highway expansion is exhibiting classic induced demand, undermining the project's core justification. The 18% increase in vehicle volume in just 14 months, combined with declining speeds back toward pre-expansion levels, indicates that added capacity is generating new trips rather than reducing congestion. New residential developments and commercial expansion along the corridor confirm the land-use feedback mechanism — road capacity attracts development that generates the traffic to fill it.",
+      "evidence": [
+        "average morning commute speeds have declined to 24 miles per hour",
+        "daily vehicle counts now at 168,000 — an 18 percent increase",
+        "new residential developments have broken ground in previously less-accessible suburbs",
+        "two commercial parks have announced expansion plans"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "transportation_001_p2",
+      "description": "A destructive modal shift feedback loop is operating: the highway expansion pulled riders from the parallel BRT line, which triggered service cuts, which will push more riders to cars, further increasing highway demand. The transit authority's response of reducing frequency (8 to 12 minute headways) degrades the service quality that retains choice riders, creating a vicious cycle where each ridership decline justifies further service reduction.",
+      "evidence": [
+        "BRT line carried 23,000 daily riders... Current ridership has dropped to 17,500",
+        "transit authority has responded by reducing service frequency from every 8 minutes to every 12 minutes",
+        "citing the need to reallocate buses to other underserved routes"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "transportation_001_p3",
+      "description": "The region's planning tools are structurally incapable of forecasting the dynamics they are experiencing. A four-step travel demand model calibrated on 2017 data cannot capture induced demand effects because these models assume fixed trip generation rates — they predict where existing trips go, not how many new trips infrastructure creates. This means future investment decisions will repeat the same error, systematically overestimating congestion benefits of capacity expansion.",
+      "evidence": [
+        "planning organization uses a traditional four-step travel demand model for forecasting",
+        "calibrated on data from 2017"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "Modern LED signage, improved drainage systems, and new sound barriers — infrastructure features that are neutral to the congestion dynamics",
+    "Regional bicycle network, park-and-ride facilities, and light rail study provisions — future plans that do not indicate current problems",
+    "The $820 million project cost — a factual detail that does not itself indicate a problem"
+  ],
+  "source_notes": "Grounded in the well-documented phenomenon of induced demand. The fundamental law of road congestion (Duranton & Turner, American Economic Review, 2011) found that vehicle-kilometers traveled increase roughly one-for-one with highway capacity in US metropolitan areas. The BRT ridership decline following highway expansion reflects documented mode substitution effects (Cervero, Journal of the American Planning Association, 2003). The limitation of four-step models in capturing induced demand is a known methodological criticism (Litman, Victoria Transport Policy Institute, 2023; Noland & Lem, 2002). The land-use feedback mechanism (highway capacity attracting development) is documented in Hansen's seminal 1959 study and subsequent accessibility-development literature."
+}

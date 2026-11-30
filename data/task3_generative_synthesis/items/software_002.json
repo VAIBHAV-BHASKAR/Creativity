@@ -1,0 +1,59 @@
+{
+  "item_id": "software_002_synth",
+  "problem_id": "software_002",
+  "problem_statement": "**Problem Statement:**\n\nIn distributed software systems, the lack of a centralized coordination mechanism and information asymmetry between microservices creates a structural challenge that hampers efficient communication and debugging. Specifically, the temporal mismatch between microservices, where different services have different timing constraints and schedules, leads to complex and hard-to-debug issues. This problem is characterized by the presence of a queuing phenomenon, where communication overhead and latency accumulate, and a feedback loop, where debugging efforts are hindered by the very same communication issues they aim to resolve.",
+  "gold_mapping": {
+    "analogy_id": "software_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecosystems, the lack of a centralized coordination mechanism and information asymmetry between species creates a structural challenge that hampers efficient resource allocation and adaptation to environmental changes. Specifically, the temporal mismatch between species, where different species have different timing constraints and schedules, leads to complex and hard-to-manage ecological dynamics.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "predator-prey relationships",
+        "target_element": "microservices",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both cases, the relationships/interactions between entities affect the overall system performance and are subject to uncertainty."
+      },
+      {
+        "source_element": "ecological niches",
+        "target_element": "timing constraints and schedules",
+        "relationship_type": "structural_position",
+        "explanation": "In both cases, the niches/schedules define the boundaries and constraints within which entities operate."
+      },
+      {
+        "source_element": "adaptation to environmental changes",
+        "target_element": "debugging efforts",
+        "relationship_type": "process_dynamic",
+        "explanation": "In both cases, the adaptation/efforts aim to resolve issues and improve system performance in response to changing conditions."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

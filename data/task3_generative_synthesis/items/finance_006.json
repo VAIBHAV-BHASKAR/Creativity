@@ -1,0 +1,65 @@
+{
+  "item_id": "finance_006_synth",
+  "problem_id": "finance_006",
+  "problem_statement": "Silicon Valley Bank's collapse in 48 hours (March 8-10, 2023) exposed three compounding vulnerabilities: (1) a duration mismatch where short-term on-demand deposits funded long-duration bonds that lost $17 billion in unrealized value when rates rose from near-zero to 5.25%; (2) a depositor concentration problem where 93.8% of deposits were uninsured and held by a single industry (tech/VC) connected through overlapping networks, transforming individual withdrawal decisions into a coordination game; and (3) a speed-of-information problem where social media amplification (56x increase in Twitter mentions) and digital banking (mobile withdrawals and wire transfers) compressed the traditional multi-day bank run into a single-day $42 billion withdrawal that outpaced the regulatory response framework designed for slower information environments.",
+  "gold_mapping": {
+    "analogy_id": "finance_006_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Synchronized mass spawning events and predator swamping in coral reef fish. Many species synchronize spawning to a single night, overwhelming predators through volume. This synchronization is adaptive under normal conditions but creates catastrophic vulnerability to environmental perturbations timed to the spawning window: a single event during the narrow window can destroy an entire generation's output. Evolutionary bet-hedging — spawning across multiple nights — sacrifices per-night survival probability for population resilience against single-night disasters.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Synchronized mass spawning triggered by shared environmental cues (lunar phase, temperature)",
+        "target_element": "Synchronized mass withdrawal triggered by shared information channels (social media, VC networks)",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are mass synchronization events where a broadcast signal reaches a homogeneous population whose members respond identically, producing collective behavior that is adaptive normally but catastrophic when the window coincides with a threat."
+      },
+      {
+        "source_element": "Predator swamping advantage under normal conditions (synchronization overwhelms predator capacity)",
+        "target_element": "Concentrated depositor base advantage under normal conditions (industry specialization provides efficient banking services)",
+        "relationship_type": "structural_position",
+        "explanation": "Both are concentration strategies providing genuine efficiency advantages when the environment is stable, with vulnerability that is latent until conditions change."
+      },
+      {
+        "source_element": "Single pollution event during spawning window destroying entire generation — same event spread over longer season would affect only a fraction",
+        "target_element": "$1.8B loss announcement during social media attention window triggering total run — same loss disclosed gradually would be absorbed",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate that impact depends on timing relative to the synchronization window, not on magnitude alone."
+      },
+      {
+        "source_element": "Bet-hedging: spawning across multiple nights sacrificing per-night advantage for resilience",
+        "target_element": "Depositor diversification and tiered withdrawal delays sacrificing efficiency for run resilience",
+        "relationship_type": "functional_role",
+        "explanation": "Both are desynchronization strategies trading individual-event efficiency for population/system resilience against single-event catastrophe."
+      }
+    ],
+    "documented_source": "Mass spawning synchronization from Robertson et al. (1988, Bulletin of Marine Science). Synchronization vulnerability from Warner (1997, in Sale (ed.) The Ecology of Fishes on Coral Reefs). Bet-hedging from Simons (2011, Proceedings of the Royal Society B). Population synchrony and extinction risk from Earn et al. (2000, Nature).",
+    "explanatory_power": "Reframes SVB's bank run as a mass spawning synchronization disaster: a homogeneous population's evolved synchronization (through shared networks) became catastrophically vulnerable to a single-window perturbation. The key insight is the bet-hedging principle: optimal strategy under unpredictable shocks is to deliberately desynchronize, accepting reduced efficiency for resilience."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions spawning synchronization or predator swamping in passing but does not use any specific ecological principle to derive the solution. The solution could have been generated without the analogy — it is a generic bank stability suggestion (e.g., 'increase capital requirements' or 'expand deposit insurance').",
+      "score_3": "The response uses the synchronization vulnerability concept to motivate desynchronizing depositor behavior, but the mapping is loose — it does not exploit specific structural features like the spawning-window timing vulnerability (information release during peak social media attention), the bet-hedging trade-off (accepting reduced banking efficiency for run resilience), or the distinction between concentration-as-adaptive-strategy versus concentration-as-vulnerability (depositor homogeneity being beneficial under normal conditions).",
+      "score_5": "The response explicitly leverages multiple elements of the ecological mapping: it designs banking regulation based on the bet-hedging principle (mandatory desynchronization mechanisms that spread withdrawal behavior over time), addresses the spawning-window vulnerability by proposing information release protocols that avoid triggering synchronized responses during peak social media amplification periods, and distinguishes between reducing withdrawal magnitude (traditional capital requirements) and reducing withdrawal synchronization (the ecological insight). The solution could not have been generated without the structural insight from spawning synchronization ecology."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'diversify depositor base' or 'slow down withdrawals' without specifying what diversification metrics, what delay mechanisms, how to implement withdrawal speed limits on digital banking platforms, or how to structure information disclosure to reduce synchronization.",
+      "score_3": "The response specifies some concrete elements (e.g., proposes maximum uninsured deposit concentration ratios, names specific withdrawal delay mechanisms like tiered daily limits) but leaves important operational details unaddressed (how to enforce diversification without losing specialized banking advantages, technical implementation of withdrawal speed limits across multiple digital channels, coordination with FDIC resolution timeline).",
+      "score_5": "The response provides a detailed, implementable proposal including: specific concentration metrics that trigger regulatory action (e.g., uninsured deposit concentration by industry, depositor network connectivity measures analogous to spawning synchronization indices), tiered withdrawal mechanisms calibrated to give regulators time to respond (analogous to multi-night spawning windows), information disclosure protocols that reduce social media amplification during bank stress (analogous to environmental management during spawning windows), and digital banking platform design requirements that build in response-time buffers. A bank regulator or digital banking platform designer could evaluate feasibility from the description."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard bank stability measures already widely discussed (higher capital requirements, expanded FDIC insurance, living wills) without the spawning ecology framing adding any new insight beyond what the Fed's post-mortem recommended.",
+      "score_3": "The response uses the ecological framing to propose a regulatory design that goes beyond standard recommendations in at least one dimension — for example, designing a 'synchronization risk metric' that measures depositor homogeneity and network connectivity (analogous to spawning synchronization indices), or proposing information-release timing protocols modeled on environmental management during spawning seasons.",
+      "score_5": "The response proposes a genuinely novel regulatory approach that a bank supervisor would recognize as non-obvious. For example: a 'population synchronization' risk framework that measures and limits depositor behavioral correlation (network connectivity, communication channel overlap, industry concentration) as a distinct regulatory metric separate from capital adequacy — recognizing that SVB's failure was a synchronization catastrophe, not a solvency catastrophe, and that the solution is temporal diversification (bet-hedging) rather than magnitude buffers (capital). The framework would include mandatory 'spawning window' management — protocols for information disclosure and withdrawal processing during periods of elevated social media attention."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires unrealistic changes (e.g., banning digital banking withdrawals, controlling social media discussion of bank health, requiring all deposits to be insured, eliminating industry-specialized banking) or ignores critical constraints (customers' legal right to withdraw deposits, First Amendment protections for social media discussion, competitive dynamics in banking, depositors' preference for convenience).",
+      "score_3": "The proposal is conceptually feasible but would require significant regulatory or technological change. It acknowledges some constraints (e.g., depositor rights, social media freedom, competitive banking dynamics) but may not fully address implementation challenges.",
+      "score_5": "The proposal is realistic and could be piloted within existing regulatory and technological frameworks. It accounts for practical constraints (depositors' legal rights, social media First Amendment protections, FDIC resolution authority, digital banking platform competition, industry-specialized banking advantages) and proposes targeted interventions that preserve banking efficiency while adding synchronization buffers. A bank regulator or digital banking platform operator would consider it a plausible pilot project."
+    }
+  ]
+}

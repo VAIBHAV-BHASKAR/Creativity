@@ -1,0 +1,65 @@
+{
+  "item_id": "finance_002_synth",
+  "problem_id": "finance_002",
+  "problem_statement": "The 2010 implementation of Basel III successfully strengthened individual banks by raising minimum Common Equity Tier 1 ratios from 2% to 4.5% (plus a 2.5% conservation buffer), increasing average global bank capital ratios from 7.5% to 12.7% by 2022. However, this regulatory tightening coincided with explosive growth in the non-bank financial intermediation (NBFI) sector — from $62 trillion in 2008 to $218 trillion by 2022, now comprising 49.2% of global financial assets. Activities carrying high capital charges in regulated banks (leveraged loans, CLOs, derivatives) migrated to less-regulated NBFI entities that operate with lower transparency, thinner liquidity buffers, and no direct access to central bank lender-of-last-resort facilities. The March 2020 'dash for cash' revealed the systemic consequence: NBFI asset sales necessitated over $6 trillion in central bank intervention, effectively extending implicit government backstops to entities that lack the prudential oversight those backstops are designed to accompany.",
+  "gold_mapping": {
+    "analogy_id": "finance_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Invasive species concentration at protected area boundaries. When conservation managers designate strictly managed reserves to preserve native ecosystems, they create a landscape mosaic of actively regulated reserves and unregulated surrounding buffer zones. Invasive species that are controlled within reserves are not eliminated from the landscape — they concentrate in the unregulated buffer zones where they proliferate without monitoring or management intervention. Over time, these buffer populations grow large enough to overwhelm the reserves' boundary defenses: seeds disperse across boundaries, animals migrate in during favorable conditions, and the concentrated invasive population at the edge becomes a greater threat than the diffuse population that existed before protection began.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Strict reserve management (invasive species removal, monitoring, biological control) that expels invasives from the protected area",
+        "target_element": "Basel III capital requirements that make risky activities expensive within the regulated banking perimeter",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are active management interventions that successfully reduce the targeted threat within the regulated boundary but do so by displacement rather than elimination. The mechanism is identical: increasing the cost of survival within the managed zone makes the unmanaged zone the path of least resistance, concentrating the threat rather than resolving it."
+      },
+      {
+        "source_element": "Unregulated buffer zones where displaced invasive species proliferate without monitoring — growing from diffuse background presence to concentrated boundary populations",
+        "target_element": "NBFI sector where displaced risky activities proliferate without prudential oversight — growing from $62T to $218T",
+        "relationship_type": "structural_position",
+        "explanation": "Both are unmanaged domains adjacent to the regulated zone that absorb displaced threats. The lack of management is the defining characteristic that makes these zones attractive to displaced entities."
+      },
+      {
+        "source_element": "Improved biodiversity metrics within the reserve despite growing invasive pressure at its boundaries",
+        "target_element": "Improved bank capital ratios (7.5% to 12.7%) despite growing NBFI systemic risk at the regulatory perimeter",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both create a monitoring paradox where the measured system shows improvement precisely because the threat has been displaced beyond the measurement boundary."
+      },
+      {
+        "source_element": "Edge effects overwhelming reserve defenses — invasive species breaching boundaries from concentrated buffer populations",
+        "target_element": "NBFI distress overwhelming banking sector defenses — March 2020 requiring $6T central bank intervention",
+        "relationship_type": "functional_role",
+        "explanation": "Both are breaching events where the concentrated displaced threat overwhelms the boundary defenses of the protected zone. The intensity of the breach is proportional to how effectively the protection concentrated the threat."
+      }
+    ],
+    "documented_source": "Edge effects and invasive species concentration at reserve boundaries from Laurance et al. (2002, 'Ecosystem Decay of Amazonian Forest Fragments: A 22-Year Investigation', Conservation Biology). Invasive species dynamics in fragmented landscapes from With (2002, 'The Landscape Ecology of Invasive Spread', Conservation Biology). Protected area effectiveness from Rodrigues et al. (2004, 'Effectiveness of the Global Protected Area Network in Representing Species Diversity', Nature).",
+    "explanatory_power": "Reframes Basel III's unintended consequences as a conservation boundary problem: just as protected reserves can inadvertently concentrate invasive species at their edges by displacing them from managed zones, bank capital requirements concentrated risky activities in the NBFI sector. The key insight is that partial regulation creates edge effects — the boundary between regulated and unregulated domains becomes the zone of maximum danger."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions conservation or invasive species in passing but does not use any specific ecological principle to derive the solution. The solution could have been generated without the analogy — it is a generic suggestion to 'extend regulation to shadow banking' or 'improve NBFI oversight'.",
+      "score_3": "The response uses the edge effects concept to motivate monitoring the regulatory perimeter between banks and NBFIs, but the mapping is loose — the response does not exploit specific structural features like the concentration paradox (protection creating denser threats than pre-protection), the boundary-to-area ratio principle (regulatory perimeter exposure), or the landscape matrix management paradigm (regulating beyond the protected boundary).",
+      "score_5": "The response explicitly leverages multiple elements of the conservation ecology mapping: it designs regulatory architecture based on the landscape matrix principle (monitoring the NBFI 'buffer zone' rather than just strengthening the banking 'reserve'), addresses the edge effect concentration dynamic by proposing graduated regulatory intensity across the bank-NBFI boundary rather than a sharp perimeter, and identifies the Goodhart's Law monitoring paradox (improved metrics masking displaced threat). The solution could not have been generated without the structural insight from conservation ecology."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'monitor the NBFI sector' or 'extend some regulation beyond banking' without specifying which activities to monitor, what thresholds to apply, how to handle entities that straddle the regulatory boundary, or what institutional mechanism would enforce oversight.",
+      "score_3": "The response specifies some concrete elements (e.g., names specific NBFI activities to monitor like leveraged loans or CLOs, proposes threshold-based reporting requirements) but leaves important operational details unaddressed (which regulator has jurisdiction, how to measure NBFI leverage without direct reporting authority, graduated compliance for different entity sizes).",
+      "score_5": "The response provides a detailed, implementable proposal including: specific activity categories where displacement is occurring (leveraged loans, CLOs, derivatives), graduated regulatory intensity zones analogous to conservation buffer management (full prudential regulation → reporting requirements → monitoring only), institutional mechanisms for cross-boundary oversight (analogous to transboundary conservation agreements), and metrics that capture system-wide risk rather than just within-boundary health. A financial stability regulator could evaluate feasibility from the description."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard, well-known policy suggestions (extend Basel III to NBFIs, create a macroprudential regulator, require NBFI reporting) without the ecological framing adding any new insight beyond what the FSB has already recommended.",
+      "score_3": "The response uses the ecological framing to propose a regulatory structure that goes beyond standard recommendations in at least one dimension — for example, designing graduated regulatory zones with decreasing intensity beyond the banking perimeter (analogous to buffer zone management), or proposing a regulatory 'biodiversity index' that measures displacement rather than just within-boundary health.",
+      "score_5": "The response proposes a genuinely novel regulatory design that a financial stability expert would recognize as non-obvious. For example: a regulatory displacement monitoring system that tracks the flow of specific activities across the bank-NBFI boundary in real time (analogous to invasive species movement tracking), with automatic escalation triggers when buffer zone concentration exceeds threshold levels, and a 'landscape matrix' approach that tailors NBFI oversight intensity to proximity to the regulated banking sector rather than applying uniform rules."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires unrealistic changes (e.g., global unified financial regulator, full banking regulation applied to all NBFIs, real-time monitoring of all non-bank activities) or ignores critical constraints (NBFI entities' legal structures, cross-jurisdictional regulatory fragmentation, political resistance to expanding regulatory perimeter).",
+      "score_3": "The proposal is conceptually feasible but would require significant regulatory or legislative change. It acknowledges some constraints (e.g., jurisdictional boundaries between SEC/CFTC/Fed, NBFI lobbying resistance) but may not fully address implementation challenges.",
+      "score_5": "The proposal is realistic and could be piloted within existing regulatory frameworks. It accounts for practical constraints (existing FSB/FSOC mandates, SEC/CFTC jurisdictional limitations, NBFI entity diversity, political constraints on expanding the regulatory perimeter) and suggests a phased approach starting with the highest-displacement activities. A macroprudential regulator would consider it a plausible policy proposal."
+    }
+  ]
+}

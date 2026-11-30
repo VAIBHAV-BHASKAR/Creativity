@@ -1,0 +1,99 @@
+{
+  "problem_id": "energy_006",
+  "domain": "energy_grid_management",
+  "problem_statement": "Hawaii's island grids face three structural challenges in pursuing the nation's first 100% renewable electricity mandate: (1) complete electrical isolation — each island operates independently with no interconnection, eliminating the spatial averaging and import/export buffering that mainland grids rely on; (2) a self-undermining economic feedback loop where mandatory solar deployment drives increasing curtailment, which degrades each panel's economic return, threatening the investment pipeline needed to reach 100%; and (3) an asymmetric control problem where the utility's largest generation resource (37% of homes with rooftop solar) can only be curtailed, not dispatched, while the distribution system designed for one-way power delivery must be transformed into a two-way management platform.",
+  "context": "Hawaiian Electric serves approximately 95% of Hawaii's electricity customers across Oahu, Maui, Molokai, Lanai, and the Big Island. Each island grid is electrically isolated with no submarine cable interconnections. The 100% renewable mandate by 2045 was enacted in 2015, making Hawaii the first US state with such a requirement. By 2023, HECO achieved 33% RPS with rooftop solar on 37% of single-family homes. The duck curve problem that California experiences in a 250 GW interconnected system is amplified on Oahu's approximately 1.2 GW peak-demand island grid, where the margin between minimum thermal generation and solar overgeneration is measured in tens of megawatts rather than gigawatts. HECO's distribution circuits were built for one-way power flow from substations to homes, not for two-way flows from solar-equipped homes back to the grid.",
+  "gold_analogies": [
+    {
+      "analogy_id": "energy_006_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "Small rural hospitals face challenges that large urban medical centers do not: with fewer beds, fewer specialists, and no nearby hospitals to absorb overflow, every capacity constraint is a system-level crisis. Rural hospitals cannot transfer patients to neighboring facilities during demand spikes the way urban hospitals routinely divert ambulances. They must maintain self-sufficiency across all critical specialties despite having a fraction of the staff and equipment, leading to higher per-patient infrastructure costs and the need for every staff member to be cross-trained rather than specialized.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Complete self-sufficiency requirement: a rural hospital must maintain all critical capabilities internally because there is no nearby facility to absorb overflow or provide backup during demand spikes",
+          "target_element": "Complete grid self-sufficiency: each Hawaiian island grid must maintain generation-demand balance internally because there is no interconnection to absorb surplus or provide backup during shortages",
+          "relationship_type": "structural_position",
+          "explanation": "Both face the same structural constraint: isolation removes the buffer of external support that larger, interconnected systems rely on. A rural hospital cannot divert patients; an island grid cannot import power. This means every internal capacity constraint becomes a system-level crisis rather than a manageable imbalance that neighboring systems can absorb."
+        },
+        {
+          "source_element": "Higher per-patient infrastructure costs in rural hospitals because minimum viable staffing and equipment must be maintained even at low utilization, since there is no alternative facility to handle cases during off-peak hours",
+          "target_element": "Higher per-MWh system costs on island grids because minimum viable thermal generation must remain online even during solar overproduction, since there is no interconnection to export surplus, requiring curtailment that raises the effective cost per unit of delivered renewable energy",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit the cost penalty of mandatory self-sufficiency: maintaining minimum internal capacity regardless of utilization is expensive. Rural hospitals pay for idle staff during quiet periods; island grids pay for curtailed solar during overgeneration periods. In both cases, the cost penalty is a direct consequence of isolation, not of the capacity itself."
+        },
+        {
+          "source_element": "Cross-training requirement: rural hospital staff must perform multiple roles (nurse as triage lead, pharmacist as lab technician) because the facility cannot afford dedicated specialists for every function, requiring flexible multi-capability resources",
+          "target_element": "Multi-service requirement: island grid resources must perform multiple grid services (energy, frequency regulation, voltage support, reserves) because the system cannot afford dedicated assets for each function, requiring flexible multi-capability generation and storage",
+          "relationship_type": "functional_role",
+          "explanation": "Both require each resource to serve multiple functions because isolation prevents the specialization that large interconnected systems enable. In a large hospital network, the cardiologist only does cardiology; in a large grid, a peaker only peaks. On an island, every resource must be multi-functional because there are not enough total resources to dedicate assets to single roles."
+        }
+      ],
+      "documented_source": "Rural hospital operational challenges and self-sufficiency requirements analyzed in Moscovice & Stensland (2002, 'How the Financial Status of Rural Hospitals Affects Their Economic Impact on Communities', Journal of Rural Health). Cost of maintaining minimum viable services in isolated healthcare facilities discussed in Christianson & Moscovice (2000, 'Health Care Services for Rural Elders', Annual Review of Public Health). Cross-training as a response to resource constraints analyzed in Needleman et al. (2011, 'Nurse Staffing and Inpatient Hospital Mortality', New England Journal of Medicine).",
+      "explanatory_power": "Highlights that Hawaii's grid challenges are structurally identical to rural hospital challenges: isolation imposes a self-sufficiency requirement that drives up costs, prevents specialization, and makes every internal constraint a system-level crisis. The transferable insight is that isolated systems need fundamentally different resource strategies than interconnected ones — multi-functional, flexible resources rather than specialized, dedicated ones."
+    },
+    {
+      "analogy_id": "energy_006_a2",
+      "source_domain": "agricultural_supply_chains",
+      "source_description": "Small island agricultural economies face a perishability-isolation dilemma: they can grow more food than they consume during peak harvest season but cannot export the surplus because the logistics costs of shipping perishable goods from a remote island exceed the commodity value. Meanwhile, during off-season, they must import food at premium prices because local production is insufficient. The result is simultaneous surplus waste during peak production and expensive imports during deficit periods — a pattern that persists even when total annual production exceeds total annual consumption.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Perishable surplus during peak harvest that cannot be exported due to island isolation and shipping costs exceeding commodity value, resulting in waste of production capacity",
+          "target_element": "Solar overgeneration during midday peak that cannot be exported due to island electrical isolation, resulting in curtailment of generation capacity and waste of installed solar investment",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are isolation-induced surplus waste: the production is valuable in principle but worthless in practice because there is no economically viable way to move it off the island during the peak period. The causal mechanism is identical — geographic isolation converts a temporal surplus from a tradeable asset into waste. The structural insight is that the production capacity (farm acreage / solar panels) is not the binding constraint; the constraint is the inability to temporally or spatially arbitrage the surplus."
+        },
+        {
+          "source_element": "Expensive off-season food imports at premium prices because local production is insufficient and the island has no stored reserves from the surplus period",
+          "target_element": "Expensive evening/nighttime fossil generation because local solar production is zero and the island has insufficient stored energy from the midday surplus period",
+          "relationship_type": "structural_position",
+          "explanation": "Both occupy the same position in the temporal cycle: they are the expensive fill for the deficit period that exists because the surplus from the peak period was not preserved. In both cases, the solution is the same: convert surplus-period production into stored reserves that serve the deficit period (food preservation / battery storage)."
+        },
+        {
+          "source_element": "Food preservation technologies (canning, drying, fermentation) that convert perishable surplus into storable reserves, enabling temporal arbitrage from harvest season to off-season consumption",
+          "target_element": "Energy storage technologies (batteries, pumped hydro, hydrogen) that convert curtailed solar surplus into storable reserves, enabling temporal arbitrage from midday overgeneration to evening peak demand",
+          "relationship_type": "functional_role",
+          "explanation": "Both are temporal arbitrage technologies that solve the same fundamental problem: converting a perishable surplus that would otherwise be wasted into a storable form that can serve the deficit period. The economics are identical — the value of the storage technology is determined by the price spread between the surplus period (near-zero value) and the deficit period (high import/generation cost)."
+        }
+      ],
+      "documented_source": "Island agricultural surplus-deficit cycles and the perishability constraint analyzed in Connell (2013, 'Islands at Risk: Environments, Economies and Contemporary Change', Edward Elgar). Food preservation as temporal arbitrage in island economies discussed in Thaman (1982, 'Deterioration of Traditional Food Systems, Increasing Malnutrition and Food Dependency in the Pacific Islands', Journal of Food and Nutrition). The economics of storage as surplus-deficit temporal bridging formalized in Williams (1986, 'The Economic Function of Futures Markets', Cambridge University Press).",
+      "explanatory_power": "Reframes Hawaii's solar curtailment problem as identical to an island food-perishability problem: the surplus is real but useless without preservation/storage technology to bridge the temporal gap. The key transferable insight is that the economic value of storage on an isolated system is fundamentally higher than on an interconnected one, because there is no alternative way to export the surplus — storage is the only option, not one of many. This justifies storage investment levels that would be uneconomic on the mainland."
+    },
+    {
+      "analogy_id": "energy_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Island biogeography, formalized by MacArthur and Wilson, explains how isolated ecosystems develop fundamentally different dynamics than continental ones. Island species face higher extinction rates because small population sizes lack the genetic diversity and spatial buffering of continental populations. Island ecosystems compensate through adaptive radiation — a single colonizing species diversifies to fill multiple ecological niches that on a continent would be occupied by separate specialized species. The resulting endemic species are often multi-functional generalists rather than specialized competitors, but the ecosystem remains fragile because each species occupies a uniquely critical role with no redundant substitutes.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Island isolation eliminating gene flow from continental populations, forcing each island population to be self-sustaining with no external genetic rescue during population bottlenecks or environmental stress",
+          "target_element": "Electrical isolation eliminating power flow from mainland grids, forcing each island grid to be self-sustaining with no external power import during generation shortfalls or demand spikes",
+          "relationship_type": "structural_position",
+          "explanation": "Both are isolation-imposed self-sufficiency constraints where the absence of external connectivity removes the buffering and rescue mechanisms that continental/mainland systems rely on. The structural consequence is identical: every internal shortage becomes an existential threat because there is no external source of the scarce resource (genetic diversity / electrical power). Island populations cannot recover from bottlenecks through immigration; island grids cannot recover from shortfalls through interconnection."
+        },
+        {
+          "source_element": "Adaptive radiation: a single colonizing species diversifying to fill multiple ecological niches, producing generalist species that perform functions which on a continent would be performed by separate specialized species",
+          "target_element": "Resource multi-functionality: a single technology class (battery storage) being required to fill multiple grid service niches (energy arbitrage, frequency regulation, voltage support, reserves) that on a mainland grid would be served by separate specialized assets",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are isolation-driven diversification of function from a limited resource base. On islands, a single species must evolve to fill multiple niches because there are not enough colonizing species for each niche to have its own specialist. On island grids, a single storage technology must serve multiple grid functions because the system is too small for dedicated assets for each service. The causal driver is the same: isolation limits the resource base, forcing multi-functionality."
+        },
+        {
+          "source_element": "Fragility from lack of functional redundancy: island ecosystems have fewer species per niche, so the loss of any single species can cascade through the food web because no substitute species fills the vacated role",
+          "target_element": "Fragility from lack of generation redundancy: island grids have fewer generators per function, so the loss of any single large unit can cascade through the power system because the small system has insufficient reserves to compensate",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit the fragility penalty of small isolated systems: each component occupies a critical role with no redundant substitute. On continents, losing one predator species is absorbed by competitors; on mainland grids, losing one generator is absorbed by reserves across the interconnection. On islands, each loss is potentially catastrophic because the system lacks the redundancy buffer that scale provides."
+        },
+        {
+          "source_element": "Carrying capacity constraint: island ecosystems have a hard limit on total biomass determined by land area, freshwater, and nutrient availability — exceeding carrying capacity triggers population crashes rather than gradual migration to adjacent territories",
+          "target_element": "Hosting capacity constraint: island grids have a hard limit on total solar penetration determined by minimum thermal generation requirements, circuit capacity, and voltage limits — exceeding hosting capacity triggers curtailment rather than gradual export to adjacent grids",
+          "relationship_type": "constraint_type",
+          "explanation": "Both are hard capacity ceilings where exceeding the limit produces an abrupt negative consequence (population crash / curtailment) rather than the gradual degradation that continental/mainland systems experience. The structural insight is that island systems have sharper thresholds and less forgiveness for exceeding limits because there is no overflow pathway to adjacent territory/grids."
+        }
+      ],
+      "documented_source": "Island biogeography theory from MacArthur & Wilson (1967, 'The Theory of Island Biogeography', Princeton University Press). Adaptive radiation on islands from Schluter (2000, 'The Ecology of Adaptive Radiation', Oxford University Press). Island ecosystem fragility and functional redundancy from Whittaker & Fernández-Palacios (2007, 'Island Biogeography: Ecology, Evolution, and Conservation', Oxford University Press). Carrying capacity constraints and population dynamics on islands from Losos & Ricklefs (2009, 'The Theory of Island Biogeography Revisited', Princeton University Press).",
+      "explanatory_power": "Reframes Hawaii's grid challenges as an island biogeography problem: electrical isolation creates the same dynamics as ecological isolation — self-sufficiency requirements, adaptive radiation of resources into multiple roles, fragility from lack of redundancy, and hard carrying capacity constraints. The key transferable insight is that island systems require fundamentally different design principles than mainland/continental ones: they need multi-functional generalist resources (battery storage serving many grid roles, like generalist island species), higher resilience margins per unit of capacity, and explicit carrying capacity management to prevent abrupt threshold breaches."
+    }
+  ],
+  "source_notes": "Grounded in Hawaiian Electric's renewable energy performance reports and PUC filings. The 33% RPS and 37% rooftop solar from HECO's 2023 reporting. Circuit hosting capacity thresholds from HECO distribution planning. Duck curve dynamics on island systems analyzed in Denholm et al. (2015, 'Overgeneration from Solar Energy in California: A Field Guide to the Duck Chart', NREL). Island grid frequency challenges from NREL's 'Hawaii Solar Integration Study' (2013). The 100% renewable mandate from Hawaii SB2939 (2015)."
+}

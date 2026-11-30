@@ -1,0 +1,65 @@
+{
+  "item_id": "education_004_synth",
+  "problem_id": "education_004",
+  "problem_statement": "The Tennessee STAR experiment demonstrated that small classes (13-17 students) produced 0.22-0.27 SD achievement gains in K-3, but these gains faded to approximately 0.10 SD by eighth grade when students returned to regular-sized classes — revealing that the intervention's cognitive benefits depended on sustained environmental conditions rather than producing permanent changes. Paradoxically, long-term non-cognitive outcomes (SAT-taking, college enrollment) persisted despite the test-score fade-out, suggesting the intervention operated through unmeasured channels invisible to standard assessments. California's statewide replication spent $1.5 billion annually but achieved much smaller effects because rapid expansion required hiring 25,000 inexperienced teachers, effectively trading the class-size benefit for a teacher-quality deficit.",
+  "gold_mapping": {
+    "analogy_id": "education_004_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "r/K selection theory and developmental environment effects on life history strategies. Organisms raised in high-resource, low-density environments develop K-selected traits (extended development, greater competitive ability), while those in resource-scarce, high-density environments develop r-selected traits (rapid maturation, throughput emphasis). Life history strategies calibrated during developmental windows persist as stable behavioral programs even when the organism later encounters different conditions, because calibration occurs during a sensitive period. Imposing K-selection across an entire ecosystem exceeding its carrying capacity degrades per-capita resource quality.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "K-selection environment with high per-capita resource investment, low density, and emphasis on individual development quality",
+        "target_element": "Small classes (13-17 students) providing high teacher investment per student, lower density, and emphasis on individual attention",
+        "relationship_type": "structural_position",
+        "explanation": "Both environments allocate disproportionately high resources per individual, creating conditions that favor quality-oriented developmental traits over rapid throughput."
+      },
+      {
+        "source_element": "K-selected organisms losing measurable competitive advantage when placed in r-selection environments that reward different adaptive traits",
+        "target_element": "Achievement fade-out when small-class students return to regular classes (22-25 students) that reward different adaptive strategies",
+        "relationship_type": "process_dynamic",
+        "explanation": "Organisms developed in K-selection conditions are optimized for traits that provide less measurable advantage in r-selection environments, paralleling how students developed in small classes may have acquired skills less advantageous on standardized tests designed for modal classroom experiences."
+      },
+      {
+        "source_element": "Life history strategies calibrated during developmental sensitive periods that persist as stable behavioral programs across subsequent environments",
+        "target_element": "Long-term behavioral orientations (SAT-taking, college enrollment) formed during the K-3 small-class developmental period that persist despite return to regular classes",
+        "relationship_type": "functional_role",
+        "explanation": "Both demonstrate that early environmental conditions during a sensitive developmental window establish stable trajectories that persist as internal behavioral programs even when the environment changes. The strategies are encoded during the developmental period, not maintained by the environment."
+      },
+      {
+        "source_element": "Ecosystem collapse when K-selection management is imposed across an entire habitat that lacks carrying capacity for high per-capita investment at scale",
+        "target_element": "California's CSR failure when statewide small-class implementation exceeded the teacher labor market's carrying capacity for high-quality instruction",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Imposing K-selection conditions across an entire ecosystem requires total resources proportional to the population times per-capita investment. When this exceeds carrying capacity, per-capita investment quality degrades, converting a K-selection environment into a degraded hybrid providing neither benefit."
+      }
+    ],
+    "documented_source": "r/K selection theory from Pianka (1970, American Naturalist). Life history calibration from Stearns (1992, 'The Evolution of Life Histories', Oxford University Press). Developmental environment and persistent effects from Reznick et al. (2002, Ecology). Carrying capacity constraints from Del Giudice et al. (2015, in Buss (ed.) Handbook of Evolutionary Psychology, Wiley).",
+    "explanatory_power": "Reframes STAR fade-out as an expected consequence of moving organisms between r- and K-selection environments: K-selected traits provide measurable advantages only in K-selection conditions. Persistent life outcomes are explained by life history strategy calibration during the K-3 sensitive period. The California failure is explained as a carrying-capacity violation."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecology or life history strategies in passing but proposes generic class-size policy reforms (e.g., 'sustain small classes longer' or 'train more teachers') without deriving the solution from the r/K selection model — specifically developmental sensitive periods, life history calibration, and carrying capacity constraints.",
+      "score_3": "The response uses the r/K framework to argue that interventions should target the developmental sensitive period or manage carrying capacity, but does not design specific mechanisms exploiting the model's features — such as calibrating intervention timing to the K-3 sensitive window, designing measurement instruments that capture K-selected traits (not just r-selected throughput metrics), or phasing implementation to stay within carrying capacity.",
+      "score_5": "The response designs an educational intervention derived from r/K selection dynamics: it targets the developmental sensitive period with K-selection conditions during the window when life history calibration occurs (K-3), designs assessment instruments that measure K-selected traits (academic identity, self-regulation, long-term orientation) rather than only r-selected metrics (standardized test scores), and phases scaling to respect carrying capacity (teacher labor market limits). The solution could not have been generated without the r/K selection framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'optimize the developmental window' or 'respect carrying capacity' without specifying what grade levels, what teacher-to-student ratios, what assessment instruments, or what scaling timeline would implement the r/K-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., maintaining small classes specifically in K-3, adding non-cognitive outcome measures, phasing class-size reduction over multiple years) but leaves key implementation details unaddressed — such as how to measure K-selected traits, what carrying capacity threshold to use for teacher hiring, or how to prevent the fade-out after the sensitive period ends.",
+      "score_5": "The response provides a detailed policy design including: specific grade-level targeting aligned with the sensitive period (K-3 small classes with explicit rationale from life history calibration), specific non-cognitive assessment instruments designed to capture K-selected behavioral orientations (e.g., academic identity measures, delayed gratification tasks, educational aspiration surveys), a scaling plan with specific teacher-to-student ratios and hiring timelines calibrated to the labor market's carrying capacity (e.g., reducing class sizes by X students per year to stay within annual teacher graduation rates), and transition mechanisms for when students move from K- to r-selection environments."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known class-size policy recommendations (sustain small classes, hire better teachers, phase implementation) without the r/K framework adding any new design principle beyond 'invest more during early years.'",
+      "score_3": "The response uses the r/K framework to propose at least one intervention feature that goes beyond standard practice — for example, designing a 'life history calibration' assessment that measures whether the K-selection intervention successfully shifted students' behavioral strategies toward long-term investment (analogous to measuring whether developmental conditions induced K-selected life history traits).",
+      "score_5": "The response proposes a genuinely novel educational policy principle derived from r/K selection theory that an education researcher would recognize as non-obvious. For example: a 'dual-metric' evaluation system that explicitly distinguishes between r-metric outcomes (standardized test scores that fade when the environment changes) and K-metric outcomes (behavioral orientations that persist after calibration), with the K-metrics used to evaluate intervention success rather than the r-metrics — fundamentally redefining what 'success' means for early childhood interventions based on the life history theory insight that the most durable effects are strategy calibrations, not performance gains."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of statewide education policy (teacher labor market size, state budget cycles, federal accountability requirements, existing assessment infrastructure, political feasibility of changing success metrics from test scores to non-cognitive outcomes) or requires resources exceeding California's $1.5 billion annual CSR expenditure.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (teacher supply, budget, federal accountability) but may require optimistic assumptions about political willingness to redefine success metrics or about the availability of validated non-cognitive assessment instruments.",
+      "score_5": "The proposal works within realistic constraints of state-level education policy, suggests phased implementation calibrated to annual teacher pipeline capacity (e.g., 2,000-3,000 new hires per year rather than 25,000 at once), identifies specific existing non-cognitive assessment instruments that could supplement standardized tests, maintains compliance with federal accountability while adding K-metric supplementary measures, and proposes a manageable pilot design. A state education department could realistically consider implementing it."
+    }
+  ]
+}

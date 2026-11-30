@@ -1,0 +1,59 @@
+{
+  "item_id": "software_005_synth",
+  "problem_id": "software_005",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, the reliability of Continuous Integration/Continuous Deployment (CI/CD) pipelines is compromised by cascading failures, resulting from inadequate resource allocation, misaligned incentives, and limited visibility into pipeline performance. Specifically, the structural challenge lies in the interplay between these factors, which creates a feedback loop: inadequate resource allocation exacerbates deployment failures, which in turn reinforce misaligned incentives and hinder visibility into pipeline performance. This self-reinforcing cycle perpetuates deployment failures, ultimately undermining the organization's ability to deliver software reliably and efficiently.",
+  "gold_mapping": {
+    "analogy_id": "software_005_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecological systems, the resilience of ecosystems is compromised by cascading failures, resulting from inadequate resource allocation, misaligned incentives, and limited visibility into ecosystem dynamics. Specifically, the structural challenge lies in the interplay between these factors, which creates a feedback loop: inadequate resource allocation exacerbates population declines, which in turn reinforce misaligned incentives and hinder visibility into ecosystem dynamics.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "ecosystem dynamics",
+        "target_element": "CI/CD pipeline performance",
+        "relationship_type": "functional_role",
+        "explanation": "Both ecosystem dynamics and CI/CD pipeline performance serve as critical pathways for maintaining the health and stability of ecosystems and software delivery, respectively. Inadequate resource allocation and misaligned incentives can compromise the resilience of these pathways, leading to cascading failures."
+      },
+      {
+        "source_element": "population declines",
+        "target_element": "deployment failures",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, population declines and deployment failures can create a ripple effect, exacerbating the self-reinforcing cycle."
+      },
+      {
+        "source_element": "limited visibility into ecosystem dynamics",
+        "target_element": "limited visibility into pipeline performance",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, limited visibility into ecosystem dynamics and pipeline performance can hinder the identification and mitigation of failures, perpetuating the self-reinforcing cycle."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

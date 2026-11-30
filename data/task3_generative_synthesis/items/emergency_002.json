@@ -1,0 +1,59 @@
+{
+  "item_id": "emergency_002_synth",
+  "problem_id": "emergency_002",
+  "problem_statement": "During the Fukushima nuclear accident, SPEEDI radiation dispersion data existed but was withheld from evacuation planners for twelve days, during which municipalities routed evacuees into higher-radiation areas. The evacuation zone expanded three times in 36 hours (3km to 10km to 20km), forcing re-evacuation of already-relocated people. TEPCO reported the Unit 1 core was intact when it was melting down, meaning field decisions were based on actively misleading information. Approximately 1,600 evacuees died from the physical stress of rapid relocation.",
+  "gold_mapping": {
+    "analogy_id": "emergency_002_a3",
+    "source_domain": "legal_proceedings",
+    "source_description": "Brady disclosure violations and prosecutorial withholding of exculpatory evidence. Under Brady v. Maryland, prosecutors must disclose material evidence favorable to the defense. When exculpatory evidence is withheld, the defense makes critical trial decisions (plea negotiations, witness selection) on incomplete information. When violations are discovered on appeal, the case must be re-evaluated, sometimes requiring new trials or vacated convictions. The Innocence Project documented Brady violations in 44% of DNA exonerations.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Prosecutors possessing exculpatory evidence that would change defense strategy but withholding it during the critical decision-making window",
+        "target_element": "Government possessing SPEEDI radiation data that would change evacuation routing but withholding it for twelve days while municipalities routed evacuees into radiation",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are cases where a powerful actor possesses information that would protect a vulnerable population but withholds it during the critical window."
+      },
+      {
+        "source_element": "Brady violation discovered on appeal requiring re-evaluation of the entire case, undoing years of proceedings based on incomplete information",
+        "target_element": "SPEEDI data disclosed on March 23 requiring re-evaluation of all evacuation routing, revealing that municipalities had sent residents into radiation",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate that delayed disclosure forces costly retrospective re-evaluation that cannot restore the harm done during the information gap."
+      },
+      {
+        "source_element": "Prosecutors and defense attorneys operating with fundamentally different factual understandings during trial",
+        "target_element": "TEPCO reporting core intact while it was melting down, meaning evacuation planners operated on false information",
+        "relationship_type": "structural_position",
+        "explanation": "Both involve parties in asymmetric relationships where one possesses material information the other lacks."
+      }
+    ],
+    "documented_source": "Brady v. Maryland (1963, 373 U.S. 83). Garrett (2011, Harvard). Scheck et al. (2001, Signet). Medwed (2012, NYU Press).",
+    "explanatory_power": "Reframes the Fukushima information withholding as a Brady violation: a powerful actor withholds safety-critical information during the window when it would protect a vulnerable population, and late disclosure forces costly remediation that cannot undo the harm."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions legal disclosure or Brady violations in passing but proposes generic nuclear safety improvements (better monitoring, faster communication) without deriving the solution from Brady doctrine dynamics — specifically the mandatory disclosure obligation, the consequences for non-disclosure, and the adversarial-to-cooperative information architecture principle.",
+      "score_3": "The response uses the Brady framework to argue that radiation data must be automatically shared with evacuation planners, but does not design specific enforcement mechanisms — such as automatic data publication triggers analogous to Brady's mandatory disclosure, or consequences for data withholding analogous to case dismissal for Brady violations.",
+      "score_5": "The response designs a nuclear emergency information architecture derived from Brady principles: it includes mandatory automatic publication of SPEEDI-type dispersion data to all evacuation-planning municipalities the moment readings exceed threshold levels (analogous to Brady's pre-trial disclosure requirement), legal consequences for officials who delay or suppress safety data (analogous to sanctions for Brady violations), and an adversarial information verification mechanism where municipalities have independent access to raw monitoring data rather than relying on government interpretation (analogous to defense access to prosecution evidence files). The system specifically addresses the twelve-day SPEEDI withholding by making data sharing automatic and legally enforceable."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'share radiation data faster' or 'improve transparency' without specifying what data systems, what publication triggers, what legal frameworks, or what institutional mechanisms would enforce mandatory disclosure in a nuclear emergency.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., automatic data feeds, specific radiation threshold triggers, legal accountability) but leaves key details unaddressed — such as how to design data feeds that function when the electrical grid and communications infrastructure are destroyed, how to enforce disclosure obligations during a chaotic emergency, or how to prevent government officials from classifying radiation data as security-sensitive to justify withholding.",
+      "score_5": "The response provides a detailed protocol including: specific data publication architecture (SPEEDI outputs automatically broadcast via satellite to dedicated municipal emergency receivers, bypassing government intermediaries), radiation threshold triggers (specific millisievert levels at which automatic zone evacuation recommendations are issued), legal framework for disclosure enforcement (specific statutory penalties for officials who delay radiation data release, modeled on Brady sanctions), and municipality-level verification capability (independent dosimeters and local radiation monitoring stations providing ground-truth data municipalities can compare against government models). A Japanese Nuclear Regulation Authority official could evaluate the plan's implementation feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known nuclear safety improvements (redundant monitoring systems, faster regulatory communication, improved evacuation planning) without the Brady framework adding any principle beyond 'share data faster.'",
+      "score_3": "The response uses the Brady framework to propose at least one nuclear safety feature that goes beyond standard approaches — for example, legal consequences for radiation data withholding modeled on Brady violation sanctions, creating an enforceable obligation rather than merely a procedural recommendation.",
+      "score_5": "The response proposes a genuinely novel nuclear emergency protocol derived from Brady doctrine that a nuclear safety regulator would recognize as non-obvious. For example: an 'adversarial verification' architecture where municipalities have independent radiation monitoring capability and legal standing to challenge government dispersion models in real time (analogous to defense experts challenging prosecution evidence), ensuring that evacuation routing decisions are based on verified data rather than government assertions — fundamentally restructuring the information relationship from trust-based (municipalities trust government data) to verification-based (municipalities can independently check government data)."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (nuclear security classification of some radiation data, communication infrastructure destruction during the earthquake/tsunami, Japanese governmental authority structure, political resistance to penalizing senior officials, existing international nuclear emergency protocols under IAEA).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (security classification, infrastructure destruction, governmental authority, international protocols) but may require optimistic assumptions about political willingness to impose legal penalties on senior officials or about the reliability of independent municipal monitoring during a nuclear emergency.",
+      "score_5": "The proposal works within realistic constraints: uses existing satellite communication infrastructure that operates independently of terrestrial networks, builds on Japan's post-Fukushima Nuclear Regulation Authority reforms and the already-implemented SPEEDI publication protocols, addresses security classification through tiered data release (aggregate dose estimates published automatically while source-specific data may be restricted), and phases legal accountability through existing Japanese administrative law frameworks rather than requiring new criminal statutes. A nuclear emergency preparedness officer at a Japanese prefecture could realistically consider implementing the municipal verification components."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "problem_id": "retail_004",
+  "domain": "retail_logistics",
+  "problem_statement": "**Problem Statement:**\n\nIn the retail logistics domain, the cold chain integrity failures for perishable goods pose a structural challenge characterized by a complex interplay between inadequate infrastructure, unclear accountability, and information asymmetry. Specifically, the lack of standardized data sharing protocols and clear incentives for cold chain providers to maintain optimal temperatures and handling practices creates a situation where temperature fluctuations and food spoilage can occur, resulting in significant economic losses and public health risks. This problem can be abstracted as a \"commons dilemma\" where multiple stakeholders with competing interests and limited information must coordinate to maintain a shared resource (the cold chain) that is critical to preventing food spoilage and ensuring public health.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Facts grounded in real-world sources from the World Health Organization, National Institute of Food and Agriculture, Food and Agriculture Organization, International Association of Refrigerated Wareho...",
+  "gold_analogies": [
+    {
+      "analogy_id": "retail_004_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, maintaining aseptic environments and preventing hospital-acquired infections is a critical challenge. Like the cold chain, aseptic environments require careful management and coordination among multiple stakeholders to prevent contamination and ensure patient safety.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "aseptic environments",
+          "target_element": "cold chain infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both aseptic environments and cold chain infrastructure serve as critical barriers to prevent contamination and ensure the integrity of a shared resource (patient health or perishable goods)."
+        },
+        {
+          "source_element": "hospital-acquired infections",
+          "target_element": "food spoilage",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both hospital-acquired infections and food spoilage result from the failure of a critical system (aseptic environments or cold chain) and have significant consequences for public health."
+        },
+        {
+          "source_element": "multi-stakeholder coordination",
+          "target_element": "stakeholder coordination in retail logistics",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both require the coordination of multiple stakeholders with competing interests to maintain a shared resource (aseptic environments or cold chain)."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_004_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, managing traffic flow and preventing congestion is a complex challenge. Like the cold chain, traffic flow requires careful management and coordination among multiple stakeholders to prevent disruptions and ensure efficient movement of people and goods.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "traffic flow",
+          "target_element": "cold chain infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both traffic flow and cold chain infrastructure serve as critical systems that enable the efficient movement of people and goods."
+        },
+        {
+          "source_element": "traffic congestion",
+          "target_element": "temperature fluctuations",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both traffic congestion and temperature fluctuations result from the failure of a critical system (traffic flow or cold chain) and have significant consequences for the movement of people and goods."
+        },
+        {
+          "source_element": "multi-agency coordination",
+          "target_element": "stakeholder coordination in retail logistics",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both require the coordination of multiple agencies or stakeholders with competing interests to maintain a shared resource (traffic flow or cold chain)."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, maintaining the integrity of ecosystems is a critical challenge. Like the cold chain, ecosystems require careful management and coordination among multiple stakeholders to prevent disruptions and ensure the long-term survival of species.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "ecosystem integrity",
+          "target_element": "cold chain integrity",
+          "relationship_type": "functional_role",
+          "explanation": "Both ecosystem integrity and cold chain integrity serve as critical systems that enable the long-term survival of species or the integrity of perishable goods."
+        },
+        {
+          "source_element": "species extinction",
+          "target_element": "food spoilage",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both species extinction and food spoilage result from the failure of a critical system (ecosystem integrity or cold chain) and have significant consequences for the survival of species or human health."
+        },
+        {
+          "source_element": "multi-species coordination",
+          "target_element": "stakeholder coordination in retail logistics",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both require the coordination of multiple species or stakeholders with competing interests to maintain a shared resource (ecosystem integrity or cold chain)."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+    }
+  ]
+}

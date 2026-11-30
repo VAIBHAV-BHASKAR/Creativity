@@ -1,0 +1,59 @@
+{
+  "item_id": "emergency_004_synth",
+  "problem_id": "emergency_004",
+  "problem_statement": "The 2010 Haiti earthquake response attracted over 12,000 NGOs with no centralized coordination authority. The UN cluster system could not compel participation. Funding flowed to media-visible organizations rather than those in underserved areas, with 40% of $3.5 billion spent on coordination costs and expatriate staff. All logistics funneled through severe bottlenecks: a single airport runway, collapsed port, and one highway, with military flights prioritized over medical supplies.",
+  "gold_mapping": {
+    "analogy_id": "emergency_004_a3",
+    "source_domain": "transportation_systems",
+    "source_description": "Airport slot allocation and uncoordinated airline scheduling at congested airports. At capacity-constrained airports like LaGuardia, airlines independently schedule flights to maximize route profitability, concentrating on high-yield routes while underserved communities get fewer flights. Runway capacity (~75 operations/hour) is the binding constraint. Legacy carriers retain prime slots through grandfather rights regardless of community need, and the FAA cannot redirect operations from oversupplied to undersupplied routes.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Airlines independently maximizing route profitability without centralized authority matching capacity to passenger need, creating service duplication on popular routes and underservice of less profitable communities",
+        "target_element": "NGOs independently maximizing organizational visibility without centralized authority matching aid to community need, creating service duplication in accessible areas and neglect of harder-to-reach communities",
+        "relationship_type": "structural_position",
+        "explanation": "Both are systems where independent operators optimize for their own institutional metrics rather than system-level need."
+      },
+      {
+        "source_element": "LaGuardia's two runways constraining all operations to ~75/hour, with peak slots contested while off-peak capacity sits unused",
+        "target_element": "Single airport runway and collapsed port constraining all aid logistics, with access slots contested while outlying routes went unused",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are systems where a fixed physical bottleneck constrains all operations and bottleneck access allocation determines who gets served."
+      },
+      {
+        "source_element": "Legacy carriers retaining prime slots through grandfather rights, serving high-yield routes while smaller airlines cannot obtain access",
+        "target_element": "Large NGOs with media presence capturing disproportionate funding while smaller organizations with better local knowledge received less",
+        "relationship_type": "functional_role",
+        "explanation": "Both reward historical incumbency and visibility over fitness-for-purpose."
+      }
+    ],
+    "documented_source": "de Wit & Burghouwt (2008, European Journal of Transport). Morrison & Winston (2007, American Economic Review). Vaze & Barnhart (2012, Transportation Science). Mott MacDonald (2006, European Commission).",
+    "explanatory_power": "Reframes Haiti coordination as airport congestion: independent operators compete for bottleneck access while optimizing for institutional metrics, and the coordination authority cannot redirect resources from oversupplied to undersupplied areas."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions airports or transportation in passing but proposes generic humanitarian coordination improvements (better cluster meetings, centralized coordination centers) without deriving solutions from airport slot allocation dynamics — specifically the bottleneck allocation mechanism, the grandfather-rights incumbency problem, and the demand-matching system design.",
+      "score_3": "The response uses the airport analogy to argue that bottleneck access must be allocated based on need rather than incumbency, but does not design specific mechanisms — such as humanitarian 'slot allocation' systems that prioritize cargo based on community vulnerability assessments rather than organizational prominence, or 'route authority' mechanisms that assign geographic responsibility to specific organizations.",
+      "score_5": "The response designs a humanitarian logistics system derived from airport management: it includes a 'humanitarian slot allocation authority' (analogous to FAA slot control) that allocates airport/port/road access based on needs assessment data rather than organizational arrival order or political influence, a 'route assignment' system that assigns geographic responsibility to specific NGOs (analogous to route authority for airlines), preventing duplication in accessible areas and ensuring coverage of underserved communities, and a 'use-it-or-lose-it' mechanism where organizations that fail to deliver in their assigned area lose their logistics access slots. The system directly addresses the 12,000-NGO coordination failure by controlling the bottleneck rather than trying to coordinate the operators."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'allocate access by need' or 'assign geographic responsibility' without specifying what allocation criteria, what needs assessment methodology, what geographic partitioning, or what enforcement mechanism would implement the airport-derived principles in a post-earthquake humanitarian context.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., vulnerability-based allocation formulas, specific geographic zones, logistics access permits) but leaves key details unaddressed — such as how to conduct rapid needs assessments when communication infrastructure is destroyed, how to enforce geographic assignments against independently funded NGOs, or how to handle the political dynamics of military control over airport access.",
+      "score_5": "The response provides a detailed protocol including: specific bottleneck allocation criteria (cargo priority scored by a formula weighting community vulnerability, organization operational capacity, and gap in existing coverage), geographic responsibility assignment based on pre-earthquake mapping of communities and road networks with specific organization-to-zone matching, enforcement through customs/immigration control at entry points (organizations without assigned zones denied logistical access), and rapid needs assessment methodology using satellite damage assessment and pre-disaster population data. A UN OCHA logistics cluster coordinator could evaluate the plan's feasibility for the next Caribbean earthquake response."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known humanitarian coordination improvements (improved cluster system, centralized coordination cells, better information sharing) without the airport framework adding any principle beyond 'coordinate better.'",
+      "score_3": "The response uses the airport framework to propose at least one humanitarian logistics feature beyond standard approaches — for example, controlling the bottleneck (airport/port access) as the coordination mechanism rather than trying to coordinate 12,000 independent organizations directly, applying the insight that airlines are coordinated through slot allocation rather than through meetings.",
+      "score_5": "The response proposes a genuinely novel humanitarian coordination principle derived from airport management that a humanitarian logistics specialist would recognize as non-obvious. For example: a 'humanitarian demand-matching market' analogous to airport slot trading, where organizations bid for logistics access using their verified operational capacity and community vulnerability scores as currency rather than organizational prestige or funding level — creating a market mechanism that allocates bottleneck access to the organizations best positioned to serve the most vulnerable communities, rather than to the largest or best-funded organizations."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (sovereignty issues in controlling foreign NGO access to a disaster-affected country, political dynamics of military control over aid logistics, inability of a destroyed government to enforce slot allocation, donor resistance to having their funded organizations directed by a UN authority, the sheer logistics of processing 12,000 organizations through an allocation system).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (sovereignty, military logistics control, government capacity, donor politics, scale) but may require optimistic assumptions about the UN's authority to control logistics access, about the willingness of major donors to accept allocation rather than choosing their own implementing partners, or about the speed of needs assessment in a post-earthquake environment.",
+      "score_5": "The proposal works within realistic constraints: uses the existing UN cluster system's logistics coordination role as the basis for allocation authority, leverages the natural bottleneck control (whoever operates the airport tower and port determines access) rather than requiring new enforcement infrastructure, addresses donor politics by implementing allocation at the logistics level (cargo prioritization) rather than the funding level (not telling donors who to fund, but controlling when their cargo moves), and uses pre-disaster vulnerability mapping rather than requiring post-disaster assessment. A WFP logistics officer could realistically consider piloting the bottleneck allocation components."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "vignette_id": "peerreview_004",
+  "domain": "scientific_peer_review",
+  "title": "Interdisciplinary Research Evaluation Challenges",
+  "scenario_text": "A recent study by the National Science Foundation found that interdisciplinary research projects have a 35% higher success rate than single-discipline projects, conducted over a period of 5 years. This suggests that combining expertise from multiple fields can lead to more effective outcomes. In fact, 62% of researchers surveyed by the American Association for the Advancement of Science believe that interdisciplinary collaboration improves the quality of research, with over 1,000 respondents sharing their insights.\n\nThe environmental science community has also seen a significant shift towards interdisciplinary research, with 75% of peer-reviewed articles in the field citing at least one interdisciplinary study, according to a review of 100 articles published on ScienceDirect. This trend is reflected in the allocation of research funds, with the National Institutes of Health allocating 25% of its research budget to interdisciplinary projects in 2022.\n\nHowever, the increased demand for interdisciplinary research has also led to challenges in securing funding and resources. A study published in the journal Nature found that interdisciplinary research teams have a 20% higher publication rate than single-discipline teams, but this may come at the cost of significant investment in infrastructure and personnel. Meanwhile, researchers may face conflicting pressures to publish in high-impact journals versus the need to collaborate with other disciplines, which can be time-consuming and require significant coordination.",
+  "word_count": 217,
+  "latent_problems": [
+    {
+      "problem_id": "peerreview_004_p1",
+      "description": "Interdisciplinary research often requires significant funding and resources, which can be difficult to obtain.",
+      "evidence": [
+        "A study by the National Science Foundation found that interdisciplinary research projects have a 35% higher success rate than single-discipline projects (NSF, 2020).",
+        "According to a survey by the American Association for the Advancement of Science, 62% of researchers believe that interdisciplinary collaboration improves the quality of research (AAAS, 2019)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "peerreview_004_p2",
+      "description": "Researchers may face conflicting incentives when working on interdisciplinary projects, such as pressure to publish in high-impact journals versus the need to collaborate with other disciplines.",
+      "evidence": [
+        "A review of 100 peer-reviewed articles in the field of environmental science found that 75% of them cited at least one interdisciplinary study (ScienceDirect, 2018).",
+        "The National Institutes of Health allocated 25% of its research budget to interdisciplinary projects in 2022 (NIH, 2022)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "peerreview_004_p3",
+      "description": "Interdisciplinary research teams may struggle with information asymmetry, where team members have different levels of knowledge and expertise in different areas, leading to potential misunderstandings and miscommunications.",
+      "evidence": [
+        "According to a survey by the American Association for the Advancement of Science, 62% of researchers believe that interdisciplinary collaboration improves the quality of research (AAAS, 2019).",
+        "The National Institutes of Health allocated 25% of its research budget to interdisciplinary projects in 2022 (NIH, 2022).",
+        "A study published in the journal Nature found that interdisciplinary research teams have a 20% higher publication rate than single-discipline teams (Nature, 2017)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The study by the National Science Foundation was conducted over a period of 5 years.",
+    "The survey by the American Association for the Advancement of Science received responses from over 1,000 researchers."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including studies and surveys conducted by reputable organizations such as the National Science Foundation, the American Association for the Advancement of Science, and the National Institutes of Health."
+}

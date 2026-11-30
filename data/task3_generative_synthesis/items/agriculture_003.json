@@ -1,0 +1,59 @@
+{
+  "item_id": "agriculture_003_synth",
+  "problem_id": "agriculture_003",
+  "problem_statement": "The global banana industry ($14 billion annually) depends on a single genetically identical clone (Cavendish, >99% of exports) now threatened by Fusarium TR4. The industry previously lost the Gros Michel to the same failure mode but rebuilt identical monoculture vulnerability. Resistant varieties exist but face a coordination failure: specialty buyers penalize them for perceived flavor inferiority, creating a first-mover disadvantage that keeps the industry locked into susceptible varieties.",
+  "gold_mapping": {
+    "analogy_id": "agriculture_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Genetic bottleneck and cheetah vulnerability. The cheetah population passed through an extreme genetic bottleneck approximately 10,000 years ago, reducing genetic diversity to near-clone uniformity. Any two cheetahs are as genetically similar as identical twins. Disease outbreaks in cheetah populations have near-100% attack rates because the bottleneck eliminated immunological variation. The population appears healthy until a novel pathogen arrives, at which point the entire population is simultaneously vulnerable.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Extreme genetic bottleneck reducing cheetah diversity to near-clone uniformity",
+        "target_element": "Commercial selection reducing banana production to a single sterile clone (Cavendish)",
+        "relationship_type": "structural_position",
+        "explanation": "Both populations are genetic monocultures where extreme diversity reduction has produced functionally identical individuals with zero defense-in-depth against any pathogen adapted to the dominant genotype."
+      },
+      {
+        "source_element": "Disease spreading through cheetah populations with near-100% attack rate because no individuals carry resistance alleles",
+        "target_element": "TR4 spreading through Cavendish plantations with near-100% susceptibility because no plants carry resistance genes",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both demonstrate that genetic uniformity converts individual vulnerability into population-level catastrophe by eliminating the natural firebreak that genetic diversity provides."
+      },
+      {
+        "source_element": "Apparent population health during pathogen-free periods masking the genetic time bomb",
+        "target_element": "Decades of profitable Cavendish cultivation masking the genetic vulnerability before TR4's global spread",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both are latent vulnerabilities invisible during stable conditions — a loaded weapon stable until the right pathogen arrives."
+      }
+    ],
+    "documented_source": "Cheetah bottleneck from O'Brien et al. (1985, Science). Immunological uniformity from O'Brien & Evermann (1988, Trends in Ecology and Evolution). Genetic diversity as disease buffer from Altizer et al. (2003, Ecology). Bottleneck consequences from Frankham (2005, Biological Conservation).",
+    "explanatory_power": "Reframes the Cavendish vulnerability as a genetic bottleneck: the industry deliberately created the same monoculture the cheetah experienced involuntarily. The critical insight is that genetic diversity is itself a resource providing population-level disease resistance, and the only durable solution is restoring diversity rather than finding another single resistant variety."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions genetics or biodiversity in passing but proposes generic disease management (fungicide, quarantine) without deriving the solution from the bottleneck model — specifically the diversity-as-immune-system principle, the monoculture-to-polyculture transition, and the coordination failure preventing varietal diversification.",
+      "score_3": "The response uses the bottleneck framework to argue that genetic diversification is the structural solution, but does not design specific mechanisms — such as a multi-variety production system analogous to restoring immunological heterogeneity, market mechanisms to overcome the first-mover disadvantage, or a genetic diversity minimum analogous to conservation biology's minimum viable population diversity targets.",
+      "score_5": "The response designs a banana industry restructuring derived from population genetics: it specifies a minimum genetic diversity target for commercial production (analogous to conservation genetics' minimum heterozygosity for disease resistance), designs market mechanisms to overcome the coordination failure (e.g., diversity premiums, buyer cooperatives that commit to purchasing mixed-variety shipments), and creates a transition pathway from monoculture to polyculture that addresses the Cavendish supply chain's specific constraints (ripening uniformity, shipping durability, consumer recognition). The solution could not have been generated without the genetic bottleneck framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'diversify varieties' or 'develop resistant cultivars' without specifying which varieties, what market mechanisms, what supply chain adaptations, or what timeline would transition a $14 billion industry from monoculture to polyculture.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular resistant varieties like Castillo/Catimor, specific market incentive structures, consumer education strategies) but leaves key details unaddressed — such as how to manage mixed-variety supply chains, how to address the 10-20% quality premium penalty, or how to sequence the transition across different production regions.",
+      "score_5": "The response provides a detailed industry transition plan including: specific variety portfolio (naming 3+ varieties with complementary resistance profiles and acceptable flavor characteristics), supply chain modifications for mixed-variety handling (sorting, ripening, packaging adaptations), market mechanism design to address the 10-20% quality premium (buyer cooperatives, certification systems, consumer branding strategies), regional implementation sequencing (starting with most TR4-exposed regions), and a timeline matching the pathogen's current spread rate. A Dole or Chiquita supply chain executive could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known TR4 management strategies (quarantine, resistant varieties, organic soil management) without the bottleneck framework adding any principle beyond 'plant different bananas.'",
+      "score_3": "The response uses the bottleneck framework to propose at least one industry design feature that goes beyond standard disease management — for example, a 'minimum genetic diversity standard' for commercial banana production analogous to conservation genetics' heterozygosity targets, or a 'portfolio resistance' approach where multiple varieties with different resistance profiles are deliberately intermixed to prevent any single pathogen from achieving population-level infection.",
+      "score_5": "The response proposes a genuinely novel industry design principle derived from population genetics that a plant pathologist would recognize as non-obvious. For example: a 'resistance portfolio management' system modeled on immunological diversity where the variety mix is actively managed to maintain heterogeneity across resistance gene profiles (analogous to MHC diversity in animal populations), with the mix adjusted based on pathogen surveillance data — treating the variety portfolio as a managed immune system rather than a fixed crop rotation."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of the commercial banana industry (consumer preference for Cavendish uniformity, retailer specifications, shipping and ripening infrastructure optimized for one variety, smallholder adoption barriers) or requires restructuring the entire $14 billion supply chain simultaneously.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (consumer preferences, supply chain optimization, retailer specifications) but may require optimistic assumptions about consumer willingness to accept variety or about the speed of supply chain adaptation.",
+      "score_5": "The proposal works within realistic constraints of the global banana industry: phases variety introduction through markets most open to novelty (specialty/organic segments first, then mainstream), uses existing supply chain infrastructure with specific modifications for mixed-variety handling, addresses the 10-20% premium penalty through consumer education and branding rather than requiring buyers to accept lower-quality fruit, and proposes pilot implementation in TR4-affected regions where the cost of Cavendish monoculture is already visible. A FAO banana program manager could realistically consider implementing it."
+    }
+  ]
+}

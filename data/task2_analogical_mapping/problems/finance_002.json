@@ -1,0 +1,117 @@
+{
+  "problem_id": "finance_002",
+  "domain": "financial_regulation",
+  "problem_statement": "The 2010 implementation of Basel III successfully strengthened individual banks by raising minimum Common Equity Tier 1 ratios from 2% to 4.5% (plus a 2.5% conservation buffer), increasing average global bank capital ratios from 7.5% to 12.7% by 2022. However, this regulatory tightening coincided with explosive growth in the non-bank financial intermediation (NBFI) sector — from $62 trillion in 2008 to $218 trillion by 2022, now comprising 49.2% of global financial assets. Activities carrying high capital charges in regulated banks (leveraged loans, CLOs, derivatives) migrated to less-regulated NBFI entities that operate with lower transparency, thinner liquidity buffers, and no direct access to central bank lender-of-last-resort facilities. The March 2020 'dash for cash' revealed the systemic consequence: NBFI asset sales necessitated over $6 trillion in central bank intervention, effectively extending implicit government backstops to entities that lack the prudential oversight those backstops are designed to accompany.",
+  "context": "Basel III was the global regulatory response to the 2008 financial crisis, designed to prevent bank failures by requiring larger capital cushions against losses. The regulation operates through risk-weighted capital charges: activities deemed riskier require banks to hold proportionally more equity capital against them, making those activities more expensive within regulated banks. Non-bank financial intermediaries (NBFIs) — including hedge funds, private credit firms, money market funds, and special purpose vehicles — perform many of the same credit intermediation functions as banks but fall outside the prudential regulatory perimeter. While NBFI growth has multiple causes (low interest rates, investor demand for yield, technological change), the differential regulatory burden creates a structural cost advantage for conducting risky activities outside the banking system. The 'implicit guarantee' problem arises because NBFIs, once systemically large, cannot be allowed to fail without destabilizing the banks and markets they connect to.",
+  "gold_analogies": [
+    {
+      "analogy_id": "finance_002_a1",
+      "source_domain": "legal_proceedings",
+      "source_description": "Regulatory forum shopping in environmental law. When one jurisdiction enacts strict environmental liability rules (such as the EU's Polluter Pays Directive), polluting industries do not eliminate pollution — they relocate manufacturing to jurisdictions with weaker environmental enforcement, a dynamic known as the 'pollution haven' hypothesis. The strict jurisdiction's environmental metrics improve demonstrably, but global pollution remains unchanged or worsens because receiving jurisdictions lack monitoring infrastructure and enforcement capacity. The paradox deepens when cross-border contamination from the lax jurisdiction ultimately affects the strict jurisdiction — groundwater contamination, atmospheric pollution, and supply chain disruptions spill back across regulatory boundaries, forcing the strict jurisdiction to bear cleanup costs for activities it successfully expelled from its own territory but failed to eliminate globally.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Strict environmental liability rules (Polluter Pays Directive) that increase compliance costs for polluters within the regulated jurisdiction",
+          "target_element": "Basel III capital requirements that increase the cost of conducting risky activities within regulated banks",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are well-intentioned regulatory constraints that successfully achieve their stated goal (cleaner regulated jurisdiction, safer regulated banks) but do so by making the targeted activity more expensive in the regulated space rather than less profitable overall, creating a cost differential that incentivizes migration rather than elimination."
+        },
+        {
+          "source_element": "Pollution haven jurisdictions that lack monitoring infrastructure and enforcement capacity",
+          "target_element": "NBFI sector operating with lower transparency, thinner liquidity buffers, and no prudential oversight",
+          "relationship_type": "structural_position",
+          "explanation": "Both are less-regulated domains that absorb displaced risky activities precisely because they lack the oversight infrastructure that made those activities expensive in the regulated domain. The absence of regulation is not incidental — it is the structural feature that attracts the displaced activity, creating a systematic inverse relationship between regulatory burden and activity concentration."
+        },
+        {
+          "source_element": "Improved environmental metrics within the strict jurisdiction despite unchanged global pollution levels",
+          "target_element": "Improved bank capital ratios (7.5% to 12.7%) despite potential increase in total systemic leverage through NBFI growth ($62T to $218T)",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exemplify Goodhart's Law: the metric being optimized (local environmental quality, bank capital ratios) improves, but the underlying problem (global pollution, systemic risk) moves outside the measurement boundary. The regulatory system reports success because it measures only the domain it controls, creating a dangerous gap between perceived and actual safety."
+        },
+        {
+          "source_element": "Cross-border contamination forcing the strict jurisdiction to bear cleanup costs for activities it expelled but failed to eliminate",
+          "target_element": "March 2020 central bank intervention ($6T) to rescue NBFI entities that lack the prudential oversight the backstop was designed to accompany",
+          "relationship_type": "functional_role",
+          "explanation": "Both reveal that regulatory boundaries are porous to systemic consequences even when they successfully redirect activity. The strict jurisdiction/regulated banking sector ultimately bears the cost of failures in the lax jurisdiction/NBFI sector because the systems are ecologically connected — pollution flows downstream and financial distress propagates through interconnected markets regardless of regulatory boundaries."
+        }
+      ],
+      "documented_source": "The pollution haven hypothesis from Copeland & Taylor (2004, 'Trade, Growth, and the Environment', Journal of Economic Literature). Forum shopping dynamics in regulatory competition from Romano (1985, 'Law as Product: Some Pieces of the Incorporation Puzzle', Journal of Law, Economics, and Organization). Cross-jurisdictional regulatory arbitrage from Tiebout (1956, 'A Pure Theory of Local Expenditures', Journal of Political Economy). Empirical evidence of pollution displacement from Levinson & Taylor (2008, 'Unmasking the Pollution Haven Effect', International Economic Review).",
+      "explanatory_power": "Reframes Basel III's unintended consequences as a regulatory forum shopping problem: just as strict environmental rules relocate pollution to lax jurisdictions rather than eliminating it, strict capital rules relocate risk to the NBFI sector rather than reducing it. The key transferable insight is that the strict jurisdiction's cleanup costs when cross-border contamination returns (the pollution spillback) precisely mirrors the central bank's forced intervention when NBFI distress threatens regulated banks — in both cases, the regulator pays the systemic costs of activities it successfully expelled from its domain but failed to eliminate from the system."
+    },
+    {
+      "analogy_id": "finance_002_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "Transmission congestion displacement in electrical grids. When grid operators impose strict thermal limits on a primary high-voltage transmission corridor to prevent overloading, power does not stop flowing — it reroutes through alternative, lower-capacity pathways in a phenomenon called 'loop flow.' These alternative pathways were designed for local distribution, not bulk power transfer, and lack the monitoring equipment, protection relays, and thermal ratings of the primary corridor. Grid operators monitoring the primary corridor see improved congestion metrics, but the displaced power flows stress neighboring systems that have no visibility into the redirected load. The 2003 Northeast blackout demonstrated how localized protection measures on FirstEnergy's transmission lines redirected power flows through unmonitored Ohio pathways, ultimately triggering a cascading failure that blacked out 55 million people across eight states and Canada — far exceeding the consequences of the congestion the original limits were designed to prevent.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Strict thermal limits on primary transmission corridor that redirect power flows",
+          "target_element": "Basel III capital requirements on regulated banks that redirect risky activities",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are protective constraints applied to a primary pathway that successfully reduce load on that pathway but redirect rather than absorb the underlying flow. The mechanism is identical: increasing the cost of using the regulated channel (thermal limits / capital charges) makes the unregulated channel (alternative pathways / NBFI sector) relatively cheaper, redirecting the flow without reducing its total magnitude."
+        },
+        {
+          "source_element": "Loop flow through lower-capacity alternative pathways lacking monitoring equipment and protection relays",
+          "target_element": "Risk migration to NBFI entities operating with lower transparency, thinner liquidity buffers, and no lender-of-last-resort access",
+          "relationship_type": "structural_position",
+          "explanation": "Both receiving systems were designed for a fundamentally different scale and type of activity than what the displacement directs toward them. Local distribution lines were not built for bulk power transfer, just as NBFI entities were not structured for systemic credit intermediation — yet both absorb the redirected flow because no regulatory mechanism prevents it, and the cost differential makes the redirect inevitable."
+        },
+        {
+          "source_element": "Improved congestion metrics on the primary corridor despite growing stress on unmonitored neighboring systems",
+          "target_element": "Improved bank capital ratios despite growing NBFI systemic risk invisible to bank regulators",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both create a measurement blind spot: the monitoring system tracks only the regulated pathway and reports improvement, while the displaced load accumulates in unmonitored systems. The danger is not just that the risk has moved — it is that the monitoring system's positive signals actively discourage investigation of the unmonitored domain, creating false confidence precisely when systemic risk is increasing."
+        },
+        {
+          "source_element": "2003 Northeast blackout: cascading failure across 8 states triggered by loop flows through unmonitored Ohio pathways, far exceeding the original congestion risk",
+          "target_element": "March 2020 dash-for-cash: $6T central bank intervention to stabilize NBFI entities, far exceeding the losses that bank capital requirements were designed to absorb",
+          "relationship_type": "functional_role",
+          "explanation": "Both are catastrophic failures where the displaced load ultimately caused damage far greater than what the original protection was designed to prevent. The protection mechanism did not fail — it succeeded at its narrow goal — but the system-level consequence of that success was a concentration of unmonitored risk that produced a larger catastrophe when it eventually materialized."
+        }
+      ],
+      "documented_source": "Loop flow and transmission congestion displacement from Hogan (1992, 'Contract Networks for Electric Power Transmission', Journal of Regulatory Economics). The 2003 Northeast blackout root cause analysis from the U.S.-Canada Power System Outage Task Force (2004, 'Final Report on the August 14, 2003 Blackout'). Grid protection coordination failures from Kundur et al. (2004, 'Definition and Classification of Power System Stability', IEEE Transactions on Power Systems). Unscheduled flow dynamics from Cadwalader et al. (1999, 'Coordination of Congestion Relief Across Multiple Regions', FERC report).",
+      "explanatory_power": "Reframes Basel III's systemic consequences as a grid congestion displacement problem: just as thermal limits on primary transmission corridors redirect power through unmonitored lower-capacity pathways, capital requirements on regulated banks redirect risk through unmonitored NBFI entities. The critical transferable insight is that the 2003 blackout was not caused by the failure of the protected corridor — it was caused by the success of its protection, which concentrated unmonitored load in vulnerable pathways. This exactly mirrors how Basel III's success at strengthening banks concentrated unmonitored risk in the NBFI sector, suggesting that effective regulation requires system-wide flow monitoring (SCADA across all pathways), not just protection of individual nodes."
+    },
+    {
+      "analogy_id": "finance_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Invasive species concentration at protected area boundaries. When conservation managers designate strictly managed reserves to preserve native ecosystems, they create a landscape mosaic of actively regulated reserves and unregulated surrounding buffer zones. Invasive species that are controlled within reserves (through removal, herbicide, or biological control) are not eliminated from the landscape — they concentrate in the unregulated buffer zones where they proliferate without monitoring or management intervention. Over time, these buffer populations grow large enough to overwhelm the reserves' boundary defenses: seeds disperse across boundaries, animals migrate in during favorable conditions, and the concentrated invasive population at the edge becomes a greater threat than the diffuse population that existed before protection began. Research in Amazonian forest fragments demonstrates that edge effects extend hundreds of meters into reserves, and that smaller, more fragmented reserves suffer disproportionately because their boundary-to-area ratio maximizes exposure to concentrated external threats.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Strict reserve management (invasive species removal, monitoring, biological control) that expels invasives from the protected area",
+          "target_element": "Basel III capital requirements that make risky activities expensive within the regulated banking perimeter",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are active management interventions that successfully reduce the targeted threat within the regulated boundary but do so by displacement rather than elimination. The mechanism is identical: increasing the cost of survival within the managed zone (aggressive removal / high capital charges) makes the unmanaged zone (buffer areas / NBFI sector) the path of least resistance, concentrating the threat rather than resolving it."
+        },
+        {
+          "source_element": "Unregulated buffer zones where displaced invasive species proliferate without monitoring — growing from diffuse background presence to concentrated boundary populations",
+          "target_element": "NBFI sector where displaced risky activities proliferate without prudential oversight — growing from $62T to $218T and from 35% to 49.2% of global financial assets",
+          "relationship_type": "structural_position",
+          "explanation": "Both are unmanaged domains adjacent to the regulated zone that absorb displaced threats. The critical structural feature is that the lack of management is not merely an oversight — it is the defining characteristic that makes these zones attractive to displaced entities. Buffer zones have no removal programs; NBFI entities have no capital requirements. This structural asymmetry guarantees that displacement will flow in one direction: from managed to unmanaged."
+        },
+        {
+          "source_element": "Improved biodiversity metrics within the reserve despite growing invasive pressure at its boundaries",
+          "target_element": "Improved bank capital ratios (7.5% to 12.7%) despite growing NBFI systemic risk at the regulatory perimeter",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both create a monitoring paradox where the measured system shows improvement precisely because the threat has been displaced beyond the measurement boundary. Conservation managers celebrating rising biodiversity within reserves and banking regulators celebrating rising capital ratios are both measuring success within an artificially drawn perimeter while the displaced threat concentrates just outside it — invisible to the metrics but increasingly dangerous."
+        },
+        {
+          "source_element": "Edge effects overwhelming reserve defenses — invasive species breaching boundaries from concentrated buffer populations, with damage proportional to boundary-to-area ratio",
+          "target_element": "NBFI distress overwhelming banking sector defenses — March 2020 requiring $6T central bank intervention as NBFI fire sales propagated through interconnected markets into regulated banks",
+          "relationship_type": "functional_role",
+          "explanation": "Both are breaching events where the concentrated displaced threat overwhelms the boundary defenses of the protected zone. The intensity of the breach is proportional to how effectively the protection concentrated the threat: more aggressive reserve management creates denser boundary populations, just as stricter capital requirements concentrate more risk in NBFI entities. In both cases, the protected zone ultimately suffers consequences from threats it successfully expelled but inadvertently concentrated at its perimeter."
+        },
+        {
+          "source_element": "Conservation principle that effective habitat protection requires managing the surrounding landscape matrix, not just the reserve interior",
+          "target_element": "Financial stability principle that effective bank regulation requires macroprudential oversight of the entire financial system, not just the banking sector",
+          "relationship_type": "functional_role",
+          "explanation": "Both systems discovered through failure that boundary-based protection is insufficient when the protected zone is ecologically connected to its surroundings. The conservation insight — that reserves embedded in hostile matrices inevitably degrade — directly parallels the financial stability insight that regulated banks embedded in an unregulated NBFI ecosystem remain systemically vulnerable regardless of their individual capital adequacy."
+        }
+      ],
+      "documented_source": "Edge effects and invasive species concentration at reserve boundaries from Laurance et al. (2002, 'Ecosystem Decay of Amazonian Forest Fragments: A 22-Year Investigation', Conservation Biology). Invasive species dynamics in fragmented landscapes from With (2002, 'The Landscape Ecology of Invasive Spread', Conservation Biology). Protected area effectiveness and boundary permeability from Rodrigues et al. (2004, 'Effectiveness of the Global Protected Area Network in Representing Species Diversity', Nature). Landscape matrix management from Franklin & Lindenmayer (2009, 'Importance of Matrix Habitats in Maintaining Biological Diversity', Proceedings of the National Academy of Sciences).",
+      "explanatory_power": "Reframes Basel III's unintended consequences as a conservation boundary problem: just as protected reserves can inadvertently concentrate invasive species at their edges by displacing them from managed zones, bank capital requirements concentrated risky activities in the NBFI sector by displacing them from regulated banks. The key transferable insight is that partial regulation creates edge effects — the boundary between regulated and unregulated domains becomes the zone of maximum danger because displaced activities concentrate there rather than dissipating. Conservation science's solution — managing the landscape matrix surrounding reserves, not just the reserve interior — directly implies that effective financial regulation must extend macroprudential monitoring across the entire financial system, not just strengthen individual bank capital within an artificially drawn regulatory perimeter."
+    }
+  ],
+  "source_notes": "Grounded in BIS Basel III framework documents (2010, 2017 revisions). FSB 'Global Monitoring Report on Non-Bank Financial Intermediation' (2023). Shadow banking dynamics from Pozsar et al. (2013, 'Shadow Banking', Federal Reserve Bank of New York Staff Reports No. 458). Goodhart's Law applied to financial regulation from Danielsson et al. (2016, 'Why Risk Is So Hard to Measure', CEPR Discussion Paper). March 2020 NBFI liquidity crisis from FSB (2020, 'Holistic Review of the March Market Turmoil'). Private credit growth data from Preqin Global Private Debt Report (2023)."
+}

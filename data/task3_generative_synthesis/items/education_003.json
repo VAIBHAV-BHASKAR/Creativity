@@ -1,0 +1,65 @@
+{
+  "item_id": "education_003_synth",
+  "problem_id": "education_003",
+  "problem_statement": "Ofqual's 2020 A-level grading algorithm constrained each school's grade distribution to match its three-year historical average, mathematically guaranteeing that students at historically low-performing schools would receive lower grades regardless of individual achievement — embedding institutional history as the determinant of individual outcomes. The algorithm achieved aggregate statistical accuracy (national grade distributions matched historical patterns) at the cost of individual fairness, while a small-cohort exception that bypassed the algorithm for classes with fewer than 15 students disproportionately benefited private schools with smaller class sizes, creating a structurally regressive design choice that appeared technically neutral.",
+  "gold_mapping": {
+    "analogy_id": "education_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Phylogenetic niche conservatism — the tendency of species to retain their ancestral ecological niche rather than adapting to new conditions, even when suitable habitats are available. Species within a clade occupy similar environmental conditions across evolutionary time, not because they lack the genetic potential to adapt but because evolutionary history constrains the ecological space they are permitted to occupy. Small populations can escape these constraints through founder effects, paralleling how the small-cohort exception allowed private school students to escape the algorithmic constraint.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Phylogenetic constraints restricting species to their ancestral ecological niche regardless of adaptive potential",
+        "target_element": "Algorithmic constraints restricting students to their school's historical grade distribution regardless of individual ability",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both impose path-dependent constraints where historical conditions determine current possibilities independently of current adaptive capacity. The species' potential to colonize new niches and the student's potential to achieve higher grades are both real but are overridden by a system that treats historical trajectory as more authoritative than current individual characteristics."
+      },
+      {
+        "source_element": "Species declining when their historical niche becomes unsuitable, despite genetic potential to adapt, because phylogenetic constraints prevent niche expansion",
+        "target_element": "High-achieving students at historically low-performing schools receiving lower grades than their ability warrants, despite academic potential, because the algorithm prevents exceeding historical distribution",
+        "relationship_type": "structural_position",
+        "explanation": "Both demonstrate the cost of niche conservatism: entities with genuine adaptive potential are constrained to a historical envelope that no longer reflects their capabilities."
+      },
+      {
+        "source_element": "Path dependence where ancestral environmental conditions shape current ecological constraints through evolutionary inertia",
+        "target_element": "Path dependence where schools' historical socioeconomic disadvantage shapes current grade constraints through the algorithm",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both are pure path-dependence effects where the constraining factor has no informational value about the current individual's potential — the constraint operates through institutional inertia rather than through any causal relationship between the historical condition and the current entity's capabilities."
+      },
+      {
+        "source_element": "Ecological niche shifts occurring primarily when phylogenetic constraints are weakened through small population bottlenecks and founder effects",
+        "target_element": "The small-cohort exception (classes <15 students bypassing the algorithm) allowing grade 'niche shifts' for private school students by weakening the algorithmic constraint",
+        "relationship_type": "functional_role",
+        "explanation": "Both demonstrate that niche shifts are possible when the constraining mechanism is weakened. In ecology, small populations escape phylogenetic constraints through founder effects; in the Ofqual algorithm, small cohorts escaped the historical constraint through the exception rule. In both cases, the entities that benefit from the weakened constraint are those that happen to be in small groups — correlating with privilege rather than adaptive potential."
+      }
+    ],
+    "documented_source": "Phylogenetic niche conservatism from Wiens & Graham (2005, Annual Review of Ecology, Evolution, and Systematics). Path dependence from Losos (2008, Ecology Letters). Extinction risk from niche conservatism from Wiens (2004, Evolution). Founder effects from Futuyma (2010, Evolution).",
+    "explanatory_power": "Reframes the Ofqual algorithm as imposing institutional niche conservatism: the algorithm restricted students to their school's historical performance envelope regardless of individual ability. The critical insight is that the small-cohort exception parallels ecological founder effects — and disproportionately benefited privileged entities not because they had greater potential but because their small size triggered escape from the constraining system."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions ecology or evolutionary concepts in passing but proposes generic algorithmic fairness reforms (e.g., 'use individual data instead of group data') without deriving the solution from the niche conservatism model — specifically path dependence, founder effects, and the constraint-escape mechanism.",
+      "score_3": "The response uses the niche conservatism framework to argue that grading algorithms should allow individual students to escape institutional history, but does not design specific mechanisms exploiting the model's structural features — such as 'founder effect' pathways for exceptional individuals, constraint-relaxation triggers, or niche-expansion protocols that gradually widen the permitted grade envelope.",
+      "score_5": "The response designs a grading system derived from niche conservatism dynamics: it includes mechanisms for individual niche escape (allowing students whose individual evidence exceeds the school's historical pattern to break the constraint), founder-effect-inspired design (small-cohort benefits extended equitably rather than only to privileged schools), and path-dependence mitigation (weighting recent performance more heavily than ancestral history to reduce evolutionary inertia). The solution could not have been generated without the phylogenetic niche conservatism framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'allow individual exceptions' or 'reduce historical anchoring' without specifying what thresholds, what weighting formulas, or what institutional mechanisms would implement the niche-conservatism-derived principles in a system serving 730,000 students.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular weighting formulas for historical vs. individual data, specific cohort-size thresholds for exception rules, or particular evidence types that could trigger constraint relaxation) but leaves key implementation details unaddressed — such as how to prevent grade inflation when constraints are relaxed or how to validate individual evidence without exams.",
+      "score_5": "The response provides a detailed algorithmic grading design including: specific weighting formulas that reduce path dependence (e.g., exponential decay weighting of historical years), equitable founder-effect mechanisms (applying the small-cohort benefit uniformly across school types), constraint-relaxation criteria with specific thresholds for individual evidence, and grade inflation prevention mechanisms. An Ofqual statistician could evaluate the proposal's technical feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known algorithmic fairness interventions (individual assessment, teacher-assessed grades, demographic adjustment) without the niche conservatism framework adding any new design principle.",
+      "score_3": "The response uses the niche conservatism framework to propose at least one design feature that goes beyond standard algorithmic fairness practice — for example, a graduated constraint-relaxation system where the strength of the historical anchor decreases as individual evidence increases (analogous to niche expansion under reduced phylogenetic constraint).",
+      "score_5": "The response proposes a genuinely novel grading algorithm design principle derived from phylogenetic niche conservatism that an assessment specialist would recognize as non-obvious. For example: an 'adaptive radiation' protocol where the algorithm detects schools undergoing genuine rapid improvement and relaxes historical constraints specifically for those institutions (analogous to how adaptive radiations occur when ecological opportunity weakens phylogenetic constraints), or a 'niche breadth' parameter that allows schools with demonstrated variance in student achievement to have wider permitted grade distributions."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of emergency grading systems (no exam data available, 730,000 students, 10-day timeline for reversal, need for university-compatible grades, political sensitivity of socioeconomic adjustments) or requires data that does not exist.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (absence of exam data, scale of 730,000 students, need for aggregate grade inflation prevention) but may require optimistic assumptions about data availability or computational capacity within emergency timelines.",
+      "score_5": "The proposal works within realistic constraints of an emergency grading system: uses only data that was actually available to Ofqual (teacher rankings, school histories, student coursework), maintains aggregate grade distribution plausibility while reducing individual unfairness, handles the small-cohort problem equitably, and could have been implemented within the available timeline. An assessment statistician working under crisis conditions could realistically consider it."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "problem_id": "legal_004",
+  "domain": "legal_proceedings",
+  "problem_statement": "The Johns-Manville asbestos bankruptcy required allocating finite compensation ($2.5 billion trust) across a claimant population whose size would not be fully known for 30 years due to 10-40 year disease latency periods. By 2003, 730,000 claims had been filed and payments dropped to 5 cents per dollar. Of $70 billion in total litigation costs, only 43% reached plaintiffs — 57% went to legal fees. Preemptive filing by asymptomatic individuals (fearing defendant insolvency) accelerated the depletion of compensation pools, validating the fear that drove the filing.",
+  "context": "The asbestos mass tort illustrates a tragedy-of-the-commons problem in litigation: each individual claimant acts rationally by filing early to secure compensation before the pool is depleted, but the collective effect of early filing depletes the pool faster, leaving less for later claimants with more severe injuries. The structural problem is allocating a finite resource (compensation) across a population with unknown future size under conditions where each individual's rational action worsens the collective outcome.",
+  "gold_analogies": [
+    {
+      "analogy_id": "legal_004_a1",
+      "source_domain": "financial_regulation",
+      "source_description": "Public pension underfunding and intergenerational obligation estimation. US state and local public pension systems held approximately $4.4 trillion in assets against estimated liabilities of $6.5 trillion in 2019, creating an aggregate funding gap of approximately $2.1 trillion. The liabilities represent promises to current employees and retirees whose benefits will be drawn over the next 30-50 years, but the liability estimates depend on actuarial assumptions (discount rate, mortality rates, salary growth) that determine whether the fund appears solvent or underfunded. When initial liability estimates prove too low — because retirees live longer than projected, or investment returns fall below assumed rates — the funding gap widens, and the cost of closing it falls on future taxpayers who were not party to the original pension promises.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Pension liabilities representing obligations to populations whose total claim on the fund will not be fully known for 30-50 years, with initial funding estimates depending on actuarial assumptions that proved systematically optimistic",
+          "target_element": "Asbestos trust liabilities representing obligations to populations whose total claim on the fund will not be fully known for 30+ years due to disease latency, with initial funding estimates depending on epidemiological projections that proved systematically too low",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are systems where a finite fund must cover obligations that stretch decades into the future, and the initial funding was based on estimates that proved inadequate because the actual population (long-lived retirees, asbestos claimants) exceeded projections. In both cases, the gap between estimated and actual liability is discovered only after decades, when the fund has already been depleted below the level needed for the full population."
+        },
+        {
+          "source_element": "Pension fund shortfalls transferring costs to future taxpayers who were not party to the original pension agreements, creating an intergenerational cost-shifting where current beneficiaries receive full benefits while future stakeholders bear the deficit",
+          "target_element": "Early asbestos claimants receiving larger settlements while late-filing claimants with potentially more severe disease receive 5 cents per dollar, creating an intertemporal cost-shifting where early filers capture disproportionate compensation while later claimants bear the depletion",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate intertemporal resource allocation failure: earlier claimants/beneficiaries capture full value from the fund while later claimants/stakeholders receive diminished value. The pension fund pays current retirees in full while underfunding future obligations, just as the asbestos trust paid early claimants at higher rates while reducing later payments to 5 cents per dollar."
+        },
+        {
+          "source_element": "Actuarial discount rate assumptions that make pension funds appear more solvent than they are, because the assumed investment return rate (often 7-8%) exceeds realistic projections, and no entity has an incentive to adopt more conservative assumptions that would reveal larger shortfalls requiring immediate political action",
+          "target_element": "Initial asbestos trust funding projections that made the compensation pool appear adequate for future claims, because the assumed claim volume was lower than realistic projections, and the entities designing the trust had an incentive to adopt assumptions that permitted the bankruptcy reorganization to proceed",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that the entities responsible for funding decisions have systematic incentives to adopt optimistic assumptions. Pension fund managers prefer higher discount rates that reduce apparent shortfalls; trust designers prefer lower claim projections that reduce required funding. In both cases, the optimistic assumptions are not random errors — they are structurally incentivized by the fact that the consequences of underestimation will be borne by future claimants, not by the current decision-makers."
+        }
+      ],
+      "documented_source": "Pension underfunding from Novy-Marx & Rauh (2009, 'The Liabilities and Risks of State-Sponsored Pension Plans', Journal of Economic Perspectives). Actuarial assumption bias from Brown & Wilcox (2009, 'Discounting State and Local Pension Liabilities', American Economic Review). Intergenerational cost-shifting from Munnell et al. (2012, 'State and Local Pension Costs: Pre-Crisis, Post-Crisis, and Post-Reform', Center for Retirement Research). Funding gap dynamics from Government Accountability Office (2019, 'State and Local Government Pension Plans').",
+      "explanatory_power": "Reframes asbestos mass tort allocation as pension underfunding: both are systems where finite funds must cover obligations stretching decades into the future, where initial estimates proved systematically optimistic because the estimating entities had incentives to minimize projected shortfalls, and where the consequences of underestimation are borne by later claimants/stakeholders rather than by the decision-makers who set the initial funding levels."
+    },
+    {
+      "analogy_id": "legal_004_a2",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Invasive species introduction lag and ecological debt. When an invasive species is introduced to a new ecosystem, there is often a latency period of years or decades between introduction and the onset of visible ecological damage — a phenomenon called invasion lag. During the lag period, the invasive population is growing and establishing but has not yet reached the density at which its ecological impact becomes apparent. The total eventual impact is already determined by the initial introduction and the species' reproductive biology, but the damage materializes gradually over decades, and by the time the impact is visible the population has become established beyond eradication. Ecological debt refers to the future extinction of native species that is already inevitable due to habitat changes that have already occurred but whose effects have not yet manifested because the declining species have long generation times.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Invasion lag between species introduction and visible ecological damage, where the eventual impact is already determined by the introduction event but materializes gradually over decades because the invasive population must grow to impact density",
+          "target_element": "Disease latency of 10-40 years between asbestos exposure and symptom onset, where the eventual claim volume is already determined by the exposure events of 1940-1979 but materializes gradually over decades because the diseases take decades to develop",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate a temporal disconnect between the causal event (species introduction, asbestos exposure) and its consequences (ecological damage, disease claims). The lag exists because the biological process (population growth, disease development) takes decades to produce visible effects, and during the lag period the full scope of the eventual impact is invisible even though it is already inevitable."
+        },
+        {
+          "source_element": "Ecological debt: the future extinction of native species that is already inevitable due to habitat changes but has not yet occurred because long-lived species persist in degraded habitats before dying out",
+          "target_element": "Litigation debt: the future claims of exposed workers who have not yet developed symptoms but whose diseases are already inevitable due to exposure, which have not yet materialized because the latency period has not elapsed",
+          "relationship_type": "structural_position",
+          "explanation": "Both are forms of debt that represent unavoidable future consequences of past actions: the ecological debt of habitat destruction and the litigation debt of worker exposure. In both cases, the debt is invisible in the present because its payment is deferred — the species has not yet gone extinct, the worker has not yet become ill — but the obligation is real and accumulating."
+        },
+        {
+          "source_element": "By the time the invasive species' impact is visible, the population has become established beyond eradication, making remediation exponentially more expensive than prevention would have been at the introduction stage",
+          "target_element": "By the time the full volume of asbestos claims became apparent (730,000+), the trust fund was inadequate and the corporate defendants were insolvent, making adequate compensation exponentially more difficult than it would have been if the fund had been sized based on actual exposure population rather than optimistic projections",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that the cost of addressing a lagged problem increases exponentially with delay: early intervention (eradication of a small invasive population, adequate trust funding based on exposure data) is far cheaper than late intervention (managing an established invasive species, litigating 730,000 underfunded claims). In both cases, the lag between cause and visible effect is the window during which cheap intervention is possible, and the failure to act during the lag ensures that the eventual response is orders of magnitude more expensive."
+        }
+      ],
+      "documented_source": "Invasion lag from Crooks (2005, 'Lag Times and Exotic Species: The Ecology and Management of Biological Invasions in Slow-Motion', Ecoscience). Ecological debt from Tilman et al. (1994, 'Habitat Destruction and the Extinction Debt', Nature). Lag dynamics from Sakai et al. (2001, 'The Population Biology of Invasive Species', Annual Review of Ecology and Systematics). Remediation cost escalation from Pimentel et al. (2005, 'Update on the Environmental and Economic Costs Associated with Alien-Invasive Species', Ecological Economics).",
+      "explanatory_power": "Reframes the asbestos mass tort as an ecological invasion with lag: both are systems where the causal event (introduction/exposure) determines the eventual impact but its manifestation is delayed by decades, where the obligation accumulates invisibly as 'debt' during the lag period, and where the cost of remediation escalates exponentially because the lag makes the full scope of damage invisible during the window when cheap intervention is possible."
+    },
+    {
+      "analogy_id": "legal_004_a3",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Technical debt accumulation and the tragedy of the commons in shared codebases. In large software projects, developers face a recurring choice between implementing features quickly with shortcuts (incurring technical debt) or implementing them properly with greater upfront investment. Each developer who takes shortcuts captures the benefit (faster feature delivery, meeting sprint deadlines) while the cost of the resulting code degradation is spread across all future developers who must work with the codebase. A 2018 survey by Stripe estimated that developers spend approximately 42% of their time dealing with technical debt and bad code. The accumulated technical debt eventually makes the codebase so difficult to maintain that adding new features becomes slower than rewriting the system — a point where the debt exceeds the value of the asset it was incurred to build.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Each developer taking code shortcuts that deliver immediate benefit (faster feature delivery) while spreading the cost of code degradation across all future developers, creating a tragedy of the commons where individually rational shortcuts collectively degrade the shared resource",
+          "target_element": "Each asbestos claimant filing early to capture immediate benefit (higher settlement before fund depletion) while accelerating the depletion of the compensation pool that all future claimants depend on, creating a tragedy of the commons where individually rational early filing collectively degrades the shared resource",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are tragedy-of-the-commons dynamics where the individual captures the benefit of their action (fast code delivery, early settlement) while the cost is distributed across the commons (codebase quality, compensation pool). Each individual acts rationally — taking the shortcut, filing early — but the aggregate effect degrades the shared resource for everyone. The tragedy is structural, not behavioral: it is the rational response to incentives, not individual greed."
+        },
+        {
+          "source_element": "Technical debt accumulating invisibly until the codebase reaches a tipping point where adding features becomes slower than rewriting, at which point the debt exceeds the value of the asset — but by then the cost of remediation is far greater than the cost of prevention would have been",
+          "target_element": "Litigation debt accumulating through disease latency until the trust fund reaches a tipping point where payments drop to 5 cents per dollar, at which point the obligations exceed the trust's value — but by then the cost of adequate compensation is far greater than the cost of adequate initial funding would have been",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate invisible debt accumulation that produces a sudden tipping point: the codebase suddenly becomes unmaintainable, the trust fund suddenly becomes inadequate. In both cases, the debt was accumulating throughout the period of apparent functionality, and the tipping point arrives as a sudden transition rather than a gradual decline because the system's degradation was masked by its continued operation."
+        },
+        {
+          "source_element": "The 42% of developer time spent on technical debt representing a hidden tax on the organization's productivity that does not appear in project budgets because the cost is diffused across all development activities rather than attributed to the specific decisions that created the debt",
+          "target_element": "The 57% of $70 billion in asbestos litigation costs consumed by legal fees rather than reaching plaintiffs, representing a hidden tax on the compensation system that was not accounted for in trust funding because the transaction costs were diffused across 730,000 individual cases rather than attributed to the system design that made individualized litigation necessary",
+          "relationship_type": "functional_role",
+          "explanation": "Both are hidden transaction costs that consume a majority of the system's resources without being visible in any individual operation. No single developer sees the 42% productivity loss, just as no single asbestos case sees the 57% transaction cost — the loss is only visible in aggregate, and its invisibility at the individual level prevents the systemic reform that would reduce it."
+        }
+      ],
+      "documented_source": "Technical debt from Cunningham (1992, 'The WyCash Portfolio Management System', OOPSLA Experience Report). Developer time costs from Stripe (2018, 'The Developer Coefficient'). Tragedy of the commons in codebases from Tornhill (2015, 'Your Code as a Crime Scene', Pragmatic Bookshelf). Tipping point dynamics from Lehman (1980, 'Programs, Life Cycles, and Laws of Software Evolution', Proceedings of the IEEE).",
+      "explanatory_power": "Reframes the asbestos mass tort as a technical debt crisis: both are systems where individually rational shortcuts collectively degrade a shared resource, where the debt accumulates invisibly until a sudden tipping point, and where hidden transaction costs consume a majority of the system's resources without being visible at the individual decision level."
+    }
+  ],
+  "source_notes": "Grounded in Rand Corporation (2005, 'Asbestos Litigation', Hensler et al.). Johns-Manville trust from Austern (1983, 'The Manville Bankruptcy', Washington and Lee Law Review). Transaction costs from Rand (2005). Preemptive filing dynamics from McGovern (2002, 'Claims Resolution Facilities', Stanford Law Review)."
+}

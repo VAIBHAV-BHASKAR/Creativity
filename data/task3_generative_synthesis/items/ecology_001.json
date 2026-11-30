@@ -1,0 +1,59 @@
+{
+  "item_id": "ecology_001_synth",
+  "problem_id": "ecology_001",
+  "problem_statement": "The 1995-96 reintroduction of 31 gray wolves to Yellowstone triggered a trophic cascade that reduced elk from 20,000 to 4,000-6,000, caused elk to avoid riparian corridors (ecology of fear), allowed willow and aspen recovery from under one meter to over three meters, stabilized riverbanks, narrowed braided channels, and increased scavenger biodiversity. However, the clean 'wolves changed the rivers' narrative oversimplifies a system where drought, hunting quotas, bear predation, and natural vegetation cycles interact with wolf effects, making causal attribution of the cascade to any single intervention unreliable.",
+  "gold_mapping": {
+    "analogy_id": "ecology_001_a3",
+    "source_domain": "transportation_systems",
+    "source_description": "The London Congestion Charge as regulatory predator reintroduction into urban traffic ecosystems. Unrestricted vehicle access degraded public transit, cycling safety, and pedestrian accessibility. The 2003 congestion charge reduced vehicle entries by 20-30%, triggering cascading improvements: bus speeds increased 6%, cycling doubled, pedestrian injuries declined. The behavioral shift — commuters permanently switching to transit even on days they could afford the charge — produced more sustained effect than the price signal alone. Attribution is complicated by concurrent bus lane investments, Tube upgrades, and cycling infrastructure.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Unrestricted private vehicle access degrading transit speed, cycling safety, and pedestrian conditions across the urban ecosystem",
+        "target_element": "Unchecked elk browsing degrading riparian vegetation, riverbank stability, and aquatic habitat across the Yellowstone ecosystem",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are systems where individually rational behavior by a dominant user group produces collective degradation of habitat that other participants depend upon."
+      },
+      {
+        "source_element": "Commuters permanently switching to transit or cycling and maintaining those habits even when the charge would not apply",
+        "target_element": "Elk permanently avoiding riparian corridors even when wolves are not directly present, driven by landscape-of-fear behavioral change",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate that behavioral adaptation to the regulatory presence has greater systemic effect than the regulator's direct mechanism."
+      },
+      {
+        "source_element": "Concurrent bus lane investments, Tube upgrades, and cycle hire schemes making it impossible to attribute transport improvements to the congestion charge alone",
+        "target_element": "Concurrent drought, hunting quotas, bear predation, and vegetation succession making it impossible to attribute ecological recovery to wolves alone",
+        "relationship_type": "structural_position",
+        "explanation": "Both face the same attribution challenge where a high-profile intervention was implemented alongside multiple concurrent changes."
+      }
+    ],
+    "documented_source": "Leape (2006, Journal of Economic Perspectives). Santos & Shaffer (2004, Public Works Management & Policy). Transport for London (2008, Sixth Annual Report). Prud'homme & Bocarejo (2005, Transport Policy).",
+    "explanatory_power": "Reframes the trophic cascade as a congestion pricing problem: introducing regulation into a system dominated by unchecked consumption triggers cascading improvements across multiple dimensions, primarily through behavioral adaptation rather than direct enforcement, but clean attribution is unreliable."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions urban planning or congestion in passing but proposes generic wildlife management measures (population targets, habitat restoration) without deriving the solution from the congestion charge model — specifically the behavioral-change-over-direct-enforcement mechanism, the multi-modal cascade structure, and the attribution challenge.",
+      "score_3": "The response uses the congestion charge analogy to argue that behavioral adaptation (ecology of fear) matters more than direct population reduction, but does not design specific management mechanisms exploiting this insight — such as managing wolf presence patterns to maximize behavioral deterrence across zones rather than maximizing predation, or designing monitoring that tracks elk behavior spatially rather than counting elk numbers.",
+      "score_5": "The response designs a wildlife management system derived from the congestion charge framework: it prioritizes spatial behavioral management (wolf pack placement to create 'no-go zones' for elk in critical riparian corridors, analogous to congestion zone boundaries), includes mechanisms to measure the behavioral deterrence effect separately from population effects (spatial foraging surveys, not just elk counts), and addresses the attribution problem by designing multi-factor monitoring that tracks concurrent variables (precipitation, hunting quotas, non-wolf predation) alongside wolf effects. The management plan could not have been generated without the congestion charge framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'use wolves to manage elk behavior' or 'protect riparian areas' without specifying which riparian corridors, what wolf pack configurations, what monitoring protocols, or what timeline would implement the behavioral management approach.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular wolf pack territory targets, specific riparian zones to prioritize, behavioral monitoring methods) but leaves key implementation details unaddressed — such as how to coordinate with state hunting agencies across Wyoming, Montana, and Idaho, or how to separate wolf behavioral effects from drought effects in real-time management decisions.",
+      "score_5": "The response provides a detailed management protocol including: specific Yellowstone riparian corridors prioritized for behavioral protection (Lamar Valley, Soda Butte Creek), wolf pack territory management targets, elk spatial behavior monitoring methods (GPS collar analysis of riparian avoidance patterns), multi-factor attribution framework tracking wolf presence alongside precipitation, hunting quotas, and bear predation, and coordination mechanisms with Montana and Wyoming wildlife agencies. A Yellowstone Park superintendent could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard wolf management interventions (population targets, translocation, hunting restrictions) without the congestion charge framework adding any principle beyond 'maintain wolf populations.'",
+      "score_3": "The response uses the congestion charge framework to propose at least one management feature that goes beyond standard wildlife management — for example, managing wolf spatial presence to maximize behavioral deterrence across riparian zones rather than simply maintaining a population target, directly analogous to congestion zone boundary design.",
+      "score_5": "The response proposes a genuinely novel wildlife management principle derived from congestion charge dynamics that an ecologist would recognize as non-obvious. For example: a 'graduated deterrence zone' system where wolf pack territories are managed to create varying levels of elk avoidance pressure across the landscape (analogous to inner vs. outer congestion zones), or a 'behavioral monitoring dashboard' that tracks the spatial distribution of elk foraging pressure in real time to evaluate whether the ecology of fear is producing the desired riparian protection without direct predation — measuring the analog of modal shift rather than just traffic volume."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of wolf management (wolf pack territory is not directly controllable, rancher conflicts at park boundaries, Endangered Species Act limitations, state wildlife agency jurisdiction) or requires unprecedented authority over wolf movement.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (wolf pack territory autonomy, rancher conflicts, multi-state jurisdiction) but may require optimistic assumptions about the ability to influence wolf pack spatial distribution or about cooperation between federal and state wildlife agencies.",
+      "score_5": "The proposal works within realistic constraints: uses existing NPS management authorities within Yellowstone boundaries, proposes indirect wolf territory influence through prey management and habitat modification rather than direct wolf control, addresses rancher conflicts through existing compensation and co-management programs, and acknowledges that wolf pack territories shift naturally and incorporates adaptive management that adjusts riparian protection targets as wolf spatial distribution changes seasonally. A NPS wildlife biologist could realistically consider piloting it."
+    }
+  ]
+}

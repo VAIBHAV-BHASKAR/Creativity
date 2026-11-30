@@ -1,0 +1,47 @@
+{
+  "vignette_id": "finance_006",
+  "domain": "financial_regulation",
+  "title": "Silicon Valley Bank Collapse and Social Media Bank Runs",
+  "scenario_text": "On March 10, 2023, Silicon Valley Bank (SVB) became the largest US bank failure since 2008, collapsing in approximately 48 hours. SVB held $209 billion in assets and served primarily technology companies and venture capital firms. Critically, 93.8% of SVB's deposits exceeded the $250,000 FDIC insurance limit, compared to an industry average of approximately 40% uninsured deposits. The bank's depositor base was concentrated within a single industry — technology startups and their venture capital backers — connected through overlapping board memberships, investor networks, and shared communication channels.\n\nSVB had invested heavily in long-duration government bonds and mortgage-backed securities during the low-interest-rate environment of 2020-2021. When the Federal Reserve raised interest rates from near-zero to 5.25% over 18 months, these holdings lost approximately $17 billion in unrealized value. On March 8, SVB announced a $1.8 billion realized loss from selling a portion of its bond portfolio and plans to raise $2.25 billion in new capital. Within hours, several prominent venture capital firms, including Founders Fund, advised their portfolio companies to withdraw deposits.\n\nThe following day, March 9, depositors attempted to withdraw $42 billion — approximately 25% of SVB's total deposits — in a single day, primarily through digital banking platforms and wire transfers. Social media amplified the panic: mentions of SVB on Twitter increased 56-fold in 24 hours, with real-time commentary from venture capitalists reaching hundreds of thousands of followers. By contrast, the 2008 bank run on Washington Mutual unfolded over approximately 10 days. The FDIC placed SVB into receivership on March 10, and federal regulators subsequently invoked the systemic risk exception to guarantee all deposits, including those exceeding the $250,000 insurance limit, to prevent contagion to other regional banks.",
+  "word_count": 279,
+  "latent_problems": [
+    {
+      "problem_id": "finance_006_p1",
+      "description": "SVB invested short-term on-demand deposits in long-duration bonds, creating a classic duration mismatch. When rates rose rapidly, the bonds lost $17 billion in value, but the deposits could be withdrawn at any time — the bank's assets and liabilities moved in opposite directions under the same interest rate shock.",
+      "evidence": [
+        "SVB had invested heavily in long-duration government bonds and mortgage-backed securities during the low-interest-rate environment of 2020-2021",
+        "When the Federal Reserve raised interest rates from near-zero to 5.25% over 18 months, these holdings lost approximately $17 billion in unrealized value",
+        "SVB announced a $1.8 billion realized loss from selling a portion of its bond portfolio and plans to raise $2.25 billion in new capital"
+      ],
+      "difficulty": "obvious",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "finance_006_p2",
+      "description": "SVB's depositor base was concentrated in a single industry connected through overlapping networks, turning bank solvency into a coordination game: depositors who all knew each other and communicated through the same channels could collectively trigger a run that no individual depositor acting alone would cause. The 93.8% uninsured deposit ratio meant nearly all depositors had strong incentives to withdraw, unlike diversified banks where most deposits are insured.",
+      "evidence": [
+        "93.8% of SVB's deposits exceeded the $250,000 FDIC insurance limit, compared to an industry average of approximately 40% uninsured deposits",
+        "The bank's depositor base was concentrated within a single industry — technology startups and their venture capital backers — connected through overlapping board memberships, investor networks, and shared communication channels",
+        "several prominent venture capital firms, including Founders Fund, advised their portfolio companies to withdraw deposits"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "finance_006_p3",
+      "description": "Digital banking and social media compressed the bank run timeline from the traditional multi-day or multi-week pattern to 48 hours, making existing regulatory intervention mechanisms (designed for slower information propagation and physical branch withdrawals) inadequate. The 56x increase in social media mentions created a real-time information cascade that synchronized depositor behavior at a speed the FDIC's resolution framework was not designed to match.",
+      "evidence": [
+        "depositors attempted to withdraw $42 billion — approximately 25% of SVB's total deposits — in a single day, primarily through digital banking platforms and wire transfers",
+        "mentions of SVB on Twitter increased 56-fold in 24 hours, with real-time commentary from venture capitalists reaching hundreds of thousands of followers",
+        "By contrast, the 2008 bank run on Washington Mutual unfolded over approximately 10 days"
+      ],
+      "difficulty": "subtle",
+      "category": "temporal_mismatch"
+    }
+  ],
+  "control_details": [
+    "Federal regulators invoked the systemic risk exception to guarantee all deposits — a regulatory response, not an embedded structural problem",
+    "SVB held $209 billion in assets — a scale metric"
+  ],
+  "source_notes": "Grounded in FDIC report 'FDIC's Supervision of First Republic Bank' and 'Review of the Supervision and Regulation of Silicon Valley Bank' (April 2023). Federal Reserve Board 'Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank' (April 2023). Cookson et al. (2023, 'Social Media as a Bank Run Catalyst', SSRN Working Paper). Jiang et al. (2023, 'Monetary Tightening and U.S. Bank Fragility in 2023: Mark-to-Market Losses and Uninsured Depositor Runs', Journal of Financial Economics)."
+}

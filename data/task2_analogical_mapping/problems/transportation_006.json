@@ -1,0 +1,104 @@
+{
+  "problem_id": "transportation_006",
+  "domain": "urban_transportation",
+  "problem_statement": "**Problem Statement:**\n\nCities face a structural challenge in adopting and implementing effective cycling infrastructure, despite growing public support and environmental benefits. The core challenge lies in a ** Commons Dilemma**, where the collective benefits of cycling infrastructure are outweighed by the individual costs and perceived priorities of car-centric transportation funding models. This dilemma is exacerbated by a **Feedback Loop**, where the lack of data and evidence on cycling infrastructure effectiveness and safety perpetuates a cycle of inaction, hindering informed decision-making and resource allocation. As a result, cities struggle to allocate sufficient funding and prioritize cycling infrastructure, despite its proven safety benefits and potential to reduce greenhouse gas emissions.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Facts are grounded in real-world sources from reputable organizations such as the World Health Organization, National Association of City Transportation Officials, and the European Commission....",
+  "gold_analogies": [
+    {
+      "analogy_id": "transportation_006_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare, the adoption of new medical technologies and treatments is hindered by a similar Commons Dilemma, where individual costs and perceived priorities of existing treatments outweigh the collective benefits of innovation. A Feedback Loop perpetuates inaction, hindering informed decision-making and resource allocation.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "New medical technologies",
+          "target_element": "Cycling infrastructure",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are hindered by individual costs and perceived priorities, creating a structural barrier to adoption."
+        },
+        {
+          "source_element": "Existing treatments",
+          "target_element": "Car-centric transportation funding models",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent entrenched interests that prioritize their own benefits over the collective good."
+        },
+        {
+          "source_element": "Informed decision-making",
+          "target_element": "Resource allocation for cycling infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both are hindered by a lack of data and evidence, perpetuating a cycle of inaction."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_006_a2",
+      "source_domain": "education_systems",
+      "source_description": "In education, the adoption of new pedagogical approaches is often hindered by a similar Commons Dilemma, where individual teachers' priorities and resources outweigh the collective benefits of innovation. A Feedback Loop perpetuates inaction, hindering informed decision-making and resource allocation.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "New pedagogical approaches",
+          "target_element": "Cycling infrastructure",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both require a shift in mindset and resources, creating a structural barrier to adoption."
+        },
+        {
+          "source_element": "Individual teachers' priorities",
+          "target_element": "Car-centric transportation funding models",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent entrenched interests that prioritize their own benefits over the collective good."
+        },
+        {
+          "source_element": "Informed decision-making",
+          "target_element": "Resource allocation for cycling infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both are hindered by a lack of data and evidence, perpetuating a cycle of inaction."
+        },
+        {
+          "source_element": "Teacher professional development",
+          "target_element": "Data and evidence on cycling infrastructure effectiveness and safety",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are critical for informing decision-making and driving adoption."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from education_systems to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In evolutionary biology, the adoption of new traits or behaviors in a population is often hindered by a similar Commons Dilemma, where individual organisms' costs and benefits outweigh the collective benefits of innovation. A Feedback Loop perpetuates inaction, hindering the evolution of the population.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "New traits or behaviors",
+          "target_element": "Cycling infrastructure",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both require a shift in the system's dynamics, creating a structural barrier to adoption."
+        },
+        {
+          "source_element": "Individual organisms' costs and benefits",
+          "target_element": "Car-centric transportation funding models",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent entrenched interests that prioritize their own benefits over the collective good."
+        },
+        {
+          "source_element": "Population evolution",
+          "target_element": "Resource allocation for cycling infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both are driven by the interplay of individual costs and benefits, perpetuating a cycle of inaction."
+        },
+        {
+          "source_element": "Genetic drift",
+          "target_element": "Lack of data and evidence on cycling infrastructure effectiveness and safety",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both can lead to the perpetuation of existing conditions, hindering the evolution of the system."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+    }
+  ]
+}

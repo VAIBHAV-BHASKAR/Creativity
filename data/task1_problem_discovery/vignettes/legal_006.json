@@ -1,0 +1,45 @@
+{
+  "vignette_id": "legal_006",
+  "domain": "legal_proceedings",
+  "title": "US Immigration Court Backlog Crisis and One-Judge Courtrooms",
+  "scenario_text": "By the end of fiscal year 2022, the United States immigration court system had a pending caseload of approximately 2.0 million cases, up from approximately 186,000 in 2002 — a more than tenfold increase over two decades. The Executive Office for Immigration Review employed approximately 600 immigration judges nationwide to handle this caseload, yielding an average of approximately 3,333 pending cases per judge. Immigration judges are not Article III judges with lifetime tenure; they are Department of Justice employees whose hiring, performance evaluation, and removal are controlled by the Attorney General.\n\nImmigration court proceedings operate without a right to government-appointed counsel. A 2016 study published in the University of Pennsylvania Law Review found that only 37% of respondents in immigration proceedings were represented by an attorney, and that represented respondents were five times more likely to receive a favorable outcome than unrepresented respondents. Detained respondents had even lower representation rates — approximately 14% — because immigration detention facilities are frequently located in remote areas far from legal service providers, and detained individuals cannot freely contact or meet with attorneys.\n\nThe immigration court system processes cases through a structure where individual judges have broad discretion over case outcomes, and grant rates for asylum vary dramatically by judge. A 2017 analysis by the Transactional Records Access Clearinghouse at Syracuse University found that asylum grant rates ranged from 4% to 97% depending on the assigned judge, even among judges in the same courthouse hearing cases from the same countries of origin. The Attorney General has the authority to issue precedential decisions by certifying cases to himself, and between 2018 and 2020 the Attorney General issued several decisions that narrowed eligibility for asylum categories including domestic violence and gang violence, effectively overriding individual judge decisions through administrative fiat.",
+  "word_count": 291,
+  "latent_problems": [
+    {
+      "problem_id": "legal_006_p1",
+      "description": "600 immigration judges handling 2.0 million pending cases yields approximately 3,333 cases per judge — a caseload ratio that makes individualized adjudication of each case structurally impossible. The tenfold increase in pending cases over two decades (from 186,000 to 2.0 million) occurred without a proportional increase in judicial capacity, creating a backlog whose resolution at current staffing would take years even if no new cases were filed.",
+      "evidence": [
+        "the United States immigration court system had a pending caseload of approximately 2.0 million cases, up from approximately 186,000 in 2002 — a more than tenfold increase over two decades",
+        "The Executive Office for Immigration Review employed approximately 600 immigration judges nationwide to handle this caseload, yielding an average of approximately 3,333 pending cases per judge"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "legal_006_p2",
+      "description": "Only 37% of respondents had attorney representation, and represented respondents were five times more likely to receive favorable outcomes. Detained respondents had only 14% representation because detention facilities are located far from legal service providers. The absence of a right to appointed counsel in immigration proceedings creates a systematic outcome disparity based on the ability to obtain representation rather than on case merits.",
+      "evidence": [
+        "only 37% of respondents in immigration proceedings were represented by an attorney, and that represented respondents were five times more likely to receive a favorable outcome than unrepresented respondents",
+        "Detained respondents had even lower representation rates — approximately 14% — because immigration detention facilities are frequently located in remote areas far from legal service providers, and detained individuals cannot freely contact or meet with attorneys"
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "legal_006_p3",
+      "description": "Asylum grant rates range from 4% to 97% by judge, even among judges in the same courthouse hearing cases from the same countries — meaning the outcome of a case depends more on which judge is randomly assigned than on case facts. Immigration judges are DOJ employees whose performance evaluation is controlled by the Attorney General, who can also issue precedential decisions narrowing asylum eligibility by certifying cases to himself, combining adjudicative and prosecutorial functions in the same executive branch department.",
+      "evidence": [
+        "asylum grant rates ranged from 4% to 97% depending on the assigned judge, even among judges in the same courthouse hearing cases from the same countries of origin",
+        "Immigration judges are not Article III judges with lifetime tenure; they are Department of Justice employees whose hiring, performance evaluation, and removal are controlled by the Attorney General",
+        "the Attorney General issued several decisions that narrowed eligibility for asylum categories including domestic violence and gang violence, effectively overriding individual judge decisions through administrative fiat"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "The pending caseload was approximately 186,000 in 2002 — a historical baseline",
+    "The 2016 study was published in the University of Pennsylvania Law Review — a publication detail"
+  ],
+  "source_notes": "Grounded in TRAC (2022, 'Immigration Court Backlog Tool', Syracuse University). Judge grant rate variation from Ramji-Nogales et al. (2007, 'Refugee Roulette: Disparities in Asylum Adjudication and Proposals for Reform', Stanford Law Review). Representation impact from Eagly & Shafer (2015, 'A National Study of Access to Counsel in Immigration Court', University of Pennsylvania Law Review). Attorney General certification authority from Marks (2019, 'An Urgent Priority: Federal Investment in Legal Representation for Immigrants', American Immigration Lawyers Association)."
+}

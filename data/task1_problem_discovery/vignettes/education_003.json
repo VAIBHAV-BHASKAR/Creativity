@@ -1,0 +1,47 @@
+{
+  "vignette_id": "education_003",
+  "domain": "education_systems",
+  "title": "UK A-Level Algorithm Crisis and Algorithmic Grade Prediction",
+  "scenario_text": "In August 2020, England's Office of Qualifications and Examinations Regulation (Ofqual) used a statistical algorithm to assign A-level grades to approximately 730,000 students whose examinations had been cancelled due to the COVID-19 pandemic. The algorithm combined each student's rank order within their school (determined by teacher assessment) with the school's historical grade distribution over the previous three years to generate final grades, overriding individual teacher-assessed grades (TAGs) when the school's predicted distribution deviated from its historical pattern.\n\nThe algorithm systematically downgraded students at schools with historically lower attainment — disproportionately state comprehensive schools serving disadvantaged communities — while students at small private schools with strong historical records were more likely to receive their teacher-assessed grades. Approximately 39.1% of A-level grades were lowered from teacher assessments, with the downgrading concentrated among students from lower socioeconomic backgrounds. Students at schools with cohorts of fewer than 15 in a given subject received their teacher-assessed grade directly, which disproportionately benefited private schools with small class sizes.\n\nThe resulting grade distribution closely matched historical national patterns, achieving the stated goal of preventing 'grade inflation' relative to previous years. However, this aggregate statistical accuracy came at the cost of individual fairness: high-achieving students at historically low-performing schools were penalized for their school's past performance rather than being evaluated on their individual work. The outcry led to a reversal within 10 days — the government abandoned the algorithm and awarded all students their teacher-assessed grades — but not before thousands of university offers had been withdrawn based on the algorithmically generated results. Ofqual's chief regulator, Sally Collier, resigned on August 25, 2020.",
+  "word_count": 260,
+  "latent_problems": [
+    {
+      "problem_id": "education_003_p1",
+      "description": "The algorithm encoded a direct causal mechanism for reproducing historical inequality: by constraining each school's grade distribution to match its three-year average, the system mathematically guaranteed that schools with historically disadvantaged populations would produce the same proportion of lower grades regardless of individual student achievement — making institutional history the determinant of individual outcomes.",
+      "evidence": [
+        "The algorithm combined each student's rank order within their school (determined by teacher assessment) with the school's historical grade distribution over the previous three years to generate final grades",
+        "The algorithm systematically downgraded students at schools with historically lower attainment — disproportionately state comprehensive schools serving disadvantaged communities",
+        "Approximately 39.1% of A-level grades were lowered from teacher assessments, with the downgrading concentrated among students from lower socioeconomic backgrounds"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "education_003_p2",
+      "description": "The algorithm's small-cohort exception created a structural advantage for private schools: students in subjects with fewer than 15 candidates received their teacher-assessed grades directly, bypassing the algorithmic adjustment entirely. Because private schools typically have smaller class sizes, their students disproportionately benefited from this exception — a design choice that appeared technically neutral but functioned as a socioeconomic filter.",
+      "evidence": [
+        "Students at schools with cohorts of fewer than 15 in a given subject received their teacher-assessed grade directly, which disproportionately benefited private schools with small class sizes",
+        "students at small private schools with strong historical records were more likely to receive their teacher-assessed grades",
+        "overriding individual teacher-assessed grades (TAGs) when the school's predicted distribution deviated from its historical pattern"
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "education_003_p3",
+      "description": "The algorithm optimized for aggregate statistical accuracy (matching national grade distributions to historical norms) at the expense of individual fairness, creating a tension between two valid but incompatible objectives: preventing grade inflation at the population level and evaluating each student on their individual merit. The aggregate distribution was statistically 'correct' — closely matching historical patterns — which masked the systematic unfairness to individuals, because the metric's consumers (universities, policymakers) could observe only the aggregate while the harm was distributed across thousands of individual cases.",
+      "evidence": [
+        "The resulting grade distribution closely matched historical national patterns, achieving the stated goal of preventing 'grade inflation' relative to previous years",
+        "this aggregate statistical accuracy came at the cost of individual fairness: high-achieving students at historically low-performing schools were penalized for their school's past performance rather than being evaluated on their individual work",
+        "thousands of university offers had been withdrawn based on the algorithmically generated results"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "Ofqual's chief regulator, Sally Collier, resigned on August 25, 2020 — a consequence, not a structural problem",
+    "The government abandoned the algorithm and awarded all students their teacher-assessed grades within 10 days — a policy reversal"
+  ],
+  "source_notes": "Grounded in Ofqual (2020, 'Awarding GCSE, AS, A Level, Advanced Extension Awards and Extended Project Qualifications in Summer 2020: Interim Report'). UK House of Commons Education Committee (2020, 'The Impact of COVID-19 on Education and Children's Services', HC 254). Statistical analysis from Heneghan & Jefferson (2020, 'A-Level Results: How Ofqual Failed Students', Centre for Evidence-Based Medicine, University of Oxford). Socioeconomic impact analysis from Anders et al. (2020, 'Grade Expectations: How Well Can We Predict Future Grades Based on Past Performance?', UCL Institute of Education). Algorithmic fairness critique from O'Neil (2016, 'Weapons of Math Destruction', Crown Books, as applied by Kelly (2020) in 'The Great A-Level Scandal', Times Educational Supplement)."
+}

@@ -1,0 +1,45 @@
+{
+  "vignette_id": "agriculture_001",
+  "domain": "agricultural_supply_chains",
+  "title": "Ogallala Aquifer Depletion and Great Plains Agriculture",
+  "scenario_text": "The Ogallala Aquifer, spanning 174,000 square miles across eight US states, is a vital component of the country's agricultural landscape, providing approximately 30% of all groundwater used for irrigation. Since the 1950s, large-scale irrigation has led to significant declines in water levels, with parts of Kansas and Texas experiencing drops of over 150 feet. As a result, the aquifer's total storage has decreased by around 30% in the most heavily pumped areas. The recharge rate of the aquifer is relatively slow, at about 0.5-1 inch per year, which is 10-100 times lower than the current pumping rates.\n\nAgricultural production in the region is substantial, with the Ogallala supporting around $20 billion in annual production, including 40% of US feedlot beef, as well as significant shares of corn, wheat, and cotton. However, the management of groundwater rights varies across states, with Kansas using prior appropriation, Texas employing the rule of capture, and Nebraska utilizing the Natural Resources District system. This disparity in management approaches has led to differences in pumping rates and well yields across the region.\n\nIn western Kansas, farmers have reported a significant decline in well yields, from over 1,000 gallons per minute in the 1960s to less than 200 gallons per minute today. This has forced many to transition from water-intensive crops like corn to more drought-resistant options like wheat and sorghum. As the aquifer continues to be pumped at current rates, concerns about its long-term sustainability are growing, with some estimates suggesting that portions of the aquifer will be functionally depleted within 25-50 years. Despite these concerns, the economic value of the Ogallala's water remains high, with the agricultural production it supports playing a critical role in the regional economy.",
+  "word_count": 283,
+  "latent_problems": [
+    {
+      "problem_id": "agriculture_001_p1",
+      "description": "Extraction rate (10-100x recharge rate) is fundamentally unsustainable - the aquifer is being mined as a non-renewable resource while agricultural planning treats it as renewable.",
+      "evidence": [
+        "Since the 1950s, large-scale irrigation has led to significant declines in water levels, with parts of Kansas and Texas experiencing drops of over 150 feet",
+        "The recharge rate of the aquifer is relatively slow, at about 0.5-1 inch per year, which is 10-100 times lower than the current pumping rates"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "agriculture_001_p2",
+      "description": "Three different groundwater rights regimes across the same aquifer system create a classic tragedy of the commons: Texas's rule of capture incentivizes maximum pumping, which draws down water that flows from beneath neighboring states' more regulated territories.",
+      "evidence": [
+        "the management of groundwater rights varies across states, with Kansas using prior appropriation, Texas employing the rule of capture, and Nebraska utilizing the Natural Resources District system",
+        "The Ogallala Aquifer, spanning 174,000 square miles across eight US states, is a vital component of the country's agricultural landscape, providing approximately 30% of all groundwater used for irrigation"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "agriculture_001_p3",
+      "description": "As water levels decline and well yields drop, farmers must drill deeper wells and install larger pumps - increasing energy costs per acre-foot of water. Rising costs make the least-efficient farmers exit, but their water rights are often purchased by remaining farmers who intensify pumping. The consolidation accelerates depletion rather than conserving the resource.",
+      "evidence": [
+        "In western Kansas, farmers have reported a significant decline in well yields, from over 1,000 gallons per minute in the 1960s to less than 200 gallons per minute today",
+        "The recharge rate of the aquifer is relatively slow, at about 0.5-1 inch per year, which is 10-100 times lower than the current pumping rates",
+        "the Ogallala supporting around $20 billion in annual production, including 40% of US feedlot beef, as well as significant shares of corn, wheat, and cotton"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "$20B/year in agricultural production - an economic value, not a structural problem",
+    "40% of US feedlot beef depends on Ogallala water - a dependency fact"
+  ],
+  "source_notes": "Grounded in USGS Ogallala Aquifer monitoring data, Steward et al. 'Tapping unsustainable groundwater stores for agricultural production in the High Plains Aquifer of Kansas, projections to 2110', PNAS, 110(37), 2013, Kansas Geological Survey water level data, and Texas Water Development Board reports. The regulatory fragmentation is analyzed in Peck, 'Groundwater Management in the High Plains Aquifer in the USA', International Journal of Water Resources Development, 2007."
+}

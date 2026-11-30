@@ -1,0 +1,92 @@
+{
+  "problem_id": "transportation_005",
+  "domain": "urban_transportation",
+  "problem_statement": "**Problem Statement:**\n\nIn urban transportation systems, the increasing demand for freight services is outpacing the available infrastructure capacity, leading to congestion and delays. This is exacerbated by the misaligned incentives between freight operators and the city, as current pricing schemes and regulations fail to account for the externalities caused by congestion. Furthermore, the lack of real-time data on urban freight traffic and congestion patterns creates an information asymmetry, hindering the development of effective solutions to mitigate conflicts between freight and passenger transit. This structural challenge can be characterized as a \"commons dilemma\" where multiple stakeholders (freight operators, city planners, residents) have competing interests and priorities, leading to inefficient use of shared resources (infrastructure capacity, public space) and negative externalities (congestion, air pollution).",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world data and research from various sources, including government reports, academic studies, and industry publications....",
+  "gold_analogies": [
+    {
+      "analogy_id": "transportation_005_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "In retail logistics, the increasing demand for same-day delivery is outpacing the available capacity, leading to congestion and delays in warehouses and delivery routes. This is exacerbated by the misaligned incentives between retailers and logistics providers, as current pricing schemes and regulations fail to account for the externalities caused by congestion.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "warehouses",
+          "target_element": "infrastructure capacity",
+          "relationship_type": "functional_role",
+          "explanation": "Both warehouses and infrastructure capacity serve as bottlenecks that can cause congestion and delays if not managed efficiently."
+        },
+        {
+          "source_element": "logistics providers",
+          "target_element": "freight operators",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The actions of logistics providers (e.g., scheduling, routing) have a direct impact on the efficiency of freight operations, just as the actions of freight operators have a direct impact on the efficiency of urban transportation."
+        },
+        {
+          "source_element": "same-day delivery",
+          "target_element": "urban freight services",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both same-day delivery and urban freight services involve the rapid movement of goods through a network, with the goal of meeting customer demand in a timely manner."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_005_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "In energy grid management, the increasing demand for electricity can lead to congestion and blackouts if not managed efficiently. This is exacerbated by the misaligned incentives between generators and grid operators, as current pricing schemes and regulations fail to account for the externalities caused by congestion.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "generators",
+          "target_element": "freight operators",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The actions of generators (e.g., scheduling, dispatching) have a direct impact on the efficiency of the energy grid, just as the actions of freight operators have a direct impact on the efficiency of urban transportation."
+        },
+        {
+          "source_element": "grid operators",
+          "target_element": "city planners",
+          "relationship_type": "functional_role",
+          "explanation": "Both grid operators and city planners serve as managers of complex systems, with the goal of ensuring efficient and reliable operation."
+        },
+        {
+          "source_element": "electricity demand",
+          "target_element": "urban freight demand",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both electricity demand and urban freight demand involve the rapid movement of goods or energy through a network, with the goal of meeting customer demand in a timely manner."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from energy_grid_management to urban_transportation."
+    },
+    {
+      "analogy_id": "transportation_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the increasing demand for resources (e.g., food, water) can lead to competition and conflict among species, with the strongest competitors dominating the available resources. This is exacerbated by the misaligned incentives between species, as current environmental conditions and regulations fail to account for the externalities caused by competition.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "species",
+          "target_element": "stakeholders (freight operators, city planners, residents)",
+          "relationship_type": "structural_position",
+          "explanation": "Both species and stakeholders occupy a position in a larger system, with their actions and decisions influencing the efficiency and sustainability of that system."
+        },
+        {
+          "source_element": "resource competition",
+          "target_element": "infrastructure capacity competition",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The competition for resources among species has a direct impact on the efficiency of ecosystems, just as the competition for infrastructure capacity among stakeholders has a direct impact on the efficiency of urban transportation."
+        },
+        {
+          "source_element": "environmental conditions",
+          "target_element": "urban transportation infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both environmental conditions and urban transportation infrastructure serve as constraints that can either facilitate or hinder the movement of goods and people."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to urban_transportation."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "vignette_id": "energy_005",
+  "domain": "energy_grid_management",
+  "title": "South Australia Statewide Blackout (28 September 2016)",
+  "scenario_text": "On 28 September 2016, a severe thunderstorm with multiple tornadoes struck South Australia, toppling transmission towers on three major 275 kV lines in the state's mid-north region. The tower collapses caused a series of rapid voltage disturbances that propagated through the network. In response, nine wind farms in the affected region reduced their output by a total of 456 MW in less than seven seconds. This reduction was not caused by physical damage to the wind turbines but by an inbuilt software protection feature that limited the number of voltage ride-through events each turbine could sustain within a short period.\n\nSpecifically, one group of wind turbines was configured to accept a maximum of nine low-voltage ride-through events within a 120-second window. When the rapid succession of transmission faults exceeded this threshold, the turbines' protection systems disconnected them from the grid. A second group of turbines with a higher ride-through tolerance remained online through much of the cascading disturbance. AEMO's subsequent modeling concluded that had the 456 MW generation deficit not occurred, South Australia would have remained connected to Victoria through the Heywood interconnector and the statewide blackout would have been avoided.\n\nThe sudden loss of 456 MW from the wind farms caused power to surge through the Heywood interconnector — the single AC link connecting South Australia to Victoria's grid — pushing its flow to over 850 MW and exceeding its transfer capacity. Both circuits of the interconnector tripped on protection, severing South Australia from the National Electricity Market. With the interconnector lost, the remaining generation in South Australia could not meet demand, and the entire state system collapsed within seconds.\n\nThe blackout left 1.7 million residents without power. At the time of the event, wind generation supplied approximately 48% of South Australia's electricity, compared to a national average of around 5%. South Australia's high renewable penetration had significantly reduced the amount of synchronous generation online, lowering the system's rotational inertia — the physical property of spinning turbine mass that resists rapid frequency changes. Prior to the event, AEMO's generator performance standards did not specify detailed requirements for how wind farm protection systems should respond to rapid sequences of multiple voltage disturbances occurring within seconds of each other.",
+  "word_count": 368,
+  "latent_problems": [
+    {
+      "problem_id": "energy_005_p1",
+      "description": "Wind farm protection software disconnected 456 MW of generation not because of physical damage but because software ride-through limits were exceeded by rapid sequential voltage disturbances. The turbines were physically capable of continuing operation, but their protection settings were configured conservatively by manufacturers for equipment protection, prioritizing individual turbine safety over system-level grid stability during cascading faults.",
+      "evidence": [
+        "nine wind farms in the affected region reduced their output by a total of 456 MW in less than seven seconds",
+        "This reduction was not caused by physical damage to the wind turbines but by an inbuilt software protection feature that limited the number of voltage ride-through events each turbine could sustain within a short period",
+        "one group of wind turbines was configured to accept a maximum of nine low-voltage ride-through events within a 120-second window"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "energy_005_p2",
+      "description": "South Australia's dependence on a single AC interconnector (Heywood) to Victoria created a single point of failure. When wind farm disconnections caused power to surge through the interconnector beyond its 850 MW capacity, both circuits tripped simultaneously, severing the state from the national grid. The entire state's grid resilience hinged on a single link whose failure mode — total disconnection — was catastrophic rather than graceful.",
+      "evidence": [
+        "The sudden loss of 456 MW from the wind farms caused power to surge through the Heywood interconnector — the single AC link connecting South Australia to Victoria's grid — pushing its flow to over 850 MW and exceeding its transfer capacity",
+        "Both circuits of the interconnector tripped on protection, severing South Australia from the National Electricity Market",
+        "With the interconnector lost, the remaining generation in South Australia could not meet demand, and the entire state system collapsed within seconds"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "energy_005_p3",
+      "description": "AEMO's generator performance standards contained a regulatory gap: they specified ride-through requirements for individual voltage events but not for the rapid sequential disturbances characteristic of cascading transmission faults. This gap existed because the standards were written for a grid dominated by synchronous generators whose ride-through behavior is governed by physics (spinning mass and electromagnetic coupling), not software settings. The transition to inverter-based wind generation introduced a new failure mode — software-defined protection thresholds — that the regulatory framework had not anticipated, despite wind supplying 48% of the state's electricity.",
+      "evidence": [
+        "AEMO's generator performance standards did not specify detailed requirements for how wind farm protection systems should respond to rapid sequences of multiple voltage disturbances occurring within seconds of each other",
+        "wind generation supplied approximately 48% of South Australia's electricity, compared to a national average of around 5%",
+        "A second group of turbines with a higher ride-through tolerance remained online through much of the cascading disturbance"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "A severe thunderstorm with multiple tornadoes struck South Australia, toppling transmission towers — a weather event, not the structural problem",
+    "The blackout left 1.7 million residents without power — an outcome measure, not a structural cause",
+    "AEMO's subsequent modeling concluded that had the 456 MW generation deficit not occurred, South Australia would have remained connected — a counterfactual finding from the investigation"
+  ],
+  "source_notes": "Grounded in AEMO's 'Black System South Australia 28 September 2016 — Integrated Final Report' (March 2017). Wind farm ride-through behavior and protection settings from AEMO's third preliminary report (December 2016). Heywood interconnector capacity from AEMO network data. The regulatory gap in generator performance standards is analyzed in the Australian Energy Regulator (AER) investigation report into the 2016 blackout. Inertia concerns discussed in AEMO's 'Renewable Integration Study' (2020)."
+}

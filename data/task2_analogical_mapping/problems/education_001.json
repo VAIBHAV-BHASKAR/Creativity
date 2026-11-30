@@ -1,0 +1,105 @@
+{
+  "problem_id": "education_001",
+  "domain": "education_systems",
+  "problem_statement": "High-stakes standardized testing systems designed to measure and improve educational quality systematically distort the construct they intend to measure. When test scores carry significant consequences for schools and teachers (funding, reputation, job security), rational actors optimize for the metric rather than the underlying learning it is meant to proxy. This manifests as curriculum narrowing (reducing non-tested subjects), teaching to the test format (drilling item types rather than building conceptual understanding), and score inflation (test scores rising faster than actual learning on independent measures). The core structural challenge is that using a proxy measurement as both a diagnostic tool and an incentive target destroys the proxy's validity as a diagnostic — a pattern known as Goodhart's Law or Campbell's Law.",
+  "context": "This is a pervasive challenge in any system that relies on quantitative metrics for accountability. The education manifestation is particularly well-documented: Koretz (2005) showed that score gains on high-stakes tests substantially overstate gains on independent measures of the same construct. The challenge is designing assessment systems that provide useful information without creating perverse incentives to game the metric at the expense of genuine learning.",
+  "gold_analogies": [
+    {
+      "analogy_id": "education_001_a1",
+      "source_domain": "financial_regulation",
+      "source_description": "Financial institutions subject to regulatory capital requirements (like Basel III) engage in regulatory arbitrage — restructuring activities to minimize measured risk while preserving or increasing actual risk. Banks shift assets to categories with lower risk weights, create off-balance-sheet vehicles, and develop financial instruments that satisfy the letter of the regulation while violating its spirit. The metric (risk-weighted capital ratio) loses its diagnostic value because it becomes a target to be optimized around.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Regulatory capital ratio as a mandated metric with consequences for non-compliance",
+          "target_element": "Standardized test proficiency rate as a mandated metric with consequences for underperformance",
+          "relationship_type": "functional_role",
+          "explanation": "Both are quantitative proxy measures imposed by a regulating authority, where meeting the threshold carries material consequences (bank penalties / school sanctions), creating incentives to optimize the metric itself."
+        },
+        {
+          "source_element": "Regulatory arbitrage: restructuring activities to improve measured compliance without reducing actual risk",
+          "target_element": "Teaching to the test: restructuring instruction to improve measured proficiency without increasing actual understanding",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are strategic responses where the regulated entity optimizes for the measurement protocol rather than the underlying construct, exploiting the gap between what the metric captures and what it is meant to represent."
+        },
+        {
+          "source_element": "Risk-weight gaming: shifting to lower-weighted asset categories regardless of actual risk characteristics",
+          "target_element": "Curriculum narrowing: shifting instructional time to tested subjects regardless of overall educational value",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve reallocating resources toward categories that receive favorable measurement treatment, creating a systematic distortion in the portfolio (bank assets / educational curriculum) driven by the measurement system rather than by genuine quality considerations."
+        },
+        {
+          "source_element": "Stress testing and scenario analysis as supplements to overcome limitations of static metrics",
+          "target_element": "Authentic assessment, portfolio evaluation, and curriculum audits as supplements to overcome limitations of standardized tests",
+          "relationship_type": "structural_position",
+          "explanation": "In both domains, regulators have responded to metric gaming by adding assessment methods that are harder to game — dynamic, multi-dimensional, and scenario-based rather than static and single-metric."
+        }
+      ],
+      "documented_source": "The Goodhart's Law parallel between financial regulation and educational accountability is explicitly discussed in Muller (2018, 'The Tyranny of Metrics', Princeton University Press) and in Koretz (2017, 'The Testing Charade', University of Chicago Press). The regulatory arbitrage phenomenon in banking is documented in Acharya et al. (2013, Review of Financial Studies). Campbell's original (1979) statement of the law was domain-general: 'The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.'",
+      "explanatory_power": "Shows that teaching to the test is not a moral failing of teachers but a structural inevitability of any system that attaches high-stakes consequences to proxy metrics — the same rational behavior that drives sophisticated financial institutions to game regulatory metrics. The solution space must address the structural incentive, not just the behavioral response."
+    },
+    {
+      "analogy_id": "education_001_a2",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In evolutionary biology, sexual selection driven by a single fitness indicator (like peacock tail size) can lead to Fisherian runaway selection — the indicator becomes progressively exaggerated beyond its original signal value. The trait no longer reliably indicates underlying fitness because selection pressure on the signal itself has decoupled it from the quality it originally signaled. Similarly, Zahavi's handicap principle predicts that reliable signals must be costly to produce, preventing cheap signaling that would corrupt the information content.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Sexual selection trait (peacock tail) as signal of underlying fitness",
+          "target_element": "Test score as signal of underlying learning",
+          "relationship_type": "functional_role",
+          "explanation": "Both are observable signals used by evaluators (potential mates / accountability systems) to infer an underlying, hard-to-observe quality (genetic fitness / actual learning). Both are subject to selection pressure that can decouple the signal from the underlying quality."
+        },
+        {
+          "source_element": "Fisherian runaway: selection pressure on the signal causes it to exaggerate beyond its informational value",
+          "target_element": "Score inflation: accountability pressure on test scores causes them to rise beyond their correspondence to actual learning",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, selection pressure applied to the signal (rather than the underlying quality) drives the signal to inflate, progressively reducing its reliability as an indicator of the quality it originally tracked."
+        },
+        {
+          "source_element": "Honest signaling theory: signals must be costly enough that low-quality signalers cannot afford to fake them",
+          "target_element": "Assessment validity: assessments must be resistant enough to gaming that test-prep-only approaches cannot substitute for genuine understanding",
+          "relationship_type": "constraint_type",
+          "explanation": "Both encode the principle that for a signal to remain reliable under selection pressure, producing the signal without the underlying quality must be prohibitively costly. When it becomes cheap to produce the signal without the quality (test prep shortcuts), the signal is corrupted."
+        }
+      ],
+      "documented_source": "The signaling theory framework for understanding assessment gaming is a novel far-transfer mapping justified by the structural parallels to Zahavi's handicap principle (1975) and Fisherian runaway selection (Fisher, 1930). The formal connection between biological signaling theory and economic signaling (Spence, 1973) is well-established. The application to educational assessment is structurally valid because: (1) test scores are signals used by evaluators, (2) there is selection pressure (consequences) based on the signal, (3) the signal can be inflated (produced without the underlying quality), (4) inflation degrades the signal's reliability. Koretz (2005) documents the empirical phenomenon of signal inflation in educational testing.",
+      "explanatory_power": "Reframes score inflation as a signaling breakdown rather than a measurement error. The honest signaling theory insight suggests that valid assessments must be designed so that improving scores without improving learning is sufficiently costly — analogous to how honest biological signals must be costly enough that cheating is uneconomical. This points toward assessment designs where the most efficient way to improve scores is to actually improve learning."
+    },
+    {
+      "analogy_id": "education_001_a3",
+      "source_domain": "agriculture",
+      "source_description": "Monoculture farming maximizes yield of a single crop in the short term but degrades soil health, reduces biodiversity, increases pest vulnerability, and requires escalating chemical inputs to maintain productivity. The system optimizes for one output metric (yield per acre of the target crop) while systematically degrading the broader ecosystem that sustains long-term agricultural productivity.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Single-crop yield as the optimized metric",
+          "target_element": "Standardized test proficiency as the optimized metric",
+          "relationship_type": "functional_role",
+          "explanation": "Both represent a single measurable output that becomes the dominant optimization target, at the expense of a diverse set of outcomes that collectively determine long-term system health."
+        },
+        {
+          "source_element": "Soil health degradation from monoculture: loss of microbiome diversity, nutrient depletion, structural deterioration",
+          "target_element": "Educational ecosystem degradation from test focus: loss of curriculum breadth, creative skill atrophy, student disengagement",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, optimizing for a single output depletes the diverse substrate that supports long-term productivity. The degradation is invisible to the optimized metric but manifests as declining capacity over time."
+        },
+        {
+          "source_element": "Escalating chemical input requirements as soil health declines (pesticide treadmill)",
+          "target_element": "Escalating test-prep intensity as genuine learning foundation erodes",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both systems exhibit a treadmill dynamic where declining substrate health requires increasing artificial inputs to maintain the same output level, creating an addictive cycle."
+        },
+        {
+          "source_element": "Crop rotation and polyculture as sustainable alternatives that maintain yield while preserving ecosystem health",
+          "target_element": "Balanced curriculum with varied assessment methods that maintain accountability while preserving educational breadth",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent alternatives that sacrifice some short-term efficiency on the single metric in exchange for long-term system health through diversity."
+        }
+      ],
+      "documented_source": "The monoculture analogy for standardized testing is used in educational criticism (Zhao, 2018, 'What Works May Hurt', Teachers College Press) and is structurally grounded. The monoculture dynamics are well-documented in agricultural science (Altieri, 1999, 'The ecological role of biodiversity in agroecosystems'). The structural mapping is valid because both systems exhibit: (1) single-metric optimization, (2) substrate depletion invisible to the optimized metric, (3) escalating inputs to maintain output as the substrate degrades, (4) the sustainable alternative being diversification rather than intensification.",
+      "explanatory_power": "Suggests that the solution to assessment-driven distortion is not better tests (analogous to better fertilizer) but assessment diversification (analogous to crop rotation). The monoculture framing predicts that any single high-stakes measure will degrade its educational substrate — the answer is a diverse portfolio of assessment methods where no single metric carries enough weight to drive gaming."
+    }
+  ],
+  "source_notes": "The Goodhart's Law / Campbell's Law problem in educational assessment is extensively documented (Koretz, 2005, 2017; Muller, 2018; Campbell, 1979). The financial regulation parallel is explicitly discussed in the metrics literature. The evolutionary signaling analogy is a novel structural mapping building on formal signaling theory (Spence, 1973; Zahavi, 1975). The monoculture analogy is discussed in educational criticism (Zhao, 2018) and is independently justified through structural mapping."
+}

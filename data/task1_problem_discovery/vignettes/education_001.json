@@ -1,0 +1,49 @@
+{
+  "vignette_id": "education_001",
+  "domain": "education_systems",
+  "title": "Riverside School District Assessment and Accountability Program",
+  "scenario_text": "Riverside Unified School District serves 28,000 students across 34 schools in a socioeconomically diverse suburban community. Five years ago, the district adopted a comprehensive accountability framework centered on annual standardized assessments in mathematics, reading, and science administered in grades 3 through 8 and grade 10. School performance ratings, published on the district website, are calculated primarily from proficiency rates on these assessments, with additional weight given to year-over-year growth percentiles.\n\nThe district has invested significantly in data-driven instruction. Each school employs a full-time instructional coach who analyzes assessment data and works with teachers to develop targeted intervention plans. Teachers receive quarterly benchmark assessment results and are expected to adjust instructional pacing accordingly. The district provides 45 hours of professional development annually, with approximately 30 hours dedicated to assessment literacy, data interpretation, and test preparation strategies. The remaining 15 hours cover content pedagogy and classroom management.\n\nSince the framework's adoption, district-wide proficiency rates have risen from 58 percent to 71 percent in mathematics and from 62 percent to 74 percent in reading. The district superintendent has highlighted these gains in annual reports and board presentations. Three schools that were previously rated as underperforming have moved to the satisfactory category.\n\nHowever, classroom observations conducted by external researchers from the state university reveal some patterns. In observed fourth-grade mathematics classes, teachers spent an average of 35 percent of instructional time on activities directly formatted as test-item practice — multiple choice problem sets, timed drills matching the test format, and practice using the specific online testing interface. Social studies and art instruction time has decreased by approximately 20 percent district-wide since the framework's adoption, as schools have reallocated periods to additional mathematics and reading blocks. The district's gifted and talented program enrollment has remained flat despite population growth, and participation in the science fair has declined by 40 percent over five years. Teacher turnover in the district is 16 percent annually, compared to the state average of 13 percent.",
+  "word_count": 325,
+  "latent_problems": [
+    {
+      "problem_id": "education_001_p1",
+      "description": "The rising proficiency rates likely reflect Goodhart's Law — the measure has become the target, inflating scores without proportionate learning gains. With 35% of math instructional time spent on test-format practice and 30 of 45 professional development hours focused on assessment/test prep, the system is optimizing for the metric rather than the underlying construct. The proficiency gains (58% to 71% in math) may substantially overstate actual mathematical understanding.",
+      "evidence": [
+        "teachers spent an average of 35 percent of instructional time on activities directly formatted as test-item practice",
+        "approximately 30 hours dedicated to assessment literacy, data interpretation, and test preparation strategies",
+        "proficiency rates have risen from 58 percent to 71 percent in mathematics"
+      ],
+      "difficulty": "moderate",
+      "category": "misaligned_incentives"
+    },
+    {
+      "problem_id": "education_001_p2",
+      "description": "Curriculum narrowing is systematically degrading educational breadth. The 20% reduction in social studies and art time, the 40% decline in science fair participation, and flat gifted program enrollment despite population growth all indicate that the accountability framework is squeezing out non-tested subjects and enrichment activities. This represents a hidden cost that is invisible to the accountability metrics because those metrics only track tested subjects.",
+      "evidence": [
+        "Social studies and art instruction time has decreased by approximately 20 percent",
+        "schools have reallocated periods to additional mathematics and reading blocks",
+        "participation in the science fair has declined by 40 percent",
+        "gifted and talented program enrollment has remained flat despite population growth"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "education_001_p3",
+      "description": "The professional development allocation reveals a self-reinforcing assessment dependency. With two-thirds of PD time devoted to assessment literacy and test preparation, teachers are being systematically deskilled in content-area pedagogy and pedagogical innovation. The 15 hours remaining for actual content pedagogy and classroom management is insufficient to develop sophisticated instructional practices. Combined with 16% annual turnover (above state average), the district is creating conditions where teachers can prepare students for tests but increasingly lack deep content pedagogical knowledge.",
+      "evidence": [
+        "45 hours of professional development annually, with approximately 30 hours dedicated to assessment literacy, data interpretation, and test preparation strategies",
+        "remaining 15 hours cover content pedagogy and classroom management",
+        "Teacher turnover in the district is 16 percent annually, compared to the state average of 13 percent"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "The district serves 28,000 students across 34 schools — descriptive scale information that is neutral",
+    "Each school employs a full-time instructional coach — an investment fact, not inherently problematic in isolation",
+    "The district superintendent has highlighted these gains in annual reports — a routine administrative activity"
+  ],
+  "source_notes": "Grounded in extensively documented effects of high-stakes accountability on classroom practice. Goodhart's Law effects in education testing are documented in Campbell's Law literature (Campbell, 1979) and empirically in studies of score inflation (Koretz, 2005, 'Alignment, High Stakes, and the Inflation of Test Scores'; Jacob, 2005, Journal of Public Economics). Curriculum narrowing under accountability is documented in the Center on Education Policy surveys (2006, 2007) showing 62% of districts increased time in tested subjects at the expense of non-tested subjects. The 35% test-practice time figure is consistent with Jennings & Bearak (2014, Educational Researcher) findings. The relationship between accountability pressure and teacher turnover draws on Ingersoll (2001) and Clotfelter et al. (2004). The gifted program stagnation pattern is documented in the National Association for Gifted Children reports on how accountability frameworks de-emphasize high-ceiling instruction."
+}

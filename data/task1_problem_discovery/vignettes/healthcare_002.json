@@ -1,0 +1,44 @@
+{
+  "vignette_id": "healthcare_002",
+  "domain": "healthcare_operations",
+  "title": "2014 VA Phoenix Wait-Time Scandal: Hidden Wait Lists and Metric Gaming",
+  "scenario_text": "In April 2014, whistleblowers at the Phoenix Veterans Affairs Health Care System revealed that administrators had been maintaining secret wait lists to conceal the true time veterans waited for appointments. The facility officially reported that 84% of veterans received appointments within 14 days of their desired date, meeting the VA's national performance target. However, an internal audit later determined that approximately 1,700 veterans had been placed on unofficial lists that were not entered into the electronic scheduling system, with actual wait times averaging 115 days for primary care appointments.\n\nThe scheduling manipulation was driven by a performance evaluation system that tied administrator bonuses to meeting the 14-day access standard. Schedulers were instructed to record the next available appointment date as the veteran's desired date rather than the date the veteran actually requested care, making wait times appear shorter in the electronic records. When the VA's Office of Inspector General expanded its investigation nationally, it found that 57,000 veterans across the system had been waiting more than 90 days for initial appointments, and an additional 64,000 veterans who had enrolled for care over the previous decade had never been scheduled for an appointment at all.\n\nThe Phoenix facility served approximately 80,000 veterans across central Arizona with 58 primary care physicians, yielding a panel size of approximately 1,379 patients per physician — significantly above the VA's recommended maximum of 1,200. Despite the staffing shortfall, the facility received consistently high performance ratings because the electronic scheduling data showed compliance with access standards. At least 40 veterans died while waiting for care at Phoenix, though the Inspector General's report noted that establishing direct causation between wait times and deaths was methodologically difficult because many of the deceased veterans had multiple serious health conditions.",
+  "word_count": 280,
+  "latent_problems": [
+    {
+      "problem_id": "healthcare_002_p1",
+      "description": "The VA's performance evaluation system tied administrator bonuses to meeting the 14-day access standard, creating a direct financial incentive to manipulate scheduling data rather than to actually reduce wait times. Schedulers were instructed to falsify records — recording available dates as desired dates — which optimized the metric while leaving the underlying access problem unchanged.",
+      "evidence": [
+        "The scheduling manipulation was driven by a performance evaluation system that tied administrator bonuses to meeting the 14-day access standard",
+        "Schedulers were instructed to record the next available appointment date as the veteran's desired date rather than the date the veteran actually requested care, making wait times appear shorter in the electronic records"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "healthcare_002_p2",
+      "description": "The metric gaming created a feedback loop where falsified data prevented the system from recognizing its own dysfunction. Because the electronic scheduling data showed compliance, the Phoenix facility received high performance ratings despite a staffing shortfall — 1,379 patients per physician against a 1,200 recommended maximum — which in turn prevented the staffing increases that would have been triggered by accurate reporting of wait times.",
+      "evidence": [
+        "Despite the staffing shortfall, the facility received consistently high performance ratings because the electronic scheduling data showed compliance with access standards",
+        "The Phoenix facility served approximately 80,000 veterans across central Arizona with 58 primary care physicians, yielding a panel size of approximately 1,379 patients per physician — significantly above the VA's recommended maximum of 1,200"
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "healthcare_002_p3",
+      "description": "The dual record-keeping system — official electronic records showing 14-day compliance alongside unofficial paper lists tracking actual 115-day waits — meant that the information needed to detect system failure existed but was structurally invisible to oversight bodies. The Inspector General could not discover the true wait times through normal auditing of the electronic scheduling system because the system had been designed to produce accurate data, not to prevent manipulation. Veterans who died while waiting could not be connected to wait times because the official system showed they had received timely scheduling.",
+      "evidence": [
+        "approximately 1,700 veterans had been placed on unofficial lists that were not entered into the electronic scheduling system, with actual wait times averaging 115 days for primary care appointments",
+        "At least 40 veterans died while waiting for care at Phoenix, though the Inspector General's report noted that establishing direct causation between wait times and deaths was methodologically difficult because many of the deceased veterans had multiple serious health conditions"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "The facility officially reported that 84% of veterans received appointments within 14 days — a performance metric",
+    "57,000 veterans across the system had been waiting more than 90 days — a national scale statistic"
+  ],
+  "source_notes": "Grounded in VA Office of Inspector General (2014, 'Review of Alleged Patient Deaths, Patient Wait Times, and Scheduling Practices at the Phoenix VA Health Care System', Report No. 14-02603-267). National audit findings from VA Office of Inspector General (2014, 'Interim Report: Review of Patient Wait Times, Scheduling Practices, and Alleged Patient Deaths at the Phoenix Health Care System'). Scheduling manipulation from Government Accountability Office (2014, 'VA Health Care: Reliable Data on Appointment Wait Times Needed to Improve Access', GAO-14-679T)."
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "software_003_synth",
+  "problem_id": "software_003",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, a structural challenge arises from the interaction between a finite resource (reviewer time) and an increasing demand for code review, leading to bottlenecks and delays. This creates a feedback loop where delayed code reviews result in decreased team productivity, and the lack of timely code review increases the likelihood of defects and security vulnerabilities. The problem is exacerbated by inadequate incentives for reviewers and limited visibility into code review status, which can lead to misunderstandings and further delays. This challenge is a classic example of a commons dilemma, where individual reviewer behavior (or lack thereof) contributes to a collective problem that affects the entire organization.",
+  "gold_mapping": {
+    "analogy_id": "software_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecosystems, the availability of resources (e.g., food, water) and the behavior of individual organisms (e.g., predation, competition) create complex dynamics that affect the entire ecosystem. Similarly, in software engineering organizations, the availability of reviewer time and the behavior of individual reviewers (e.g., motivation, incentives) create complex dynamics that affect team productivity and code quality.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Resource availability",
+        "target_element": "Reviewer time",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both domains, the availability of a finite resource affects the behavior and interactions of individuals."
+      },
+      {
+        "source_element": "Organism behavior",
+        "target_element": "Reviewer behavior",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In ecosystems, individual organism behavior affects the ecosystem, while in software engineering organizations, reviewer behavior affects team productivity and code quality."
+      },
+      {
+        "source_element": "Ecosystem dynamics",
+        "target_element": "Code review dynamics",
+        "relationship_type": "structural_position",
+        "explanation": "Both domains feature complex dynamics that emerge from the interactions of individual entities."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "Mentions the analogy superficially without using structural mappings.",
+      "score_3": "Uses some structural mappings but doesn't exploit the full depth of the analogy.",
+      "score_5": "Deeply leverages multiple structural mappings to derive solutions that couldn't be generated without the analogy."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "Vague suggestions without operational detail.",
+      "score_3": "Some concrete elements but important details missing.",
+      "score_5": "Detailed, implementable proposal a practitioner could evaluate."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "Standard solutions that don't require the analogical insight.",
+      "score_3": "Some non-obvious elements derived from the cross-domain transfer.",
+      "score_5": "Genuinely novel approach that practitioners would recognize as non-obvious."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "Requires unrealistic changes or ignores critical constraints.",
+      "score_3": "Conceptually feasible but requires significant investment/change.",
+      "score_5": "Realistic, could be piloted within existing infrastructure."
+    }
+  ]
+}

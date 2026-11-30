@@ -1,0 +1,92 @@
+{
+  "problem_id": "retail_003",
+  "domain": "retail_logistics",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of omnichannel retail, a structural challenge arises from the disconnect between inventory management systems across online and offline channels. This leads to a phenomenon known as the \"inventory bullwhip effect,\" where small changes in demand in one channel create large, disproportionate fluctuations in inventory levels across other channels. The lack of synchronization between inventory systems, combined with the focus on online sales and the resulting information asymmetry, creates a feedback loop that amplifies the effects of minor disruptions, ultimately resulting in stockouts and overstocking. This problem is characterized by a commons dilemma, where individual channel optimization leads to suboptimal outcomes for the entire retail operation, highlighting the need for a more integrated and synchronized approach to inventory management.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world data and research from reputable sources in the retail industry, including the National Retail Federation, Amazon, McKinsey, the International Cou...",
+  "gold_analogies": [
+    {
+      "analogy_id": "retail_003_a1",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "In supply chain logistics, the inventory bullwhip effect is analogous to the 'stockout cascade' that occurs when a supplier experiences a stockout, leading to a ripple effect of stockouts throughout the supply chain.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Supplier",
+          "target_element": "Inventory Management System",
+          "relationship_type": "functional_role",
+          "explanation": "Both suppliers and inventory management systems play a crucial role in maintaining inventory levels and preventing stockouts."
+        },
+        {
+          "source_element": "Stockout Cascade",
+          "target_element": "Inventory Bullwhip Effect",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve a chain reaction of events that lead to stockouts or overstocking, highlighting the interconnectedness of inventory management systems."
+        },
+        {
+          "source_element": "Supply Chain Disruptions",
+          "target_element": "Information Asymmetry",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both supply chain disruptions and information asymmetry can lead to stockouts and overstocking, illustrating the importance of communication and synchronization in inventory management."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from supply_chain_logistics to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_003_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the inventory bullwhip effect is analogous to the 'traffic congestion cascade' that occurs when a single incident causes a ripple effect of congestion throughout the transportation network.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Traffic Incident",
+          "target_element": "Small Changes in Demand",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both traffic incidents and small changes in demand can cause a chain reaction of events that lead to congestion or stockouts."
+        },
+        {
+          "source_element": "Traffic Congestion Cascade",
+          "target_element": "Inventory Bullwhip Effect",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve a chain reaction of events that lead to congestion or stockouts, highlighting the interconnectedness of transportation and inventory management systems."
+        },
+        {
+          "source_element": "Transportation Network",
+          "target_element": "Inventory Management Systems",
+          "relationship_type": "structural_position",
+          "explanation": "Both transportation networks and inventory management systems are complex systems that require coordination and synchronization to prevent congestion or stockouts."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the inventory bullwhip effect is analogous to the 'population oscillation' that occurs when a small change in population size leads to a large, disproportionate fluctuation in population dynamics.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Population Oscillation",
+          "target_element": "Inventory Bullwhip Effect",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both involve a chain reaction of events that lead to large, disproportionate fluctuations in population or inventory levels."
+        },
+        {
+          "source_element": "Population Size",
+          "target_element": "Inventory Levels",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both population size and inventory levels can cause a chain reaction of events that lead to population oscillations or inventory bullwhip effects."
+        },
+        {
+          "source_element": "Ecological Niche",
+          "target_element": "Inventory Management System",
+          "relationship_type": "functional_role",
+          "explanation": "Both ecological niches and inventory management systems play a crucial role in maintaining population or inventory levels and preventing oscillations or bullwhip effects."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+    }
+  ]
+}

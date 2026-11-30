@@ -1,0 +1,59 @@
+{
+  "item_id": "ecology_003_synth",
+  "problem_id": "ecology_003",
+  "problem_statement": "Managed honeybee colonies face 30-40% annual winter losses against a food system where 35% of crop production depends on pollination valued at $235-577 billion annually. Colony Collapse Disorder reflects a synergistic feedback loop where sub-lethal neonicotinoid exposure impairs bee navigation, foraging, and immunity without immediate death, but weakened colonies become more susceptible to parasites and pathogens. Migratory beekeeping concentrates 80% of US colonies (1.8 million hives) in California for three weeks of almond pollination, creating an epidemiological bottleneck that disperses disease nationwide — the system agricultural scale requires is also the mechanism accelerating colony loss.",
+  "gold_mapping": {
+    "analogy_id": "ecology_003_a3",
+    "source_domain": "financial_regulation",
+    "source_description": "Interbank lending concentration and systemic contagion in the 2008 crisis. Approximately 80% of overnight lending volume flowed through fewer than 20 money-center banks, enabling efficient liquidity distribution under normal conditions. When Lehman failed, the concentrated counterparty network became the contagion transmission pathway, as institutions withdrew from lending to protect their balance sheets, freezing the interbank market within days. Chronic sub-lethal stressors (excessive leverage, short-term funding dependence, mark-to-model valuations) had weakened institutional balance sheets without triggering intervention.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "80% of interbank lending through fewer than 20 hub institutions creating concentrated contagion transmission pathways when Lehman failed",
+        "target_element": "80% of US bee colonies concentrating in California for almond pollination creating a bottleneck for pathogen dispersal across the national beekeeping network",
+        "relationship_type": "structural_position",
+        "explanation": "Both concentrate 80% of a critical flow through a single hub during peak demand, enabling efficiency under normal conditions but creating catastrophic transmission pathways under stress."
+      },
+      {
+        "source_element": "Excessive leverage, short-term funding dependence, and mark-to-model accounting weakening balance sheets without triggering visible distress signals",
+        "target_element": "Sub-lethal neonicotinoid exposure impairing navigation, foraging, and immunity without causing immediate colony collapse",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both demonstrate how chronic sub-lethal degradation reduces shock-absorption capacity below the threshold needed to survive an acute stress event."
+      },
+      {
+        "source_element": "The interbank lending network simultaneously serving as essential liquidity distribution and contagion transmission mechanism",
+        "target_element": "Migratory beekeeping simultaneously serving as essential pollination delivery and disease transmission mechanism",
+        "relationship_type": "functional_role",
+        "explanation": "Both reveal the dual-function network trap where the transmission network for the pathology is the same network that distributes the essential resource."
+      }
+    ],
+    "documented_source": "Allen & Gale (2000, Journal of Political Economy). Brunnermeier (2009, Journal of Economic Perspectives). Shin (2009, Journal of Economic Perspectives). Haldane & May (2011, Nature).",
+    "explanatory_power": "Reframes colony collapse as financial contagion: the concentration that enables efficiency under normal conditions creates catastrophic transmission under stress, and the dual-function network makes vulnerability inseparable from function."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions financial networks or contagion in passing but proposes generic pollinator conservation measures (pesticide bans, habitat corridors, managed pollinator diversity) without deriving the solution from interbank contagion dynamics — specifically the hub concentration problem, the dual-function network trap, and the sub-lethal leverage/resilience degradation.",
+      "score_3": "The response uses the interbank contagion model to argue that the California concentration is a systemic risk and that sub-lethal stressors degrade colony resilience, but does not design specific mechanisms exploiting the model — such as 'pollinator clearinghouse' designs that decouple the pollination function from the disease transmission function, or 'capital adequacy' requirements for colony health before migratory deployment.",
+      "score_5": "The response designs a pollinator management system derived from financial contagion architecture: it includes a 'colony health clearinghouse' (analogous to central counterparty clearing in finance) that requires health certification before migration mixing, 'pollinator capital requirements' (minimum colony health metrics — Varroa load, Nosema spore count, brood pattern quality — analogous to Basel capital adequacy ratios) that must be met before deployment to migratory pollination events, and network redesign to reduce hub concentration (regional pollination cooperatives that reduce the 80% California bottleneck, analogous to decentralized clearing). The system could not have been generated without the interbank contagion framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'reduce colony concentration' or 'improve bee health monitoring' without specifying what health thresholds, what certification protocols, what network redesign, or what implementation timeline would operationalize the contagion-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular colony health metrics, specific quarantine protocols, regional pollination cooperative designs) but leaves key implementation details unaddressed — such as what specific Varroa mite thresholds would trigger deployment restrictions, how to enforce health certification across 1,700+ commercial beekeeping operations, or how to compensate beekeepers excluded from almond pollination by health requirements.",
+      "score_5": "The response provides a detailed management protocol including: specific colony health thresholds for migratory deployment (e.g., Varroa mite infestation below X mites per 100 bees, Nosema spore count below Y million per bee), health certification logistics (pre-migration inspection timing, qualified inspector network, digital health passport system), regional pollination cooperative design with specific crop-pollinator matching to reduce California bottleneck dependence, and economic analysis of almond grower cost-sharing for the health certification system. A USDA APHIS apiculture specialist could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known pollinator conservation interventions (neonicotinoid bans, wildflower plantings, Varroa treatment requirements) without the financial contagion framework adding any principle beyond 'protect bee health.'",
+      "score_3": "The response uses the contagion framework to propose at least one pollinator management feature that goes beyond standard approaches — for example, a mandatory pre-migration health screening protocol modeled on financial stress testing, where colonies must demonstrate adequate 'capitalization' (health reserves) before being deployed to the high-risk mixing event.",
+      "score_5": "The response proposes a genuinely novel pollinator management principle derived from financial contagion dynamics that an apiculture researcher would recognize as non-obvious. For example: a 'pollination counterparty clearing' system where almond growers contract through a central intermediary that matches colony supply to pollination demand without requiring physical co-location of all colonies (analogous to central counterparty clearing that reduces bilateral counterparty exposure), or a 'colony resilience rating' system modeled on credit ratings that grades apiaries on their disease management history and charges risk-adjusted pollination fees (analogous to risk-weighted capital requirements), creating market incentives for colony health maintenance."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (beekeepers' economic dependence on almond pollination revenue, lack of enforceable federal colony health standards, almond industry's 3-week pollination window requiring massive simultaneous colony deployment, opposition from commercial beekeeping associations to health-based deployment restrictions).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (economic dependence on almond revenue, enforcement challenges, industry opposition) but may require optimistic assumptions about the ability to enforce colony health standards across thousands of independent beekeeping operations or about almond growers' willingness to pay higher pollination fees for health-certified colonies.",
+      "score_5": "The proposal works within realistic constraints: uses existing USDA APHIS apiary inspection authority, phases health certification through voluntary premium programs before mandating (offering higher pollination fees for certified colonies), addresses economic dependence through cost-sharing between almond growers and beekeepers (growers pay a premium for certified colonies that covers the inspection and treatment costs), and includes a 5-10 year transition timeline that allows industry adaptation. An Almond Board of California program manager could realistically consider piloting it."
+    }
+  ]
+}

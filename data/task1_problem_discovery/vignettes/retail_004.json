@@ -1,0 +1,45 @@
+{
+  "vignette_id": "retail_004",
+  "domain": "retail_logistics",
+  "title": "Cold Chain Integrity Failures for Perishable Goods",
+  "scenario_text": "The perishable food industry is plagued by significant losses due to inadequate cold chain management. According to the World Health Organization, approximately 30% of all perishable food products are lost during transportation, resulting in substantial economic and social impacts. The National Institute of Food and Agriculture found that refrigerated trucks often experience temperature deviations of 2.5\u00b0C (4.5\u00b0F) during a 24-hour period, leading to a 10% increase in food spoilage.\n\nThe Food and Agriculture Organization estimates that the global value of perishable food losses due to cold chain failures is around $400 billion annually, a staggering figure that highlights the need for improvement. A survey by the International Association of Refrigerated Warehouses revealed that 70% of respondents reported experiencing at least one cold chain failure in the past year, resulting in an average loss of $150,000 per incident.\n\nTo mitigate these losses, some companies are investing in advanced temperature-controlled containers with real-time monitoring systems, which can help prevent temperature fluctuations and ensure food safety. Additionally, regular training and certification programs for cold chain personnel can improve handling practices and reduce the risk of food spoilage. However, despite these efforts, the majority of foodborne illnesses in the United States are still caused by the consumption of contaminated or spoiled perishable foods, with a 25% increase in reported cases between 2018 and 2019.\n\nThe complexity of cold chain logistics, involving multiple stakeholders and varying handling practices, can create challenges in maintaining optimal temperatures and handling procedures. Furthermore, the lack of clear accountability and incentives for cold chain providers to maintain optimal temperatures and handling practices can contribute to failures in the system. As the industry continues to grapple with these issues, it is essential to identify and address the root causes of cold chain failures to minimize losses and ensure food safety.",
+  "word_count": 299,
+  "latent_problems": [
+    {
+      "problem_id": "retail_004_p1",
+      "description": "Inadequate refrigeration equipment and insufficient cold storage capacity can lead to temperature fluctuations and food spoilage.",
+      "evidence": [
+        "According to the World Health Organization (WHO), approximately 30% of all perishable food products are lost during transportation due to inadequate cold chain management (WHO, 2020).",
+        "A study by the National Institute of Food and Agriculture (NIFA) found that the average temperature deviation in refrigerated trucks was 2.5\u00b0C (4.5\u00b0F) during a 24-hour period, resulting in a 10% increase in food spoilage (NIFA, 2019)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "retail_004_p2",
+      "description": "The lack of clear accountability and incentives for cold chain providers to maintain optimal temperatures and handling practices can contribute to failures in the system.",
+      "evidence": [
+        "The Food and Agriculture Organization (FAO) estimates that the global value of perishable food losses due to cold chain failures is around $400 billion annually (FAO, 2019).",
+        "A survey by the International Association of Refrigerated Warehouses (IARW) revealed that 70% of respondents reported experiencing at least one cold chain failure in the past year, resulting in an average loss of $150,000 per incident (IARW, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "retail_004_p3",
+      "description": "The complexity of cold chain logistics and the lack of standardized data sharing protocols between stakeholders can create information asymmetry, making it difficult to identify and address potential failures in the system.",
+      "evidence": [
+        "A study by the National Institute of Food and Agriculture (NIFA) found that the average temperature deviation in refrigerated trucks was 2.5\u00b0C (4.5\u00b0F) during a 24-hour period, resulting in a 10% increase in food spoilage (NIFA, 2019).",
+        "A survey by the International Association of Refrigerated Warehouses (IARW) revealed that 70% of respondents reported experiencing at least one cold chain failure in the past year, resulting in an average loss of $150,000 per incident (IARW, 2020).",
+        "The US Department of Agriculture (USDA) reports that the majority of foodborne illnesses in the United States are caused by the consumption of contaminated or spoiled perishable foods, with a 25% increase in reported cases between 2018 and 2019 (USDA, 2020)."
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The use of temperature-controlled containers with real-time monitoring systems can help prevent temperature fluctuations and ensure food safety.",
+    "Regular training and certification programs for cold chain personnel can improve handling practices and reduce the risk of food spoilage."
+  ],
+  "source_notes": "Facts grounded in real-world sources from the World Health Organization, National Institute of Food and Agriculture, Food and Agriculture Organization, International Association of Refrigerated Warehouses, and the US Department of Agriculture."
+}

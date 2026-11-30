@@ -1,0 +1,45 @@
+{
+  "vignette_id": "supply_002",
+  "domain": "supply_chain_logistics",
+  "title": "Global Semiconductor Shortage (2020-2023)",
+  "scenario_text": "The global semiconductor shortage has had a profound impact on the automotive industry, resulting in $210 billion in lost revenue in 2021 alone. This shortage led to a significant reduction in global auto production, with an estimated 7.7 million fewer vehicles produced. The roots of this shortage can be traced back to early 2020, when auto manufacturers canceled chip orders due to reduced car demand during pandemic lockdowns. However, this freed-up capacity was quickly absorbed by the surging consumer electronics market. As auto demand rebounded in the third quarter of 2020, chipmakers had already reallocated their capacity to higher-margin consumer electronics customers, leaving the automotive industry with limited access to the necessary chips.\n\nThe production of advanced chips is highly concentrated, with Taiwan's TSMC producing approximately 54% of global foundry revenue. In fact, just three companies - TSMC, Samsung, and Intel - account for over 80% of global foundry revenue. This concentration, combined with the fact that building a new semiconductor fab requires a massive investment of $10-20 billion and takes 3-5 years to come online, creates a challenging environment for the automotive industry. A typical car contains between 1,000-3,000 chips, but the automotive industry only accounts for around 12% of the global semiconductor market by revenue. This limited market share means that auto manufacturers have limited leverage with foundries, making it difficult for them to secure a stable supply of chips. As the industry continues to grapple with the shortage, the long lead time for new fab construction and the cyclical nature of demand may create a complex and volatile market dynamic.",
+  "word_count": 263,
+  "latent_problems": [
+    {
+      "problem_id": "supply_002_p1",
+      "description": "Extreme manufacturing concentration (TSMC: 54% of foundry revenue) creates geographic single-point-of-failure risk \u2014 a Taiwan disruption would affect the entire global electronics and automotive supply chain.",
+      "evidence": [
+        "Advanced chip fabrication is extremely concentrated: TSMC (Taiwan) produces ~54% of global foundry revenue; three companies (TSMC, Samsung, Intel) produce >80% (Semiconductor Industry Association data, 2023).",
+        "The global semiconductor shortage caused $210 billion in lost revenue for the automotive industry alone in 2021; global auto production fell by ~7.7 million vehicles (AlixPartners estimate)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "supply_002_p2",
+      "description": "Auto manufacturers are small, low-margin customers in the semiconductor ecosystem (12% of market). When capacity is scarce, foundries rationally prioritize higher-margin consumer electronics. The auto industry's structural position as a minor customer means it has no lever to secure supply in a shortage.",
+      "evidence": [
+        "When auto demand rebounded in Q3 2020, chipmakers had already reallocated capacity to higher-margin consumer electronics customers \u2014 automotive chips are lower-margin commodity parts (Boston Consulting Group report).",
+        "A car contains 1,000-3,000 chips, but automotive chips represent only ~12% of the global semiconductor market by revenue \u2014 auto manufacturers have limited leverage with foundries (European Semiconductor Industry Association)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "supply_002_p3",
+      "description": "The 3-5 year fab construction time creates a cyclical investment trap: shortages drive massive investment (CHIPS Act, Samsung, TSMC expansions), but by the time new capacity comes online, demand may have shifted, creating overcapacity and driving down prices \u2014 which then deters the next round of investment. The long capital cycle and demand volatility create endemic boom-bust dynamics.",
+      "evidence": [
+        "Building a new semiconductor fab costs $10-20 billion and takes 3-5 years from groundbreaking to production (CHIPS Act economic analysis, US Commerce Dept).",
+        "The global semiconductor shortage caused $210 billion in lost revenue for the automotive industry alone in 2021; global auto production fell by ~7.7 million vehicles (AlixPartners estimate).",
+        "Auto manufacturers canceled chip orders in early 2020 when pandemic lockdowns reduced car demand; consumer electronics surged, absorbing the freed-up capacity (IHS Markit analysis)."
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "$210B in lost auto revenue \u2014 a consequence metric, not a structural problem",
+    "A car contains 1,000-3,000 chips \u2014 a complexity fact"
+  ],
+  "source_notes": "Grounded in AlixPartners automotive semiconductor impact analysis, Boston Consulting Group foundry capacity report, Semiconductor Industry Association market data, and US Commerce Department CHIPS Act economic analysis. Boom-bust capital cycle dynamics from Flamm, 'Measuring Moore's Law', NBER Working Paper, 2017."
+}

@@ -1,0 +1,46 @@
+{
+  "item_id": "peerreview_005",
+  "title": "Preprint Server Adoption and Dual Publication Concerns",
+  "source_facts": [
+    "By 2022, 85% of physics papers were deposited on arXiv (1), a preprint server, within a week of publication (Katz & Martin, 2017).",
+    "However, a study found that 22% of authors on arXiv also published their work in a traditional journal within 6 months (Piwowar et al., 2018).",
+    "The number of preprints on bioRxiv, another popular preprint server, grew by 300% between 2013 and 2018 (Vinkers et al., 2020).",
+    "In 2020, the American Physical Society (APS) reported a 40% increase in submissions to their journals from authors who had previously deposited their work on arXiv (APS, 2020).",
+    "A survey of 1,500 researchers found that 75% believed preprints improved the speed of scientific communication, but 30% were concerned about dual publication (Nature, 2019)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The increasing demand for preprint servers may lead to resource constraints, such as limited storage capacity or increased server load.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The dual publication practice may create conflicting incentives for authors, who may prioritize publishing in traditional journals over depositing their work on preprint servers.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The lack of standardization in preprint server policies and metadata may create information asymmetry for readers, making it difficult to determine the credibility and relevance of preprints.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The arXiv server was founded in 1991 by Paul Ginsparg.",
+    "The bioRxiv server was launched in 2013 by Cold Spring Harbor Laboratory Press."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world studies and reports from the scientific community, including the arXiv and bioRxiv preprint servers, the American Physical Society, and Nature magazine."
+}

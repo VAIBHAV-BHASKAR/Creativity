@@ -1,0 +1,59 @@
+{
+  "item_id": "peerreview_003_synth",
+  "problem_id": "peerreview_003",
+  "problem_statement": "**Problem Statement:**\n\nThe proliferation of predatory journals in the scientific peer review domain has created a structural challenge characterized by a **commons dilemma**. The increasing number of journals requiring peer review has outpaced the available resources for review, leading to a **mismatch between supply and demand**. This mismatch is exacerbated by the **incentive misalignment** between journal owners, who prioritize profit over quality, and authors, who may be unaware of or misled by the journal's legitimacy. Furthermore, the **information asymmetry** created by the lack of transparency in journal metrics and the difficulty in distinguishing between legitimate and predatory journals allows both authors and journal owners to exploit this uncertainty, perpetuating the proliferation of predatory journals.",
+  "gold_mapping": {
+    "analogy_id": "peerreview_003_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In the ecological domain, the proliferation of invasive species has created a structural challenge similar to the proliferation of predatory journals in the scientific peer review domain. This challenge is characterized by a mismatch between the supply of ecological niches and the demand for them, as well as an incentive misalignment between species and ecosystems.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "invasive species",
+        "target_element": "predatory journals",
+        "relationship_type": "causal_mechanism",
+        "explanation": "The presence of invasive species in the ecological domain disrupts the balance of ecosystems, similar to how predatory journals disrupt the balance of the scientific peer review process."
+      },
+      {
+        "source_element": "mismatch between supply and demand",
+        "target_element": "mismatch between supply and demand of peer review",
+        "relationship_type": "process_dynamic",
+        "explanation": "In both domains, the increasing demand for ecological niches or peer review outpaces the available supply, leading to a structural challenge."
+      },
+      {
+        "source_element": "incentive misalignment",
+        "target_element": "incentive misalignment",
+        "relationship_type": "functional_role",
+        "explanation": "In both domains, the incentive misalignment between species/ecosystems and journal owners/consumers contributes to the proliferation of invasive species/journals."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without providing any concrete connections to the ecological domain.",
+      "score_3": "The solution provides some basic connections to the ecological domain, but they are not deeply integrated into the solution. The structural mappings from the analogy are not fully leveraged.",
+      "score_5": "The solution deeply integrates the structural mappings from the analogy, providing a nuanced understanding of the ecological domain and its relevance to the problem. The solution effectively uses the analogy to inform a novel and effective approach."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and lacks concrete details. It does not provide a clear plan of action or specific steps to address the problem.",
+      "score_3": "The solution provides some general ideas and concepts, but they are not well-defined or detailed. The solution may lack specific metrics or benchmarks to measure success.",
+      "score_5": "The solution is highly specific and detailed, providing a clear plan of action and specific steps to address the problem. The solution includes concrete metrics and benchmarks to measure success and evaluate progress."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is unoriginal and does not offer any new insights or approaches. It simply rehashes existing solutions or ideas.",
+      "score_3": "The solution offers some new ideas or approaches, but they are not particularly innovative or groundbreaking. The solution may build upon existing ideas, but it does not significantly improve upon them.",
+      "score_5": "The solution is highly novel and offers a completely new perspective or approach. The solution significantly improves upon existing ideas and offers a fresh solution to the problem."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly impractical and lacks any consideration for real-world constraints. It may be based on unrealistic assumptions or ignore critical factors.",
+      "score_3": "The solution is somewhat practical, but it may require significant resources or infrastructure to implement. The solution may not fully consider all real-world constraints or may require compromises to be made.",
+      "score_5": "The solution is highly feasible and takes into account real-world constraints. The solution is well-designed and can be implemented with minimal resources or infrastructure. The solution is flexible and can adapt to changing circumstances."
+    }
+  ]
+}

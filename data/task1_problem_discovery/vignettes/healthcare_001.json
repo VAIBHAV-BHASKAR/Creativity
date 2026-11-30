@@ -1,0 +1,48 @@
+{
+  "vignette_id": "healthcare_001",
+  "domain": "healthcare_operations",
+  "title": "Regional Medical Center Emergency Department Operations",
+  "scenario_text": "Mercy Regional Medical Center is a 340-bed community hospital serving a metropolitan area of roughly 400,000 people. Its emergency department has 42 treatment bays, staffed by board-certified emergency physicians and experienced nursing teams operating on 12-hour shifts. The ED sees approximately 180 patients per day, with arrival rates peaking between 10 AM and 10 PM. The department earned Level II trauma designation in 2018 and recently installed a new electronic health record system.\n\nPatients arriving by ambulance are assessed by a triage nurse within five minutes and assigned an Emergency Severity Index level. Walk-in patients register at a front desk and typically wait 15 to 25 minutes before initial triage assessment. Once triaged, patients are placed in a treatment bay when one becomes available. During peak hours, it is common for 8 to 12 patients to be waiting in the hallway on gurneys for a bay to open.\n\nThe hospital's inpatient occupancy rate has been running at 92 to 96 percent for the past 18 months. When an ED patient needs admission, the ED physician enters an admission order and the patient waits in the ED bay until an inpatient bed is assigned by the bed management office. This process averages 3.5 hours but can stretch beyond 8 hours on busy days. During this waiting period, ED nurses continue to provide care to the admitted patient in the ED bay.\n\nThe ED uses a fast-track area with 6 bays dedicated to lower-acuity patients — ESI levels 4 and 5 — staffed by a physician assistant. This area typically clears patients within 90 minutes. The radiology department, located one floor above, processes ED imaging orders on a shared queue with inpatient and outpatient requests, with ED orders given standard priority. Average turnaround for a CT scan ordered from the ED is 2.5 hours from order to final read. The hospital recently completed a $12 million renovation of its surgical suites and added a new MRI machine.\n\nThe department tracks standard quality metrics including door-to-provider time, left-without-being-seen rate (currently 4.8 percent), patient satisfaction scores, and 72-hour return rates. Monthly performance dashboards are reviewed by the department chair and nursing director.",
+  "word_count": 358,
+  "latent_problems": [
+    {
+      "problem_id": "healthcare_001_p1",
+      "description": "Inpatient boarding is consuming ED treatment capacity. With occupancy at 92-96%, admitted patients waiting an average of 3.5 hours (up to 8+) in ED bays create a systematic blockage — each boarding patient occupies a bay that cannot be used for new ED arrivals, directly causing hallway boarding for 8-12 patients during peaks.",
+      "evidence": [
+        "inpatient occupancy rate has been running at 92 to 96 percent",
+        "patient waits in the ED bay until an inpatient bed is assigned",
+        "This process averages 3.5 hours but can stretch beyond 8 hours",
+        "8 to 12 patients to be waiting in the hallway on gurneys"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "healthcare_001_p2",
+      "description": "ED nursing staff are simultaneously caring for boarding inpatients and new ED patients, creating a hidden workload problem. Boarding patients require ongoing inpatient-level care (medications, monitoring, assessments) from ED nurses who are not trained or staffed for sustained inpatient care, degrading care quality for both populations.",
+      "evidence": [
+        "ED nurses continue to provide care to the admitted patient in the ED bay",
+        "patient waits in the ED bay until an inpatient bed is assigned",
+        "This process averages 3.5 hours but can stretch beyond 8 hours"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "healthcare_001_p3",
+      "description": "Radiology operates as a shared-priority bottleneck that systematically delays ED throughput. ED CT orders are queued at standard priority alongside inpatient and outpatient orders, resulting in 2.5-hour turnaround. For ED patients whose disposition depends on imaging results, this adds hours to their ED stay, compounding the bay occupancy problem. The lack of ED-specific priority in radiology scheduling creates a hidden coupling between outpatient imaging volume and ED throughput.",
+      "evidence": [
+        "The radiology department, located one floor above, processes ED imaging orders on a shared queue with inpatient and outpatient requests, with ED orders given standard priority",
+        "Average turnaround for a CT scan ordered from the ED is 2.5 hours from order to final read"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "The hospital recently completed a $12 million renovation of its surgical suites and added a new MRI machine — impressive investment but irrelevant to ED flow problems",
+    "The department earned Level II trauma designation in 2018 — a credential detail that does not indicate a problem",
+    "Recently installed a new electronic health record system — a neutral operational fact"
+  ],
+  "source_notes": "Grounded in well-documented ED boarding and crowding dynamics. The relationship between inpatient occupancy and ED boarding is one of the most studied phenomena in emergency medicine operations research (Asplin et al., Annals of Emergency Medicine, 2003; IOM report 'Hospital-Based Emergency Care: At the Breaking Point', 2007). The 4.8% LWBS rate is consistent with published national benchmarks (typical range 2-5%, with rates above 5% considered a quality concern). The radiology turnaround issue reflects documented cross-departmental queuing conflicts (Boland et al., JACR, 2008). The 92-96% occupancy range is in the zone where boarding becomes chronic (Bagust et al., BMJ, 1999, showed that above ~85% occupancy, delays increase nonlinearly)."
+}

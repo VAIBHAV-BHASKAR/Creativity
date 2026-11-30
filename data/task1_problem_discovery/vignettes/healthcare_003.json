@@ -1,0 +1,45 @@
+{
+  "vignette_id": "healthcare_003",
+  "domain": "healthcare_operations",
+  "title": "Mid Staffordshire NHS Trust: Target-Driven Care Degradation (2005-2009)",
+  "scenario_text": "Between 2005 and 2009, Stafford Hospital in Staffordshire, England, operated under the Mid Staffordshire NHS Foundation Trust and experienced a pattern of care failures that a subsequent public inquiry estimated contributed to between 400 and 1,200 excess deaths. The hospital had 450 beds and served a catchment population of approximately 300,000 in a largely rural area with limited alternative hospital access. The Trust achieved Foundation Trust status in 2008, a designation indicating financial and governance excellence that was granted partly on the basis of meeting the national 4-hour emergency department waiting time target.\n\nThe 4-hour target required that 98% of emergency department patients be admitted, discharged, or transferred within four hours of arrival. To meet this target, staff moved patients from the emergency department to acute medical wards before clinical assessments were complete, transferring the waiting time from a measured area to an unmeasured one. Ward staffing levels were simultaneously reduced as part of a cost-cutting program that aimed to eliminate a projected deficit of 10 million pounds. Between 2007 and 2008, the Trust cut nursing staff by approximately 150 positions while patient admissions continued to increase. Patients on the acute medical wards reported being left in soiled bedding for extended periods, receiving inadequate hydration and nutrition, and being unable to reach call bells.\n\nThe Healthcare Commission's investigation found that the Trust's mortality rate for emergency admissions was between 27% and 45% higher than expected based on the patient population's characteristics. However, the Trust's internal reporting systems generated consistently positive performance data. Board meeting minutes showed that directors focused primarily on financial performance and target compliance, with clinical quality discussed in only 3 of 27 board meetings reviewed by the inquiry. The regulatory bodies that granted Foundation Trust status relied on the same target-based performance metrics that the hospital was gaming, meaning the oversight system validated the very behaviors that were causing patient harm.",
+  "word_count": 301,
+  "latent_problems": [
+    {
+      "problem_id": "healthcare_003_p1",
+      "description": "The 4-hour emergency department target created an incentive to move patients out of the ED before assessments were complete, transferring waiting time from a measured area to unmeasured wards. This did not reduce actual waits — it made the wait invisible to the performance monitoring system while patients continued waiting on understaffed wards.",
+      "evidence": [
+        "To meet this target, staff moved patients from the emergency department to acute medical wards before clinical assessments were complete, transferring the waiting time from a measured area to an unmeasured one",
+        "The 4-hour target required that 98% of emergency department patients be admitted, discharged, or transferred within four hours of arrival"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "healthcare_003_p2",
+      "description": "The cost-cutting program reduced nursing staff by 150 positions at the same time that patient admissions were increasing, and patients were being moved to wards prematurely from the ED. The staffing cuts and the target-driven premature transfers compounded each other: fewer nurses had to care for more patients who were sicker (because they hadn't completed ED assessment), producing the care failures that the inquiry documented.",
+      "evidence": [
+        "Between 2007 and 2008, the Trust cut nursing staff by approximately 150 positions while patient admissions continued to increase",
+        "Patients on the acute medical wards reported being left in soiled bedding for extended periods, receiving inadequate hydration and nutrition, and being unable to reach call bells"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "healthcare_003_p3",
+      "description": "The regulatory system that was supposed to detect care failures instead validated them. Foundation Trust status was granted partly based on meeting the 4-hour target — the same target the hospital was gaming. The Trust's internal reporting generated positive performance data while mortality was 27-45% above expected, and board meetings discussed clinical quality in only 3 of 27 sessions. The oversight bodies relied on the same metrics being gamed, creating a closed loop where the measurement system confirmed its own accuracy.",
+      "evidence": [
+        "The Trust achieved Foundation Trust status in 2008, a designation indicating financial and governance excellence that was granted partly on the basis of meeting the national 4-hour emergency department waiting time target",
+        "The regulatory bodies that granted Foundation Trust status relied on the same target-based performance metrics that the hospital was gaming, meaning the oversight system validated the very behaviors that were causing patient harm",
+        "Board meeting minutes showed that directors focused primarily on financial performance and target compliance, with clinical quality discussed in only 3 of 27 board meetings reviewed by the inquiry"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "The hospital had 450 beds and served a catchment population of approximately 300,000 — capacity context",
+    "The Trust aimed to eliminate a projected deficit of 10 million pounds — a financial target"
+  ],
+  "source_notes": "Grounded in Francis (2013, 'Report of the Mid Staffordshire NHS Foundation Trust Public Inquiry', HC 947). Healthcare Commission investigation from Healthcare Commission (2009, 'Investigation into Mid Staffordshire NHS Foundation Trust'). Mortality statistics from Dr Foster Intelligence (2007-2008, 'Hospital Standardised Mortality Ratio Data'). Staffing cuts from Keogh (2013, 'Review into the Quality of Care and Treatment Provided by 14 Hospital Trusts in England')."
+}

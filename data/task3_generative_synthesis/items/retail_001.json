@@ -1,0 +1,59 @@
+{
+  "item_id": "retail_001_synth",
+  "problem_id": "retail_001",
+  "problem_statement": "**Problem Statement:**\n\nIn the retail logistics domain, the escalating costs of last-mile delivery in e-commerce pose a structural challenge. The average cost of last-mile delivery has increased by 22% in the United States, with Amazon's costs rising by 40% in 2020. This phenomenon is driven by a misalignment of incentives between e-commerce companies and their logistics providers, where cost-cutting measures compromise delivery quality. The lack of transparency in last-mile delivery costs and times creates information asymmetry, leading to poor customer experiences and loyalty. Furthermore, the increasing complexity of last-mile delivery networks, involving multiple stakeholders and routes, results in coordination failures, causing delayed or lost packages and increased costs. This problem can be abstracted as a \"Tragedy of the Commons\" scenario, where multiple stakeholders with conflicting interests (cost savings vs. delivery quality) interact within a complex system, leading to inefficient outcomes.",
+  "gold_mapping": {
+    "analogy_id": "retail_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology, the 'tragedy of the commons' occurs when individual organisms prioritize their own interests over the collective well-being of the ecosystem, leading to overexploitation and degradation of shared resources, similar to the last-mile delivery cost escalation in e-commerce.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "organisms",
+        "target_element": "e-commerce companies and logistics providers",
+        "relationship_type": "functional_role",
+        "explanation": "Both organisms and e-commerce companies/logistics providers are self-interested actors that interact within a shared system, influencing outcomes through their individual actions."
+      },
+      {
+        "source_element": "ecosystem services",
+        "target_element": "last-mile delivery capacity and quality",
+        "relationship_type": "causal_mechanism",
+        "explanation": "The degradation of ecosystem services (e.g., overfishing) leads to decreased ecosystem resilience, similar to how the degradation of last-mile delivery capacity and quality affects e-commerce outcomes."
+      },
+      {
+        "source_element": "evolutionary pressures",
+        "target_element": "market pressures and competition",
+        "relationship_type": "process_dynamic",
+        "explanation": "Evolutionary pressures drive organisms to adapt and respond to changing environmental conditions, similar to how market pressures and competition drive e-commerce companies and logistics providers to adapt and respond to changing customer demands and delivery challenges."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without providing any concrete connections or mappings.",
+      "score_3": "The solution identifies some structural mappings from the analogy, but they are not thoroughly explored or utilized in the proposed solution.",
+      "score_5": "The solution deeply leverages the structural mappings from the analogy, using them to inform a novel and effective approach to solving the problem."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution lacks concrete details and is too vague to be actionable.",
+      "score_3": "The solution provides some general ideas, but they are not well-defined or quantified, making it difficult to evaluate their feasibility.",
+      "score_5": "The solution is highly specific, providing detailed and quantifiable metrics, timelines, and resource allocations to support its implementation."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is overly familiar and does not bring any new insights or perspectives to the problem.",
+      "score_3": "The solution introduces some new ideas, but they are not significantly different from existing approaches or are not well-integrated with the analogy.",
+      "score_5": "The solution introduces a fundamentally new approach that is significantly different from existing solutions and is well-integrated with the analogy."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unlikely to be implemented due to significant technical, logistical, or financial barriers.",
+      "score_3": "The solution is moderately feasible, but it would require significant resources, effort, or changes to existing systems and processes.",
+      "score_5": "The solution is highly feasible, with a clear plan for implementation, minimal disruption to existing systems and processes, and a strong potential for success."
+    }
+  ]
+}

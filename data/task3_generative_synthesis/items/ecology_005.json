@@ -1,0 +1,59 @@
+{
+  "item_id": "ecology_005_synth",
+  "problem_id": "ecology_005",
+  "problem_statement": "The 2019-2020 East African desert locust outbreak affected 23 countries and threatened 42 million people's food security, driven by a self-reinforcing phase transition: above a density threshold, physical contact stimulates serotonin-mediated behavioral transformation from solitary to gregarious, and each transition increases contact rates triggering further transitions. Control via aerial spraying is only effective within a 20-30 day window against ground-based hopper bands before fledging. The outbreak originated in the Empty Quarter where cyclone-driven rainfall created ideal breeding conditions in a region with minimal monitoring infrastructure and geopolitical barriers to ground access, meaning swarms crossed the phase transition threshold before detection.",
+  "gold_mapping": {
+    "analogy_id": "ecology_005_a3",
+    "source_domain": "software_engineering_orgs",
+    "source_description": "Cascading failure in microservice architectures and the 2017 Amazon S3 outage. An accidental server removal triggered a self-reinforcing cascade: remaining servers absorbed load, slowed health checks, causing the orchestrator to mark healthy servers as failed and remove them, further concentrating load. Circuit breakers are effective before cascade reaches critical mass, but automatic retries amplify the cascade once the threshold is crossed. The S3 health dashboard depended on S3 itself, creating a monitoring blind spot during the outage.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Server removal above capacity threshold triggering cascading failure as the orchestrator marks slow servers as failed, removing more capacity in a self-reinforcing loop",
+        "target_element": "Locust density above gregarization threshold triggering cascading phase transition as serotonin response transforms more individuals, increasing contact rates in a self-reinforcing loop",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are positive feedback cascades where the system's response to stress amplifies the stress itself."
+      },
+      {
+        "source_element": "Circuit breakers effective before cascade reaches critical mass, but automatic retry mechanisms that normally improve reliability amplify the cascade once threshold is crossed",
+        "target_element": "Pesticide spraying effective before hopper bands fledge, but the density-dependent behavior that normally maintains solitary stability reverses into the swarming mechanism once threshold is crossed",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both demonstrate that stability mechanisms reverse their function above a critical threshold, and intervention must arrive before this reversal."
+      },
+      {
+        "source_element": "S3 health dashboard depending on S3 itself, creating a monitoring blind spot during the outage when monitoring was most needed",
+        "target_element": "Locust monitoring absent from the Empty Quarter where the outbreak originated, creating a surveillance blind spot during the breeding phase when detection was most needed",
+        "relationship_type": "structural_position",
+        "explanation": "Both demonstrate monitoring infrastructure failing at exactly the moment and location where detection would enable the narrow intervention window."
+      }
+    ],
+    "documented_source": "Amazon Web Services (2017, S3 Service Disruption Summary). Gunawi et al. (2016, ACM). Nygard (2007, Pragmatic Bookshelf). Dean (2009, Google LADIS Keynote).",
+    "explanatory_power": "Reframes the locust outbreak as a distributed systems cascading failure: both cross a threshold that converts stability mechanisms into amplification pathways, and monitoring blind spots ensure the transition is invisible during the narrow intervention window."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions distributed systems or cascading failures in passing but proposes generic locust control measures (more surveillance stations, larger pesticide stockpiles, early warning satellites) without deriving the solution from cascading failure engineering — specifically the circuit breaker pattern, the retry-amplification problem, and the recursive monitoring dependency.",
+      "score_3": "The response uses the cascading failure analogy to argue that the phase transition must be prevented before it becomes self-reinforcing, and that the monitoring blind spot is the critical vulnerability, but does not design specific mechanisms exploiting the model — such as 'circuit breaker' interventions that automatically trigger when locust density approaches the threshold, or monitoring architectures with explicit dependency-independence from the system being monitored.",
+      "score_5": "The response designs a locust early warning system derived from distributed systems resilience engineering: it includes 'circuit breaker' thresholds (locust density monitoring triggers at graduated levels that automatically activate control responses before the gregarization threshold is reached, analogous to circuit breakers that trip before cascading failure), monitoring infrastructure explicitly independent of the monitored system (satellite-based remote sensing with soil moisture analysis for the Empty Quarter that does not depend on ground access, analogous to health dashboards on independent infrastructure), and addresses the retry-amplification problem by designing control responses that reduce rather than concentrate locust populations (dispersal interventions rather than barrier treatments that concentrate fleeing hoppers). The system could not have been generated without the cascading failure framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'improve monitoring' or 'respond faster' without specifying what monitoring technologies, what density thresholds trigger what responses, what geographic coverage, or what institutional coordination would implement the cascading-failure-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., satellite remote sensing specifications, specific density thresholds, graduated response protocols) but leaves key implementation details unaddressed — such as how satellite-based monitoring would achieve the spatial resolution needed to detect pre-gregarization density increases, how to coordinate rapid response across Empty Quarter nations including conflict-affected Yemen, or what the specific density threshold per hectare is for triggering interventions.",
+      "score_5": "The response provides a detailed early warning design including: specific remote sensing specifications (soil moisture anomaly detection from MODIS or Sentinel data at 250m resolution as a breeding condition proxy, vegetation index changes as a hopper presence indicator), graduated response thresholds (soil moisture above X mm in known breeding areas triggers ground survey deployment, locust density above Y per hectare triggers aerial treatment), coordination mechanisms for Empty Quarter monitoring across Saudi, Omani, Yemeni, and UAE jurisdictions (specific roles for FAO Desert Locust Information Service), and cost estimates for the monitoring network relative to the $200 million reactive response cost. A FAO locust control officer could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known locust management interventions (more ground survey teams, larger pesticide reserves, improved communication networks) without the cascading failure framework adding any principle beyond 'detect and respond earlier.'",
+      "score_3": "The response uses the cascading failure framework to propose at least one locust management feature that goes beyond standard approaches — for example, monitoring architecture that is explicitly independent of ground access in breeding areas (satellite-based soil moisture and vegetation monitoring that does not require the ground surveys that are impossible in the Empty Quarter, analogous to health dashboards hosted on independent infrastructure).",
+      "score_5": "The response proposes a genuinely novel locust management principle derived from cascading failure engineering that an entomologist would recognize as non-obvious. For example: a 'graceful degradation' strategy where, instead of trying to prevent the phase transition entirely (which requires ground access that doesn't exist in the Empty Quarter), the system is designed to contain the cascade at the earliest detectable stage by deploying 'blast radius containment' interventions (sterile-male releases, pheromone disruption, targeted biopesticides at swarm front edges) that limit the spatial extent of gregarization even after the initial threshold has been crossed — applying the distributed systems principle that cascading failures should be contained rather than prevented when prevention depends on unreliable monitoring."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (Empty Quarter inaccessibility, Yemen civil war preventing ground operations, limited national pest control budgets in East African countries, FAO Desert Locust Information Service's dependence on voluntary national contributions, satellite imagery resolution limitations for locust density estimation).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (Empty Quarter access, geopolitical barriers, budget limitations, satellite resolution) but may require optimistic assumptions about remote sensing capability for locust density estimation or about international coordination across conflict-affected regions.",
+      "score_5": "The proposal works within realistic constraints: uses existing satellite remote sensing platforms (MODIS, Sentinel-2) at their current resolution for breeding condition proxies rather than requiring direct locust density measurement, builds on existing FAO eLocust3 mobile reporting system for ground-accessible areas, addresses Empty Quarter monitoring through partnerships with Saudi and Omani meteorological services that already operate weather stations in the region, and phases implementation through existing multilateral funding mechanisms (FAO Special Fund for Emergency Activities). A FAO Desert Locust Information Service coordinator could realistically consider piloting components."
+    }
+  ]
+}

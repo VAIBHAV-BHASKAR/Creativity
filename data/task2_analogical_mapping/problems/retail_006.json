@@ -1,0 +1,104 @@
+{
+  "problem_id": "retail_006",
+  "domain": "retail_logistics",
+  "problem_statement": "**Problem Statement:**\n\nDuring seasonal spikes, retailers face a structural challenge in accurately forecasting demand, leading to stockouts and overstocking. This challenge arises from a combination of factors, including the prioritization of short-term sales over long-term inventory management, the lack of real-time sales data and inventory levels, and insufficient communication and collaboration between supply chain partners. This creates a situation where retailers are unable to accurately predict demand, resulting in costly errors. This problem can be abstracted as a classic example of a \"commons dilemma\" where individual retailers prioritize their own short-term gains over the collective need for accurate demand forecasting, leading to a breakdown in supply chain coordination and inefficient allocation of resources.",
+  "context": "This problem exemplifies incentive_misalignment dynamics. The scenario is grounded in: Facts are grounded in real-world sources including reports from the National Retail Federation, McKinsey, the International Council of Shopping Centers, and the Food Marketing Institute....",
+  "gold_analogies": [
+    {
+      "analogy_id": "retail_006_a1",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "During peak seasons, supply chain managers face challenges in accurately forecasting demand, leading to stockouts and overstocking. This challenge arises from a combination of factors, including the prioritization of short-term shipments over long-term inventory management, the lack of real-time shipment data and inventory levels, and insufficient communication and collaboration between logistics partners.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "peak seasons",
+          "target_element": "seasonal spikes",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both peak seasons and seasonal spikes refer to periods of increased demand, triggering a cascade of events that affect supply chain management."
+        },
+        {
+          "source_element": "short-term shipments",
+          "target_element": "short-term sales",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, short-term priorities can lead to inefficiencies in long-term planning, resulting in stockouts and overstocking."
+        },
+        {
+          "source_element": "logistics partners",
+          "target_element": "supply chain partners",
+          "relationship_type": "structural_position",
+          "explanation": "Both logistics partners and supply chain partners occupy a critical position in facilitating the flow of goods and information, and their coordination is essential for efficient supply chain management."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from supply_chain_logistics to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_006_a2",
+      "source_domain": "healthcare_operations",
+      "source_description": "During pandemics, hospitals face challenges in accurately forecasting patient demand, leading to shortages of medical supplies and overutilization of resources. This challenge arises from a combination of factors, including the prioritization of emergency care over long-term resource planning, the lack of real-time patient data and resource levels, and insufficient communication and collaboration between healthcare providers.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "pandemics",
+          "target_element": "seasonal spikes",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both pandemics and seasonal spikes refer to periods of increased demand for resources, triggering a cascade of events that affect healthcare operations."
+        },
+        {
+          "source_element": "emergency care",
+          "target_element": "short-term sales",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, emergency priorities can lead to inefficiencies in long-term planning, resulting in shortages and overutilization of resources."
+        },
+        {
+          "source_element": "healthcare providers",
+          "target_element": "supply chain partners",
+          "relationship_type": "structural_position",
+          "explanation": "Both healthcare providers and supply chain partners occupy a critical position in facilitating the flow of resources and information, and their coordination is essential for efficient operations."
+        },
+        {
+          "source_element": "resource levels",
+          "target_element": "inventory levels",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, accurate forecasting of resource levels is critical for efficient operations, and a lack of real-time data can lead to shortages and overutilization."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to retail_logistics."
+    },
+    {
+      "analogy_id": "retail_006_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "During periods of rapid environmental change, ecosystems face challenges in adapting to new conditions, leading to population crashes and extinctions. This challenge arises from a combination of factors, including the prioritization of short-term survival over long-term adaptation, the lack of real-time data on environmental conditions and population dynamics, and insufficient communication and collaboration between species.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "rapid environmental change",
+          "target_element": "seasonal spikes",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both rapid environmental change and seasonal spikes refer to periods of increased stress on systems, triggering a cascade of events that affect adaptation and survival."
+        },
+        {
+          "source_element": "short-term survival",
+          "target_element": "short-term sales",
+          "relationship_type": "functional_role",
+          "explanation": "In both domains, short-term priorities can lead to inefficiencies in long-term planning, resulting in population crashes and extinctions."
+        },
+        {
+          "source_element": "species",
+          "target_element": "supply chain partners",
+          "relationship_type": "structural_position",
+          "explanation": "Both species and supply chain partners occupy a critical position in facilitating the flow of resources and information, and their coordination is essential for efficient adaptation and survival."
+        },
+        {
+          "source_element": "population dynamics",
+          "target_element": "inventory levels",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, accurate forecasting of population dynamics and inventory levels is critical for efficient adaptation and survival, and a lack of real-time data can lead to population crashes and extinctions."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to retail_logistics."
+    }
+  ]
+}

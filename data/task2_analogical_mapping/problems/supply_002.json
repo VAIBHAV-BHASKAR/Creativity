@@ -1,0 +1,92 @@
+{
+  "problem_id": "supply_002",
+  "domain": "supply_chain_logistics",
+  "problem_statement": "A complex system with high concentration of critical infrastructure and asymmetric market power is vulnerable to cascading disruptions due to a mismatch between supply and demand. The system exhibits a feedback loop pattern, where a shortage triggers investment in new capacity, but the long lead time to bring this capacity online creates a cycle of overcapacity and underinvestment, driven by volatile demand and margin-driven prioritization. This structural pattern is exacerbated by the presence of a single-point-of-failure risk, where a disruption to a key supplier can have far-reaching consequences, and a power imbalance between customers and suppliers, where low-margin customers lack leverage to secure supply in times of scarcity.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Grounded in AlixPartners automotive semiconductor impact analysis, Boston Consulting Group foundry capacity report, Semiconductor Industry Association market data, and US Commerce Department CHIPS Act...",
+  "gold_analogies": [
+    {
+      "analogy_id": "supply_002_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "A retail logistics system with high concentration of critical infrastructure and asymmetric market power is vulnerable to cascading disruptions due to a mismatch between supply and demand. The system exhibits a feedback loop pattern, where a shortage triggers investment in new capacity, but the long lead time to bring this capacity online creates a cycle of overcapacity and underinvestment, driven by volatile demand and margin-driven prioritization.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "warehouses",
+          "target_element": "infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both warehouses and infrastructure provide critical capacity for the system to operate, and their availability affects the overall supply chain performance."
+        },
+        {
+          "source_element": "transportation networks",
+          "target_element": "infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both transportation networks and infrastructure provide critical connectivity for the system to operate, and their availability affects the overall supply chain performance."
+        },
+        {
+          "source_element": "retailers with high market power",
+          "target_element": "customers with asymmetric market power",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both retailers with high market power and customers with asymmetric market power can exert significant influence over the supply chain, leading to disruptions and imbalances."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_002_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "An energy grid management system with high concentration of critical infrastructure and asymmetric market power is vulnerable to cascading disruptions due to a mismatch between supply and demand. The system exhibits a feedback loop pattern, where a shortage triggers investment in new capacity, but the long lead time to bring this capacity online creates a cycle of overcapacity and underinvestment, driven by volatile demand and margin-driven prioritization.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "power plants",
+          "target_element": "infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both power plants and infrastructure provide critical capacity for the system to operate, and their availability affects the overall supply chain performance."
+        },
+        {
+          "source_element": "transmission lines",
+          "target_element": "infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both transmission lines and infrastructure provide critical connectivity for the system to operate, and their availability affects the overall supply chain performance."
+        },
+        {
+          "source_element": "regulatory frameworks",
+          "target_element": "power imbalance between customers and suppliers",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both regulatory frameworks and power imbalance between customers and suppliers can affect the overall supply chain performance, leading to disruptions and imbalances."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from energy_grid_management to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "An ecosystem with high concentration of critical species and asymmetric ecological power is vulnerable to cascading disruptions due to a mismatch between resource availability and species demand. The system exhibits a feedback loop pattern, where a shortage triggers investment in new species, but the long lead time to adapt creates a cycle of overabundance and underadaptation, driven by volatile environmental conditions and resource-driven prioritization.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "habitat fragmentation",
+          "target_element": "infrastructure",
+          "relationship_type": "functional_role",
+          "explanation": "Both habitat fragmentation and infrastructure provide critical connectivity for the system to operate, and their availability affects the overall ecosystem performance."
+        },
+        {
+          "source_element": "predator-prey dynamics",
+          "target_element": "power imbalance between customers and suppliers",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both predator-prey dynamics and power imbalance between customers and suppliers can affect the overall ecosystem performance, leading to disruptions and imbalances."
+        },
+        {
+          "source_element": "evolutionary adaptation",
+          "target_element": "investment in new capacity",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both evolutionary adaptation and investment in new capacity can affect the overall ecosystem performance, leading to changes in the system's structure and function."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "item_id": "finance_001_synth",
+  "problem_id": "finance_001",
+  "problem_statement": "A complex system, comprising interconnected agents with automated decision-making, exhibits a fragile stability that can rapidly unravel due to a self-reinforcing feedback loop. This loop is triggered when a significant agent's actions, intended to manage risk, instead catalyze a cascade of similar actions among other agents, leading to a sudden and drastic depletion of a critical shared resource. The system's structure, characterized by a fragmentation of rules and jurisdictions, prevents the effective activation of stabilizing mechanisms, allowing the cascade to propagate unchecked across the system. This creates an illusion of resilience that masks the potential for abrupt and extreme destabilization, as the very mechanisms that normally provide stability can, under stress, rapidly become vectors of instability.",
+  "gold_mapping": {
+    "analogy_id": "finance_001_a3",
+    "source_domain": "healthcare_operations",
+    "source_description": "Sepsis cascade in critical care medicine. Sepsis begins with a localized infection, but when the immune system overreacts, it triggers systemic inflammatory response syndrome (SIRS) — a whole-body inflammatory cascade where the body's defense mechanisms attack its own organs. The initial infection may be minor, but the immune overreaction produces organ failure far exceeding the original threat. Treatment requires not just fighting the infection but actively suppressing the immune overreaction (immunomodulation), because the defense system itself has become the primary threat. Multi-organ failure occurs when each failing organ's dysfunction stresses others, creating a positive feedback loop of cascading organ damage.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Localized infection (minor, containable initial threat)",
+        "target_element": "Single large sell order ($4.1B futures sale — large but normally absorbable)",
+        "relationship_type": "structural_position",
+        "explanation": "Both are initial triggers that are within the system's normal handling capacity but catalyze a disproportionate systemic response. The infection is routinely contained by a healthy immune system, just as a $4.1 billion trade is routinely absorbed by liquid markets."
+      },
+      {
+        "source_element": "Immune overreaction (SIRS) where the body's defense mechanisms attack its own organs, causing more damage than the original infection",
+        "target_element": "Market overreaction where protective algorithms (selling to limit losses, withdrawing to avoid adverse selection) cause more damage than the original sell order",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are cases where the defense response is more destructive than the threat. The immune system's inflammatory cascade and the market's algorithmic cascade share the same paradox: mechanisms evolved to protect the system become the primary source of damage when they activate disproportionately."
+      },
+      {
+        "source_element": "Multi-organ failure cascade where each failing organ stresses others (liver failure leads to kidney stress leads to cardiac stress leads to respiratory failure)",
+        "target_element": "Multi-venue price cascade where each venue's circuit breaker failure pushes selling to others (NYSE halt pushes selling to NASDAQ, NASDAQ stress pushes selling to dark pools)",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both are cascading failures where protective isolation of one component redirects stress to others. Shutting down one organ's function or one venue's trading does not eliminate the underlying pressure — it merely displaces it to connected components that must now bear additional load."
+      },
+      {
+        "source_element": "Immunomodulation (actively suppressing the immune overreaction rather than just fighting the infection)",
+        "target_element": "Market-wide coordinated circuit breakers (suppressing the cascade mechanism rather than just halting individual venues)",
+        "relationship_type": "functional_role",
+        "explanation": "Both require intervening against the defense system itself, which is counterintuitive because it means restricting the very mechanisms designed to protect the system. Effective treatment targets the overreaction, not the initial trigger, a principle that applies equally to sepsis management and market crash intervention."
+      }
+    ],
+    "documented_source": "Sepsis cascade and systemic inflammatory response from Bone et al. (1992, 'Definitions for Sepsis and Organ Failure', Chest). Multi-organ failure cascade dynamics from Vincent et al. (1996, 'The SOFA Score to Describe Organ Dysfunction/Failure', Intensive Care Medicine). Immunomodulation as treatment for immune overreaction from Hotchkiss & Karl (2003, 'The Pathophysiology and Treatment of Sepsis', New England Journal of Medicine).",
+    "explanatory_power": "Reframes the Flash Crash as a financial sepsis event — a minor initial trigger that catalyzed a systemic overreaction more destructive than the trigger itself. The key insight is that effective intervention must suppress the overreaction mechanism (immunomodulation / coordinated halts) rather than address the initial trigger, and that isolating individual components (organs / venues) redirects rather than resolves systemic stress."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions sepsis or immune overreaction in passing but does not use any specific medical principle to derive the solution. The solution could have been generated without the analogy — it is a generic market stability suggestion (e.g., 'improve circuit breakers' or 'regulate HFT').",
+      "score_3": "The response uses the immunomodulation concept to motivate suppressing the market's overreaction mechanism, but the mapping is loose — the response does not exploit specific structural features like the multi-organ failure cascade (stress displacement across venues), the defense-system-as-threat paradox (protective algorithms becoming destructive), or the distinction between treating the trigger versus treating the overreaction.",
+      "score_5": "The response explicitly leverages multiple elements of the sepsis mapping: it designs interventions that target the algorithmic overreaction mechanism rather than the initial sell order (immunomodulation principle), addresses cross-venue stress displacement by proposing coordinated rather than venue-specific halts (multi-organ failure parallel), and distinguishes between the containable initial trigger and the disproportionate systemic response. The solution could not have been generated without the structural insight from critical care medicine."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers vague suggestions like 'coordinate circuit breakers across venues' or 'suppress algorithmic cascades' without specifying trigger thresholds, coordination protocols, which algorithmic behaviors to suppress, or how to distinguish protective from destructive algorithm activity.",
+      "score_3": "The response specifies some concrete elements (e.g., names specific circuit breaker threshold levels, proposes criteria for identifying defensive versus destabilizing algorithm behavior) but leaves important operational details unaddressed (cross-venue communication latency, HFT firm compliance mechanisms, graduated intervention stages).",
+      "score_5": "The response provides a detailed, implementable proposal including: specific threshold criteria for identifying when protective algorithmic behavior has become systemically destructive (analogous to SIRS diagnostic criteria), a cross-venue coordination protocol with latency requirements, graduated intervention stages analogous to sepsis treatment escalation (monitoring → partial suppression → full immunomodulation), and mechanisms to preserve beneficial algorithmic activity while suppressing cascading withdrawal. A market regulator could evaluate feasibility from the description."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard, well-known market stability interventions (Limit Up-Limit Down bands, trading halts, position limits) without the sepsis framing adding any new insight or design principle beyond what regulators already implemented post-2010.",
+      "score_3": "The response uses the sepsis framing to propose an intervention structure that goes beyond standard practice in at least one dimension — for example, designing diagnostic criteria for 'market SIRS' that distinguish a normal correction from a cascade overreaction, or proposing graduated suppression of algorithmic activity modeled on immunomodulation protocols.",
+      "score_5": "The response proposes a genuinely novel intervention design that a market regulator would recognize as non-obvious. For example: a real-time 'inflammatory marker' monitoring system that detects when HFT withdrawal has crossed from normal risk management into systemic cascade (analogous to cytokine level monitoring in sepsis), with automatic immunomodulatory responses that selectively suppress cascade-amplifying behaviors while preserving beneficial liquidity provision — a market equivalent of targeted immunotherapy rather than broad-spectrum intervention."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal requires unrealistic changes (e.g., unified global exchange, real-time monitoring of all algorithmic strategies, abolishing HFT) or ignores critical constraints (Regulation NMS fragmentation, microsecond trading speeds, cross-venue coordination latency, competitive interests of exchanges).",
+      "score_3": "The proposal is conceptually feasible but would require significant regulatory or infrastructure change. It acknowledges some constraints (e.g., cross-venue coordination challenges, SEC/CFTC jurisdictional issues) but may not fully address implementation challenges.",
+      "score_5": "The proposal is realistic and could be piloted within existing US equity market infrastructure. It accounts for practical constraints (Regulation NMS cross-venue routing, SEC/CFTC jurisdiction, exchange competitive dynamics, HFT firm incentives) and suggests a phased implementation approach. A market structure regulator would consider it a plausible pilot project."
+    }
+  ]
+}

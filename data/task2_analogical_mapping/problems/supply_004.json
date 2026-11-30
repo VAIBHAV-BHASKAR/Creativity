@@ -1,0 +1,92 @@
+{
+  "problem_id": "supply_004",
+  "domain": "supply_chain_logistics",
+  "problem_statement": "**Problem Statement:**\n\nA mismatch between available container shipping capacity and increasing demand has led to a structural congestion problem in global trade, characterized by a self-reinforcing feedback loop between overloading, inefficiency, and information asymmetry. As demand for container shipping services surges, container shipping companies prioritize speed over efficiency, leading to a culture of overloading and congestion at major ports. This, in turn, exacerbates information asymmetry among container shipping companies, ports, and customs agencies, hindering the ability to optimize container shipping routes and reduce congestion. The resulting congestion causes significant delays and costs, with 75% of global trade delays attributed to container shipping congestion and an estimated $1.8 billion per day in economic losses.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world sources, including industry reports, academic studies, and official data from container shipping companies and ports....",
+  "gold_analogies": [
+    {
+      "analogy_id": "supply_004_a1",
+      "source_domain": "retail_logistics",
+      "source_description": "Similar to container shipping port congestion, retail logistics face challenges with overstocking and inefficient inventory management, leading to congestion and delays in the supply chain.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "warehouses",
+          "target_element": "container shipping ports",
+          "relationship_type": "structural_position",
+          "explanation": "Both warehouses and container shipping ports serve as critical nodes in the supply chain, where goods are stored and processed before being shipped to their final destinations."
+        },
+        {
+          "source_element": "overstocking",
+          "target_element": "overloading",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, overstocking or overloading leads to inefficiencies and congestion, as it puts pressure on the system to handle excess capacity."
+        },
+        {
+          "source_element": "inventory management",
+          "target_element": "container shipping route optimization",
+          "relationship_type": "functional_role",
+          "explanation": "Effective inventory management in retail logistics is analogous to optimizing container shipping routes, as both involve making informed decisions about how to allocate resources to minimize delays and costs."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from retail_logistics to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_004_a2",
+      "source_domain": "energy_grid_management",
+      "source_description": "Similar to container shipping port congestion, energy grid management faces challenges with overloading and inefficiency, leading to power outages and disruptions in energy supply.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "power plants",
+          "target_element": "container shipping terminals",
+          "relationship_type": "structural_position",
+          "explanation": "Both power plants and container shipping terminals serve as critical nodes in their respective systems, where energy or goods are generated and processed before being distributed to their final destinations."
+        },
+        {
+          "source_element": "overloading",
+          "target_element": "information asymmetry",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, overloading or information asymmetry can lead to inefficiencies and congestion, as it puts pressure on the system to handle excess capacity or make decisions without complete information."
+        },
+        {
+          "source_element": "load balancing",
+          "target_element": "container shipping route diversification",
+          "relationship_type": "functional_role",
+          "explanation": "Effective load balancing in energy grid management is analogous to diversifying container shipping routes, as both involve making informed decisions about how to allocate resources to minimize disruptions and delays."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from energy_grid_management to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Similar to container shipping port congestion, the spread of invasive species in ecosystems can be seen as a form of 'biological congestion', where the introduction of non-native species leads to competition for resources and disruption of native ecosystems.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "invasive species",
+          "target_element": "overloading",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, the introduction of a new element (invasive species or overloading) can lead to disruption and competition for resources, resulting in inefficiencies and congestion."
+        },
+        {
+          "source_element": "ecosystem resilience",
+          "target_element": "container shipping system robustness",
+          "relationship_type": "functional_role",
+          "explanation": "Effective ecosystem resilience in ecology is analogous to the robustness of container shipping systems, as both involve the ability to adapt and respond to changes and disruptions in the system."
+        },
+        {
+          "source_element": "habitat fragmentation",
+          "target_element": "information asymmetry",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both cases, fragmentation or information asymmetry can lead to inefficiencies and congestion, as it puts pressure on the system to handle excess capacity or make decisions without complete information."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+    }
+  ]
+}

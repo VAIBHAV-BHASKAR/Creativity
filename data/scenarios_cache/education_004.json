@@ -1,0 +1,46 @@
+{
+  "item_id": "education_004",
+  "title": "Digital Divide in Remote Learning Adoption",
+  "source_facts": [
+    "By 2020, 71% of U.S. households had a computer, but only 59% of households with incomes below $25,000 had access to a computer (Pew Research Center, 2020).",
+    "In 2019, 95% of teachers in the United States reported using digital tools in their classrooms, but 25% of students from low-income families lacked access to a reliable internet connection (National Center for Education Statistics, 2020).",
+    "A 2020 survey found that 63% of students in the United States reported using a laptop or tablet for schoolwork, but 21% of students from low-income families did not have access to a device (Common Sense Media, 2020).",
+    "By 2018, 75% of schools in the United States had a 1:1 laptop program, but 35% of schools serving low-income students did not have access to devices for all students (Education Week, 2019).",
+    "In 2019, the U.S. Department of Education reported that 12% of schools in the United States lacked a reliable internet connection, disproportionately affecting schools serving low-income students (U.S. Department of Education, 2020)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "There is a mismatch between the availability of digital tools and devices in schools and the access to these resources for students from low-income families.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The incentives for schools to adopt digital learning tools may not align with the needs of students from low-income families, leading to unequal access to resources.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "There may be a lack of information about the digital divide in remote learning adoption, making it difficult for policymakers and educators to develop effective solutions to address the issue.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The U.S. Department of Education has implemented various programs to address the digital divide in education, including the E-Rate program.",
+    "The National Telecommunications and Information Administration has also launched initiatives to increase access to broadband internet in underserved communities."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world data and reports from organizations such as the Pew Research Center, National Center for Education Statistics, Common Sense Media, and the U.S. Department of Education."
+}

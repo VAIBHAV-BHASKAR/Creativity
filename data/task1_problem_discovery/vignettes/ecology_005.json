@@ -1,0 +1,45 @@
+{
+  "vignette_id": "ecology_005",
+  "domain": "ecology_evolutionary_biology",
+  "title": "2019-2020 East African Desert Locust Outbreak and Phase Transition Dynamics",
+  "scenario_text": "Beginning in late 2019, East Africa experienced the worst desert locust (Schistocerca gregaria) outbreak in 25 years for Ethiopia and Somalia, and the worst in 70 years for Kenya. By mid-2020, swarms covered an estimated 23 countries across East Africa, the Arabian Peninsula, and South Asia. A single swarm can contain up to 80 million locusts per square kilometer and travel up to 150 kilometers per day, consuming its own body weight in vegetation daily. The FAO estimated that the outbreak threatened the food security of approximately 42 million people across the affected region.\n\nDesert locusts exhibit a remarkable phase transition: under low-density conditions, they exist as solitary green individuals that actively avoid each other. When population density increases above a critical threshold, triggered by favorable breeding conditions such as the unusual cyclone-driven rainfall that preceded this outbreak, physical contact between individuals stimulates serotonin production that initiates a behavioral and morphological transformation. Within hours, solitary locusts become gregarious, changing color to yellow-brown, developing longer wings, and forming coordinated swarms. This phase transition is self-reinforcing: the more individuals that become gregarious, the more physical contact occurs, triggering further transitions.\n\nControl operations relied primarily on aerial spraying of organophosphate pesticides, covering approximately 1.3 million hectares by mid-2020 at a cost exceeding $200 million. However, spraying is only effective against ground-based hopper bands before they become airborne swarms, creating a narrow intervention window of approximately 20-30 days between hatching and fledging. The outbreak was amplified by the convergence of two consecutive cyclone seasons that produced unprecedented rainfall in the Arabian Peninsula's Empty Quarter, creating ideal breeding conditions in a region where monitoring and control infrastructure is minimal.",
+  "word_count": 272,
+  "latent_problems": [
+    {
+      "problem_id": "ecology_005_p1",
+      "description": "The desert locust phase transition creates a nonlinear threshold dynamic: below the density threshold, locusts are solitary and manageable; above it, the serotonin-mediated transition to gregarious behavior is self-reinforcing and produces swarms of 80 million individuals per square kilometer that overwhelm any control capacity. The system transitions abruptly from stable to catastrophic with no intermediate manageable state.",
+      "evidence": [
+        "When population density increases above a critical threshold, triggered by favorable breeding conditions such as the unusual cyclone-driven rainfall that preceded this outbreak, physical contact between individuals stimulates serotonin production that initiates a behavioral and morphological transformation",
+        "This phase transition is self-reinforcing: the more individuals that become gregarious, the more physical contact occurs, triggering further transitions"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_005_p2",
+      "description": "The narrow intervention window of 20-30 days between hatching and fledging creates a temporal mismatch with detection and response capabilities: spraying is only effective against ground-based hopper bands, but the breeding occurred in the Empty Quarter where monitoring infrastructure is minimal, meaning by the time swarms were detected they had already crossed the phase transition threshold and become airborne — too late for effective ground-based control.",
+      "evidence": [
+        "spraying is only effective against ground-based hopper bands before they become airborne swarms, creating a narrow intervention window of approximately 20-30 days between hatching and fledging",
+        "The outbreak was amplified by the convergence of two consecutive cyclone seasons that produced unprecedented rainfall in the Arabian Peninsula's Empty Quarter, creating ideal breeding conditions in a region where monitoring and control infrastructure is minimal"
+      ],
+      "difficulty": "moderate",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "ecology_005_p3",
+      "description": "The outbreak's origin in the Empty Quarter — a region spanning Saudi Arabia, Oman, Yemen, and UAE where monitoring infrastructure is minimal and geopolitical conflicts (Yemen civil war) prevent ground access — reveals a coordination failure where the most critical intervention point (preventing initial phase transition in the breeding area) is located in a jurisdiction where no single nation has both the capacity and incentive to maintain early warning systems, while the consequences (42 million people at food security risk) are borne by distant downstream nations.",
+      "evidence": [
+        "creating ideal breeding conditions in a region where monitoring and control infrastructure is minimal",
+        "the outbreak threatened the food security of approximately 42 million people across the affected region",
+        "swarms covered an estimated 23 countries across East Africa, the Arabian Peninsula, and South Asia"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "A single swarm can contain up to 80 million locusts per square kilometer and travel up to 150 kilometers per day - a scale metric",
+    "covering approximately 1.3 million hectares by mid-2020 at a cost exceeding $200 million - a control operations statistic"
+  ],
+  "source_notes": "Grounded in FAO Desert Locust Situation Updates (2019-2020). Phase transition biology from Simpson et al. (2001, 'Gregarious Behavior in Desert Locusts Is Evoked by Touching Their Back Legs', Proceedings of the National Academy of Sciences). Serotonin mechanism from Anstey et al. (2009, 'Serotonin Mediates Behavioral Gregarization Underlying Swarm Formation in Desert Locusts', Science). Outbreak analysis from Meynard et al. (2020, 'On the Relative Role of Climate Change and Management in the Current Desert Locust Outbreak in East Africa', Global Change Biology). Economic impact from World Bank (2020, 'East Africa Desert Locust Crisis: Impact and Response')."
+}

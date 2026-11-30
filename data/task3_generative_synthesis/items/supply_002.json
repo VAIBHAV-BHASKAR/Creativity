@@ -1,0 +1,59 @@
+{
+  "item_id": "supply_002_synth",
+  "problem_id": "supply_002",
+  "problem_statement": "A complex system with high concentration of critical infrastructure and asymmetric market power is vulnerable to cascading disruptions due to a mismatch between supply and demand. The system exhibits a feedback loop pattern, where a shortage triggers investment in new capacity, but the long lead time to bring this capacity online creates a cycle of overcapacity and underinvestment, driven by volatile demand and margin-driven prioritization. This structural pattern is exacerbated by the presence of a single-point-of-failure risk, where a disruption to a key supplier can have far-reaching consequences, and a power imbalance between customers and suppliers, where low-margin customers lack leverage to secure supply in times of scarcity.",
+  "gold_mapping": {
+    "analogy_id": "supply_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "An ecosystem with high concentration of critical species and asymmetric ecological power is vulnerable to cascading disruptions due to a mismatch between resource availability and species demand. The system exhibits a feedback loop pattern, where a shortage triggers investment in new species, but the long lead time to adapt creates a cycle of overabundance and underadaptation, driven by volatile environmental conditions and resource-driven prioritization.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "habitat fragmentation",
+        "target_element": "infrastructure",
+        "relationship_type": "functional_role",
+        "explanation": "Both habitat fragmentation and infrastructure provide critical connectivity for the system to operate, and their availability affects the overall ecosystem performance."
+      },
+      {
+        "source_element": "predator-prey dynamics",
+        "target_element": "power imbalance between customers and suppliers",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both predator-prey dynamics and power imbalance between customers and suppliers can affect the overall ecosystem performance, leading to disruptions and imbalances."
+      },
+      {
+        "source_element": "evolutionary adaptation",
+        "target_element": "investment in new capacity",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both evolutionary adaptation and investment in new capacity can affect the overall ecosystem performance, leading to changes in the system's structure and function."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without applying it to the problem.",
+      "score_3": "The solution uses the analogy to identify key structural patterns (e.g. feedback loops, power imbalance) but does not leverage them to inform the solution.",
+      "score_5": "The solution deeply integrates the analogy to identify and address the structural patterns, using them to inform a novel and effective solution."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and lacks concrete details, making it difficult to understand or evaluate.",
+      "score_3": "The solution provides some concrete details, but they are limited and do not fully address the problem.",
+      "score_5": "The solution provides a comprehensive and detailed plan, including specific metrics, timelines, and resource allocation."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is identical to standard approaches and does not offer any new insights.",
+      "score_3": "The solution introduces some new ideas, but they are not significantly different from existing approaches.",
+      "score_5": "The solution offers a truly innovative and non-obvious solution that challenges existing assumptions and approaches."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unlikely to be implemented due to significant technical, financial, or logistical barriers.",
+      "score_3": "The solution is plausible but may require significant resources or compromise on key goals.",
+      "score_5": "The solution is highly feasible and can be implemented with existing resources and capabilities, with minimal trade-offs."
+    }
+  ]
+}

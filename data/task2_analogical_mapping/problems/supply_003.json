@@ -1,0 +1,92 @@
+{
+  "problem_id": "supply_003",
+  "domain": "supply_chain_logistics",
+  "problem_statement": "The core structural challenge in vaccine distribution is the fragility of the cold chain, where ultra-low temperature requirements and invisible degradation of mRNA vaccines create an information asymmetry, making it difficult to detect temperature excursions and ensure vaccine efficacy. This problem exhibits a \"weakest link\" pattern, where the end-to-end system's overall effectiveness is determined by the most vulnerable segment, often the last-mile delivery. The abstract structural pattern at play is a \"common-pool resource\" dilemma, where the cold chain's integrity is a shared resource that requires collective investment and maintenance, but individual actors may not have the incentive or capacity to prioritize its preservation, leading to a tragedy of the commons. This challenge is further complicated by the mismatch between the technology demands of ultra-cold chain logistics and the existing infrastructure in developing regions, creating a capacity-exceeding problem that requires innovative solutions to ensure equitable access to effective vaccines.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: Grounded in WHO Global Vaccine Action Plan data, Gavi cold chain equipment inventory, Crommelin et al. 'Addressing the Cold Reality of mRNA Vaccine Stability', Journal of Pharmaceutical Sciences, 110(...",
+  "gold_analogies": [
+    {
+      "analogy_id": "supply_003_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, the cold chain is analogous to the blood bank, where the integrity of the blood supply is a shared resource that requires collective investment and maintenance. Individual actors may not have the incentive or capacity to prioritize its preservation, leading to a tragedy of the commons.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "blood bank",
+          "target_element": "cold chain",
+          "relationship_type": "common-pool resource",
+          "explanation": "Both the blood bank and the cold chain are shared resources that require collective investment and maintenance to ensure their integrity."
+        },
+        {
+          "source_element": "individual actors",
+          "target_element": "individual actors",
+          "relationship_type": "tragedy of the commons",
+          "explanation": "In both cases, individual actors may not have the incentive or capacity to prioritize the preservation of the shared resource."
+        },
+        {
+          "source_element": "blood supply",
+          "target_element": "vaccine efficacy",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The integrity of the blood supply is crucial for patient safety, just as the integrity of the cold chain is crucial for vaccine efficacy."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_003_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation, the last-mile delivery of vaccines is analogous to the last-mile connectivity of public transportation systems, where the effectiveness of the overall system is determined by the most vulnerable segment, often the last-mile delivery. The mismatch between the technology demands of ultra-cold chain logistics and the existing infrastructure in developing regions is similar to the mismatch between the technology demands of public transportation systems and the existing infrastructure in low-income neighborhoods.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "last-mile connectivity",
+          "target_element": "last-mile delivery",
+          "relationship_type": "functional_role",
+          "explanation": "In both cases, the last-mile segment is the most vulnerable part of the system, and its effectiveness determines the overall effectiveness of the system."
+        },
+        {
+          "source_element": "technology demands",
+          "target_element": "technology demands",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The mismatch between the technology demands of public transportation systems and the existing infrastructure in low-income neighborhoods can lead to a capacity-exceeding problem, just as the mismatch between the technology demands of ultra-cold chain logistics and the existing infrastructure in developing regions can lead to a capacity-exceeding problem."
+        },
+        {
+          "source_element": "public transportation systems",
+          "target_element": "supply chain logistics",
+          "relationship_type": "structural_position",
+          "explanation": "Both public transportation systems and supply chain logistics are complex systems that require coordination and investment to ensure their effectiveness."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to supply_chain_logistics."
+    },
+    {
+      "analogy_id": "supply_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecology and evolutionary biology, the cold chain is analogous to the coral reef ecosystem, where the integrity of the ecosystem is a shared resource that requires collective investment and maintenance. The mismatch between the technology demands of ultra-cold chain logistics and the existing infrastructure in developing regions is similar to the mismatch between the resilience of coral reefs and the impacts of climate change.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "coral reef ecosystem",
+          "target_element": "cold chain",
+          "relationship_type": "common-pool resource",
+          "explanation": "Both the coral reef ecosystem and the cold chain are shared resources that require collective investment and maintenance to ensure their integrity."
+        },
+        {
+          "source_element": "climate change",
+          "target_element": "temperature excursions",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Climate change can lead to the degradation of coral reefs, just as temperature excursions can lead to the degradation of vaccines."
+        },
+        {
+          "source_element": "resilience of coral reefs",
+          "target_element": "vaccine efficacy",
+          "relationship_type": "causal_mechanism",
+          "explanation": "The resilience of coral reefs is crucial for the health of the ecosystem, just as the efficacy of vaccines is crucial for public health."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to supply_chain_logistics."
+    }
+  ]
+}

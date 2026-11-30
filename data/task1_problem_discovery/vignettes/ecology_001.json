@@ -1,0 +1,46 @@
+{
+  "vignette_id": "ecology_001",
+  "domain": "ecology_evolutionary_biology",
+  "title": "Yellowstone Wolf Reintroduction and Trophic Cascades",
+  "scenario_text": "In the vast expanse of Yellowstone, the return of gray wolves in 1995-96, following a 70-year absence, marked a significant ecological shift. Initially, 31 wolves were released, a carefully managed reintroduction. Prior to this, elk populations had swelled to an estimated 20,000 by 1988. Post-reintroduction, these numbers saw a dramatic decline, settling between 4,000 and 6,000 by the 2020s. More than just population numbers, the elk's behavior fundamentally changed. They began to actively avoid browsing in open valleys and along riparian corridors, a stark contrast to their previous grazing patterns.\n\nThis behavioral shift had profound consequences. Along riverbanks, where wolf presence was high, willows and aspens experienced remarkable recovery. Stands that were once less than a meter tall grew to exceed three meters within a decade. This resurgence of riverside vegetation played a crucial role in stabilizing the banks, mitigating erosion, and even altering river channel morphology in some areas, transforming wide, braided channels into narrower, deeper ones. The benefits extended further, with scavenging species like ravens, magpies, bears, and eagles finding increased sustenance from wolf-killed elk carcasses, contributing to a richer biodiversity. However, the precise extent to which wolves alone orchestrated these changes remains a subject of scientific discourse, with some researchers pointing to concurrent influences such as drought, hunting quotas, and the presence of other predators.",
+  "word_count": 218,
+  "latent_problems": [
+    {
+      "problem_id": "ecology_001_p1",
+      "description": "Apex predator removal allowed herbivore overgrazing, creating a degraded landscape. Predator reintroduction initiated a trophic cascade reversing the degradation — demonstrating that a single node in an ecosystem can have far-reaching effects across multiple trophic levels.",
+      "evidence": [
+        "Initially, 31 wolves were released, a carefully managed reintroduction",
+        "these numbers saw a dramatic decline, settling between 4,000 and 6,000 by the 2020s",
+        "willows and aspens experienced remarkable recovery. Stands that were once less than a meter tall grew to exceed three meters within a decade"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_001_p2",
+      "description": "Wolves changed not just elk numbers but elk behavior (ecology of fear). The behavioral change in where elk forage may be more important than the population decline — selective avoidance of riparian areas allowed vegetation recovery even where elk were still present in significant numbers.",
+      "evidence": [
+        "They began to actively avoid browsing in open valleys and along riparian corridors, a stark contrast to their previous grazing patterns",
+        "This resurgence of riverside vegetation played a crucial role in stabilizing the banks, mitigating erosion, and even altering river channel morphology in some areas",
+        "scavenging species like ravens, magpies, bears, and eagles finding increased sustenance from wolf-killed elk carcasses"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_001_p3",
+      "description": "The clean 'wolves changed the rivers' narrative oversimplifies a system where drought, hunting quotas, bear predation, and natural vegetation cycles interact with wolf effects. Attributing the trophic cascade solely to wolves risks anchoring management decisions on an incomplete causal model — the same attribution challenge that plagues many intervention studies in complex systems.",
+      "evidence": [
+        "the precise extent to which wolves alone orchestrated these changes remains a subject of scientific discourse, with some researchers pointing to concurrent influences such as drought, hunting quotas, and the presence of other predators",
+        "elk populations had swelled to an estimated 20,000 by 1988. Post-reintroduction, these numbers saw a dramatic decline, settling between 4,000 and 6,000 by the 2020s"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "31 wolves were released initially — a program detail",
+    "Scavenging species benefited from wolf kills — a cascading effect, not a problem"
+  ],
+  "source_notes": "Grounded in Ripple & Beschta, 'Trophic cascades in Yellowstone', Biological Conservation (2012), Beschta & Ripple (2016), Wilmers et al. (2003), and the scientific debate documented in Kauffman et al. (2010) and Marshall et al. 'Yellowstone's trophic cascade debate', BioScience, 2013."
+}

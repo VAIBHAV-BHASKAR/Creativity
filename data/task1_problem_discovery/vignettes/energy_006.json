@@ -1,0 +1,48 @@
+{
+  "vignette_id": "energy_006",
+  "domain": "energy_grid_management",
+  "title": "Hawaii's Island Grid and 100% Renewable Energy Target",
+  "scenario_text": "In 2015, Hawaii became the first U.S. state to mandate 100% renewable electricity by 2045. By 2023, Hawaiian Electric (HECO) had achieved a consolidated renewable portfolio standard of 33%, with the Oahu system at 30%. Approximately 37% of single-family homes served by Hawaiian Electric have rooftop solar panels, making Hawaii the highest per-capita residential solar market in the United States.\n\nHawaii's electricity system has a fundamental structural constraint absent from mainland grids: each island operates an independent electrical grid with no submarine cable interconnections between islands. Oahu, Maui, and the Big Island each must independently balance generation and demand at all times. There is no option to import power from a neighboring system during a shortage or export surplus during overgeneration.\n\nThis island isolation amplifies the challenges of high solar penetration. During midday hours, rooftop solar on Oahu can reduce net demand — the load that the utility's generators must serve — to levels that approach the minimum stable output of the remaining online thermal generators. HECO has responded by curtailing solar generation during periods when supply exceeds what the grid can absorb, requiring advanced inverter systems with remote curtailment capability. New solar installations must include HECO-approved advanced metering that allows generation curtailment should system-wide technical conditions necessitate it.\n\nThe curtailment dynamic creates an economic tension. Solar curtailment reduces the effective energy production from each installed panel, lowering the economic return for homeowners and developers. Yet the state's 100% renewable mandate requires continued aggressive deployment of solar and wind capacity. HECO's circuit hosting capacity thresholds — initially set at 120% of daily minimum load — have been proposed for increase to 250% to accommodate more distributed solar, but this requires significant distribution system upgrades and advanced inverter functionality.\n\nGrid frequency stability presents an additional concern on island systems. Mainland grids benefit from the collective inertia of thousands of interconnected generators across vast geographic areas, which dampens frequency deviations. On an island grid, the smaller number of online generators means less total system inertia, so any generation or load imbalance produces faster and larger frequency swings, requiring faster-acting frequency response mechanisms.",
+  "word_count": 350,
+  "latent_problems": [
+    {
+      "problem_id": "energy_006_p1",
+      "description": "Island isolation means each grid is an entirely self-contained system with zero import/export capability. Unlike mainland grids where interconnections provide a buffer for supply-demand imbalances, Hawaiian island grids must independently maintain perfect real-time balance at all times. This eliminates the spatial averaging that interconnected grids rely on and makes every local imbalance a system-level event.",
+      "evidence": [
+        "each island operates an independent electrical grid with no submarine cable interconnections between islands",
+        "Oahu, Maui, and the Big Island each must independently balance generation and demand at all times",
+        "There is no option to import power from a neighboring system during a shortage or export surplus during overgeneration"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "energy_006_p2",
+      "description": "Solar curtailment creates a self-undermining economic feedback loop: as more solar is deployed (required by the mandate), more curtailment is needed during midday overgeneration, which reduces each panel's energy yield, which degrades the economic return on solar investment, which threatens the pipeline of new installations needed to reach 100%. The policy mandate and the economic signal are pushing in opposite directions — the mandate requires more solar, but the grid physics make each additional megawatt less valuable.",
+      "evidence": [
+        "HECO has responded by curtailing solar generation during periods when supply exceeds what the grid can absorb",
+        "Solar curtailment reduces the effective energy production from each installed panel, lowering the economic return for homeowners and developers",
+        "Yet the state's 100% renewable mandate requires continued aggressive deployment of solar and wind capacity"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "energy_006_p3",
+      "description": "HECO's rooftop solar fleet of 37% of homes is a massive generation resource that the utility cannot directly dispatch — it can only curtail it. This creates an asymmetric control problem: HECO can reduce distributed solar output through remote curtailment but cannot increase it on command when the grid needs power (evenings, cloudy periods). The fleet behaves as a one-way controllable resource, creating a growing gap between the utility's need for flexible dispatchable generation and the reality that its largest generation source responds to weather, not grid needs. The distribution system must be upgraded from a one-way delivery network to a two-way power management platform, at a cost that scales with the proposed increase from 120% to 250% of daily minimum load hosting capacity.",
+      "evidence": [
+        "Approximately 37% of single-family homes served by Hawaiian Electric have rooftop solar panels",
+        "New solar installations must include HECO-approved advanced metering that allows generation curtailment should system-wide technical conditions necessitate it",
+        "HECO's circuit hosting capacity thresholds — initially set at 120% of daily minimum load — have been proposed for increase to 250% to accommodate more distributed solar, but this requires significant distribution system upgrades and advanced inverter functionality"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "Hawaii became the first U.S. state to mandate 100% renewable electricity by 2045 — a policy milestone, not a structural problem",
+    "Hawaiian Electric had achieved a consolidated renewable portfolio standard of 33% — a progress metric",
+    "Hawaii is the highest per-capita residential solar market in the United States — a market achievement indicator"
+  ],
+  "source_notes": "Grounded in Hawaiian Electric's renewable energy performance reports and PUC filings. The 33% RPS achievement and 37% rooftop solar penetration from HECO's 2023 sustainability report. Circuit hosting capacity thresholds from HECO's distribution planning filings with the Hawaii Public Utilities Commission. The curtailment-investment feedback loop is analyzed in Denholm et al. (2015, 'Overgeneration from Solar Energy in California: A Field Guide to the Duck Chart', NREL Technical Report). Island grid frequency challenges discussed in NREL's 'Hawaii Solar Integration Study' (2013)."
+}

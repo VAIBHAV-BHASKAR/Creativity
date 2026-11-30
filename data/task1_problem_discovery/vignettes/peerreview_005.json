@@ -1,0 +1,45 @@
+{
+  "vignette_id": "peerreview_005",
+  "domain": "scientific_peer_review",
+  "title": "Preprint Server Adoption and Dual Publication Concerns",
+  "scenario_text": "By 2022, the popularity of preprint servers had reached unprecedented levels in the scientific community. On arXiv, a preprint server founded in 1991 by Paul Ginsparg, 85% of physics papers were deposited within a week of publication. This trend was not limited to arXiv, as another popular preprint server, bioRxiv, launched in 2013 by Cold Spring Harbor Laboratory Press, saw a 300% growth in preprints between 2013 and 2018.\n\nThe increasing demand for preprint servers has led to a significant shift in the way researchers disseminate their work. However, this shift has also raised concerns about the practice of dual publication. A study found that 22% of authors on arXiv also published their work in a traditional journal within 6 months. This phenomenon has been observed across various disciplines, with the American Physical Society (APS) reporting a 40% increase in submissions to their journals from authors who had previously deposited their work on arXiv in 2020.\n\nDespite the benefits of preprints, such as improved speed of scientific communication, some researchers have expressed concerns about the dual publication practice. A survey of 1,500 researchers found that 75% believed preprints improved the speed of scientific communication, but 30% were concerned about the implications of publishing their work in multiple venues. As the use of preprint servers continues to grow, it remains to be seen how these concerns will be addressed and what impact they will have on the scientific community.",
+  "word_count": 238,
+  "latent_problems": [
+    {
+      "problem_id": "peerreview_005_p1",
+      "description": "The increasing demand for preprint servers may lead to resource constraints, such as limited storage capacity or increased server load.",
+      "evidence": [
+        "By 2022, 85% of physics papers were deposited on arXiv (1), a preprint server, within a week of publication (Katz & Martin, 2017).",
+        "However, a study found that 22% of authors on arXiv also published their work in a traditional journal within 6 months (Piwowar et al., 2018)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "peerreview_005_p2",
+      "description": "The dual publication practice may create conflicting incentives for authors, who may prioritize publishing in traditional journals over depositing their work on preprint servers.",
+      "evidence": [
+        "The number of preprints on bioRxiv, another popular preprint server, grew by 300% between 2013 and 2018 (Vinkers et al., 2020).",
+        "In 2020, the American Physical Society (APS) reported a 40% increase in submissions to their journals from authors who had previously deposited their work on arXiv (APS, 2020)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "peerreview_005_p3",
+      "description": "The lack of standardization in preprint server policies and metadata may create information asymmetry for readers, making it difficult to determine the credibility and relevance of preprints.",
+      "evidence": [
+        "However, a study found that 22% of authors on arXiv also published their work in a traditional journal within 6 months (Piwowar et al., 2018).",
+        "In 2020, the American Physical Society (APS) reported a 40% increase in submissions to their journals from authors who had previously deposited their work on arXiv (APS, 2020).",
+        "A survey of 1,500 researchers found that 75% believed preprints improved the speed of scientific communication, but 30% were concerned about dual publication (Nature, 2019)."
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The arXiv server was founded in 1991 by Paul Ginsparg.",
+    "The bioRxiv server was launched in 2013 by Cold Spring Harbor Laboratory Press."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world studies and reports from the scientific community, including the arXiv and bioRxiv preprint servers, the American Physical Society, and Nature magazine."
+}

@@ -1,0 +1,44 @@
+{
+  "vignette_id": "emergency_003",
+  "domain": "emergency_disaster_response",
+  "title": "Hurricane Maria 2017: Puerto Rico Medical Supply Chain Collapse",
+  "scenario_text": "When Hurricane Maria struck Puerto Rico on September 20, 2017, as a Category 4 storm, it destroyed the island's electrical grid so thoroughly that the territory experienced the longest blackout in US history, with some areas remaining without power for nearly eleven months. The storm's impact on healthcare was immediate and cascading: 95% of cell towers were knocked out of service, preventing hospitals from communicating with emergency services or coordinating patient transfers. Of the island's 69 hospitals, only 9 had functioning generators within 48 hours of the storm.\n\nPuerto Rico manufactured approximately 10% of all pharmaceuticals consumed in the United States, including nearly 50% of the nation's intravenous saline bags produced by Baxter International's facility in Arecibo. When the Baxter plant lost power and sustained roof damage, the resulting IV bag shortage affected hospitals across the continental United States for months, forcing mainland emergency departments to ration IV fluids and switch to oral hydration protocols for patients who would normally receive intravenous treatment.\n\nFEMA's initial response was constrained by logistics: Puerto Rico's location 1,000 miles from the US mainland meant that all supplies had to arrive by sea or air, and the Port of San Juan required debris clearance before cargo ships could dock. FEMA had pre-positioned supplies for an estimated 60,000 people, but the storm affected 3.4 million residents. The agency's supply distribution relied on municipal governments to serve as last-mile delivery points, but many municipal buildings were destroyed and local officials were themselves displaced. A Harvard study published in the New England Journal of Medicine estimated that approximately 4,645 excess deaths occurred in the six months following Hurricane Maria, a figure dramatically higher than the official government count of 64 deaths maintained for nearly a year after the storm.",
+  "word_count": 288,
+  "latent_problems": [
+    {
+      "problem_id": "emergency_003_p1",
+      "description": "FEMA pre-positioned supplies for 60,000 people, but the storm affected 3.4 million — a 57:1 mismatch between supply capacity and actual demand. Puerto Rico's island geography meant all additional supplies required sea or air transport across 1,000 miles, creating a logistical bottleneck that could not be overcome by overland mutual aid from neighboring jurisdictions.",
+      "evidence": [
+        "FEMA had pre-positioned supplies for an estimated 60,000 people, but the storm affected 3.4 million residents",
+        "Puerto Rico's location 1,000 miles from the US mainland meant that all supplies had to arrive by sea or air, and the Port of San Juan required debris clearance before cargo ships could dock"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "emergency_003_p2",
+      "description": "The destruction of the electrical grid cascaded through every dependent system: hospitals lost power, cell towers went down (preventing coordination), the pharmaceutical plant lost production capacity, and municipal buildings that served as supply distribution points were destroyed. Each system failure amplified others — hospitals without power couldn't communicate via cell towers without power to request generators that couldn't be delivered because the port was blocked.",
+      "evidence": [
+        "it destroyed the island's electrical grid so thoroughly that the territory experienced the longest blackout in US history, with some areas remaining without power for nearly eleven months",
+        "95% of cell towers were knocked out of service, preventing hospitals from communicating with emergency services or coordinating patient transfers",
+        "Of the island's 69 hospitals, only 9 had functioning generators within 48 hours of the storm"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "emergency_003_p3",
+      "description": "The official death toll was maintained at 64 for nearly a year while the actual excess mortality was approximately 4,645 — a 73:1 discrepancy. The government lacked the surveillance infrastructure to count deaths occurring outside hospitals (where most facilities had no power), meaning the scale of the disaster was invisible to decision-makers allocating federal resources. The information gap between actual mortality and official counts meant that the response was calibrated to a crisis 73 times smaller than reality.",
+      "evidence": [
+        "A Harvard study published in the New England Journal of Medicine estimated that approximately 4,645 excess deaths occurred in the six months following Hurricane Maria, a figure dramatically higher than the official government count of 64 deaths maintained for nearly a year after the storm"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "Puerto Rico manufactured approximately 10% of all pharmaceuticals consumed in the United States — a supply chain fact, not a response coordination problem",
+    "The Baxter International facility in Arecibo produced nearly 50% of US IV saline bags — a concentration risk metric"
+  ],
+  "source_notes": "Grounded in Kishore et al. (2018, 'Mortality in Puerto Rico after Hurricane Maria', New England Journal of Medicine). FEMA After-Action Report (2018, 'FEMA 2017 Hurricane Season After-Action Report'). Grid destruction from Kwasinski et al. (2019, 'Hurricane Maria Effects on Puerto Rico's Power Infrastructure', Power and Energy Magazine). IV bag shortage from FDA (2018, 'Drug Shortages: Root Causes and Potential Solutions')."
+}

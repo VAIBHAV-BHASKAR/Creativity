@@ -1,0 +1,93 @@
+{
+  "problem_id": "legal_003",
+  "domain": "legal_proceedings",
+  "problem_statement": "Between 2010 and 2017, the Eastern District of Texas handled 25% of all US patent cases because patent assertion entities strategically selected it for plaintiff-friendly characteristics: fast scheduling, limited discovery stays, and jury pools that awarded higher damages ($9.3M median vs. $5.3M national). Patent assertion entities established minimal physical presence to meet venue requirements and extracted $29 billion annually from operating companies. The forum selection advantage created a feedback loop where litigation revenue funded further patent acquisition and litigation.",
+  "context": "The Eastern District patent venue concentration is a regulatory arbitrage problem: variation in procedural rules across federal districts creates an opportunity for strategic litigants to select the forum that maximizes their advantage, just as variation in financial regulation across jurisdictions creates opportunities for regulatory arbitrage. The structural problem is that the federal system's jurisdictional variation, intended to allow local adaptation, becomes exploitable when sophisticated litigants can choose their forum.",
+  "gold_analogies": [
+    {
+      "analogy_id": "legal_003_a1",
+      "source_domain": "financial_regulation",
+      "source_description": "Regulatory arbitrage in derivatives trading and the London Whale incident. JPMorgan Chase's Chief Investment Office executed synthetic credit derivative trades from its London office rather than New York because the London operations were subject to UK Financial Services Authority oversight with different position-sizing and risk-reporting requirements than those enforced by US regulators. The CIO's portfolio grew to $157 billion in notional value, with the 'London Whale' trade accumulating a $6.2 billion loss before discovery. The bank exploited the regulatory gap between US and UK jurisdictions to conduct trades in the forum with the most favorable rules, just as litigants exploit procedural variation between judicial districts to litigate in the most favorable forum.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "JPMorgan's CIO routing trades through London to exploit differences between UK and US regulatory requirements for position sizing and risk reporting, selecting the jurisdiction with the most favorable rules for the intended activity",
+          "target_element": "Patent assertion entities filing lawsuits in the Eastern District of Texas to exploit differences between federal districts' procedural rules for scheduling, discovery, and jury selection, selecting the jurisdiction with the most favorable rules for the intended litigation",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are strategic forum selection where the entity conducting the activity chooses the jurisdiction whose rules provide the greatest operational advantage, with the selection driven not by any connection between the activity and the forum but by the procedural characteristics of the forum itself. The London office was chosen for regulatory reasons just as the Eastern District was chosen for procedural reasons."
+        },
+        {
+          "source_element": "The London CIO portfolio growing to $157 billion because the favorable regulatory environment enabled position sizes that would have been flagged under US rules, with the regulatory gap amplifying the risk-taking rather than constraining it",
+          "target_element": "Eastern District patent filings reaching 25% of all US cases because the favorable procedural environment enabled litigation strategies that would have been less viable under other districts' rules, with the procedural gap amplifying the patent assertion activity rather than constraining it",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that a favorable regulatory/procedural environment attracts and concentrates the activity it enables, creating a feedback loop where the jurisdiction's permissiveness draws more of the activity, which generates institutional expertise and precedent that further advantages the activity, deepening the concentration."
+        },
+        {
+          "source_element": "Regulatory reform requiring consistent position-reporting standards across jurisdictions to eliminate the arbitrage opportunity, addressing the gap between jurisdictions rather than the behavior of the entities exploiting it",
+          "target_element": "The Supreme Court's TC Heartland decision restricting patent venue to the defendant's state of incorporation, eliminating the forum-shopping opportunity by removing the jurisdictional variation that enabled it",
+          "relationship_type": "functional_role",
+          "explanation": "Both are reforms that address regulatory/jurisdictional arbitrage by harmonizing rules across forums rather than by trying to constrain the behavior of the entities exploiting the variation. Post-London-Whale reforms required consistent reporting across jurisdictions; TC Heartland required consistent venue rules for patent cases. Both recognize that the arbitrage is a structural feature of jurisdictional variation, not an individual behavioral problem."
+        }
+      ],
+      "documented_source": "London Whale from US Senate Permanent Subcommittee on Investigations (2013, 'JPMorgan Chase Whale Trades'). Regulatory arbitrage from Acharya et al. (2009, 'The Financial Crisis of 2007-2009: Causes and Remedies', NYU Stern). Cross-jurisdictional forum selection from Fleischer (2010, 'Regulatory Arbitrage', Texas Law Review). Post-crisis harmonization from Barr (2012, 'The Financial Crisis and the Path of Reform', Yale Journal on Regulation).",
+      "explanatory_power": "Reframes patent venue shopping as financial regulatory arbitrage: both are cases where variation in rules across jurisdictions creates an opportunity for sophisticated entities to select the forum that maximizes their advantage, where the favorable forum attracts and concentrates the activity in a self-reinforcing pattern, and where reform requires harmonizing rules across jurisdictions rather than constraining individual behavior."
+    },
+    {
+      "analogy_id": "legal_003_a2",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Brood parasitism and host exploitation in cuckoos. The common cuckoo (Cuculus canorus) lays eggs in the nests of host species, exploiting the host's parental investment to raise the cuckoo's offspring. Cuckoo females specialize on specific host species whose egg coloration their own eggs mimic, and preferentially target host populations where the cuckoo-to-host ratio is low (naive populations with weak rejection behavior). When a cuckoo population heavily parasitizes a local host population, the hosts evolve egg rejection behavior, causing the cuckoo to shift to other host populations or geographic areas where rejection rates are lower — an evolutionary arms race between parasitic strategy and host defense. The cuckoo invests zero parental resources in offspring rearing, extracting the full cost of reproduction from the host while contributing nothing to the host's fitness.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Cuckoos selecting host nests based on the host species' characteristics — weak egg rejection behavior, suitable nest size, appropriate incubation period — with selection driven by host vulnerability rather than by any relationship between the cuckoo and the specific host",
+          "target_element": "Patent assertion entities selecting judicial districts based on the forum's characteristics — plaintiff-friendly procedures, favorable jury pools, fast scheduling — with selection driven by forum vulnerability rather than by any connection between the dispute and the district",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are parasitic strategies where the exploiting entity selects its target based on the target's characteristics rather than based on any organic relationship. The cuckoo does not lay eggs in its own nest just as the patent troll does not litigate in its home jurisdiction — both migrate to the host/forum that offers the least resistance, and the selection is based on a strategic assessment of the target's vulnerability."
+        },
+        {
+          "source_element": "Host species evolving egg rejection behavior in response to heavy parasitism, causing cuckoos to shift to other host populations or geographic areas with weaker defenses, in an evolutionary arms race",
+          "target_element": "The Supreme Court's TC Heartland decision restricting patent venue to the defendant's state of incorporation, causing patent assertion entities to shift strategies or geographic targets, in a legal arms race between parasitic litigation tactics and forum defenses",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate an arms race dynamic: the host evolves defenses (egg rejection, venue restrictions) and the parasite shifts to new targets or develops counter-adaptations. The cuckoo shifts to naive host populations just as patent assertion entities may adapt to the TC Heartland ruling by changing their incorporation strategies to access new favorable forums."
+        },
+        {
+          "source_element": "The cuckoo investing zero parental resources in offspring rearing while extracting the full cost of reproduction from the host, creating a relationship where the parasite profits and the host bears all costs",
+          "target_element": "Patent assertion entities investing nothing in product development or innovation while extracting $29 billion annually from operating companies that bear the full cost of defending against assertions, creating a relationship where the assertion entity profits and the operating company bears all costs",
+          "relationship_type": "functional_role",
+          "explanation": "Both are parasitic relationships where one entity extracts resources from another while contributing nothing to the host's productive activity. The cuckoo produces no parental investment yet captures the host's reproductive output; the patent troll produces no products yet captures operating companies' revenues. In both cases, the parasite's strategy is viable only because the cost it imposes is diffused across many hosts/defendants while the benefit is concentrated in the parasite."
+        }
+      ],
+      "documented_source": "Cuckoo brood parasitism from Davies (2000, 'Cuckoos, Cowbirds and Other Cheats', T&AD Poyser). Host selection strategies from Moskát & Honza (2002, 'European Cuckoo Search Costs in Relation to Host Density', Behavioral Ecology). Arms race dynamics from Rothstein (1990, 'A Model System for Coevolution: Avian Brood Parasitism', Annual Review of Ecology and Systematics). Parasitic exploitation costs from Soler et al. (1998, 'Antiparasite Behaviour, Nest Defence, and Egg Rejection in a Population of Great Spotted Cuckoo', Journal of Avian Biology).",
+      "explanatory_power": "Reframes patent venue shopping as brood parasitism: both are strategies where a non-producing entity selects a host based on the host's vulnerability rather than any organic relationship, extracts resources while contributing nothing to the host's productive activity, and triggers an evolutionary arms race between parasitic strategy and host defense."
+    },
+    {
+      "analogy_id": "legal_003_a3",
+      "source_domain": "healthcare_operations",
+      "source_description": "Ambulatory surgery center certificate-of-need arbitrage and physician self-referral. In US states without certificate-of-need laws, physician-owned ambulatory surgery centers (ASCs) have concentrated in affluent suburban areas where patients are likely to have private insurance, while avoiding lower-income areas where Medicaid and uninsured patients predominate. A 2010 study in Health Affairs found that ASCs performed a disproportionate share of profitable procedures (orthopedic, ophthalmic) while leaving hospitals with a disproportionate share of unprofitable emergency and complex cases. The ASCs' location and service selection was driven by revenue optimization rather than community health need, and the concentration of profitable procedures in ASCs reduced hospital revenues for cross-subsidizing emergency care, creating a system where the entity choosing the forum captures the profitable activity while externalizing the costly activity to the forum it avoids.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Physician-owned ASCs locating in affluent suburbs and selecting profitable procedure types to maximize revenue, avoiding communities and procedures where revenue would be lower, with selection driven by revenue optimization rather than healthcare need",
+          "target_element": "Patent assertion entities filing in the Eastern District of Texas and selecting patent claims with maximum settlement potential, avoiding forums and claim types where returns would be lower, with selection driven by litigation revenue optimization rather than patent protection need",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are entities that strategically select their operating environment (geographic location, judicial forum) and activity type (procedure mix, patent claim selection) to maximize revenue extraction, with the selection driven entirely by the operator's financial interest rather than by any connection between the activity and the community. ASCs select affluent patients and profitable procedures just as patent trolls select plaintiff-friendly forums and high-value targets."
+        },
+        {
+          "source_element": "ASC concentration of profitable procedures reducing hospital revenues for cross-subsidizing emergency care, externalizing the cost of unprofitable but socially necessary services to the institutions that the ASCs' selectivity avoids",
+          "target_element": "Patent assertion entity concentration of litigation in a single favorable forum undermining the patent system's function of encouraging innovation, externalizing the cost of a degraded patent system to the operating companies and society that the patent trolls' selectivity exploits",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that strategic selection by profit-maximizing entities degrades the system that supports the entities the selectors avoid. ASCs siphon profitable cases from hospitals that need the revenue for cross-subsidization; patent trolls impose $29 billion in defense costs on companies that could otherwise invest in R&D. In both cases, the selector's rational strategy imposes an externality on the broader system."
+        },
+        {
+          "source_element": "Certificate-of-need laws that require healthcare facilities to demonstrate community need before opening, designed to prevent the concentration of profitable services in revenue-maximizing locations",
+          "target_element": "Venue restrictions like TC Heartland that require patent cases to be filed where the defendant is incorporated, designed to prevent the concentration of patent litigation in plaintiff-maximizing forums",
+          "relationship_type": "functional_role",
+          "explanation": "Both are regulatory responses to forum/location arbitrage that work by requiring the entity to demonstrate a connection between its activity and its chosen location rather than allowing unconstrained selection. Certificate-of-need laws require healthcare need; TC Heartland requires incorporation. Both address the arbitrage by removing the freedom to select the most favorable forum based on characteristics unrelated to the activity's legitimate purpose."
+        }
+      ],
+      "documented_source": "ASC location patterns from Hollingsworth et al. (2010, 'Differences Between Physician-Owned and Hospital-Owned Ambulatory Surgery Centers', Health Affairs). Cherry-picking dynamics from Mitchell (2007, 'Utilization Changes Following Market Entry by Physician-Owned Specialty Hospitals', Medical Care Research and Review). Cross-subsidization impact from Stensland & Winter (2006, 'Do Physician-Owned Cardiac Hospitals Increase Utilization?', Health Affairs). Certificate-of-need regulation from Conover & Sloan (1998, 'Does Removing Certificate-of-Need Regulations Lead to a Surge in Health Care Spending?', Journal of Health Politics, Policy and Law).",
+      "explanatory_power": "Reframes patent venue shopping as ambulatory surgery center forum arbitrage: both are entities that select their operating environment to maximize revenue extraction while externalizing costs to the broader system, where the strategic selection degrades the institutions (hospitals, patent system) that serve the functions the selectors avoid, and where regulatory reform addresses the arbitrage by requiring a connection between the entity and its chosen location."
+    }
+  ],
+  "source_notes": "Grounded in Bessen et al. (2014, 'The Direct Costs from NPE Disputes', Boston University School of Law). Venue shopping from Love & Yoon (2017, 'Predictability of Patent Litigation in the Eastern District of Texas', Stanford Technology Law Review). TC Heartland impact from Lex Machina (2018, 'Patent Litigation Report'). Damage award differentials from PricewaterhouseCoopers (2016, 'Patent Litigation Study')."
+}

@@ -1,0 +1,46 @@
+{
+  "vignette_id": "energy_002",
+  "domain": "energy_grid_management",
+  "title": "Texas Winter Storm Uri Grid Collapse (February 2021)",
+  "scenario_text": "In February 2021, Winter Storm Uri descended upon Texas, driving temperatures down to an extreme -2°F (-19°C) across much of the state. This severe cold far surpassed the ERCOT grid's established winter planning extreme of 12°F (-11°C), a temperature threshold intended to guide system readiness. As demand for heating soared, the grid experienced catastrophic generation failures. At its peak, an astonishing 48,600 MW of generation capacity was forced offline, constituting approximately 52% of the total winter capacity of 94,000 MW available to the grid.\n\nThe most significant contributor to these outages was natural gas generation, which saw 28,000 MW disappear from the system. This massive reduction stemmed from a confluence of issues: gas wellheads froze solid, critical pipelines depressurized, and, compounding the problem, many gas processing plants themselves lost power, disrupting the fuel supply chain to power plants.\n\nFurther exacerbating the crisis was ERCOT's operational structure as an isolated grid. Unlike other regions of the U.S., it is not robustly interconnected with the Eastern or Western Interconnections, severely limiting its ability to import power from neighboring states during such an emergency. This isolation meant the state was entirely reliant on its internal resources.\n\nAdding another layer to the system's vulnerability is Texas's unique energy-only electricity market. Under this design, generators are compensated exclusively for the electricity they actually produce and deliver to the grid. There are no direct payments or incentives for maintaining reserve capacity or for proactive investments in weatherization and hardening infrastructure against extreme cold events.\n\nThe cascading failures led to immense human and economic costs. Approximately 4.5 million Texas homes lost power, with outages averaging 42 hours per household. Tragically, at least 246 people died as a direct result of the storm and its aftermath, and the total economic damages across the state were estimated to be between $80 billion and $130 billion.",
+  "word_count": 306,
+  "latent_problems": [
+    {
+      "problem_id": "energy_002_p1",
+      "description": "Simultaneous failure of 52% of generation capacity during peak winter demand reveals that the grid's winter planning threshold was set too narrowly. The planning extreme of 12Â°F was treated as a hard boundary for system readiness, but temperatures 30Â°F below that threshold triggered cascading equipment failures across fuel types â€” exposing a systemic gap between design assumptions and actual tail-risk exposure.",
+      "evidence": [
+        "temperatures down to an extreme -2°F (-19°C) across much of the state",
+        "far surpassed the ERCOT grid's established winter planning extreme of 12°F (-11°C)",
+        "48,600 MW of generation capacity was forced offline, constituting approximately 52% of the total winter capacity of 94,000 MW"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "energy_002_p2",
+      "description": "Natural gas and electricity form a hidden circular dependency: gas processing plants need electricity to compress and deliver fuel, while electricity generation depends on gas supply. When the cold knocked out gas wellheads and processing plants lost power simultaneously, it created a vicious cycle where each system's failure deepened the other's â€” a dependency that is invisible during normal operations but catastrophic under stress.",
+      "evidence": [
+        "natural gas generation, which saw 28,000 MW disappear from the system",
+        "gas wellheads froze solid, critical pipelines depressurized, and, compounding the problem, many gas processing plants themselves lost power"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "energy_002_p3",
+      "description": "The energy-only market creates a structural moral hazard: because generators are paid only for electricity produced, there is no economic incentive to invest in winterization or maintain reserve capacity for rare extreme events. Profit-maximizing behavior rationally produces exactly the fragility that caused the crisis. The market design implicitly prices tail risk at zero, ensuring systematic underinvestment in resilience until a catastrophic failure forces retroactive reform.",
+      "evidence": [
+        "generators are compensated exclusively for the electricity they actually produce and deliver to the grid",
+        "There are no direct payments or incentives for maintaining reserve capacity or for proactive investments in weatherization and hardening infrastructure against extreme cold events",
+        "total economic damages across the state were estimated to be between $80 billion and $130 billion"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "246 people died and $80-130B in damages — a consequence, not a structural problem to discover",
+    "4.5 million homes lost power for 42 hours average — an outcome metric"
+  ],
+  "source_notes": "Grounded in FERC/NERC joint inquiry report 'The February 2021 Cold Weather Outages in Texas and the South Central United States' (November 2021), ERCOT generation data, and Federal Reserve Bank of Dallas economic analysis. The gas-electricity interdependency is analyzed in Busby et al., 'Cascading Risks: Understanding the 2021 Winter Blackout in Texas', Energy Research & Social Science, 2021."
+}

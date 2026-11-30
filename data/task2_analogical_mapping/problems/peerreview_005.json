@@ -1,0 +1,92 @@
+{
+  "problem_id": "peerreview_005",
+  "domain": "scientific_peer_review",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of scientific peer review, the increasing adoption of preprint servers has created a structural challenge: managing the trade-off between the benefits of accelerated scientific communication and the risks of dual publication, conflicting incentives, and information asymmetry. This challenge can be abstracted as a \"commons dilemma\" where multiple stakeholders (authors, journals, readers) have competing interests and priorities, leading to potential resource constraints (e.g., limited storage capacity, increased server load) and information overload. The dual publication practice, in particular, creates a feedback loop where authors may prioritize traditional journal publication over depositing their work on preprint servers, potentially undermining the credibility and relevance of preprints. This structural pattern requires a nuanced understanding of the interplay between competing interests, resource constraints, and information asymmetry to develop effective solutions.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts in this scenario are grounded in real-world studies and reports from the scientific community, including the arXiv and bioRxiv preprint servers, the American Physical Society, and Nature mag...",
+  "gold_analogies": [
+    {
+      "analogy_id": "peerreview_005_a1",
+      "source_domain": "education_systems",
+      "source_description": "In educational publishing, the rise of open-access repositories has created a structural challenge: managing the trade-off between accelerated dissemination of knowledge and the risks of dual publication, conflicting incentives, and information asymmetry.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "students",
+          "target_element": "authors",
+          "relationship_type": "functional_role",
+          "explanation": "Both students/authors produce content that is disseminated through different channels (traditional journals/preprint servers)."
+        },
+        {
+          "source_element": "course materials",
+          "target_element": "research papers",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Just as course materials can be shared through open-access repositories, research papers can be deposited on preprint servers, accelerating dissemination."
+        },
+        {
+          "source_element": "instructors",
+          "target_element": "journals",
+          "relationship_type": "structural_position",
+          "explanation": "Instructors/journals play a gatekeeping role, filtering and validating content for dissemination to students/readers."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from education_systems to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_005_a2",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "In software development, the practice of dual licensing (open-source and proprietary) creates a structural challenge: managing the trade-off between accelerated dissemination of code and the risks of conflicting incentives and information asymmetry.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "developers",
+          "target_element": "authors",
+          "relationship_type": "functional_role",
+          "explanation": "Both developers/authors produce code/research that is disseminated through different channels (open-source/proprietary licenses/preprint servers)."
+        },
+        {
+          "source_element": "code repositories",
+          "target_element": "preprint servers",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Just as code repositories can be used to share open-source code, preprint servers can be used to deposit research papers, accelerating dissemination."
+        },
+        {
+          "source_element": "licensing agreements",
+          "target_element": "publication agreements",
+          "relationship_type": "structural_position",
+          "explanation": "Licensing agreements/publication agreements play a gatekeeping role, regulating the terms under which code/research is shared and used."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from software_engineering_orgs to scientific_peer_review."
+    },
+    {
+      "analogy_id": "peerreview_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In the context of species migration, the introduction of invasive species can create a structural challenge: managing the trade-off between accelerated colonization and the risks of conflicting ecological niches and information asymmetry.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "invasive species",
+          "target_element": "dual publication",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Just as invasive species can outcompete native species for resources, dual publication can undermine the credibility and relevance of preprints."
+        },
+        {
+          "source_element": "ecological niches",
+          "target_element": "research communities",
+          "relationship_type": "structural_position",
+          "explanation": "Ecological niches/research communities play a role in regulating the interactions between species/researchers, influencing the distribution of resources and information."
+        },
+        {
+          "source_element": "species adaptation",
+          "target_element": "author adaptation",
+          "relationship_type": "functional_role",
+          "explanation": "Both species/authors must adapt to changing environments/communities to survive and thrive."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "vignette_id": "ecology_002",
+  "domain": "ecology_evolutionary_biology",
+  "title": "Antibiotic Resistance as Evolutionary Arms Race",
+  "scenario_text": "The global battle against antimicrobial resistance (AMR) represents a rapidly escalating evolutionary arms race. The relentless pace of bacterial adaptation is stark: while penicillin saw resistance emerge in three years (1942-1945), newer drugs like methicillin and daptomycin faced clinical resistance within a single year of introduction (1960-1961, 2003-2004 respectively). This rapid counter-evolution contributes to AMR directly causing an estimated 1.27 million deaths in 2019, with nearly 5 million associated deaths globally (Lancet, Murray et al., 2022).\n\nAdding to this challenge, bacteria readily share genetic material through processes like conjugation, transduction, and transformation, allowing resistance genes to jump across different species (CDC AMR report, 2022). A significant reservoir for this evolutionary pressure comes from agriculture, where 70-80% of antibiotics sold in the US are used not for treating active infections, but for growth promotion and prophylaxis in livestock (FDA, Pew Charitable Trusts). Complicating clinical treatment further, bacteria often form biofilms, communities that are 100 to 1000 times more resistant to antibiotics than free-floating cells, and these structures are involved in 65-80% of clinical infections (NIH).\n\nDespite AMR being declared one of the top 10 global public health threats by the WHO, the pipeline for new treatments is alarmingly thin. Since 2000, only two novel antibiotic classes have been approved. The economic reality is that 14 of 18 large pharmaceutical companies have exited antibiotic research and development, finding the return on investment (ROI) too low compared to drugs for chronic conditions (WHO, 2023). This creates a paradox: the more effective and judiciously used an antibiotic is – ideally reserved for critical cases – the less profitable it becomes, hindering its very development.",
+  "word_count": 270,
+  "latent_problems": [
+    {
+      "problem_id": "ecology_002_p1",
+      "description": "Antibiotic use creates evolutionary selection pressure for resistant bacteria, which then require newer/stronger antibiotics, creating a classic arms race where each escalation accelerates the opponent's evolution.",
+      "evidence": [
+        "penicillin saw resistance emerge in three years (1942-1945), newer drugs like methicillin and daptomycin faced clinical resistance within a single year of introduction (1960-1961, 2003-2004 respectively)",
+        "AMR directly causing an estimated 1.27 million deaths in 2019, with nearly 5 million associated deaths globally"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_002_p2",
+      "description": "Agricultural antibiotic use (70-80% of supply) generates a massive evolutionary externality: resistance genes evolve in livestock bacteria, transfer across species via horizontal gene transfer, and eventually reach human pathogens — the cost is borne by healthcare systems, not agricultural producers.",
+      "evidence": [
+        "70-80% of antibiotics sold in the US are used not for treating active infections, but for growth promotion and prophylaxis in livestock",
+        "bacteria readily share genetic material through processes like conjugation, transduction, and transformation, allowing resistance genes to jump across different species"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "ecology_002_p3",
+      "description": "The ideal antibiotic is one that is rarely used (held in reserve). But pharmaceutical companies' revenue depends on high usage. Novel antibiotics are economically unattractive precisely because responsible use requires limiting sales — the drugs society needs most are the least profitable to develop. This creates a market failure where the pipeline shrinks exactly as the threat grows.",
+      "evidence": [
+        "Since 2000, only two novel antibiotic classes have been approved",
+        "14 of 18 large pharmaceutical companies have exited antibiotic research and development, finding the return on investment (ROI) too low compared to drugs for chronic conditions",
+        "the more effective and judiciously used an antibiotic is – ideally reserved for critical cases – the less profitable it becomes, hindering its very development"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "Biofilm resistance (100-1000×) is a significant clinical challenge but a biological mechanism, not a systemic design problem",
+    "WHO declared AMR a top 10 threat — a classification, not a structural problem"
+  ],
+  "source_notes": "Grounded in Murray et al. 'Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis', Lancet, 399, 2022. The market failure in antibiotic R&D analyzed in Outterson et al. 'Delinking Investment in Antibiotic Research and Development from Sales Revenues', Health Affairs, 2016, and Renwick et al. 'A Systematic Review and Critical Assessment of Incentive Strategies for Discovery and Development of Novel Antibiotics', Journal of Antibiotics, 2016."
+}

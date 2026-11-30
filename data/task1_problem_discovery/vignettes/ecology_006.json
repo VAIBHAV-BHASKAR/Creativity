@@ -1,0 +1,45 @@
+{
+  "vignette_id": "ecology_006",
+  "domain": "ecology_evolutionary_biology",
+  "title": "Asian Carp Invasion and Great Lakes Barrier Infrastructure",
+  "scenario_text": "Four species of Asian carp — bighead, silver, grass, and black carp — imported to the United States in the 1970s for aquaculture and wastewater treatment, escaped into the Mississippi River basin during flooding events and have since colonized over 2,500 kilometers of river habitat. Silver carp can grow to 45 kilograms and consume up to 40% of their body weight daily in plankton, directly competing with native filter-feeding fish and the larval stages of commercially important species. In portions of the Illinois River, Asian carp now constitute approximately 63% of total fish biomass, having displaced native species from their ecological niches.\n\nThe primary barrier preventing Asian carp from entering Lake Michigan is a system of electric dispersal barriers in the Chicago Sanitary and Ship Canal, a man-made waterway connecting the Mississippi River basin to the Great Lakes. The US Army Corps of Engineers operates three electric barriers at a cost of approximately $9.1 million annually, but the barriers' effectiveness is limited: small fish and juveniles can pass through the electric field, and barge traffic through the canal may transport fish, eggs, or larvae past the barriers in ballast water or between barges. A 2019 DNA monitoring study detected Asian carp environmental DNA (eDNA) above the barriers on multiple occasions, though no live fish were captured.\n\nThe Great Lakes fishery, valued at approximately $7 billion annually and supporting over 75,000 jobs, would face severe disruption if Asian carp established breeding populations. The US Army Corps of Engineers' recommended plan for additional barriers at the Brandon Road Lock and Dam was estimated at $858 million in construction costs, with Illinois, Indiana, and Michigan disputing cost-sharing responsibilities and downstream commercial navigation interests opposing modifications that would slow barge traffic through the canal.",
+  "word_count": 279,
+  "latent_problems": [
+    {
+      "problem_id": "ecology_006_p1",
+      "description": "Asian carp consuming up to 40% of their body weight daily in plankton and constituting 63% of fish biomass in the Illinois River demonstrates a resource competition dynamic where the invasive species' feeding rate and reproductive success create a positive feedback loop: higher carp biomass reduces plankton availability for native species, causing native population decline, which reduces competition for carp, enabling further carp population growth.",
+      "evidence": [
+        "Silver carp can grow to 45 kilograms and consume up to 40% of their body weight daily in plankton, directly competing with native filter-feeding fish and the larval stages of commercially important species",
+        "In portions of the Illinois River, Asian carp now constitute approximately 63% of total fish biomass, having displaced native species from their ecological niches"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_006_p2",
+      "description": "The electric barriers represent a single-point-of-failure defense strategy with known vulnerabilities: small fish pass through the electric field, barge traffic may transport organisms past the barriers, and eDNA has been detected above the barriers. The defense architecture concentrates all prevention on one mechanism at one location, meaning any single failure mode (juvenile passage, barge transport, barrier malfunction) could allow invasion of a $7 billion fishery.",
+      "evidence": [
+        "the barriers' effectiveness is limited: small fish and juveniles can pass through the electric field, and barge traffic through the canal may transport fish, eggs, or larvae past the barriers in ballast water or between barges",
+        "A 2019 DNA monitoring study detected Asian carp environmental DNA (eDNA) above the barriers on multiple occasions, though no live fish were captured"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "ecology_006_p3",
+      "description": "The $858 million Brandon Road barrier project is stalled by a coordination failure: Illinois, Indiana, and Michigan dispute cost-sharing while downstream commercial interests oppose any modifications that would slow barge traffic. The costs of prevention (barrier construction, navigation delays) are concentrated on specific parties while the benefits (protecting a $7 billion fishery, 75,000 jobs) are distributed across the entire Great Lakes region, creating a classic collective action problem where the parties who must act bear disproportionate costs.",
+      "evidence": [
+        "The US Army Corps of Engineers' recommended plan for additional barriers at the Brandon Road Lock and Dam was estimated at $858 million in construction costs, with Illinois, Indiana, and Michigan disputing cost-sharing responsibilities",
+        "downstream commercial navigation interests opposing modifications that would slow barge traffic through the canal",
+        "The Great Lakes fishery, valued at approximately $7 billion annually and supporting over 75,000 jobs"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "imported to the United States in the 1970s for aquaculture and wastewater treatment - an origin detail",
+    "The US Army Corps of Engineers operates three electric barriers at a cost of approximately $9.1 million annually - an operational cost metric"
+  ],
+  "source_notes": "Grounded in US Army Corps of Engineers (2019, 'Great Lakes and Mississippi River Interbasin Study: Brandon Road Final Integrated Feasibility Study'). Asian carp biomass data from Sass et al. (2010, 'Fish Community and Food Web Responses to a Large-Scale Invasion', Biological Invasions). eDNA monitoring from Jerde et al. (2011, 'Sight-Unseen Detection of Rare Aquatic Species Using Environmental DNA', Conservation Letters). Economic impact assessment from American Sportfishing Association (2019, 'Economic Contributions of Recreational Fishing'). Barrier effectiveness from Parker et al. (2016, 'Fish Distribution, Abundance, and Behavioral Interactions within a Large Electric Dispersal Barrier', Canadian Journal of Fisheries and Aquatic Sciences)."
+}

@@ -1,0 +1,59 @@
+{
+  "item_id": "software_001_synth",
+  "problem_id": "software_001",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, a structural challenge arises from the accumulation of technical debt, which is exacerbated by inadequate resource allocation, misaligned incentives, and lack of visibility into its impact on development velocity. This leads to a self-reinforcing cycle where the accumulation of technical debt slows down development velocity, making it increasingly difficult to address the debt, and further slowing down velocity. This pattern of behavior is characteristic of a commons dilemma, where individual teams and stakeholders prioritize short-term gains over long-term benefits, resulting in a collective loss of efficiency and productivity.",
+  "gold_mapping": {
+    "analogy_id": "software_001_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In ecology and evolutionary biology, the concept of 'ecological debt' can be seen as analogous to technical debt accumulation in software engineering organizations. Both involve the buildup of 'debt' that can have a compounding effect on the overall system, leading to decreased resilience and increased vulnerability.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Ecological debt",
+        "target_element": "Technical debt",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both ecological debt and technical debt are forms of deferred costs that can have a compounding effect on the overall system, leading to decreased efficiency and productivity."
+      },
+      {
+        "source_element": "Loss of biodiversity",
+        "target_element": "Development velocity decline",
+        "relationship_type": "process_dynamic",
+        "explanation": "The loss of biodiversity and development velocity decline are both symptoms of a larger problem, where the accumulation of debt and inefficiencies can create a self-reinforcing cycle."
+      },
+      {
+        "source_element": "Ecosystem resilience",
+        "target_element": "Development velocity",
+        "relationship_type": "functional_role",
+        "explanation": "In ecology and evolutionary biology, ecosystem resilience is crucial to preventing the buildup of ecological debt, while in software engineering organizations, development velocity is essential to preventing technical debt accumulation."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without providing any meaningful connections or mappings.",
+      "score_3": "The solution provides some basic connections between the analogy and the problem, but lacks depth and clarity in its application.",
+      "score_5": "The solution effectively leverages the structural mappings from the analogy to provide a nuanced and insightful solution, demonstrating a deep understanding of the relationships between the concepts."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is extremely vague and lacks any concrete details or examples.",
+      "score_3": "The solution provides some general ideas and concepts, but lacks specific implementation details or metrics to measure success.",
+      "score_5": "The solution provides a detailed, step-by-step plan with specific metrics and benchmarks to measure success, demonstrating a clear understanding of the problem and its requirements."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is a straightforward, unoriginal application of existing knowledge or techniques.",
+      "score_3": "The solution introduces some new ideas or perspectives, but they are not particularly innovative or surprising.",
+      "score_5": "The solution introduces a fundamentally new and innovative approach that challenges existing assumptions and offers a unique perspective on the problem."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly impractical or unrealistic, given the constraints of the problem or the resources available.",
+      "score_3": "The solution is somewhat feasible, but may require significant resources or effort to implement, and may have some potential drawbacks or limitations.",
+      "score_5": "The solution is highly feasible and practical, given the constraints of the problem and the resources available, and is likely to be successful with minimal risk or effort."
+    }
+  ]
+}

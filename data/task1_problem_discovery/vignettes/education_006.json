@@ -1,0 +1,47 @@
+{
+  "vignette_id": "education_006",
+  "domain": "education_systems",
+  "title": "New York City Gifted and Talented Program Overhaul and Identification Bias",
+  "scenario_text": "In October 2021, New York City Mayor Bill de Blasio announced the elimination of the city's Gifted and Talented (G&T) program, which had used a single standardized test administered to four-year-olds to sort approximately 65,000 applicants annually into roughly 2,500 seats in accelerated programs beginning in kindergarten. The test — the Naglieri Nonverbal Ability Test (NNAT) and the Bracken School Readiness Assessment — was administered at age four and used a citywide cutoff score at the 90th percentile for district programs and the 97th percentile for citywide programs.\n\nThe G&T program exhibited persistent demographic disparities: although Black and Latino students constituted approximately 65% of the city's public school enrollment, they occupied only 18% of G&T seats. White and Asian students, comprising approximately 30% of overall enrollment, held approximately 75% of G&T seats. Research by the National Bureau of Economic Research found that the test administered to four-year-olds had a test-retest reliability of only 0.40 to 0.50, meaning that approximately half of the children who scored above the cutoff in one administration would score below it if retested — a level of measurement error that effectively made individual placement decisions arbitrary while producing systematic group-level patterns.\n\nThe program's structure created a self-reinforcing dynamic: once assigned to a G&T track at age four, students received enriched instruction, experienced curricula, and smaller class sizes through elementary school, which produced genuine achievement advantages by third or fourth grade — advantages that appeared to validate the original selection but were largely products of the differential educational environment rather than the initial ability the test purported to measure. The de Blasio administration proposed replacing the program with 'Brilliant NYC,' offering enrichment to all kindergartners, but incoming Mayor Eric Adams reversed this decision in 2022, expanding rather than eliminating G&T seats.",
+  "word_count": 285,
+  "latent_problems": [
+    {
+      "problem_id": "education_006_p1",
+      "description": "The G&T program created a self-reinforcing tracking feedback loop: a test with 0.40-0.50 reliability administered at age four placed children into enriched environments that produced genuine achievement advantages by third grade, which appeared to validate the initial selection — but the advantages were largely products of the differential educational environment rather than measured pre-existing ability, making the tracking system a self-fulfilling prophecy where institutional assignment manufactured the differences it claimed to have detected.",
+      "evidence": [
+        "once assigned to a G&T track at age four, students received enriched instruction, experienced curricula, and smaller class sizes through elementary school",
+        "which produced genuine achievement advantages by third or fourth grade — advantages that appeared to validate the original selection but were largely products of the differential educational environment rather than the initial ability the test purported to measure",
+        "a test-retest reliability of only 0.40 to 0.50, meaning that approximately half of the children who scored above the cutoff in one administration would score below it if retested"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "education_006_p2",
+      "description": "The test's low reliability (0.40-0.50 test-retest) meant that individual placement decisions were approximately coin-flip accurate, yet the system presented them as precise ability measurements. This information asymmetry between the test's actual predictive validity and its perceived authority allowed a nearly random sorting mechanism at the individual level to produce systematic group-level disparities — because the noise in individual scores was not random with respect to socioeconomic factors that influence test preparation exposure at age four.",
+      "evidence": [
+        "a test-retest reliability of only 0.40 to 0.50, meaning that approximately half of the children who scored above the cutoff in one administration would score below it if retested — a level of measurement error that effectively made individual placement decisions arbitrary while producing systematic group-level patterns",
+        "although Black and Latino students constituted approximately 65% of the city's public school enrollment, they occupied only 18% of G&T seats",
+        "White and Asian students, comprising approximately 30% of overall enrollment, held approximately 75% of G&T seats"
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "education_006_p3",
+      "description": "The political debate framed the choice as binary — keep the test-based G&T program or eliminate it entirely — without addressing the underlying allocation problem: how to distribute enrichment resources across a system with 65,000 applicants and 2,500 seats. De Blasio's replacement ('Brilliant NYC' enrichment for all) and Adams' reversal (expanding G&T seats) both avoided the structural question of whether a single high-stakes assessment at age four is the appropriate mechanism for allocating differentiated instruction, regardless of what happens after the assessment.",
+      "evidence": [
+        "The de Blasio administration proposed replacing the program with 'Brilliant NYC,' offering enrichment to all kindergartners, but incoming Mayor Eric Adams reversed this decision in 2022, expanding rather than eliminating G&T seats",
+        "used a single standardized test administered to four-year-olds to sort approximately 65,000 applicants annually into roughly 2,500 seats",
+        "The test — the Naglieri Nonverbal Ability Test (NNAT) and the Bracken School Readiness Assessment — was administered at age four"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "Incoming Mayor Eric Adams reversed the elimination decision in 2022 — a political outcome, not a structural problem",
+    "The citywide cutoff was at the 97th percentile — a threshold metric"
+  ],
+  "source_notes": "Grounded in NYC Department of Education G&T program data (2019-2022). Test reliability analysis from Cimpian (2020, 'New York City Gifted and Talented Programs', NBER Working Paper). Demographic disparity data from NYC Independent Budget Office (2019, 'How Have Changes to the Admissions Process for Gifted and Talented Programs Affected Student Demographics?'). Self-fulfilling prophecy in tracking from Oakes (2005, 'Keeping Track: How Schools Structure Inequality', 2nd edition, Yale University Press). Measurement reliability critique from Lohman (2005, 'An Aptitude Perspective on Talent', Journal for the Education of the Gifted). Policy history from Shapiro (2022, 'New York City's Gifted and Talented Reversal', New York Times)."
+}

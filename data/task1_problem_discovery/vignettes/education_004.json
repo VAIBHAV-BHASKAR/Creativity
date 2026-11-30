@@ -1,0 +1,47 @@
+{
+  "vignette_id": "education_004",
+  "domain": "education_systems",
+  "title": "Tennessee STAR Class Size Experiment and Intervention Fade-Out",
+  "scenario_text": "The Tennessee Student-Teacher Achievement Ratio (STAR) experiment, conducted from 1985 to 1989, remains the largest randomized controlled trial in education history. Approximately 11,600 students across 79 schools were randomly assigned to one of three conditions: small classes (13-17 students), regular classes (22-25 students), or regular classes with a full-time teaching aide. The randomization was maintained from kindergarten through third grade.\n\nStudents in small classes outperformed their regular-class peers by 0.22 standard deviations in reading and 0.27 standard deviations in mathematics by the end of kindergarten. The effect was approximately twice as large for Black students and students receiving free or reduced-price lunch, suggesting that class size reduction disproportionately benefits disadvantaged populations. However, longitudinal follow-up studies revealed a persistent fade-out pattern: the initial achievement advantage diminished as students returned to regular-sized classes in fourth grade and beyond. By eighth grade, the measured effect had attenuated to approximately 0.10 standard deviations.\n\nDespite the fade-out in test scores, Krueger and Whitmore's 2001 analysis found that STAR small-class students were 1.8 percentage points more likely to take the SAT and 2.7 percentage points more likely to enroll in college, with effects again concentrated among disadvantaged students. California's subsequent Class Size Reduction (CSR) initiative, inspired by STAR, spent $1.5 billion annually to reduce K-3 class sizes statewide beginning in 1996, but Jepsen and Rivkin's 2009 evaluation found much smaller effects than STAR predicted — largely because the rapid expansion required hiring approximately 25,000 new teachers, many of whom were inexperienced or uncertified, effectively trading smaller classes for lower average teacher quality.",
+  "word_count": 268,
+  "latent_problems": [
+    {
+      "problem_id": "education_004_p1",
+      "description": "The STAR experiment demonstrated a persistent fade-out pattern in which initial achievement gains from small classes diminished when students returned to regular-sized environments — from 0.22-0.27 standard deviations in kindergarten to approximately 0.10 by eighth grade — suggesting that the intervention's benefits depend on sustained environmental conditions rather than producing permanent cognitive changes, creating a temporal mismatch between the intervention's duration and the outcome timeline policymakers expect.",
+      "evidence": [
+        "Students in small classes outperformed their regular-class peers by 0.22 standard deviations in reading and 0.27 standard deviations in mathematics by the end of kindergarten",
+        "longitudinal follow-up studies revealed a persistent fade-out pattern: the initial achievement advantage diminished as students returned to regular-sized classes in fourth grade and beyond",
+        "By eighth grade, the measured effect had attenuated to approximately 0.10 standard deviations"
+      ],
+      "difficulty": "obvious",
+      "category": "temporal_mismatch"
+    },
+    {
+      "problem_id": "education_004_p2",
+      "description": "California's CSR implementation revealed a resource competition dynamic: rapidly reducing class sizes across the state required hiring approximately 25,000 new teachers, many inexperienced or uncertified, creating a direct trade-off where the intervention designed to improve instruction (smaller classes) simultaneously degraded instruction quality (less qualified teachers). The scaling attempt triggered a labor market feedback loop where increased demand for teachers lowered the average quality of the supply.",
+      "evidence": [
+        "California's subsequent Class Size Reduction (CSR) initiative, inspired by STAR, spent $1.5 billion annually to reduce K-3 class sizes statewide beginning in 1996",
+        "the rapid expansion required hiring approximately 25,000 new teachers, many of whom were inexperienced or uncertified",
+        "effectively trading smaller classes for lower average teacher quality"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "education_004_p3",
+      "description": "The divergence between fading test score effects and persistent long-term outcomes (SAT-taking, college enrollment) reveals an information asymmetry in how the intervention is evaluated: policymakers measuring success through test score gains would conclude the intervention failed after fade-out, while the actual impact may operate through unmeasured channels (non-cognitive skills, student identity, institutional relationships) that standard assessments cannot detect — the measurement system is blind to the mechanisms through which the intervention actually works.",
+      "evidence": [
+        "By eighth grade, the measured effect had attenuated to approximately 0.10 standard deviations",
+        "Krueger and Whitmore's 2001 analysis found that STAR small-class students were 1.8 percentage points more likely to take the SAT and 2.7 percentage points more likely to enroll in college",
+        "effects again concentrated among disadvantaged students"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The effect was approximately twice as large for Black students and students receiving free or reduced-price lunch — a distributional finding, not a structural problem",
+    "The randomization was maintained from kindergarten through third grade — a methodological feature"
+  ],
+  "source_notes": "Grounded in Finn & Achilles (1990, 'Answers and Questions About Class Size: A Statewide Experiment', American Educational Research Journal). Krueger (1999, 'Experimental Estimates of Education Production Functions', Quarterly Journal of Economics). Longitudinal follow-up from Krueger & Whitmore (2001, 'The Effect of Attending a Small Class in the Early Grades on College-Test Taking and Middle School Test Results', Economic Journal). Fade-out analysis from Konstantopoulos & Chung (2009, 'What Are the Long-Term Effects of Small Classes on the Achievement Gap?', American Journal of Education). California CSR evaluation from Jepsen & Rivkin (2009, 'Class Size Reduction and Student Achievement: The Potential Tradeoff Between Teacher Quality and Class Size', Journal of Human Resources)."
+}

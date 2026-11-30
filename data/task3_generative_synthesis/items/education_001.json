@@ -1,0 +1,59 @@
+{
+  "item_id": "education_001_synth",
+  "problem_id": "education_001",
+  "problem_statement": "High-stakes standardized testing systems designed to measure and improve educational quality systematically distort the construct they intend to measure. When test scores carry significant consequences for schools and teachers, rational actors optimize for the metric rather than the underlying learning it is meant to proxy. This manifests as curriculum narrowing, teaching to the test format, and score inflation. The core structural challenge is that using a proxy measurement as both a diagnostic tool and an incentive target destroys the proxy's validity as a diagnostic — Goodhart's Law.",
+  "gold_mapping": {
+    "analogy_id": "education_001_a2",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In evolutionary biology, sexual selection driven by a single fitness indicator can lead to Fisherian runaway selection — the indicator becomes progressively exaggerated beyond its original signal value. Zahavi's handicap principle predicts that reliable signals must be costly to produce, preventing cheap signaling that would corrupt the information content.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Sexual selection trait (peacock tail) as signal of underlying fitness",
+        "target_element": "Test score as signal of underlying learning",
+        "relationship_type": "functional_role",
+        "explanation": "Both are observable signals used by evaluators to infer an underlying, hard-to-observe quality. Both are subject to selection pressure that can decouple the signal from the underlying quality."
+      },
+      {
+        "source_element": "Fisherian runaway: selection pressure on the signal causes it to exaggerate beyond its informational value",
+        "target_element": "Score inflation: accountability pressure on test scores causes them to rise beyond their correspondence to actual learning",
+        "relationship_type": "causal_mechanism",
+        "explanation": "In both systems, selection pressure applied to the signal drives the signal to inflate, progressively reducing its reliability as an indicator."
+      },
+      {
+        "source_element": "Honest signaling theory: signals must be costly enough that low-quality signalers cannot afford to fake them",
+        "target_element": "Assessment validity: assessments must be resistant enough to gaming that test-prep-only approaches cannot substitute for genuine understanding",
+        "relationship_type": "constraint_type",
+        "explanation": "Both encode the principle that for a signal to remain reliable under selection pressure, producing the signal without the underlying quality must be prohibitively costly."
+      }
+    ],
+    "documented_source": "Structural mapping grounded in Zahavi's handicap principle (1975), Fisherian runaway selection (Fisher, 1930), and Spence's signaling theory (1973). Signal degradation under selection pressure is formally analogous to metric corruption under incentive pressure.",
+    "explanatory_power": "Reframes score inflation as a signaling breakdown. The honest signaling insight suggests that valid assessments must be designed so that improving scores without improving learning is sufficiently costly — the most efficient way to improve the signal should be to improve the underlying quality."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions evolutionary biology or signaling in passing but proposes generic assessment reform (e.g., 'use more formative assessment' or 'reduce testing frequency') without deriving the solution from signaling theory principles.",
+      "score_3": "The response uses the honest signaling concept to motivate assessment design — for example, arguing that assessments should be harder to game. But the specific structural features (costliness condition, Fisherian runaway dynamics, signal reliability under selection pressure) are not used to derive concrete design choices.",
+      "score_5": "The response explicitly designs an assessment system based on signaling theory principles: it ensures the costliness condition is met (assessments where the most efficient preparation strategy is genuine learning), includes mechanisms to prevent Fisherian runaway (e.g., rotating assessment formats to prevent stable test-prep adaptations), and designs signal reliability monitoring (comparing high-stakes scores to independent measures as a signal quality check). The assessment design could not have been generated without the evolutionary signaling framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'make assessments harder to game' or 'design honest signals' without specifying what assessment formats, what scoring methods, what implementation structures would achieve this.",
+      "score_3": "The response specifies some concrete assessment design elements (e.g., particular assessment formats, scoring criteria, or implementation mechanisms) but leaves important design questions unaddressed (how to scale, how to train teachers, how to maintain reliability).",
+      "score_5": "The response provides a detailed assessment system design including: specific assessment formats and why they satisfy the costliness condition, a mechanism for detecting signal inflation (comparing to independent measures), teacher preparation requirements, scalability considerations, and a pilot implementation plan. A school district assessment director could evaluate feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known assessment alternatives (portfolios, performance tasks, project-based assessment) without the signaling theory framework adding any new design principle.",
+      "score_3": "The response uses the signaling theory framework to propose at least one assessment design feature that goes beyond standard practice — for example, a formal signal reliability monitoring system or an assessment rotation strategy designed to prevent stable test-prep adaptations.",
+      "score_5": "The response proposes a genuinely novel assessment design principle derived from the evolutionary signaling analogy that an assessment specialist would recognize as non-obvious. For example: an adaptive assessment system that increases difficulty or changes format when signal inflation is detected (analogous to counter-adaptation in an evolutionary arms race), or a multi-signal portfolio designed using the biological principle that multi-dimensional signals are harder to fake than single-dimensional ones."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of educational systems (class sizes, teacher time, standardization requirements, cost, political feasibility of changing accountability metrics) or requires resources far beyond typical district budgets.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (teacher training, cost, political buy-in) but may require optimistic assumptions about implementation capacity or stakeholder willingness to change.",
+      "score_5": "The proposal works within realistic constraints of K-12 education, suggests phased implementation that maintains some standardized accountability while introducing signaling-theory-informed supplements, identifies specific existing assessment frameworks that could be adapted, and proposes manageable teacher training requirements. A district superintendent could realistically consider piloting it."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "vignette_id": "agriculture_004",
+  "domain": "agricultural_supply_chains",
+  "title": "2012 US Drought and Federal Crop Insurance Moral Hazard",
+  "scenario_text": "The 2012 US drought was the most severe since the 1950s Dust Bowl era, affecting approximately 80% of agricultural land and causing an estimated $30 billion in crop losses. Corn yields fell 27% below trend, dropping from an expected 166 bushels per acre to 123 bushels per acre, while soybean yields declined 10%. The drought triggered the largest federal crop insurance payout in history: $17.3 billion in indemnities paid to farmers, compared to $11.8 billion in total premiums collected that year, with the federal government subsidizing approximately 62% of premium costs.\n\nThe US federal crop insurance program, administered through the Risk Management Agency, covered approximately 282 million acres in 2012, representing about 86% of eligible cropland. Revenue-based policies, which protect against both yield losses and price declines, accounted for approximately 73% of all policies. The program's structure allows farmers to select coverage levels between 50% and 85% of expected revenue, with higher coverage levels receiving proportionally larger premium subsidies.\n\nFollowing the drought, agricultural economists noted several patterns in the claims data. Farmers in drought-prone western Kansas and the Texas Panhandle had progressively expanded corn acreage into marginally productive land during the preceding decade, displacing less water-intensive crops like wheat and sorghum. Between 2006 and 2012, corn plantings in these regions increased approximately 30% despite declining Ogallala Aquifer water tables. The USDA Economic Research Service observed that counties with higher crop insurance participation rates showed less crop diversification and greater concentration in high-value, high-risk monocultures compared to counties with lower participation rates. Total federal spending on crop insurance premium subsidies grew from $2.9 billion in 2003 to $7.4 billion in 2012.",
+  "word_count": 270,
+  "latent_problems": [
+    {
+      "problem_id": "agriculture_004_p1",
+      "description": "The crop insurance program's premium subsidy structure creates a moral hazard: by absorbing 62% of insurance costs and paying out $17.3 billion against $11.8 billion in premiums, the federal government transfers the financial risk of farming marginal land from producers to taxpayers, reducing farmers' incentive to manage drought risk through crop choice or land retirement.",
+      "evidence": [
+        "the federal government subsidizing approximately 62% of premium costs",
+        "$17.3 billion in indemnities paid to farmers, compared to $11.8 billion in total premiums collected that year"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "agriculture_004_p2",
+      "description": "Subsidized crop insurance enabled expansion of water-intensive corn into drought-prone regions at the expense of drought-resistant alternatives, creating a feedback loop where insurance protection encouraged riskier planting decisions, which increased exposure to drought losses, which increased insurance payouts, which justified further premium subsidies to maintain the program.",
+      "evidence": [
+        "Farmers in drought-prone western Kansas and the Texas Panhandle had progressively expanded corn acreage into marginally productive land during the preceding decade, displacing less water-intensive crops like wheat and sorghum",
+        "Between 2006 and 2012, corn plantings in these regions increased approximately 30% despite declining Ogallala Aquifer water tables",
+        "counties with higher crop insurance participation rates showed less crop diversification and greater concentration in high-value, high-risk monocultures compared to counties with lower participation rates"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "agriculture_004_p3",
+      "description": "The insurance program creates a temporal mismatch between short-term individual rationality and long-term resource sustainability: farmers rationally plant high-value corn on marginal land because insurance makes the expected value positive in any given year, but the cumulative effect accelerates Ogallala Aquifer depletion, degrading the long-term productive capacity of the land the insurance is designed to keep in production.",
+      "evidence": [
+        "Between 2006 and 2012, corn plantings in these regions increased approximately 30% despite declining Ogallala Aquifer water tables",
+        "The program's structure allows farmers to select coverage levels between 50% and 85% of expected revenue, with higher coverage levels receiving proportionally larger premium subsidies",
+        "Total federal spending on crop insurance premium subsidies grew from $2.9 billion in 2003 to $7.4 billion in 2012"
+      ],
+      "difficulty": "subtle",
+      "category": "temporal_mismatch"
+    }
+  ],
+  "control_details": [
+    "Corn yields fell 27% below trend, dropping from an expected 166 bushels per acre to 123 bushels per acre - a yield metric",
+    "Revenue-based policies accounted for approximately 73% of all policies - a program composition fact"
+  ],
+  "source_notes": "Grounded in USDA Risk Management Agency Summary of Business data (2012). Drought severity from US Drought Monitor (2012). Crop insurance payout data from Congressional Research Service (2013, 'Federal Crop Insurance: Background'). Moral hazard analysis from Babcock (2013, 'Cutting the Fat: A Look at Crop Insurance in the Drought of 2012', Environmental Working Group). Acreage expansion and insurance incentives from Claassen et al. (2011, 'Grassland to Cropland Conversion in the Northern Plains', USDA Economic Research Service). Insurance-diversification relationship from Yu et al. (2018, 'The Impact of Federal Crop Insurance on Crop Acreage', Journal of Agricultural Economics)."
+}

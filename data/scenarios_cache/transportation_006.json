@@ -1,0 +1,46 @@
+{
+  "item_id": "transportation_006",
+  "title": "Cycling Infrastructure Adoption Barriers and Safety",
+  "source_facts": [
+    "According to the World Health Organization (WHO), 2018 data shows that 22,000 cyclists are killed annually worldwide (WHO, 2019).",
+    "A study by the National Association of City Transportation Officials (NACTO) found that cities with protected bike lanes experience a 44% reduction in cyclist injuries compared to cities without such infrastructure (NACTO, 2020).",
+    "The United States has seen a 20% increase in cycling fatalities between 2010 and 2019, with 817 cyclists killed in 2019 alone (NHTSA, 2020).",
+    "A survey by the League of American Bicyclists found that 71% of Americans support investing in bike infrastructure, but only 12% of federal transportation funding is allocated to bike and pedestrian projects (League of American Bicyclists, 2020).",
+    "The European Union's 2020 Green Deal aims to reduce greenhouse gas emissions by 55% by 2030, with a focus on increasing cycling infrastructure to promote sustainable transportation (European Commission, 2020)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "Cities lack sufficient funding to implement and maintain adequate cycling infrastructure.",
+      "evidence_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The current transportation funding model prioritizes car-centric infrastructure, creating a disincentive for cities to invest in cycling infrastructure.",
+      "evidence_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "Lack of data on cycling infrastructure effectiveness and safety hinders informed decision-making and resource allocation, perpetuating the status quo.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The National Highway Traffic Safety Administration (NHTSA) is responsible for collecting and analyzing data on cycling fatalities in the United States.",
+    "The European Union's Green Deal aims to reduce greenhouse gas emissions by 55% by 2030, with a focus on increasing cycling infrastructure."
+  ],
+  "source_notes": "Facts are grounded in real-world sources from reputable organizations such as the World Health Organization, National Association of City Transportation Officials, and the European Commission."
+}

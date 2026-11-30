@@ -1,0 +1,99 @@
+{
+  "problem_id": "energy_003",
+  "domain": "energy_grid_management",
+  "problem_statement": "Germany's Energiewende faces three interlocking structural challenges: (1) a spatial mismatch where wind generation concentrates in the north while industrial demand is in the south, creating €4.2 billion/year in redispatch costs due to insufficient transmission; (2) cross-border externalities where surplus German wind power flows uncontrolled through neighboring countries' grids; and (3) a sequencing paradox where 8.1 GW of dispatchable nuclear was retired before clean replacements (storage, transmission, firm renewables) were available, forcing reliance on fossil gas during multi-day Dunkelflaute periods when wind and solar produce less than 5% of demand.",
+  "context": "The Energiewende targets 80% renewable electricity by 2030, with renewables reaching 52% of consumption in 2023. Germany's grid is interconnected with neighboring countries through the ENTSO-E system, meaning that power flows follow physical laws (Kirchhoff's laws) regardless of market contracts — surplus power in northern Germany flows through the path of least electrical resistance, which often runs through Polish, Czech, Austrian, and Swiss grids. The nuclear phase-out was a political decision following Fukushima (2011), implemented without a coordinated plan for clean dispatchable replacement. Dunkelflaute events (extended low wind + low solar) are a structural feature of Central European winters.",
+  "gold_analogies": [
+    {
+      "analogy_id": "energy_003_a1",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "Global supply chains with geographically concentrated manufacturing (e.g., semiconductors in Taiwan, rare earths in China) and distributed consumption create persistent logistics bottlenecks. When shipping capacity through chokepoints (Suez Canal, Strait of Malacca) is insufficient, freight reroutes through longer alternative paths, imposing costs on transit countries and third-party shipping routes that were not designed for the overflow volume.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Geographic concentration of production (e.g., 90% of advanced semiconductor fabrication in Taiwan) with distributed global consumption, creating persistent demand for long-distance transportation between production and consumption regions",
+          "target_element": "Geographic concentration of wind generation in northern Germany with industrial demand concentrated in southern Germany, creating persistent demand for north-south electricity transmission that exceeds available capacity",
+          "relationship_type": "structural_position",
+          "explanation": "Both systems exhibit a fundamental spatial mismatch where production/generation is concentrated in one region for geographic reasons (wind resources / manufacturing infrastructure) while demand is concentrated elsewhere, and the transportation/transmission infrastructure between them is chronically undersized. The structural insight is that the bottleneck is in the conveyance, not in the production or consumption."
+        },
+        {
+          "source_element": "Rerouting through alternative shipping lanes when primary chokepoints are congested, imposing transit costs and capacity strain on countries along the alternative routes",
+          "target_element": "Unplanned loop flows of German wind power through Polish, Czech, Austrian, and Swiss grids when north-south German transmission is congested",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both exhibit spillover rerouting where overflow from the primary conveyance path diverts through alternative pathways that were not designed to handle the volume. The costs are externalized to the transit entities (countries / shipping routes) that did not cause the congestion and have limited ability to prevent the flow. In both cases, the rerouting follows physical laws (least-resistance paths for electricity / shortest transit times for freight)."
+        },
+        {
+          "source_element": "Redispatch equivalent: expedited shipping premiums and container repositioning costs when normal logistics capacity is exceeded, growing exponentially as congestion worsens",
+          "target_element": "€4.2 billion in annual redispatch costs for managing grid congestion by paying generators to curtail in congested areas and increase output elsewhere",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both represent the rising cost of managing a spatial mismatch through operational workarounds rather than infrastructure investment. Redispatch costs (energy) and expediting/repositioning costs (logistics) are symptoms of the same structural problem: the gap between production geography and consumption geography grows faster than conveyance capacity, and operational patches become increasingly expensive."
+        }
+      ],
+      "documented_source": "Global supply chain chokepoint vulnerability analyzed in Notteboom et al. (2021, 'Disruptions and Resilience in Global Container Shipping and Ports', Maritime Policy & Management). Rerouting effects formalized in Ducruet & Notteboom (2012, 'The worldwide maritime network of container shipping', Journal of Transport Geography). The cost amplification of logistics bottlenecks discussed in Simchi-Levi et al. (2015, 'Identifying Risks and Mitigating Disruptions in the Automotive Supply Chain', Interfaces).",
+      "explanatory_power": "Suggests that the Energiewende's grid congestion problem is structurally identical to supply chain chokepoint management — the solution involves both expanding primary conveyance capacity (transmission lines / shipping lanes) and developing distributed buffer capacity (local storage / regional warehousing) to reduce the volume flowing through the bottleneck. The supply chain analogy also highlights that spillover rerouting problems cannot be solved unilaterally — they require coordinated international agreements, just as shipping lane management requires port coordination."
+    },
+    {
+      "analogy_id": "energy_003_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "When a major urban highway is closed or at capacity, traffic diverts onto local streets not designed for the volume, creating congestion, safety hazards, and maintenance costs for residential neighborhoods. Cities use congestion pricing, dedicated freight corridors, and zoning to manage these spillovers. The construction sequencing problem — demolishing old infrastructure before replacements are ready — is a well-known failure mode in urban planning.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Highway closure or congestion causing traffic diversion onto local residential streets that lack capacity, creating externalities (noise, pollution, safety) for neighborhoods that did not generate the traffic",
+          "target_element": "North-south transmission congestion causing electricity diversion through neighboring countries' grids that lack capacity, creating externalities (stability risk, congestion cost) for nations that did not generate the power",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are externality-generating diversion problems where overflow from an undersized primary corridor spills onto secondary pathways, imposing costs on actors who are neither the source nor the destination of the flow. The physical inevitability is the same: traffic and electricity both follow least-resistance paths regardless of jurisdictional boundaries."
+        },
+        {
+          "source_element": "Demolishing an old bridge before the replacement bridge is completed, forcing a multi-year period where all traffic must detour through inferior alternatives",
+          "target_element": "Retiring nuclear generation before transmission, storage, and clean firm power are operational, forcing multi-year reliance on fossil gas during Dunkelflaute periods",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are sequencing failures where removing existing capacity before replacement capacity is ready creates a transitional period of degraded system performance. The structural insight is that the transition plan must sequence retirements AFTER replacements are online — not before — and that political/ideological pressure to remove the old (nuclear / old bridge) can outrun the engineering timeline to deploy the new."
+        },
+        {
+          "source_element": "Congestion pricing on highways to manage demand and fund infrastructure expansion, with revenue reinvested in alternative routes and public transit",
+          "target_element": "Redispatch cost recovery mechanisms and transmission expansion funding through grid charges, with costs allocated to generators or consumers who benefit from the renewable expansion",
+          "relationship_type": "functional_role",
+          "explanation": "Both are market mechanisms that attempt to internalize externality costs and fund infrastructure solutions. The structural parallel is that the cost of managing the spatial mismatch (congestion pricing / redispatch charges) should be channeled into resolving the mismatch (new infrastructure) rather than simply redistributed."
+        }
+      ],
+      "documented_source": "Traffic diversion externalities and congestion spillovers analyzed in Small & Verhoef (2007, 'The Economics of Urban Transportation', Routledge). Infrastructure sequencing failures in urban planning discussed in Flyvbjerg et al. (2003, 'Megaprojects and Risk', Cambridge University Press). Congestion pricing as externality internalization reviewed in Vickrey (1969, 'Congestion Theory and Transport Investment', American Economic Review).",
+      "explanatory_power": "Highlights the sequencing paradox as a known failure mode in infrastructure transitions — demolishing before replacing — and suggests that the Energiewende should adopt the urban planning principle of maintaining minimum service levels throughout transition periods. Also highlights that spillover externalities (loop flows) require the same kind of multi-jurisdictional governance that urban areas use for regional transportation planning."
+    },
+    {
+      "analogy_id": "energy_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Ecological succession describes how communities reorganize after a disturbance (fire, logging, volcanic eruption). When a keystone species is removed, the community enters a transitional state that may be less stable and less productive than the original. If the disturbance occurs faster than the community can reorganize — or if a critical ecological function is lost before successor species can fill the niche — the ecosystem may shift to an alternative stable state dominated by opportunistic species rather than recovering to its prior configuration.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Keystone species removal: extracting a species that performs a critical stabilizing function (e.g., apex predator controlling herbivore populations, or deep-rooted trees preventing erosion) before successor species can fill that functional role",
+          "target_element": "Nuclear capacity retirement: removing 8.1 GW of dispatchable clean baseload generation before storage, transmission, or clean firm power can replace that grid-stabilizing function",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent the removal of a component that provides a critical system function (ecological stability / grid reliability during low-renewable periods). The causal parallel is that the function matters more than the identity of the provider — nuclear's role was not just generation but dispatchable clean generation during Dunkelflaute. Removing it without a functional replacement leaves a gap that opportunistic replacements (gas / invasive species) fill by default."
+        },
+        {
+          "source_element": "Opportunistic colonizer species (weeds, invasive species) that rapidly fill the niche vacated by keystone removal, establishing a degraded but stable alternative state that resists succession back to the original community",
+          "target_element": "Natural gas generation expanding to fill the reliability gap left by nuclear retirement, becoming entrenched as the default Dunkelflaute backup despite being a fossil fuel that undermines the Energiewende's decarbonization goals",
+          "relationship_type": "structural_position",
+          "explanation": "Both occupy the same structural position: they are the 'default replacement' that fills a functional gap when the intended successor is not yet established. The risk in both cases is that the opportunistic replacement becomes entrenched — gas plants with long economic lifetimes and sunk costs become the new baseline, just as invasive species establish and resist displacement. The energy transition may lock into a gas-dependent alternative state rather than achieving the intended renewable-dominant state."
+        },
+        {
+          "source_element": "Ecological succession rate: the speed at which pioneer species give way to late-successional species depends on seed dispersal, soil conditions, and disturbance frequency — succession can stall if conditions don't support the next stage",
+          "target_element": "Energy transition rate: the speed at which renewables can replace fossil generation depends on transmission build-out, storage deployment, and permitting timelines — the transition can stall if infrastructure doesn't keep pace with generation targets",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are rate-limited transition processes where the system must pass through intermediate stages, and the rate of progression depends on enabling conditions (ecological: soil, dispersal; energy: transmission, storage, regulation). If enabling conditions lag, the system stalls in an intermediate state that is worse than either the pre-disturbance or the target state."
+        },
+        {
+          "source_element": "Edge effects in ecology: the boundary between two ecosystems (ecotone) experiences unique stresses — species spillover, competition, and environmental gradients that affect neighboring ecosystems",
+          "target_element": "Cross-border loop flows: the boundary between Germany's high-renewable grid and neighboring countries' grids creates spillover effects — uncontrolled power flows that stress neighboring systems and create congestion externalities",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both describe boundary spillover effects where the dynamics of one system impose costs on adjacent systems. In ecology, edge effects are an inherent consequence of ecosystem heterogeneity; in energy, loop flows are an inherent consequence of physical power flow laws across interconnected grids. The structural insight is that these spillovers cannot be eliminated — only managed through coordinated boundary governance."
+        }
+      ],
+      "documented_source": "Ecological succession theory from Connell & Slatyer (1977, 'Mechanisms of Succession in Natural Communities', American Naturalist). Keystone species and functional roles from Paine (1969, 'A Note on Trophic Complexity and Community Stability', American Naturalist). Alternative stable states and regime shifts from Scheffer et al. (2001, 'Catastrophic Shifts in Ecosystems', Nature). Edge effects and ecotone dynamics from Ries et al. (2004, 'Ecological Responses to Habitat Edges', Annual Review of Ecology, Evolution, and Systematics). The concept of ecological succession applied to energy transitions discussed in Grubler (2012, 'Energy Transitions Research: Insights and Cautionary Tales', Energy Policy).",
+      "explanatory_power": "Reframes the Energiewende's challenges as an ecological succession problem: nuclear retirement is keystone removal, gas dependence is opportunistic colonization, transmission bottlenecks are rate-limiting succession factors, and loop flows are edge effects. The key transferable insight is that the transition sequence matters as much as the target state — removing keystone capacity before successors are established risks locking the system into a gas-dependent alternative stable state, just as premature disturbance can lock ecosystems into degraded states dominated by invasive species."
+    }
+  ],
+  "source_notes": "Grounded in Bundesnetzagentur monitoring reports on redispatch costs and grid congestion. Cross-border loop flow data from ENTSO-E Transparency Platform. Nuclear retirement data from BMWi (Federal Ministry for Economic Affairs and Energy). Dunkelflaute analysis from Fraunhofer ISE electricity generation data. The sequencing paradox is analyzed in Strunz (2014, 'The German energy transition as a regime shift', Ecological Economics). Loop flow impacts on neighboring countries analyzed in Kunz & Zerrahn (2016, 'The effect of German wind capacity expansion on congestion', The Energy Journal)."
+}

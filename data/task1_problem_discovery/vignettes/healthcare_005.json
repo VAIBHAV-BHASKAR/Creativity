@@ -1,0 +1,44 @@
+{
+  "vignette_id": "healthcare_005",
+  "domain": "healthcare_operations",
+  "title": "US Nursing Home COVID-19 Crisis: Multi-Facility Staffing and Infection Spread (2020)",
+  "scenario_text": "By the end of 2020, nursing homes and long-term care facilities in the United States accounted for approximately 36% of all COVID-19 deaths despite housing less than 1% of the population. A study published in Health Affairs found that nursing homes where staff worked at multiple facilities had infection rates 2.6 times higher than facilities without shared staff. Certified nursing assistants, who provided the majority of direct resident care, earned a median wage of $14.25 per hour in 2020, and approximately 25% worked at two or more facilities simultaneously to assemble a livable income.\n\nThe Centers for Medicare and Medicaid Services had not established minimum staffing ratios for nursing homes at the federal level. Facilities in states without state-level mandates operated with an average of 3.6 direct-care nursing hours per resident per day, compared to the 4.1 hours that CMS's own 2001 study identified as the threshold below which quality of care measurably declined. When COVID-19 arrived, facilities lacked the staffing depth to isolate infected residents in dedicated units because doing so required additional staff to operate the isolation unit separately — staff that did not exist given existing staffing levels.\n\nInfection control in nursing homes was further compromised by a supply chain designed for routine rather than pandemic conditions. In February 2020, the national Strategic National Stockpile contained approximately 12 million N95 respirators against a projected pandemic need of 3.5 billion. Nursing homes competed with hospitals for the limited available PPE, and hospitals received priority from distributors. The five largest for-profit nursing home chains, which operated approximately 11% of all US nursing homes, had reduced their RN staffing hours per resident by an average of 7.5% between 2004 and 2018 while increasing their operating margins, as documented in a 2021 National Bureau of Economic Research working paper that found private equity-owned facilities had 10% higher COVID-19 death rates than comparable non-private-equity facilities.",
+  "word_count": 303,
+  "latent_problems": [
+    {
+      "problem_id": "healthcare_005_p1",
+      "description": "Staff working at multiple facilities simultaneously served as transmission vectors between nursing homes. Approximately 25% of certified nursing assistants worked at two or more facilities because the median wage of $14.25/hour was insufficient to support a livable income from a single facility. The wage structure that made multi-facility work economically necessary for workers was the same mechanism that connected otherwise isolated facility populations into a transmission network.",
+      "evidence": [
+        "A study published in Health Affairs found that nursing homes where staff worked at multiple facilities had infection rates 2.6 times higher than facilities without shared staff",
+        "Certified nursing assistants, who provided the majority of direct resident care, earned a median wage of $14.25 per hour in 2020, and approximately 25% worked at two or more facilities simultaneously to assemble a livable income"
+      ],
+      "difficulty": "obvious",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "healthcare_005_p2",
+      "description": "Facilities operated below the 4.1 direct-care nursing hours per resident per day that CMS's own study identified as the quality threshold, at an average of 3.6 hours. When COVID-19 required isolating infected residents in dedicated units, facilities lacked the staffing depth to operate separation protocols — the baseline staffing was already below the threshold for routine care quality, making pandemic-level infection control structurally impossible without additional staff who did not exist.",
+      "evidence": [
+        "Facilities in states without state-level mandates operated with an average of 3.6 direct-care nursing hours per resident per day, compared to the 4.1 hours that CMS's own 2001 study identified as the threshold below which quality of care measurably declined",
+        "facilities lacked the staffing depth to isolate infected residents in dedicated units because doing so required additional staff to operate the isolation unit separately — staff that did not exist given existing staffing levels"
+      ],
+      "difficulty": "moderate",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "healthcare_005_p3",
+      "description": "The largest for-profit nursing home chains reduced RN staffing by 7.5% between 2004 and 2018 while increasing operating margins, and private equity-owned facilities had 10% higher COVID death rates. The incentive structure rewarded cost reduction through staffing cuts, and the consequences of those cuts (reduced infection control capacity, inability to isolate residents) were externalized to residents as excess mortality rather than appearing as a cost to the operators — because CMS had not established minimum staffing ratios that would have made the cuts visible as regulatory violations.",
+      "evidence": [
+        "The five largest for-profit nursing home chains, which operated approximately 11% of all US nursing homes, had reduced their RN staffing hours per resident by an average of 7.5% between 2004 and 2018 while increasing their operating margins, as documented in a 2021 National Bureau of Economic Research working paper that found private equity-owned facilities had 10% higher COVID-19 death rates than comparable non-private-equity facilities",
+        "The Centers for Medicare and Medicaid Services had not established minimum staffing ratios for nursing homes at the federal level"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "Nursing homes accounted for approximately 36% of all COVID-19 deaths despite housing less than 1% of the population — a disproportion metric",
+    "The national Strategic National Stockpile contained approximately 12 million N95 respirators against a projected pandemic need of 3.5 billion — a supply gap statistic"
+  ],
+  "source_notes": "Grounded in Chen et al. (2021, 'Nursing Home Staff Networks and COVID-19', Health Affairs). CNA wage data from Bureau of Labor Statistics (2020, 'Occupational Employment and Wages: Nursing Assistants'). CMS staffing study from CMS (2001, 'Appropriateness of Minimum Nurse Staffing Ratios in Nursing Homes'). Private equity impact from Gupta et al. (2021, 'Does Private Equity Investment in Healthcare Benefit Patients? Evidence from Nursing Homes', NBER Working Paper 28474). Strategic National Stockpile from HHS Office of Inspector General (2020, 'Hospital Experiences Responding to the COVID-19 Pandemic')."
+}

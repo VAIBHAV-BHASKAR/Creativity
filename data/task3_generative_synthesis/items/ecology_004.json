@@ -1,0 +1,59 @@
+{
+  "item_id": "ecology_004_synth",
+  "problem_id": "ecology_004",
+  "problem_statement": "The 2016 mass bleaching event killed 29% of shallow-water corals on the Great Barrier Reef, but the deeper crisis is a temporal ratchet: bleaching intervals have shortened from roughly 27 years to 6 years, meaning each event starts from a more degraded baseline. Dead coral substrate undergoes a regime shift to macroalgae domination where algae colonize exposed skeleton, block light, and chemically inhibit coral larval settlement, locking reef sections into a self-reinforcing non-coral state. The reef's vulnerability originates in the coral-zooxanthellae symbiosis itself — corals derive 90% of their energy from photosynthetic symbionts expelled when temperatures exceed the narrow 1-2 degree Celsius thermal tolerance band.",
+  "gold_mapping": {
+    "analogy_id": "ecology_004_a3",
+    "source_domain": "financial_regulation",
+    "source_description": "Repeated financial crises eroding institutional capital reserves and producing zombie-bank regime shifts. When crises recur faster than banks can rebuild capital buffers (2000 dot-com, 2008 GFC, 2020 COVID), each starts from a weaker balance sheet. Banks below capital adequacy thresholds (8-10.5% under Basel III) enter zombie-bank states — technically operating but unable to lend productively because all capital services legacy losses. The capital depletion becomes self-reinforcing because reduced lending shrinks revenue, further eroding the capital base.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Financial crises recurring faster than capital rebuilding, each shock striking balance sheets not yet recovered from the previous crisis",
+        "target_element": "Bleaching events recurring every 6 years while coral recovery requires 10-15 years, each event striking reef sections not yet recovered",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both face a mismatch between shock recurrence and buffer rebuild time, creating a ratchet toward the critical threshold."
+      },
+      {
+        "source_element": "Zombie banks technically persisting but unable to perform productive lending because all capital consumed by servicing legacy losses",
+        "target_element": "Algae-dominated reef sections technically persisting as marine environments but unable to support biodiversity because substrate occupied by macroalgae blocking coral recruitment",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are regime shifts where the system persists but loses its core productive function, and the degraded state is self-reinforcing."
+      },
+      {
+        "source_element": "Banking stability depending on maintaining capital adequacy within the narrow 8-10.5% Basel III threshold",
+        "target_element": "Reef stability depending on maintaining temperature within the 1-2 degree Celsius thermal tolerance band",
+        "relationship_type": "structural_position",
+        "explanation": "Both are governed by narrow quantitative thresholds marking qualitative state transitions where small parameter changes produce disproportionate consequences."
+      }
+    ],
+    "documented_source": "Reinhart & Rogoff (2009, Princeton). Brunnermeier & Oehmke (2013, Handbook of Economics of Finance). Admati & Hellwig (2013, Princeton). Schularick & Taylor (2012, American Economic Review).",
+    "explanatory_power": "Reframes reef bleaching as a banking capital crisis: narrow thresholds govern viability in both systems, repeated shocks arriving faster than buffer recovery produce a ratchet toward regime shift."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions banking or capital in passing but proposes generic reef conservation measures (marine protected areas, emission reduction targets, coral gardening) without deriving the solution from banking capital dynamics — specifically the capital adequacy ratio concept, the zombie-bank regime shift mechanism, and the crisis-interval-vs-recovery-time ratchet.",
+      "score_3": "The response uses the banking analogy to argue that the temporal mismatch between bleaching intervals and recovery time is the core crisis and that regime shifts to algae are irreversible states, but does not design specific mechanisms exploiting the model — such as 'coral capital adequacy' thresholds that trigger management interventions before the regime shift, or 'recovery recapitalization' strategies that accelerate coral regrowth between bleaching events.",
+      "score_5": "The response designs a reef management system derived from banking capital architecture: it defines 'coral capital adequacy ratios' (minimum live coral cover percentage per reef section analogous to Basel III capital ratios) that trigger escalating management interventions at specific thresholds, includes 'recovery recapitalization' strategies (active coral fragment transplantation, algae removal, herbivore reef fish protection to control macroalgae) deployed between bleaching events to maximize recovery during the 6-year window, and identifies 'zombie reef' sections that have crossed the algae regime-shift threshold for triage (analogous to bank resolution, redirecting conservation resources away from irreversible sections toward marginal ones). The management system could not have been generated without the banking capital framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'protect coral resilience' or 'address ocean warming' without specifying what coral cover thresholds trigger what interventions, what recovery strategies operate on what timeline, or which reef sections are prioritized for which management actions.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular coral cover thresholds, specific recovery intervention methods, reef section triage criteria) but leaves key implementation details unaddressed — such as what specific percentage of live coral cover constitutes the 'adequacy threshold,' how to logistically execute active restoration across a 344,400 km² reef system, or how to fund the multi-billion-dollar management system.",
+      "score_5": "The response provides a detailed management protocol including: specific coral cover thresholds for each management tier (e.g., >40% cover = monitoring only, 20-40% = active restoration, <20% = triage for potential reallocation), specific recovery interventions calibrated to the 6-year inter-bleaching window (coral fragment outplanting density, macroalgae removal frequency, herbivore fish no-take zones), reef section prioritization criteria based on recovery potential (distance to regime-shift threshold, species composition, water quality), and funding mechanisms (reef bond structures, tourism levy, Australian federal appropriation levels). A Great Barrier Reef Marine Park Authority planner could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known reef conservation interventions (marine protected areas, water quality improvement, climate mitigation targets) without the banking framework adding any principle beyond 'protect coral.'",
+      "score_3": "The response uses the banking framework to propose at least one reef management feature that goes beyond standard conservation — for example, a triage system that explicitly redirects conservation resources away from sections that have crossed the algae regime-shift threshold (analogous to bank resolution procedures that wind down insolvent institutions rather than indefinitely propping them up).",
+      "score_5": "The response proposes a genuinely novel reef management principle derived from banking capital dynamics that a marine biologist would recognize as non-obvious. For example: a 'coral stress testing' protocol modeled on central bank stress tests that projects reef section survival probability under various warming scenarios and allocates management resources to sections near the tipping point rather than those already lost or those safely above it (analogous to recapitalization of systemically important banks), or a 'reef resolution regime' that formally declares reef sections in permanent algae regime shift and repurposes them for alternative ecological functions (seagrass beds, artificial reef structures) rather than spending resources on impossible coral recovery — applying the banking concept that orderly resolution of failed institutions is preferable to indefinite life support."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (the Great Barrier Reef's 344,400 km² scale making active management of individual reef sections logistically prohibitive, climate policy being outside the marine park authority's mandate, political sensitivity of publicly triaging reef sections as 'zombie reefs,' limited GBRMPA operational budget).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (scale, jurisdiction, political sensitivity, budget) but may require optimistic assumptions about the scalability of active coral restoration, the political palatability of reef section triage, or the availability of funding for reef-scale management intervention.",
+      "score_5": "The proposal works within realistic constraints: focuses active management on high-priority reef sections rather than the entire reef system (the northern third with most severe damage), uses existing GBRMPA zoning authority and reef health monitoring infrastructure, addresses political sensitivity of triage by framing it as 'adaptive management prioritization' with transparent criteria, and proposes realistic funding through expansion of the existing Environmental Management Charge (tourist levy) and Australian Commonwealth reef protection appropriations. A GBRMPA chief scientist could realistically consider piloting components on selected reef sections."
+    }
+  ]
+}

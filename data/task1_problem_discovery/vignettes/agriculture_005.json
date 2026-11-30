@@ -1,0 +1,46 @@
+{
+  "vignette_id": "agriculture_005",
+  "domain": "agricultural_supply_chains",
+  "title": "India 2020 Farm Laws and Agricultural Market Reform Backlash",
+  "scenario_text": "In September 2020, the Indian Parliament passed three agricultural reform laws that fundamentally altered the regulatory framework governing farm produce markets. The Farmers' Produce Trade and Commerce Act allowed farmers to sell produce outside the existing network of approximately 7,000 government-regulated wholesale markets (mandis), which had historically served as the primary intermediary between farmers and buyers. The Farmers' Agreement on Price Assurance Act created a legal framework for contract farming, and the Essential Commodities Amendment Act removed cereals, pulses, and onions from the list of essential commodities subject to stock limits.\n\nThe reforms were designed to address long-standing inefficiencies: intermediary commissions at mandis typically consumed 15-25% of the sale price, and approximately 86% of Indian farmers cultivated holdings under two hectares, making individual transport to distant buyers economically infeasible. The government argued that allowing private buyers to purchase directly from farmers would increase competition and farmer incomes. However, the reforms triggered the largest sustained agricultural protest in Indian history, with an estimated 250,000 farmers blockading highways around New Delhi for over a year.\n\nFarmers' unions argued that the mandi system, despite its inefficiencies, provided a regulated marketplace with government-set Minimum Support Prices (MSPs) for 23 crops, particularly wheat and rice in Punjab and Haryana where procurement rates exceeded 90%. The fear was that corporate buyers would initially offer attractive prices to draw farmers away from mandis, then reduce prices once the regulated market infrastructure had atrophied from disuse. The government repealed all three laws in November 2021 ahead of state elections in Punjab and Uttar Pradesh, leaving the underlying market inefficiencies unresolved.",
+  "word_count": 261,
+  "latent_problems": [
+    {
+      "problem_id": "agriculture_005_p1",
+      "description": "The mandi system's intermediary commissions consuming 15-25% of sale prices represent a direct resource extraction from farmers with holdings under two hectares who cannot bypass intermediaries due to scale constraints, yet the mandis also provide the only marketplace with regulated price floors - creating a system that simultaneously exploits and protects smallholders.",
+      "evidence": [
+        "intermediary commissions at mandis typically consumed 15-25% of the sale price",
+        "approximately 86% of Indian farmers cultivated holdings under two hectares, making individual transport to distant buyers economically infeasible"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "agriculture_005_p2",
+      "description": "The reform created a coordination failure between short-term market liberalization and the absence of institutional safeguards: removing mandi exclusivity without first establishing alternative price discovery mechanisms or buyer accountability frameworks meant that the transition path required farmers to trust that competitive markets would replace the regulated price floors they depended on - a trust deficit that the asymmetry between farmer and corporate buyer bargaining power made rational.",
+      "evidence": [
+        "The Farmers' Produce Trade and Commerce Act allowed farmers to sell produce outside the existing network of approximately 7,000 government-regulated wholesale markets (mandis)",
+        "corporate buyers would initially offer attractive prices to draw farmers away from mandis, then reduce prices once the regulated market infrastructure had atrophied from disuse",
+        "the mandi system, despite its inefficiencies, provided a regulated marketplace with government-set Minimum Support Prices (MSPs) for 23 crops"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "agriculture_005_p3",
+      "description": "The political economy created a feedback loop where repeal without alternative reform locked in the status quo: the protest's success in forcing repeal demonstrated that any reform threatening the mandi system's MSP infrastructure would face insurmountable political resistance, even when the existing system extracts 15-25% commissions from the poorest farmers - making the inefficiency self-perpetuating because the reform pathway is blocked by the constituencies who suffer most from the current system.",
+      "evidence": [
+        "The government repealed all three laws in November 2021 ahead of state elections in Punjab and Uttar Pradesh, leaving the underlying market inefficiencies unresolved",
+        "the largest sustained agricultural protest in Indian history, with an estimated 250,000 farmers blockading highways around New Delhi for over a year",
+        "procurement rates exceeded 90%"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "The Essential Commodities Amendment Act removed cereals, pulses, and onions from the list of essential commodities - a regulatory detail",
+    "250,000 farmers blockading highways around New Delhi - a protest metric"
+  ],
+  "source_notes": "Grounded in Parliament of India, Gazette of India Extraordinary (September 2020). Mandi commission structure from Chand (2012, 'Development Policies and Agricultural Markets', Economic and Political Weekly). Smallholder statistics from Agricultural Census of India (2015-16). Protest documentation from Jodhka (2021, 'The Farmers' Movement in India', Journal of Peasant Studies). MSP procurement rates from Commission for Agricultural Costs and Prices, Ministry of Agriculture. Political economy of repeal from Gulati & Saini (2022, 'Indian Agriculture Under Modi Government', Indian Council for Research on International Economic Relations)."
+}

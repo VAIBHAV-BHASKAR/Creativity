@@ -1,0 +1,48 @@
+{
+  "vignette_id": "energy_004",
+  "domain": "energy_grid_management",
+  "title": "UK Grid Frequency Incident (9 August 2019)",
+  "scenario_text": "On 9 August 2019, a lightning strike on a transmission overhead line in England triggered a cascade of generation losses that left 1.1 million customers without power within 80 seconds. The strike itself caused no lasting damage to the transmission line, which was restored by automatic reclosure. However, the voltage disturbance propagated through the network and caused two large generators to disconnect nearly simultaneously: the Hornsea One offshore wind farm reduced its output by 737 MW, and Little Barford combined-cycle gas turbine lost 244 MW from its steam turbine tripping.\n\nThe Security and Quality of Supply Standard (SQSS) requires the GB grid to withstand the sudden loss of its largest single generation infeed — approximately 1,320 MW — without triggering emergency demand disconnection. The combined transmission-connected generation loss from Hornsea and Little Barford totaled approximately 981 MW, nominally within the SQSS threshold. However, the lightning strike also caused a much less visible loss: distributed generation connected to local distribution networks — small solar arrays, embedded wind turbines, and combined heat and power units — disconnected across the country. The estimated distributed generation loss ranged from 1,300 MW to 1,500 MW, exceeding even the transmission-connected losses. This distributed generation was largely invisible to National Grid ESO's real-time monitoring systems.\n\nThe total generation deficit of approximately 1,691 MW caused system frequency to fall from 50.00 Hz to 48.8 Hz in under five seconds. At 48.8 Hz, the automatic Low Frequency Demand Disconnection (LFDD) protection was triggered for the first time in eleven years, disconnecting 973 MW of customer demand to arrest the frequency decline.\n\nThe consequences extended beyond electricity. Power converters on Govia Thameslink railway trains were configured to trip at a frequency threshold of 49.0 Hz — above the grid's own LFDD trigger of 48.8 Hz. When frequency crossed 49.0 Hz during the event, multiple trains lost traction power and stopped on tracks. The converter equipment locked out and could not be reset by train crews; each stranded train required a technician with specialist diagnostic equipment to restore power. Railway services across southeast England were disrupted for over twelve hours, affecting hundreds of thousands of commuters. Ofgem's subsequent investigation resulted in Hornsea One Ltd and RWE (Little Barford) agreeing to voluntary payments of £4.5 million each into a redress fund.",
+  "word_count": 379,
+  "latent_problems": [
+    {
+      "problem_id": "energy_004_p1",
+      "description": "The GB grid's security standard (SQSS) is designed to withstand the loss of a single large generator, but the event revealed that a common-mode disturbance can simultaneously trip multiple independent generators plus a massive fleet of invisible distributed generation. The actual generation deficit of 1,691 MW far exceeded what the system was designed to tolerate, not because any single loss was unprecedented but because the losses were correlated through a shared vulnerability to voltage disturbances.",
+      "evidence": [
+        "The Security and Quality of Supply Standard (SQSS) requires the GB grid to withstand the sudden loss of its largest single generation infeed — approximately 1,320 MW — without triggering emergency demand disconnection",
+        "The combined transmission-connected generation loss from Hornsea and Little Barford totaled approximately 981 MW, nominally within the SQSS threshold",
+        "The total generation deficit of approximately 1,691 MW caused system frequency to fall from 50.00 Hz to 48.8 Hz in under five seconds"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "energy_004_p2",
+      "description": "Distributed generation — small solar arrays, embedded wind, CHP units — collectively contributed more generation loss (1,300-1,500 MW) than the two large transmission-connected generators combined (981 MW), yet this fleet was invisible to the system operator's real-time monitoring. The grid's control architecture was designed for a world of large, visible, centrally dispatched generators, and has not adapted to a reality where a diffuse cloud of small generators now provides comparable capacity but without centralized observability or coordinated fault ride-through behavior.",
+      "evidence": [
+        "the lightning strike also caused a much less visible loss: distributed generation connected to local distribution networks — small solar arrays, embedded wind turbines, and combined heat and power units — disconnected across the country",
+        "The estimated distributed generation loss ranged from 1,300 MW to 1,500 MW, exceeding even the transmission-connected losses",
+        "This distributed generation was largely invisible to National Grid ESO's real-time monitoring systems"
+      ],
+      "difficulty": "moderate",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "energy_004_p3",
+      "description": "The railway power converters tripped at 49.0 Hz — a full 0.2 Hz above the grid's own LFDD threshold of 48.8 Hz — revealing that critical infrastructure systems designed their own protection thresholds independently without coordinating with the grid's frequency response hierarchy. The railway was more sensitive to frequency deviations than the grid's emergency protection, meaning trains failed before the grid had even declared an emergency. This creates a hidden cross-infrastructure fragility: the weakest link in the system is not the grid itself but the most sensitive downstream consumer, whose protection settings were set without knowledge of the grid's operational margins.",
+      "evidence": [
+        "Power converters on Govia Thameslink railway trains were configured to trip at a frequency threshold of 49.0 Hz — above the grid's own LFDD trigger of 48.8 Hz",
+        "When frequency crossed 49.0 Hz during the event, multiple trains lost traction power and stopped on tracks",
+        "The converter equipment locked out and could not be reset by train crews; each stranded train required a technician with specialist diagnostic equipment to restore power"
+      ],
+      "difficulty": "subtle",
+      "category": "coordination_failure"
+    }
+  ],
+  "control_details": [
+    "The lightning strike itself caused no lasting damage to the transmission line, which was restored by automatic reclosure — a routine weather event, not the structural problem",
+    "Ofgem's subsequent investigation resulted in Hornsea One Ltd and RWE (Little Barford) agreeing to voluntary payments of £4.5 million each into a redress fund — a consequence and remedial action, not a structural problem",
+    "The LFDD protection was triggered for the first time in eleven years — a historical benchmark, not an indicator of system design quality"
+  ],
+  "source_notes": "Grounded in Ofgem's 'Investigation into 9 August 2019 Power Outage' report (January 2020), National Grid ESO's 'Technical Report on the Events of 9 August 2019' (September 2019), and the Energy Emergencies Executive Committee (E3C) interim report (October 2019). Distributed generation loss estimates from National Grid ESO technical report. Railway disruption details from the Office of Rail and Road (ORR) investigation. The cross-infrastructure coordination failure is analyzed in Strbac et al. (2020, 'What does the GB power outage on 9 August 2019 tell us about the current state of decarbonised power systems?', Energy Policy)."
+}

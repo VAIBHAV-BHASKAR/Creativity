@@ -1,0 +1,99 @@
+{
+  "problem_id": "energy_002",
+  "domain": "energy_grid_management",
+  "problem_statement": "Texas's 2021 Winter Storm Uri grid collapse exposed three interlocking structural failures: (1) generation equipment not winterized beyond a narrow planning threshold, leaving 52% of capacity vulnerable to foreseeable cold extremes; (2) a hidden circular dependency between natural gas supply and electricity generation, where gas processing plants require electricity that itself depends on gas; and (3) an energy-only market that pays generators nothing for reserve capacity or weatherization, creating a systematic underinvestment in resilience. The core structural challenge is a system optimized for normal operations that contains hidden fragilities — circular dependencies and misaligned incentives — which produce catastrophic nonlinear failure when stressed beyond narrow design assumptions.",
+  "context": "ERCOT operates as an isolated grid not interconnected with the Eastern or Western Interconnections, meaning Texas cannot import significant power during emergencies. The energy-only market compensates generators solely for electricity produced, with no capacity payments or weatherization requirements. Natural gas provides roughly 40-50% of Texas generation, but the gas supply chain itself depends on electricity for wellhead pumps, compressor stations, and processing plants — creating a bidirectional dependency invisible during normal operations. The 2021 event killed at least 246 people and caused $80-130 billion in economic damages.",
+  "gold_analogies": [
+    {
+      "analogy_id": "energy_002_a1",
+      "source_domain": "emergency_disaster_response",
+      "source_description": "Hospital surge capacity planning assumes a baseline patient volume with modest peaks. During mass casualty incidents or pandemics, demand can exceed design capacity by 300-500%, and the hospital's own supply chains (oxygen, medications, staffing) may fail simultaneously. Pre-crisis staffing ratios, supply inventories, and bed counts — all calibrated for normal operations — prove catastrophically insufficient.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Hospital surge capacity designed for normal patient volumes with modest safety margins, overwhelmed when pandemic demand exceeds design by 300-500%",
+          "target_element": "Grid generation capacity designed for a winter planning extreme of 12°F, overwhelmed when actual temperatures reached -2°F and 52% of capacity failed simultaneously",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both systems are designed with safety margins calibrated to historical 'normal' variability, not to genuine tail events. The nonlinear failure mode is identical: below a threshold, the system handles stress gracefully; beyond it, multiple components fail simultaneously because they were all calibrated to the same narrow assumption. The structural insight is that independent component resilience ≠ system resilience when components share a common stress factor."
+        },
+        {
+          "source_element": "Hospital supply chain failures during pandemics: oxygen concentrators need electricity, pharmacies need functioning logistics, staff need functioning childcare — each supply dependency assumed to be reliable becomes a failure point",
+          "target_element": "Gas-electricity circular dependency: gas plants need electricity for compressors, electricity needs gas for generation — each infrastructure assumed to be independently reliable becomes a mutual failure point",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both exhibit hidden mutual dependencies between the primary system and its support infrastructure. In normal operations, these dependencies are invisible because the support systems never fail. Under extreme stress, the primary system and its support systems fail together, creating a circular collapse that neither was designed to handle independently."
+        },
+        {
+          "source_element": "Crisis-driven retroactive reform: post-pandemic, hospitals implement stockpile requirements, surge protocols, and mutual aid agreements that were deemed too expensive before the crisis",
+          "target_element": "Post-Uri weatherization mandates and market reform proposals that were rejected as too costly before the crisis revealed their absence was far more expensive",
+          "relationship_type": "structural_position",
+          "explanation": "Both systems exhibit the same political economy of resilience: preventive investment is blocked because the cost is visible and the benefit is probabilistic, while crisis response is funded because the cost of inaction became undeniable. This is not a coincidence but a structural feature of systems where resilience is a public good with concentrated costs and diffuse benefits."
+        }
+      ],
+      "documented_source": "Hospital surge capacity limitations formalized in Hick et al. (2004, 'Health Care Facility and Community Strategies for Patient Care Surge Capacity', Annals of Emergency Medicine). Pandemic supply chain fragility analyzed in Ranney et al. (2020, 'Critical Supply Shortages — The Need for Ventilators and Personal Protective Equipment during the Covid-19 Pandemic', NEJM). The structural pattern of crisis-driven reform in emergency management is described in Birkland (1997, 'After Disaster: Agenda Setting, Public Policy, and Focusing Events', Georgetown University Press).",
+      "explanatory_power": "Reveals that the Texas grid failure is an instance of a general pattern where systems designed for normal operations contain hidden mutual dependencies that produce correlated failures under tail-event stress. The hospital analogy suggests that solutions must address both the dependency structure (decouple gas and electricity supply chains) and the political economy of resilience investment (mandate preparedness before the next crisis rather than after)."
+    },
+    {
+      "analogy_id": "energy_002_a2",
+      "source_domain": "financial_regulation",
+      "source_description": "The 2008 global financial crisis was driven by interconnected institutions with hidden bilateral exposures (counterparty risk chains) that were invisible in normal market conditions. Banks had optimized for profitability under the assumption that housing prices would not fall nationally. When this assumption broke, correlated failures cascaded through the system because every institution's solvency depended on every other institution's solvency.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Hidden counterparty risk chains: Bank A's solvency depends on Bank B repaying derivatives, Bank B's solvency depends on Bank C, creating an invisible web of mutual dependency",
+          "target_element": "Hidden gas-electricity circular dependency: electricity generation depends on gas supply, gas processing depends on electricity, creating invisible mutual dependency",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are hidden circular dependencies where each node's functionality depends on other nodes that themselves depend on the first. The key structural insight is that in normal conditions, these dependencies are invisible because no node fails. Under stress, the circular structure converts a single-point failure into system-wide collapse — the dependency chain amplifies rather than absorbs shocks."
+        },
+        {
+          "source_element": "Deregulated finance: banks maximize leverage and minimize capital buffers because capital requirements are absent or weak, optimizing for normal-condition returns at the expense of tail-risk resilience",
+          "target_element": "Energy-only market: generators maximize production revenue and minimize weatherization spending because no capacity payments exist, optimizing for normal-condition profits at the expense of extreme-event resilience",
+          "relationship_type": "functional_role",
+          "explanation": "Both are market structures where the absence of mandated resilience investment (capital buffers / weatherization) creates a rational incentive to underinvest in tail-risk protection. The structural parallel is that in both cases, the market design implicitly prices catastrophic risk at zero, making fragility the profit-maximizing strategy."
+        },
+        {
+          "source_element": "Correlated failure: all banks exposed to the same risk factor (housing prices) experienced losses simultaneously, overwhelming the system's ability to absorb losses sequentially",
+          "target_element": "Correlated failure: all generation types exposed to the same risk factor (extreme cold) experienced outages simultaneously, overwhelming the grid's ability to compensate with alternative sources",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit correlated failure driven by shared exposure to a common stress factor that was assumed to be either impossible or independently distributed. The structural insight is that diversification across asset types (banks / generation fuels) provides no protection when the stress factor affects all types simultaneously — the 'diversification illusion.'"
+        }
+      ],
+      "documented_source": "Counterparty risk chains and systemic contagion formalized in Eisenberg & Noe (2001, 'Systemic Risk in Financial Systems', Management Science). The moral hazard of implicit guarantees in Stern & Feldman (2004, 'Too Big to Fail', Brookings Institution). Correlated failure under common risk factors analyzed in Acharya et al. (2017, 'Measuring Systemic Risk', Review of Financial Studies). The 'diversification illusion' in systemic risk from Danielsson et al. (2013, 'Endogenous and Systemic Risk', in Quantifying Systemic Risk, University of Chicago Press).",
+      "explanatory_power": "Reframes the Texas grid failure as a systemic risk event analogous to the 2008 financial crisis — suggesting that financial regulatory tools (mandatory stress testing, capital/reserve requirements, counterparty exposure limits) could be adapted for energy grid resilience. Specifically, mandatory weatherization is analogous to capital requirements, and grid-wide stress testing under extreme weather scenarios is analogous to bank stress tests."
+    },
+    {
+      "analogy_id": "energy_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Agricultural monocultures and low-diversity ecosystems are optimized for productivity under stable conditions but catastrophically fragile to novel stressors. The Irish Potato Famine (1845-52) exemplifies this: Ireland's near-total dependence on a single potato variety (Irish Lumper) meant that when Phytophthora infestans arrived, it destroyed the entire food base simultaneously. Biodiversity provides resilience through functional redundancy — different species respond differently to the same stressor.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Monoculture dependence on a single crop variety (Irish Lumper potato) optimized for yield under normal conditions, catastrophically vulnerable when a novel pathogen (Phytophthora infestans) arrived",
+          "target_element": "Generation monoculture with ~50% dependence on natural gas, optimized for cost under normal conditions, catastrophically vulnerable when extreme cold simultaneously disabled gas supply and gas-fired generation",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent systems that over-optimized for a single performance dimension (crop yield / generation cost) by concentrating on one resource (potato variety / natural gas), creating systemic vulnerability to any stressor that affects that single resource. The structural parallel is that optimization pressure drives toward monoculture, and monoculture converts localized stress into system-wide failure."
+        },
+        {
+          "source_element": "Lack of genetic diversity in the crop base meant the pathogen could spread unchecked — every plant had the same vulnerability, so no resistant individuals could serve as firebreaks",
+          "target_element": "Lack of weatherization diversity across generators meant the cold affected all similarly — no hardened generators could compensate for unhardened ones, so the failure was correlated rather than distributed",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both exhibit the same failure mode: when all individuals/units share the same vulnerability (genetic uniformity / weatherization gaps), a single stressor produces correlated rather than independent failures. In a diverse system, some individuals would resist the stressor and maintain function — providing the redundancy that prevents total collapse."
+        },
+        {
+          "source_element": "Functional redundancy in diverse ecosystems: multiple species perform overlapping ecological functions, so the loss of one species is compensated by others that respond differently to the same perturbation",
+          "target_element": "Generation portfolio diversity: a mix of fuel types, storage, and demand response with different vulnerability profiles ensures that no single stressor can disable the entire generation fleet simultaneously",
+          "relationship_type": "functional_role",
+          "explanation": "Functional redundancy is the ecological principle that system resilience comes not from the number of components but from the diversity of their response profiles to stressors. A diverse generation portfolio provides functional redundancy against weather events, fuel disruptions, and equipment failures — the key is that different sources must have genuinely different vulnerability profiles, not just different names."
+        },
+        {
+          "source_element": "Evolutionary selective pressure under stable conditions drives specialization and reduces diversity, making the system increasingly fragile to novel stressors (the Red Queen effect in reverse)",
+          "target_element": "Market competitive pressure under normal conditions drives cost optimization and reduces weatherization investment, making the grid increasingly fragile to extreme weather (the energy-only market as selective pressure toward fragility)",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit the same dynamic: the optimization pressure that makes the system efficient under stable conditions is the same pressure that erodes its resilience to novel stressors. In ecology, competitive pressure eliminates costly diversity; in energy markets, competitive pressure eliminates costly weatherization. The process converges toward fragile efficiency in both cases."
+        }
+      ],
+      "documented_source": "Monoculture vulnerability and the Irish Potato Famine analyzed in Fraser (2003, 'A Framework for Assessing the Vulnerability of Food Systems to Future Shocks', Futures). Functional redundancy as an ecosystem resilience mechanism formalized in Walker (1992, 'Biodiversity and Ecological Redundancy', Conservation Biology). The optimization-fragility tradeoff described in Holling (1973, 'Resilience and Stability of Ecological Systems', Annual Review of Ecology and Systematics) and elaborated in Scheffer (2009, 'Critical Transitions in Nature and Society', Princeton University Press). The analogy between agricultural monoculture and infrastructure monoculture discussed in Homer-Dixon (2006, 'The Upside of Down', Island Press).",
+      "explanatory_power": "Reframes the Texas grid failure as a monoculture collapse rather than a simple capacity shortfall. The key transferable insight is that resilience requires genuine diversity of vulnerability profiles (not just diversity of fuel types), and that market pressure systematically erodes this diversity — just as evolutionary pressure drives toward specialization. This suggests that resilience-oriented regulation must counteract market pressure, analogous to conservation efforts that maintain biodiversity against the pressure of agricultural optimization."
+    }
+  ],
+  "source_notes": "Grounded in FERC/NERC joint inquiry report 'The February 2021 Cold Weather Outages in Texas and the South Central United States' (November 2021). Gas-electricity interdependency analyzed in Busby et al. (2021, 'Cascading Risks: Understanding the 2021 Winter Blackout in Texas', Energy Research & Social Science). ERCOT market structure described in Hogan (2013, 'Electricity Market Design and Efficient Pricing', Harvard Kennedy School). Economic damage estimates from Federal Reserve Bank of Dallas (2021)."
+}

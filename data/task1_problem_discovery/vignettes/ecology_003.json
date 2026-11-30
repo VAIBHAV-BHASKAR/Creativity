@@ -1,0 +1,44 @@
+{
+  "vignette_id": "ecology_003",
+  "domain": "ecology_evolutionary_biology",
+  "title": "Colony Collapse Disorder and Pollinator Network Fragility",
+  "scenario_text": "The American beekeeping landscape faces unprecedented challenges. Since 2006, managed honeybee colonies have experienced annual winter losses averaging 30-40%, a stark contrast to the approximately 6 million colonies managed in 1947, which have dwindled to around 2.7 million by 2023. This persistent attrition rate raises concerns for a global food system where an estimated 35% of crop production relies on animal pollination, a service valued between $235 and $577 billion annually.\n\nThe phenomenon known as Colony Collapse Disorder (CCD) further complicates the situation. Characterized by the sudden disappearance of adult bees, leaving behind brood and food stores, CCD’s origins are not attributed to a single factor but rather a complex interplay of multiple stressors. Research indicates that even sub-lethal doses of neonicotinoid pesticides can significantly impair bee navigation, foraging capabilities, and immune responses without causing immediate mortality. These weakened colonies then become more susceptible to other threats.\n\nThe scale of commercial beekeeping, particularly migratory operations, highlights a critical vulnerability. Each February, roughly 1.8 million managed hives are transported to California for almond pollination, concentrating 80% of the nation's managed colonies in a single region for approximately three weeks. This intense aggregation, while essential for agricultural demands, creates an environment where pathogens and parasites can readily spread among diverse bee populations before they disperse across the country. Concurrently, wild pollinator populations are also experiencing declines, with 25% of North American bumble bee species facing a similar fate.",
+  "word_count": 236,
+  "latent_problems": [
+    {
+      "problem_id": "ecology_003_p1",
+      "description": "30-40% annual colony loss rates exceed replacement, creating chronic pollinator scarcity for a food system that depends on pollination for 35% of its crop production.",
+      "evidence": [
+        "managed honeybee colonies have experienced annual winter losses averaging 30-40%",
+        "an estimated 35% of crop production relies on animal pollination, a service valued between $235 and $577 billion annually"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "ecology_003_p2",
+      "description": "Sub-lethal pesticide exposure doesn't kill bees immediately but impairs navigation, foraging, and immunity — weakened colonies are then more vulnerable to parasites, pathogens, and nutritional stress. Multiple sub-lethal stressors interact synergistically to produce colony-level collapse, making it impossible to identify any single cause.",
+      "evidence": [
+        "even sub-lethal doses of neonicotinoid pesticides can significantly impair bee navigation, foraging capabilities, and immune responses without causing immediate mortality",
+        "These weakened colonies then become more susceptible to other threats"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "ecology_003_p3",
+      "description": "Concentrating 80% of US managed colonies in one location for almond pollination creates an epidemiological bottleneck: diseased/parasitized colonies from across the country mix, share pathogens, then disperse nationwide. The migratory beekeeping system that agricultural scale requires is also the mechanism that spreads the diseases killing the colonies.",
+      "evidence": [
+        "roughly 1.8 million managed hives are transported to California for almond pollination, concentrating 80% of the nation's managed colonies in a single region for approximately three weeks",
+        "approximately 6 million colonies managed in 1947, which have dwindled to around 2.7 million by 2023"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "$235-577B annual value of pollination — an economic valuation, not a structural problem",
+    "Wild bumble bee decline parallels honeybee losses — a related trend but different causal system"
+  ],
+  "source_notes": "Grounded in USDA NASS Honey Bee Colony surveys, EFSA neonicotinoid risk assessment (2018), IPBES Global Assessment on Biodiversity (2019), and Traynor 'Two Million Blossoms: Discovering the Medicinal Benefits of Honey', American Bee Journal. Migratory beekeeping disease spread analyzed in Fürst et al. 'Disease associations between honeybees and bumblebees as a threat to wild pollinators', Nature, 2014."
+}

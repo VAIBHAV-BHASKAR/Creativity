@@ -1,0 +1,105 @@
+{
+  "problem_id": "education_003",
+  "domain": "education_systems",
+  "problem_statement": "Ofqual's 2020 A-level grading algorithm constrained each school's grade distribution to match its three-year historical average, mathematically guaranteeing that students at historically low-performing schools would receive lower grades regardless of individual achievement — embedding institutional history as the determinant of individual outcomes. The algorithm achieved aggregate statistical accuracy (national grade distributions matched historical patterns) at the cost of individual fairness, while a small-cohort exception that bypassed the algorithm for classes with fewer than 15 students disproportionately benefited private schools with smaller class sizes, creating a structurally regressive design choice that appeared technically neutral.",
+  "context": "When COVID-19 cancelled A-level examinations in England in 2020, Ofqual faced the challenge of assigning grades to approximately 730,000 students without exam results. Teachers provided Centre Assessed Grades (CAGs) ranking students within their school, which Ofqual then adjusted using each school's historical grade distribution as a constraint. The algorithm's design priority was preventing 'grade inflation' at the national level — ensuring that the 2020 cohort's grade distribution matched previous years' patterns. This aggregate-level objective conflicted with individual-level fairness when schools' historical performance did not reflect individual students' capabilities. The algorithm was abandoned within 10 days after public outcry, and all students received their teacher-assessed grades.",
+  "gold_analogies": [
+    {
+      "analogy_id": "education_003_a1",
+      "source_domain": "legal_proceedings",
+      "source_description": "Algorithmic risk assessment in criminal sentencing. The COMPAS (Correctional Offender Management Profiling for Alternative Sanctions) algorithm, used in courts across multiple US states, generates recidivism risk scores for criminal defendants based on 137 features including age, criminal history, and sociodemographic factors. A 2016 ProPublica investigation found that the algorithm's false positive rate for Black defendants (predicting recidivism that did not occur) was approximately twice that for white defendants (44.9% vs. 23.5%), while achieving comparable aggregate accuracy across racial groups. The algorithm uses group-level statistical patterns to make individual-level predictions, systematically disadvantaging defendants from historically disadvantaged groups while satisfying aggregate accuracy metrics. The fundamental tension mirrors the Ofqual crisis: individual-level fairness and group-level statistical calibration are mathematically incompatible when base rates differ between groups.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "COMPAS algorithm using historical group-level recidivism patterns to predict individual defendants' future behavior",
+          "target_element": "Ofqual algorithm using school-level historical grade distributions to constrain individual students' grades",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both algorithms impose group-level statistical patterns onto individual-level decisions, using historical data about the group (racial demographic recidivism rates, school historical performance) as a binding constraint on individual outcomes. The mechanism is identical: the algorithm's prediction for any individual is anchored to their group's historical average, making it mathematically impossible for individuals to exceed their group's past trajectory regardless of their actual individual characteristics."
+        },
+        {
+          "source_element": "Higher false positive rates for Black defendants (44.9% vs. 23.5%) — the algorithm systematically over-predicts risk for historically disadvantaged groups while achieving comparable aggregate accuracy",
+          "target_element": "39.1% of grades lowered from teacher assessments, with downgrading concentrated among students from lower socioeconomic backgrounds — the algorithm systematically suppressed grades for historically disadvantaged schools while achieving aggregate statistical accuracy",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate that aggregate calibration and individual fairness are mathematically incompatible when base rates differ between groups: the algorithm can be accurate 'on average' while systematically penalizing individuals from groups with worse historical outcomes. The aggregate accuracy metric masks the distributional unfairness because it averages across groups whose members experience the algorithm's errors asymmetrically."
+        },
+        {
+          "source_element": "The Impossibility Theorem (Chouldechova, 2017): no algorithm can simultaneously achieve equal false positive rates, equal false negative rates, and equal predictive parity across groups with different base rates",
+          "target_element": "No algorithm can simultaneously prevent grade inflation at the national level, allow individual students to exceed their school's historical pattern, and maintain aggregate statistical accuracy across schools with different performance levels",
+          "relationship_type": "structural_position",
+          "explanation": "Both embody a formal impossibility result: the design objectives (aggregate accuracy, individual fairness, equal treatment across groups) are mathematically incompatible when the groups being compared have different baseline distributions. The algorithm's designers had to choose which objective to sacrifice, and in both cases chose to sacrifice individual fairness to achieve aggregate statistical calibration."
+        },
+        {
+          "source_element": "Courts relying on algorithmic risk scores because they appear objective and data-driven, despite embedding historical patterns of discriminatory policing and sentencing",
+          "target_element": "Policymakers relying on the grading algorithm because it appeared statistically rigorous and prevented inflation, despite embedding historical patterns of educational inequality",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate the 'objectivity illusion' of algorithmic systems: the algorithm appears neutral because it uses historical data and statistical methods, but it systematically reproduces the historical inequalities embedded in that data. The appearance of objectivity is precisely what makes the algorithm's discriminatory impact harder to challenge, because critics must argue against 'data' and 'statistics' rather than against visible human prejudice."
+        }
+      ],
+      "documented_source": "COMPAS algorithmic bias from Angwin et al. (2016, 'Machine Bias', ProPublica). Impossibility theorem from Chouldechova (2017, 'Fair Prediction with Disparate Impact', Big Data). Algorithmic fairness tension from Kleinberg et al. (2016, 'Inherent Trade-Offs in the Fair Determination of Risk Scores', Proceedings of Innovations in Theoretical Computer Science). Algorithmic sentencing critique from Starr (2014, 'Evidence-Based Sentencing and the Scientific Rationalization of Discrimination', Stanford Law Review).",
+      "explanatory_power": "Reframes the Ofqual crisis as a criminal justice algorithmic fairness problem: both are systems where algorithms using group-level historical data to make individual-level decisions achieve aggregate statistical accuracy while systematically disadvantaging individuals from historically disadvantaged groups. The key transferable insight is the formal impossibility result — aggregate calibration and individual fairness are mathematically incompatible when groups have different base rates, meaning the algorithm's designers necessarily chose to sacrifice individual fairness, and this choice was obscured by the algorithm's appearance of statistical objectivity."
+    },
+    {
+      "analogy_id": "education_003_a2",
+      "source_domain": "supply_chain_logistics",
+      "source_description": "Demand forecasting algorithms that suppress new product potential based on category history. In retail supply chain management, demand forecasting systems use historical sales data at the category level to predict future demand for individual products. When a new product enters a historically low-performing category, the algorithm under-predicts its demand based on the category's past performance — regardless of the new product's individual attributes, marketing support, or consumer response. This suppresses inventory allocation for potentially successful products, creating a self-fulfilling prophecy: the product fails because it receives insufficient inventory to meet actual demand, and the resulting low sales confirm the algorithm's prediction, reinforcing the category's poor historical record. The forecasting system prevents breakout products from exceeding their category's historical envelope.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Demand forecasting algorithm constraining individual product predictions to the historical performance of the product's category",
+          "target_element": "Grading algorithm constraining individual student grades to the historical performance of the student's school",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both algorithms use category/institution-level historical data as a binding constraint on individual-level predictions, preventing individual units (products, students) from exceeding the historical trajectory of the group to which they are assigned. The constraint is applied regardless of the individual unit's actual characteristics, making the group's history the ceiling for individual achievement."
+        },
+        {
+          "source_element": "Self-fulfilling prophecy: under-predicted demand leads to insufficient inventory allocation, which causes low sales, which confirms the prediction and reinforces the category's poor record",
+          "target_element": "Self-reinforcing inequality: algorithmically suppressed grades for students at disadvantaged schools lead to reduced university offers, which reduces the school's historical placement record, which constrains future cohorts' grades",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both create feedback loops where the algorithm's pessimistic prediction about an individual unit causes the very outcome it predicted, because the prediction controls the resource allocation (inventory, university access) that determines the outcome. The algorithm's output becomes an input to the next cycle's historical data, locking the category/school into its historical trajectory."
+        },
+        {
+          "source_element": "Breakout products unable to exceed their category's historical demand envelope regardless of individual product quality or market reception",
+          "target_element": "High-achieving students at historically low-performing schools unable to receive grades above their school's historical distribution regardless of individual ability",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate the algorithm's fundamental limitation: it cannot distinguish between individuals who are typical of their category and individuals who are exceptional relative to their category, because the algorithm's design treats category history as the authoritative prior and individual characteristics as noise to be corrected back to the category mean."
+        }
+      ],
+      "documented_source": "Demand forecasting category bias from Fildes et al. (2009, 'Effective Forecasting and Judgmental Adjustments: An Empirical Evaluation and Strategies for Improvement in Supply-Chain Planning', International Journal of Forecasting). Self-fulfilling prophecy in inventory allocation from Fisher & Raman (2010, 'The New Science of Retailing', Harvard Business Press). New product forecasting challenges from Kahn (2014, 'Product Planning Essentials', Routledge, Chapter 7). Algorithmic anchoring to historical data from Lawrence et al. (2006, 'Judgmental Forecasting: A Review of Progress Over the Last 25 Years', International Journal of Forecasting).",
+      "explanatory_power": "Reframes the Ofqual algorithm as a demand forecasting system that suppresses breakout potential based on category history: just as a new product in a historically weak category is under-stocked regardless of its individual market potential, a high-achieving student at a historically weak school is under-graded regardless of their individual ability. The critical transferable insight is the self-fulfilling prophecy mechanism — the algorithm's pessimistic prediction causes the outcome it predicted by controlling the resource allocation that determines success, creating a feedback loop that locks categories/schools into their historical trajectories."
+    },
+    {
+      "analogy_id": "education_003_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Phylogenetic niche conservatism — the tendency of species to retain their ancestral ecological niche rather than adapting to new environmental conditions, even when suitable habitats are available. Species within a clade tend to occupy similar environmental conditions across geographic ranges and evolutionary time, not because they lack the genetic potential to adapt but because their evolutionary history constrains the ecological space they are 'permitted' to occupy. This conservatism limits species' responses to environmental change: when climate shifts make a species' historical niche unsuitable, the species may decline or go extinct rather than colonize adjacent suitable habitats, because the phylogenetic constraint on niche occupancy is stronger than the species' adaptive capacity. The mechanism is path-dependent: ancestral conditions shape current constraints regardless of current potential.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Phylogenetic constraints that restrict species to their ancestral ecological niche regardless of the individual organism's adaptive potential",
+          "target_element": "Algorithmic constraints that restrict students to their school's historical grade distribution regardless of the individual student's academic ability",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both impose path-dependent constraints where historical conditions (evolutionary ancestry, school performance history) determine current possibilities independently of current adaptive capacity. The species' potential to colonize new niches and the student's potential to achieve higher grades are both real but are overridden by a system that treats historical trajectory as more authoritative than current individual characteristics."
+        },
+        {
+          "source_element": "Species declining or going extinct when their historical niche becomes unsuitable, despite having the genetic potential to adapt, because phylogenetic constraints prevent niche expansion",
+          "target_element": "High-achieving students at historically low-performing schools receiving lower grades than their ability warrants, despite demonstrating the academic potential for higher achievement, because the algorithm prevents their school from exceeding its historical distribution",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate the cost of niche conservatism: entities with genuine adaptive potential are constrained to a historical envelope that no longer reflects their capabilities. The species that could thrive in a new habitat but doesn't move, and the student who could earn an A* but receives a B, are both victims of a system that privileges historical patterns over current potential."
+        },
+        {
+          "source_element": "Path dependence in niche conservatism: ancestral environmental conditions shape current ecological constraints through evolutionary inertia rather than through any current fitness advantage",
+          "target_element": "Path dependence in algorithmic grading: schools' historical socioeconomic disadvantage shapes current grade constraints through the algorithm rather than through any current assessment of student ability",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are pure path-dependence effects where the constraining factor (phylogenetic history, school history) has no informational value about the current individual's potential — the constraint operates through institutional inertia rather than through any causal relationship between the historical condition and the current entity's capabilities. The ancestor's environment doesn't predict the descendant's fitness, just as a school's 2017-2019 results don't predict a specific 2020 student's ability."
+        },
+        {
+          "source_element": "Ecological niche shifts that do occur (rare adaptive radiations) happening primarily when the phylogenetic constraint is weakened — through small population bottlenecks, founder effects, or release from competition",
+          "target_element": "The small-cohort exception (classes <15 students bypassing the algorithm) that allowed niche shifts for private school students by weakening the algorithmic constraint",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that niche shifts are possible when the constraining mechanism is weakened. In ecology, small populations escape phylogenetic constraints through founder effects; in the Ofqual algorithm, small cohorts escaped the historical constraint through the exception rule. In both cases, the entities that benefit from the weakened constraint are those that happen to be in small groups — a structural feature that correlates with privilege (island species, private school students) rather than with adaptive potential."
+        }
+      ],
+      "documented_source": "Phylogenetic niche conservatism from Wiens & Graham (2005, 'Niche Conservatism: Integrating Evolution, Ecology, and Conservation Biology', Annual Review of Ecology, Evolution, and Systematics). Path dependence in niche occupancy from Losos (2008, 'Phylogenetic Niche Conservatism, Phylogenetic Signal and the Relationship Between Phylogenetic Relatedness and Ecological Similarity Among Species', Ecology Letters). Niche conservatism and extinction risk from Wiens (2004, 'Speciation and Ecology Revisited: Phylogenetic Niche Conservatism and the Origin of Species', Evolution). Founder effects and niche shifts from Futuyma (2010, 'Evolutionary Constraint and Ecological Consequences', Evolution).",
+      "explanatory_power": "Reframes the Ofqual algorithm as imposing institutional niche conservatism: just as phylogenetic constraints restrict species to their ancestral niche regardless of adaptive potential, the algorithm restricted students to their school's historical performance envelope regardless of individual ability. The critical transferable insight is that the small-cohort exception parallels ecological founder effects — the mechanism by which niche shifts occur — and that this exception disproportionately benefited privileged entities (private schools, island species) not because they had greater inherent potential but because their small size triggered an escape from the constraining system. This suggests that the algorithm's inequity was not a bug but a structural feature of any system that imposes phylogenetic-style constraints on populations with different historical base rates."
+    }
+  ],
+  "source_notes": "Grounded in Ofqual (2020, 'Awarding GCSE, AS, A Level, Advanced Extension Awards and Extended Project Qualifications in Summer 2020: Interim Report'). UK House of Commons Education Committee (2020, HC 254). Statistical analysis from Heneghan & Jefferson (2020, Centre for Evidence-Based Medicine). Socioeconomic impact from Anders et al. (2020, UCL Institute of Education). Algorithmic fairness from O'Neil (2016, 'Weapons of Math Destruction', Crown Books)."
+}

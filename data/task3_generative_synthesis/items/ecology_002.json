@@ -1,0 +1,59 @@
+{
+  "item_id": "ecology_002_synth",
+  "problem_id": "ecology_002",
+  "problem_statement": "Antibiotic resistance represents an accelerating evolutionary arms race where each new drug class faces clinical resistance within years of introduction, contributing to 1.27 million direct AMR deaths in 2019. Agricultural antibiotic use (70-80% of US supply) for growth promotion generates an evolutionary externality where resistance genes evolve in livestock bacteria, transfer across species via horizontal gene transfer, and reach human pathogens. The antibiotic pipeline has collapsed: only two novel classes approved since 2000 and 14 of 18 major pharmaceutical companies have exited antibiotic R&D, because the most responsibly used antibiotics generate the least revenue.",
+  "gold_mapping": {
+    "analogy_id": "ecology_002_a3",
+    "source_domain": "software_engineering_orgs",
+    "source_description": "Cybersecurity adversarial co-evolution and the IoT vulnerability reservoir. Malware evolves to evade detection in an arms race with security vendors. IoT devices (70-75% of network endpoints) run outdated firmware with known vulnerabilities, functioning as a massive reservoir of exploitable attack surface that undermines hardened enterprise systems. The 2016 Mirai botnet compromised hundreds of thousands of IoT devices for a DDoS attack. Developing security patches for commodity IoT has negative ROI because devices are sold at razor-thin margins with no ongoing revenue stream.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Polymorphic malware mutating code signatures to evade detection with each new security tool facing evasion within months",
+        "target_element": "Bacteria evolving novel resistance mechanisms against each new antibiotic class within years of introduction",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are adversarial co-evolutionary arms races where the defensive measure creates selection pressure favoring variants that evade it."
+      },
+      {
+        "source_element": "IoT devices constituting 70-75% of network endpoints, running unpatched firmware, serving as a reservoir of exploitable attack surface that compromises hardened enterprise systems",
+        "target_element": "Agricultural antibiotic use consuming 70-80% of supply, generating resistant bacteria that transfer resistance genes to human pathogens through shared pathways",
+        "relationship_type": "structural_position",
+        "explanation": "Both demonstrate the reservoir externality where the largest volume of shared resource consumption occurs in a sector outside the stewardship framework."
+      },
+      {
+        "source_element": "IoT manufacturers finding no ROI in developing security patches for commodity devices sold at razor-thin margins",
+        "target_element": "Pharmaceutical companies finding insufficient return in developing antibiotics that are most effective when prescribed sparingly",
+        "relationship_type": "functional_role",
+        "explanation": "Both reveal the same market failure where products that would most benefit collective security have the worst unit economics for producers."
+      }
+    ],
+    "documented_source": "Szor (2005, Addison-Wesley). Antonakakis et al. (2017, USENIX). Schneier (2018, W.W. Norton). Anderson & Moore (2006, Science).",
+    "explanatory_power": "Reframes antibiotic resistance as a cybersecurity problem: both are arms races where the majority of the shared attack surface lies outside the defensive framework, and market incentives systematically underinvest in protecting the most vulnerable endpoints."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions cybersecurity or software in passing but proposes generic antibiotic stewardship measures (prescribing guidelines, hospital surveillance) without deriving the solution from cybersecurity architecture — specifically the IoT reservoir problem, the patch economics failure, and the adversarial co-evolution model.",
+      "score_3": "The response uses the cybersecurity analogy to argue that the agricultural reservoir is the primary threat and that market incentives for antibiotic development are broken, but does not design specific mechanisms exploiting the model's features — such as applying the IoT firmware liability concept to agricultural antibiotic manufacturers, or designing 'quarantine zones' for agricultural operations analogous to network segmentation.",
+      "score_5": "The response designs an AMR governance framework derived from cybersecurity architecture: it treats agricultural antibiotic use as the IoT reservoir problem (requiring mandatory 'firmware updates' in the form of resistance monitoring and usage restrictions on livestock producers), applies the cybersecurity concept of manufacturer liability for unpatched vulnerabilities (requiring agrochemical companies to fund resistance monitoring for the antibiotics they sell), and addresses the R&D pipeline collapse using the bug bounty / security research funding model (delinking antibiotic developer revenue from sales volume, using subscription or prize-based procurement). The framework could not have been generated without the cybersecurity model."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'reduce agricultural antibiotic use' or 'incentivize new drug development' without specifying what restrictions, what monitoring systems, what funding mechanisms, or what regulatory authority would implement the cybersecurity-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular agricultural antibiotic restrictions, specific R&D funding models, resistance monitoring protocols) but leaves key implementation details unaddressed — such as how to coordinate restrictions across US, EU, and Chinese agricultural antibiotic markets, what the specific resistance monitoring thresholds should be, or how subscription-model antibiotic procurement would be priced.",
+      "score_5": "The response provides a detailed governance design including: specific agricultural antibiotic restriction schedules (phasing out growth-promotion use within 5 years, targeting the 70-80% non-therapeutic use), resistance monitoring requirements modeled on network security logging (mandatory reporting of resistance gene prevalence by agricultural producers), R&D funding mechanisms with specific dollar amounts and procurement models (subscription-based purchase guarantees of $X billion/year for novel antibiotic classes), and international coordination mechanisms addressing the cross-border nature of resistance gene transfer. A WHO AMR policy official could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known AMR interventions (hospital stewardship, antibiotic prescribing guidelines, pharmaceutical R&D tax credits) without the cybersecurity framework adding any new principle beyond 'fight resistance better.'",
+      "score_3": "The response uses the cybersecurity framework to propose at least one AMR governance feature that goes beyond standard approaches — for example, applying the manufacturer-liability concept (making agrochemical companies financially responsible for resistance generated by the antibiotics they sell, analogous to IoT vendor liability for security vulnerabilities in their devices).",
+      "score_5": "The response proposes a genuinely novel AMR governance principle derived from cybersecurity dynamics that an infectious disease specialist would recognize as non-obvious. For example: a 'resistance threat intelligence sharing' network modeled on cybersecurity ISACs (Information Sharing and Analysis Centers) where hospitals, agricultural operations, and environmental monitoring stations share real-time resistance gene prevalence data, or an 'antibiotic efficacy insurance' market where the premium for using a particular antibiotic class rises as resistance prevalence increases (analogous to cybersecurity insurance premiums rising with vulnerability scores), creating a market-based mechanism to internalize the externality of resistance generation."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (US agricultural lobby resistance to antibiotic restrictions, FDA regulatory authority limits, WTO trade implications of unilateral agricultural antibiotic bans, pharmaceutical company business model constraints) or requires wholesale restructuring of global food and pharmaceutical systems.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (agricultural lobby power, pharmaceutical business models, international coordination challenges) but may require optimistic assumptions about political will to restrict agricultural antibiotic use or about the scalability of alternative R&D funding models.",
+      "score_5": "The proposal works within realistic constraints: uses existing FDA authority over antibiotic approvals and labeling, phases agricultural restrictions through the Farm Bill rather than requiring new legislation, designs R&D incentives using existing mechanisms (BARDA, CARB-X, market entry rewards) at realistic funding levels, and addresses international coordination through existing multilateral frameworks (WHO Global Action Plan on AMR, Codex Alimentarius). An FDA Center for Veterinary Medicine official could realistically consider piloting components."
+    }
+  ]
+}

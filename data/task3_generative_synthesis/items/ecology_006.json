@@ -1,0 +1,59 @@
+{
+  "item_id": "ecology_006_synth",
+  "problem_id": "ecology_006",
+  "problem_statement": "Asian carp in the Mississippi River basin consume up to 40% of their body weight daily in plankton and now constitute 63% of fish biomass in the Illinois River, creating a competitive displacement feedback loop. The primary defense — electric dispersal barriers in the Chicago Ship Canal — concentrates all prevention on a single mechanism with known vulnerabilities: small fish pass through, barge traffic may transport organisms past barriers, and eDNA has been detected above the barriers. The $858 million Brandon Road barrier upgrade is stalled because prevention costs are concentrated on Illinois, Indiana, and Michigan while protection benefits ($7 billion fishery, 75,000 jobs) are distributed across the entire Great Lakes region.",
+  "gold_mapping": {
+    "analogy_id": "ecology_006_a3",
+    "source_domain": "legal_proceedings",
+    "source_description": "Legal standing doctrine as jurisdictional barrier with known bypass vulnerabilities. Constitutional standing requirements control access to federal courts, but determined litigants bypass them through organizational diversion-of-resources standing, state quasi-sovereign interests, and congressional statutory standing provisions. The cost of maintaining standing barriers is borne by individual litigants and courts while controlled-access benefits are distributed across the legal system. Reforms are stalled by disagreements between jurisdictions about who bears the costs of expanded or restricted access.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Standing requirements concentrating all court access control at one doctrinal barrier with documented bypass mechanisms",
+        "target_element": "Electric barriers concentrating all invasive species defense at one canal location with documented bypass mechanisms",
+        "relationship_type": "structural_position",
+        "explanation": "Both are single-barrier gatekeeping systems where the barrier must succeed every time while entities seeking passage need only one successful bypass."
+      },
+      {
+        "source_element": "Congress creating statutory standing exceptions for specific constituencies despite the general framework's gatekeeping function",
+        "target_element": "Commercial navigation interests maintaining barge traffic through the barrier zone despite the barrier's invasive species prevention function",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both demonstrate that concentrated interest groups punch holes in the barrier for their specific use case, overriding the diffuse public interest in barrier integrity."
+      },
+      {
+        "source_element": "Standing reforms stalled by disagreements among circuits about whether expanded access burdens courts (concentrated cost) or benefits justice (distributed benefit)",
+        "target_element": "Brandon Road barrier stalled by cost-sharing disputes about whether barrier costs (concentrated) should be funded by states whose fisheries benefit (distributed)",
+        "relationship_type": "functional_role",
+        "explanation": "Both are reform stalemates driven by asymmetric cost-benefit distribution across jurisdictions, where concentrated-cost bearers resist and distributed-benefit recipients lack mechanisms to compel contribution."
+      }
+    ],
+    "documented_source": "Sunstein (1992, Michigan Law Review). Massachusetts v. EPA (2007, 549 U.S. 497). Fletcher (1988, Yale Law Journal). Nichol (1987, California Law Review).",
+    "explanatory_power": "Reframes the carp barrier as a legal standing barrier: both are single-point gatekeeping systems with documented bypasses, politically sanctioned exceptions that compromise integrity, and reform stalemates driven by cost-benefit asymmetry."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions legal doctrine or standing in passing but proposes generic invasive species measures (more barriers, fishing tournaments, commercial harvest incentives) without deriving the solution from barrier doctrine dynamics — specifically the every-time-vs-once asymmetry, the politically sanctioned exception problem, and the concentrated-cost/distributed-benefit stalemate.",
+      "score_3": "The response uses the standing barrier analogy to argue that single-point defenses with known bypasses will inevitably fail and that cost-sharing stalemates prevent upgrades, but does not design specific mechanisms exploiting the model — such as 'defense-in-depth' barrier architectures analogous to multi-layered legal standing requirements, or cost-sharing mechanisms that address the concentrated-cost/distributed-benefit problem through the specific structural insight the legal framework provides.",
+      "score_5": "The response designs an invasive species defense system derived from legal barrier architecture: it includes defense-in-depth with multiple independent barrier mechanisms (electric, acoustic, bubble curtain, physical separation at Brandon Road, plus downstream monitoring) analogous to the multiple standing requirements (injury, traceability, redressability) that create layered gatekeeping, addresses the 'politically sanctioned exception' problem by designing barrier technologies that do not impede commercial navigation (underwater acoustic deterrents that affect fish but not barges, analogous to standing doctrines that filter frivolous claims without blocking meritorious ones), and resolves the cost-sharing stalemate through a beneficiary-pays mechanism (Great Lakes fishing license surcharge that distributes costs proportionally to fishery access, analogous to court filing fees that distribute access costs). The system could not have been generated without the legal barrier framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'build more barriers' or 'resolve the cost-sharing dispute' without specifying what barrier technologies, what cost-sharing formula, what institutional coordination, or what construction timeline would implement the barrier-doctrine-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular barrier technologies, specific cost-sharing formulas, monitoring protocols) but leaves key implementation details unaddressed — such as how to design barriers that block juvenile fish while permitting barge traffic, what the specific per-state cost-share should be based on fishery value, or how to coordinate barrier construction across Army Corps, Illinois DNR, and Great Lakes Commission jurisdictions.",
+      "score_5": "The response provides a detailed defense architecture including: specific barrier technologies for each layer (electric field parameters, acoustic frequency ranges for fish deterrence, CO2 bubble curtain specifications, physical lock design at Brandon Road), cost-sharing formula based on proportional Great Lakes fishery value by state ($X per state based on commercial and recreational fishing revenue), implementation timeline phased to maintain commercial navigation during construction, and monitoring protocol including regular eDNA surveillance at graduated checkpoints above and below each barrier layer. A US Army Corps of Engineers project manager could evaluate the plan's feasibility."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known invasive species management interventions (more electric barriers, commercial carp harvest, physical canal separation) without the legal barrier framework adding any principle beyond 'block the fish better.'",
+      "score_3": "The response uses the legal barrier framework to propose at least one defense feature that goes beyond standard invasive species management — for example, a 'navigation-compatible barrier' design that addresses the politically sanctioned exception problem (technologies that deter fish without impeding barges, resolving the conflict between barrier function and commercial navigation that currently creates the bypass vulnerability).",
+      "score_5": "The response proposes a genuinely novel invasive species defense principle derived from legal barrier dynamics that an aquatic invasion biologist would recognize as non-obvious. For example: a 'graduated standing' defense architecture where different barrier technologies are deployed at different geographic points (analogous to the multiple independent standing requirements that each independently filter claims), so that no single barrier technology needs to be 100% effective — a fish that passes the electric barrier must still pass the acoustic barrier, then the bubble curtain, then the physical lock, just as a plaintiff must satisfy injury, traceability, and redressability independently. Or a 'fishery value assessment' that funds the barrier by taxing the value being protected rather than the jurisdictions where the barrier is physically located, resolving the cost-benefit asymmetry by making the beneficiaries (all Great Lakes states and fishing industry stakeholders) pay proportionally to their stake."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints (Army Corps jurisdictional authority, commercial barge industry opposition to any navigation impediment, Illinois's resistance to bearing disproportionate construction disruption, existing congressional authorization and appropriation processes, environmental review requirements under NEPA).",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (Army Corps process, navigation industry opposition, NEPA compliance, state resistance) but may require optimistic assumptions about the effectiveness of fish barrier technologies against juvenile carp, about the willingness of all eight Great Lakes states to contribute to a beneficiary-pays fund, or about the timeline for Army Corps project authorization.",
+      "score_5": "The proposal works within realistic constraints: uses the existing Army Corps Brandon Road project authorization (WRDA 2020) as the vehicle for additional barrier technologies, addresses navigation industry opposition through specific lock-and-barrier designs that maintain current barge throughput rates, proposes the Great Lakes Restoration Initiative as the federal cost-sharing mechanism (already authorized and appropriated), phases construction to minimize navigation disruption, and includes economic analysis showing that the annualized cost of multi-layered barriers is a small fraction of the $7 billion annual fishery value at risk. A Great Lakes Commission policy director could realistically advocate for the plan."
+    }
+  ]
+}

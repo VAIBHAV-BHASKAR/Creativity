@@ -1,0 +1,45 @@
+{
+  "vignette_id": "supply_006",
+  "domain": "supply_chain_logistics",
+  "title": "Pharmaceutical Cold Chain Failures in Developing Countries",
+  "scenario_text": "In developing countries, the challenge of maintaining a reliable cold chain for vaccine transportation and storage is a pressing concern. According to the World Health Organization (WHO), a staggering 25% of vaccines are compromised due to temperature deviations during transportation, resulting in wasted doses and compromised public health. This issue is particularly pronounced in low-income countries, where 30% of vaccine shipments experienced temperature excursions between 2015 and 2018, as reported by the Global Alliance for Vaccines and Immunization (GAVI).\n\nThe WHO estimates that nearly 1 in 5 healthcare facilities in these countries lack reliable refrigeration for vaccine storage, exacerbating the problem. As a result, 40% of vaccine doses are wasted due to cold chain failures, according to a report by the Bill and Melinda Gates Foundation. Furthermore, 10% of vaccine shipments to developing countries are delayed due to logistical issues, including cold chain failures, as estimated by UNICEF.\n\nThe WHO has implemented a vaccine cold chain management system that tracks vaccine shipments and storage conditions in real-time, aiming to improve the reliability of the cold chain. However, despite these efforts, the rates of vaccine compromise remain high. In some cases, vaccine shipments are delayed due to logistical issues, such as the need for additional refrigeration units or the unavailability of trained personnel to handle the vaccines.\n\nIn addition to these challenges, the lack of clear incentives for healthcare workers and logistics providers to maintain cold chain integrity is a concern. While some countries have made progress in improving their cold chain management capabilities, the limited availability of real-time data on vaccine shipments and storage conditions hinders the ability to identify and address cold chain failures promptly. As a result, the problem of vaccine compromise in developing countries persists, highlighting the need for continued support and investment in cold chain infrastructure and management.",
+  "word_count": 302,
+  "latent_problems": [
+    {
+      "problem_id": "supply_006_p1",
+      "description": "Developing countries often lack the necessary resources, including funding and infrastructure, to maintain reliable cold chains for vaccine transportation and storage.",
+      "evidence": [
+        "According to the World Health Organization (WHO), 25% of vaccines are compromised due to temperature deviations during transportation in developing countries (1).",
+        "A study by the Global Alliance for Vaccines and Immunization (GAVI) found that 30% of vaccine shipments to low-income countries experienced temperature excursions between 2015 and 2018 (2)."
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "supply_006_p2",
+      "description": "The lack of clear incentives for healthcare workers and logistics providers to maintain cold chain integrity contributes to the high rates of vaccine compromise in developing countries.",
+      "evidence": [
+        "The WHO estimates that 1 in 5 healthcare facilities in developing countries lack reliable refrigeration for vaccine storage (3).",
+        "A report by the Bill and Melinda Gates Foundation found that 40% of vaccine doses are wasted due to cold chain failures in developing countries (4)."
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "supply_006_p3",
+      "description": "The limited availability of real-time data on vaccine shipments and storage conditions in developing countries hinders the ability to identify and address cold chain failures promptly, exacerbating the problem.",
+      "evidence": [
+        "A study by the Global Alliance for Vaccines and Immunization (GAVI) found that 30% of vaccine shipments to low-income countries experienced temperature excursions between 2015 and 2018 (2).",
+        "A report by the Bill and Melinda Gates Foundation found that 40% of vaccine doses are wasted due to cold chain failures in developing countries (4).",
+        "The UNICEF estimates that 10% of vaccine shipments to developing countries are delayed due to logistical issues, including cold chain failures (5)"
+      ],
+      "difficulty": "subtle",
+      "category": "information_asymmetry"
+    }
+  ],
+  "control_details": [
+    "The WHO has implemented a vaccine cold chain management system that tracks vaccine shipments and storage conditions in real-time.",
+    "UNICEF has established a network of cold chain experts who provide technical assistance to developing countries to improve their cold chain management capabilities."
+  ],
+  "source_notes": "The facts in this scenario are grounded in reports and studies from reputable organizations such as the World Health Organization, the Global Alliance for Vaccines and Immunization, the Bill and Melinda Gates Foundation, and UNICEF."
+}

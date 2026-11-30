@@ -1,0 +1,59 @@
+{
+  "item_id": "agriculture_002_synth",
+  "problem_id": "agriculture_002",
+  "problem_statement": "The global fertilizer market's extreme geographic concentration (Russia/Belarus: 40% of potash) creates supply chain vulnerability where the 2022 conflict triggered 300-400% price spikes. Natural gas serves as both feedstock and energy for nitrogen fertilizer, creating double-exposure that collapsed European production by 70%. Sub-Saharan Africa imports 90% of its fertilizer despite holding 60% of uncultivated arable land, making the regions most needing agricultural intensification most vulnerable to supply shocks.",
+  "gold_mapping": {
+    "analogy_id": "agriculture_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Obligate mutualism breakdown and ecosystem cascade collapse. When an external shock eliminates a mutualist partner (e.g., soil fumigation killing mycorrhizal networks), the dependent partner loses access to nutrients even though the soil is unchanged, because the mutualist was the delivery mechanism. The cascade depth is proportional to the degree of obligate dependency — species with multiple nutrient acquisition pathways survive while obligate mutualists collapse.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Obligate mutualism where plants depend entirely on mycorrhizal fungi for nutrient delivery despite abundant soil minerals",
+        "target_element": "Africa's obligate dependency on imported fertilizer (90% imports) for crop nutrients despite having 60% of uncultivated arable land",
+        "relationship_type": "structural_position",
+        "explanation": "Both depend on a delivery mechanism rather than the underlying resource — the dependency is on the intermediary, not the nutrient itself."
+      },
+      {
+        "source_element": "External shock severing the mutualist delivery mechanism without destroying the underlying resource",
+        "target_element": "Geopolitical shock disrupting the fertilizer supply chain without destroying the world's chemical feedstocks",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are disruptions that don't destroy the resource but sever the delivery mechanism that the dependent organism/region relies on."
+      },
+      {
+        "source_element": "Trophic cascade depth proportional to obligate dependency on the disrupted mutualist",
+        "target_element": "Food security cascade severity proportional to regional import dependency (Africa 90% vs. Asia with domestic production)",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both exhibit cascades whose depth at each level is proportional to that level's obligate dependency on the disrupted mechanism — regions/species with alternative pathways are buffered."
+      }
+    ],
+    "documented_source": "Obligate mutualism from Kiers et al. (2011, Science). Mycorrhizal disruption from van der Heijden et al. (1998, Nature). Trophic cascades from Estes et al. (2011, Science). Mutualistic networks from Bascompte & Jordano (2007, Annual Review of Ecology, Evolution, and Systematics).",
+    "explanatory_power": "Reframes the fertilizer crisis as obligate mutualism breakdown: Africa's food system depends on the fertilizer supply chain the way plants depend on mycorrhizal networks. Building regional production capacity (reducing obligate dependency) would buffer food security more than price subsidies that maintain the dependency."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions mutualism or ecology in passing but proposes generic supply chain diversification (stockpiling, alternative suppliers) without deriving the solution from the obligate mutualism model — specifically the delivery-mechanism-vs-resource distinction, the cascade-depth-proportional-to-dependency principle, and the transition from obligate to facultative mutualism.",
+      "score_3": "The response uses the mutualism framework to argue that reducing Africa's import dependency is the structural solution, but does not design specific mechanisms — such as building regional 'alternative nutrient acquisition pathways' (indigenous fertilizer production, organic alternatives) or quantifying the dependency reduction needed to shift from obligate to facultative mutualism.",
+      "score_5": "The response designs a fertilizer security strategy derived from mutualism dynamics: it maps Africa's 90% import dependency as obligate mutualism and designs a transition to facultative mutualism through parallel nutrient delivery pathways (regional fertilizer production, organic amendment systems, biological nitrogen fixation), specifies the dependency reduction threshold needed to buffer against supply shocks, and designs the transition sequence based on the ecological principle that building alternative pathways must precede reducing the existing one. The solution could not have been generated without the mutualism framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'build local production' or 'diversify supply chains' without specifying what fertilizer types, what production technologies, what regional locations, or what investment levels would implement the mutualism-derived principles for sub-Saharan Africa.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular fertilizer production technologies suitable for Africa, specific organic alternatives, investment estimates) but leaves key details unaddressed — such as feedstock availability for African fertilizer production, the 17 kg/ha to 137 kg/ha gap that alternative sources must fill, or how to finance regional production capacity.",
+      "score_5": "The response provides a detailed fertilizer security plan including: specific production technologies suited to African feedstock availability (phosphate rock from Morocco/Senegal, small-scale Haber-Bosch units powered by renewable energy), quantified targets for reducing the 90% import dependency to a specified buffered level, transition pathways from 17 kg/ha to higher application rates using mixed organic-synthetic strategies, investment requirements and financing mechanisms, and a timeline for building facultative rather than obligate supply chains. An AfDB agricultural investment officer could evaluate the proposal."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known fertilizer supply chain recommendations (strategic reserves, trade diversification, domestic production subsidies) without the mutualism framework adding any new principle beyond 'reduce import dependency.'",
+      "score_3": "The response uses the mutualism framework to propose at least one intervention that goes beyond standard supply chain policy — for example, a 'facultative mutualism' target specifying the maximum acceptable import dependency ratio (analogous to the ecological concept of mutualism obligacy) below which the food system is buffered against supply shocks.",
+      "score_5": "The response proposes a genuinely novel food security design principle derived from obligate mutualism that an agricultural economist would recognize as non-obvious. For example: a 'mutualism redundancy index' that measures the number of independent nutrient delivery pathways available to a region (analogous to measuring a plant's mycorrhizal network diversity vs. obligate dependency on a single fungal species), with policy targeting a minimum redundancy level rather than a specific import percentage — recognizing that dependency on three different import sources is still obligate if all use the same gas-dependent Haber-Bosch pathway."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of sub-Saharan African agriculture (limited infrastructure, capital scarcity, smallholder scale, energy access gaps, competing development priorities) or requires investment far beyond available development finance.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (infrastructure limitations, capital requirements, energy access) but may require optimistic assumptions about technology transfer speed or investment availability.",
+      "score_5": "The proposal works within realistic constraints of African agricultural development: uses existing phosphate resources (Morocco, Senegal, Tanzania), proposes scalable production technologies appropriate for local energy availability, leverages existing AfDB and World Bank agricultural investment frameworks, phases implementation from pilot regions to continental scale, and addresses the smallholder access challenge (last-mile distribution for 17 kg/ha farmers). An African Union agricultural commissioner could realistically consider piloting it."
+    }
+  ]
+}

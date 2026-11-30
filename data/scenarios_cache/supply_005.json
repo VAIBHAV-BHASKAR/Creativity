@@ -1,0 +1,46 @@
+{
+  "item_id": "supply_005",
+  "title": "Semiconductor Supply Chain Geographic Concentration Risk",
+  "source_facts": [
+    "The global semiconductor industry is heavily concentrated in East Asia, with over 70% of global production capacity located in China, South Korea, and Taiwan (Source: International Trade Administration, 2020).",
+    "In 2020, the top five semiconductor-producing countries accounted for 85% of global production, with South Korea's Samsung Electronics and Taiwan's TSMC dominating the market (Source: World Semiconductor Trade Statistics, 2020).",
+    "The concentration of semiconductor production in East Asia makes the industry vulnerable to regional disruptions, such as natural disasters or trade wars (Source: McKinsey & Company, 2019).",
+    "A study by the US National Bureau of Economic Research found that a 10% decline in semiconductor production in East Asia would lead to a 2.5% decline in global GDP (Source: National Bureau of Economic Research, 2018).",
+    "The concentration of semiconductor production in East Asia has also led to concerns about supply chain resilience, with many companies relying on a small number of suppliers for critical components (Source: Deloitte, 2020)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "The concentration of semiconductor production in East Asia creates a mismatch between production capacity and regional demand, making the industry vulnerable to regional disruptions.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The dominance of a few large companies in the semiconductor industry creates an incentive for them to prioritize their own interests over the stability of the global supply chain.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The complexity of the semiconductor supply chain and the lack of transparency about production capacity and demand create an information asymmetry that can lead to market volatility and supply chain disruptions.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The US government has implemented regulations to promote the development of domestic semiconductor production capacity.",
+    "Several companies have implemented diversification strategies to reduce their reliance on East Asian suppliers."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including industry reports, academic studies, and government publications."
+}

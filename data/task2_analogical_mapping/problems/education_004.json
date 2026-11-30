@@ -1,0 +1,111 @@
+{
+  "problem_id": "education_004",
+  "domain": "education_systems",
+  "problem_statement": "The Tennessee STAR experiment demonstrated that small classes (13-17 students) produced 0.22-0.27 standard deviation achievement gains in K-3, but these gains faded to approximately 0.10 SD by eighth grade when students returned to regular-sized classes — revealing that the intervention's cognitive benefits depended on sustained environmental conditions rather than producing permanent changes. Paradoxically, long-term non-cognitive outcomes (SAT-taking, college enrollment) persisted despite the test-score fade-out, suggesting the intervention operated through unmeasured channels invisible to standard assessments. California's statewide replication spent $1.5 billion annually but achieved much smaller effects because rapid expansion required hiring 25,000 inexperienced teachers, effectively trading the class-size benefit for a teacher-quality deficit.",
+  "context": "Project STAR (1985-1989) randomly assigned over 11,600 students to small or regular classes from kindergarten through third grade across 79 Tennessee schools. The experiment remains the gold standard for class size research because of its randomized design and scale. The fade-out pattern — initial gains that diminish after the intervention ends — is one of the most persistent and puzzling phenomena in education research, observed across multiple interventions including Head Start, Perry Preschool, and various tutoring programs. Krueger and Whitmore (2001) and Chetty et al. (2011) documented that despite fading test scores, STAR students showed persistent advantages in life outcomes, creating a paradox: the intervention's most important effects may operate through channels (motivation, self-regulation, academic identity) that standardized tests cannot measure.",
+  "gold_analogies": [
+    {
+      "analogy_id": "education_004_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "Antibiotic treatment courses and symptom relapse after discontinuation. In clinical medicine, antibiotic treatment produces measurable symptom improvement during the administration period by suppressing pathogen load. However, premature discontinuation or pathogen persistence can lead to symptom relapse — the patient's condition reverts toward its pre-treatment trajectory once the external intervention is removed. The treatment-dependent improvement reveals that the antibiotic suppressed the disease process without permanently altering the patient's underlying vulnerability. However, during the treatment period, the patient may develop lasting immunological memory or behavioral adaptations (improved health habits, strengthened immune response) that persist independently of the antibiotic. The dissociation between relapsing primary symptoms and persistent secondary adaptations is well-documented in clinical medicine. Critically, scaling antibiotic access indiscriminately across populations can deplete drug efficacy through resistance emergence, creating a system-level failure analogous to California's teacher labor market depletion.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Antibiotic suppressing pathogen load and producing measurable symptom improvement during the treatment course",
+          "target_element": "Small classes reducing teacher-student ratios and producing measurable achievement gains (0.22-0.27 SD) during the K-3 intervention period",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both represent active interventions that produce measurable improvement in the primary outcome metric while the intervention is being administered. The gains are directly contingent on the continued presence of the treatment agent (antibiotic / small class environment), and the mechanism of improvement operates by reducing the load on the primary bottleneck (immune system / teacher attention capacity)."
+        },
+        {
+          "source_element": "Symptom relapse after antibiotic discontinuation because the treatment suppressed the disease without permanently altering the patient's vulnerability",
+          "target_element": "Achievement fade-out from 0.22-0.27 SD to 0.10 SD by eighth grade after students returned to regular-sized classes",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both demonstrate environment-dependent improvement that reverses when the supportive environment is withdrawn. The patient's symptoms return because the antibiotic was suppressing rather than curing; the student's test-score advantage diminishes because the small class was supporting rather than permanently upgrading cognitive capacity. In both cases, the fade-out reveals that the primary measured outcome was contingent on the environmental condition, not permanently internalized."
+        },
+        {
+          "source_element": "Lasting immunological memory or behavioral adaptations (health habits, strengthened immune responses) acquired during the treatment period that persist independently of the antibiotic",
+          "target_element": "Persistent long-term outcomes (1.8 percentage point increase in SAT-taking, 2.7 percentage point increase in college enrollment) that persist independently of the class-size environment",
+          "relationship_type": "functional_role",
+          "explanation": "Both systems exhibit a critical dissociation: the primary measured outcome (pathogen load / test scores) reverts while secondary adaptive changes (immune memory / non-cognitive skills and academic identity) persist because they were formed during the treatment period but operate through independent mechanisms. This dissociation reveals that the most durable effects of the intervention are invisible to the primary measurement system."
+        },
+        {
+          "source_element": "Antibiotic resistance emerging from indiscriminate population-level deployment that depletes the drug's efficacy",
+          "target_element": "California's CSR failure: system-wide class-size reduction depleting the qualified teacher supply, negating the intervention's benefit through teacher-quality decline",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that scaling an intervention beyond the delivery system's capacity degrades its effectiveness through general-equilibrium effects. Mass antibiotic deployment breeds resistance; mass class-size reduction depletes the teacher labor market. In both cases, the intervention works at limited scale but creates resource depletion that undermines its mechanism when deployed universally."
+        }
+      ],
+      "documented_source": "Antibiotic treatment-dependent improvement and relapse from Craig (1998, 'Pharmacokinetic/Pharmacodynamic Parameters: Rationale for Antibacterial Dosing of Mice and Men', Clinical Infectious Diseases). Symptom recurrence after discontinuation from Llewelyn et al. (2017, 'The Antibiotic Course Has Had Its Day', BMJ). Antibiotic resistance from population-level deployment from Goossens et al. (2005, 'Outpatient Antibiotic Use in Europe and Association with Resistance', The Lancet). Immunological memory as treatment-independent outcome from Farber et al. (2014, 'Human Memory T Cells', Nature Reviews Immunology).",
+      "explanatory_power": "Reframes educational fade-out as treatment-dependent symptom suppression: the small-class intervention suppressed the achievement gap during administration without permanently curing the underlying educational vulnerability. The key transferable insight is the dissociation between primary and secondary outcomes — just as antibiotic treatment can fail to cure the infection while still producing lasting immunological adaptations, the small-class intervention failed to produce permanent test-score gains while still producing lasting non-cognitive and behavioral changes that manifested as improved life outcomes."
+    },
+    {
+      "analogy_id": "education_004_a2",
+      "source_domain": "software_engineering_orgs",
+      "source_description": "Cache-based performance optimization and system-wide deployment contention. In software engineering, adding a cache layer to a database-backed application produces immediate, dramatic improvements in response time by serving frequently requested data from fast memory rather than slow disk queries. When the cache is removed, performance reverts to baseline because the underlying database bottleneck was never resolved. However, during the period of cache-assisted operation, engineers often discover and implement durable architectural improvements — query optimization, index restructuring, code refactoring — that persist independently of the cache. When organizations attempt to deploy cache across all servers simultaneously rather than incrementally, the total memory demand can exceed available system memory, causing resource contention and 'thrashing' that degrades performance below pre-cache levels.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Cache layer reducing database query latency and producing immediate performance gains during operation",
+          "target_element": "Small classes reducing teacher cognitive load and producing immediate achievement gains (0.22-0.27 SD) during K-3",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both function by introducing an intermediary layer that reduces demand on the primary bottleneck resource (database I/O, teacher attention). The performance gain is real but contingent on the intermediary's presence, because the fundamental throughput limitation of the primary system remains unchanged beneath the augmentation layer."
+        },
+        {
+          "source_element": "Performance regression when cache is removed and all requests hit the underlying database directly",
+          "target_element": "Achievement fade-out when students return to regular-sized classes and teacher attention is spread across 22-25 students",
+          "relationship_type": "process_dynamic",
+          "explanation": "Removing the intermediary layer forces all processing back through the original constrained resource. The system reverts toward baseline because the cache/small-class was masking, not resolving, the fundamental bottleneck. The regression demonstrates that the improvement was environmental rather than structural."
+        },
+        {
+          "source_element": "Durable architectural improvements (optimized queries, better indexes, refactored code) developed during the cache-assisted period that persist after cache removal",
+          "target_element": "Durable non-cognitive outcomes (SAT-taking, college enrollment, adult earnings) developed during the small-class years that persist after return to regular classes",
+          "relationship_type": "functional_role",
+          "explanation": "While the cache handled the performance load, the engineering team had capacity to develop deeper optimizations that operate independently of the cache. Similarly, while small classes reduced cognitive load, students had capacity to develop motivational and behavioral patterns that operate independently of class size. In both cases, the intervention's most durable effects are the 'architectural improvements' made possible by the reduced load, not the load reduction itself."
+        },
+        {
+          "source_element": "System-wide cache deployment causing memory contention and thrashing that degrades performance below pre-cache levels",
+          "target_element": "California's statewide CSR requiring 25,000 inexperienced teachers, degrading average teacher quality below what the class-size benefit could offset",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both demonstrate that an optimization effective at limited scale creates resource contention when deployed system-wide. Cache deployment across all servers exhausts available memory; class-size reduction across all schools exhausts available qualified teachers. The general-equilibrium effect — resource depletion negating the intervention's mechanism — is invisible in small-scale tests because the test doesn't stress the system's total resource capacity."
+        }
+      ],
+      "documented_source": "Cache performance characteristics from Kleppmann (2017, 'Designing Data-Intensive Applications', O'Reilly Media, Chapters 3 and 11). Cache thrashing and resource contention from Denning (1968, 'The Working Set Model for Program Behavior', Communications of the ACM). Performance optimization architecture from Nygard (2018, 'Release It! Design and Deploy Production-Ready Software', Pragmatic Bookshelf). Scaling optimization and general-equilibrium effects from DeCandia et al. (2007, 'Dynamo: Amazon's Highly Available Key-Value Store', SOSP Proceedings).",
+      "explanatory_power": "Reframes educational fade-out as cache removal regression: the small-class intervention acted as a performance cache that produced immediate gains by reducing bottleneck load, but the durable value was the 'architectural improvements' (non-cognitive skills, academic identity) developed during the cached period. The critical transferable insight is the distinction between the cache effect (temporary, environment-dependent, measured by response time / test scores) and the architectural improvement effect (permanent, environment-independent, measured by system reliability / life outcomes), plus the prediction that system-wide deployment will cause resource contention that the small-scale test could not anticipate."
+    },
+    {
+      "analogy_id": "education_004_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "r/K selection theory and developmental environment effects on life history strategies. In ecology, organisms develop along a spectrum from r-selected strategies (many offspring, low parental investment, rapid development, emphasis on quantity) to K-selected strategies (fewer offspring, high parental investment, slower development, emphasis on quality and competitive ability). The strategy an organism adopts is significantly influenced by environmental conditions during early development: organisms raised in high-resource, low-density environments tend to develop K-selected traits (extended development, greater investment in competitive ability), while those raised in resource-scarce, high-density environments develop r-selected traits (rapid maturation, emphasis on throughput). Critically, life history strategies calibrated during developmental windows tend to persist as stable behavioral programs even when the organism later encounters different environmental conditions, because the developmental calibration occurs during a sensitive period.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "K-selection environment with high per-capita resource investment, low density, and emphasis on individual development quality",
+          "target_element": "Small classes (13-17 students) providing high teacher investment per student, lower density, and emphasis on individual attention and developmental depth",
+          "relationship_type": "structural_position",
+          "explanation": "Both environments allocate disproportionately high resources per individual organism/student, creating conditions that favor the acquisition of quality-oriented traits (competitive ability, complex skills) over rapid throughput of many individuals. The small class is a K-selection environment: fewer students, more investment per student, emphasis on developmental quality."
+        },
+        {
+          "source_element": "K-selected organisms losing measurable competitive advantage when placed in r-selection environments that reward different adaptive traits",
+          "target_element": "Achievement fade-out when small-class students return to regular classes (22-25 students) that reward different adaptive strategies",
+          "relationship_type": "process_dynamic",
+          "explanation": "Organisms developed in K-selection conditions are optimized for traits (extended development, competitive quality) that provide less measurable advantage in r-selection environments where throughput and rapid adaptation are rewarded. Similarly, students developed in small-class conditions may have acquired skills (deep engagement, reflective thinking) that are less advantageous on standardized tests designed for the modal classroom experience."
+        },
+        {
+          "source_element": "Life history strategies (delayed reproduction, extended parental care, investment in competitive ability) calibrated during developmental sensitive periods that persist as stable behavioral programs across subsequent environments",
+          "target_element": "Long-term behavioral orientations (SAT-taking, college enrollment, higher adult earnings) formed during the K-3 small-class developmental period that persist despite return to regular-class environments",
+          "relationship_type": "functional_role",
+          "explanation": "Both demonstrate that early environmental conditions during a sensitive developmental window establish stable life history trajectories that persist as internal behavioral programs even when the environment changes. The K-selected organism continues to invest heavily in offspring quality regardless of subsequent resource conditions; the small-class student continues to pursue higher education regardless of subsequent class sizes. The strategies are encoded during the developmental period, not maintained by the environment."
+        },
+        {
+          "source_element": "Ecosystem collapse when K-selection management is imposed across an entire habitat that lacks carrying capacity for high per-capita investment at scale",
+          "target_element": "California's CSR failure when statewide small-class implementation exceeded the teacher labor market's carrying capacity for high-quality instruction",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Imposing K-selection conditions (high investment per individual) across an entire ecosystem requires total resources proportional to the population size times the per-capita investment level. When this exceeds the ecosystem's carrying capacity (available prey biomass, available qualified teachers), the per-capita investment quality degrades, converting a K-selection environment into a degraded hybrid that provides neither the benefits of high investment nor the efficiency of r-selection."
+        }
+      ],
+      "documented_source": "r/K selection theory from Pianka (1970, 'On r- and K-Selection', American Naturalist). Life history strategy calibration during developmental windows from Stearns (1992, 'The Evolution of Life Histories', Oxford University Press). Developmental environment and persistent life history effects from Reznick et al. (2002, 'r- and K-Selection Revisited', Ecology). Carrying capacity constraints on K-selection management from Del Giudice et al. (2015, 'Life History Theory and Evolutionary Psychology', in Buss (ed.) Handbook of Evolutionary Psychology, Wiley).",
+      "explanatory_power": "Reframes STAR fade-out as an expected consequence of moving organisms between r- and K-selection environments: K-selected traits (academic depth) provide measurable advantages only in K-selection conditions (small classes), explaining why test scores fade when students enter r-selection environments (regular classes). The persistent life outcomes are explained by life history strategy calibration during the K-3 developmental sensitive period — once the strategy (investment in education, delayed gratification, academic identity) is set during this window, it persists as a stable behavioral program regardless of subsequent environmental conditions. The California failure is explained as an ecological carrying-capacity violation: imposing K-selection across the entire system exceeded the habitat's capacity for high per-capita investment."
+    }
+  ],
+  "source_notes": "Grounded in Finn & Achilles (1990, 'Answers and Questions About Class Size', American Educational Research Journal). Krueger (1999, 'Experimental Estimates of Education Production Functions', Quarterly Journal of Economics). Krueger & Whitmore (2001, 'The Effect of Attending a Small Class in the Early Grades', Economic Journal). Chetty et al. (2011, 'How Does Your Kindergarten Classroom Affect Your Earnings?', Quarterly Journal of Economics). Jepsen & Rivkin (2009, 'Class Size Reduction and Student Achievement', Journal of Human Resources). Fade-out analysis from Konstantopoulos & Chung (2009, American Journal of Education)."
+}

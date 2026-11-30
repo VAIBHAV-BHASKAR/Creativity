@@ -1,0 +1,252 @@
+{
+  "version": "0.1.0",
+  "domains": [
+    {
+      "domain_id": "healthcare_operations",
+      "display_name": "Healthcare Operations",
+      "description": "Operational systems within hospitals and health networks, including patient flow, resource allocation, staffing, and clinical workflows. Characterized by stochastic demand, high-stakes outcomes, complex handoffs, and regulatory constraints.",
+      "representative_systems": [
+        "Emergency department patient flow",
+        "Surgical suite scheduling",
+        "Hospital bed management and patient boarding",
+        "Clinical laboratory turnaround pipelines",
+        "Nurse staffing and shift allocation"
+      ],
+      "key_structural_features": [
+        "Stochastic arrival processes with non-stationary rates",
+        "Priority-based queuing with preemption",
+        "Cascading bottlenecks across sequential processing stages",
+        "Information asymmetry between referring and receiving units",
+        "High cost of both over-provisioning and under-provisioning"
+      ]
+    },
+    {
+      "domain_id": "urban_transportation",
+      "display_name": "Urban Transportation",
+      "description": "Urban mobility systems including road networks, public transit, freight logistics, and multi-modal integration. Characterized by network effects, induced demand, spatial constraints, and competing stakeholder objectives.",
+      "representative_systems": [
+        "Urban road network traffic management",
+        "Bus rapid transit scheduling",
+        "Last-mile delivery logistics",
+        "Multi-modal transit hub coordination",
+        "Congestion pricing systems"
+      ],
+      "key_structural_features": [
+        "Network flow with capacity constraints and user equilibrium",
+        "Induced demand and latent demand effects",
+        "Spatial-temporal coupling of supply and demand",
+        "Mode choice as a competitive equilibrium",
+        "Tragedy of the commons in shared infrastructure"
+      ]
+    },
+    {
+      "domain_id": "education_systems",
+      "display_name": "Education Systems",
+      "description": "Formal education from K-12 through higher education, including curriculum design, assessment, pedagogy, and institutional structures. Characterized by measurement challenges, long feedback loops, heterogeneous learner populations, and multi-objective optimization.",
+      "representative_systems": [
+        "Standardized assessment and accountability frameworks",
+        "University course scheduling and enrollment",
+        "Adaptive learning platforms",
+        "Teacher professional development pipelines",
+        "Research funding allocation in universities"
+      ],
+      "key_structural_features": [
+        "Goodhart's Law dynamics in assessment-driven systems",
+        "Long and noisy feedback loops between intervention and outcome",
+        "Heterogeneous agents with latent ability distributions",
+        "Multi-objective optimization (equity, excellence, efficiency)",
+        "Principal-agent problems between administrators, teachers, and students"
+      ]
+    },
+    {
+      "domain_id": "agricultural_supply_chains",
+      "display_name": "Agricultural Supply Chains",
+      "description": "Food production and distribution systems from farm to consumer, including crop planning, storage, transport, and market dynamics. Characterized by perishability, weather uncertainty, seasonal cycles, and fragmented information.",
+      "representative_systems": [
+        "Smallholder crop-to-market logistics",
+        "Cold chain management for perishables",
+        "Agricultural commodity futures and price discovery",
+        "Irrigation water allocation systems",
+        "Post-harvest loss reduction networks"
+      ],
+      "key_structural_features": [
+        "Perishability as a hard temporal constraint",
+        "Stochastic production driven by exogenous environmental factors",
+        "Fragmented information across supply chain stages",
+        "Bullwhip effect in demand signal propagation",
+        "Common-pool resource management (water, soil)"
+      ]
+    },
+    {
+      "domain_id": "software_engineering_orgs",
+      "display_name": "Software Engineering Organizations",
+      "description": "Software development teams and organizations, including development processes, code management, deployment, and organizational dynamics. Characterized by cognitive complexity, communication overhead, technical debt, and rapid iteration cycles.",
+      "representative_systems": [
+        "Large-scale distributed development teams",
+        "Continuous integration/deployment pipelines",
+        "Technical debt management",
+        "Incident response and on-call systems",
+        "Code review and quality assurance workflows"
+      ],
+      "key_structural_features": [
+        "Conway's Law: system structure mirrors organization structure",
+        "Exponential cost growth for defects found late in pipeline",
+        "Communication overhead scaling as O(n^2) with team size",
+        "Accumulation dynamics (technical debt as deferred maintenance)",
+        "Feedback loops between velocity pressure and quality degradation"
+      ]
+    },
+    {
+      "domain_id": "legal_proceedings",
+      "display_name": "Legal Proceedings",
+      "description": "Civil and criminal justice processes including case management, discovery, adjudication, and dispute resolution. Characterized by adversarial dynamics, information asymmetry, procedural constraints, and high stakes with irreversible outcomes.",
+      "representative_systems": [
+        "Civil litigation case management",
+        "Criminal case processing and plea bargaining",
+        "E-discovery document review pipelines",
+        "Alternative dispute resolution systems",
+        "Patent examination workflows"
+      ],
+      "key_structural_features": [
+        "Adversarial information revelation under strategic incentives",
+        "Sequential filtering with escalating cost per stage",
+        "Precedent-based decision making (path dependence)",
+        "Asymmetric information between parties",
+        "High ratio of cases resolved before full adjudication (settlement dynamics)"
+      ]
+    },
+    {
+      "domain_id": "emergency_disaster_response",
+      "display_name": "Emergency & Disaster Response",
+      "description": "Systems for responding to natural disasters, industrial accidents, and public health emergencies. Characterized by extreme uncertainty, time pressure, resource scarcity, multi-agency coordination, and rapidly evolving situational awareness.",
+      "representative_systems": [
+        "Urban search and rescue coordination",
+        "Epidemic contact tracing networks",
+        "Wildfire resource allocation",
+        "Flood evacuation logistics",
+        "Mass casualty incident triage"
+      ],
+      "key_structural_features": [
+        "Rapidly changing state with partial observability",
+        "Multi-agent coordination under communication constraints",
+        "Resource allocation under extreme scarcity and uncertainty",
+        "Cascading failures across interdependent infrastructure",
+        "Time-criticality with irreversible consequences of delay"
+      ]
+    },
+    {
+      "domain_id": "retail_logistics",
+      "display_name": "Retail Logistics",
+      "description": "Supply chain and distribution systems for consumer goods, including inventory management, warehousing, fulfillment, and demand forecasting. Characterized by demand volatility, SKU proliferation, channel complexity, and thin margins.",
+      "representative_systems": [
+        "E-commerce fulfillment center operations",
+        "Omnichannel inventory allocation",
+        "Demand forecasting and replenishment",
+        "Returns processing and reverse logistics",
+        "Store-level planogram and assortment optimization"
+      ],
+      "key_structural_features": [
+        "Long-tail demand distributions across large SKU catalogs",
+        "Inventory-service level tradeoff under demand uncertainty",
+        "Multi-echelon inventory propagation dynamics",
+        "Channel conflict and cannibalization effects",
+        "Seasonal demand spikes requiring elastic capacity"
+      ]
+    },
+    {
+      "domain_id": "energy_grid_management",
+      "display_name": "Energy Grid Management",
+      "description": "Electrical power generation, transmission, and distribution systems, including grid balancing, renewable integration, and demand response. Characterized by real-time balancing requirements, physical network constraints, and the non-storability of electricity.",
+      "representative_systems": [
+        "Real-time grid frequency balancing",
+        "Renewable energy integration and curtailment",
+        "Demand response program management",
+        "Transmission congestion management",
+        "Distributed energy resource coordination"
+      ],
+      "key_structural_features": [
+        "Real-time supply-demand balancing with near-zero tolerance",
+        "Network flow on a physical graph with capacity constraints",
+        "Intermittent and partially predictable supply (renewables)",
+        "Merit order dispatch under marginal cost pricing",
+        "Cascading failure risk from local disturbance to system-wide blackout"
+      ]
+    },
+    {
+      "domain_id": "scientific_peer_review",
+      "display_name": "Scientific Peer Review",
+      "description": "The system by which scientific manuscripts are evaluated, selected, and published, including editorial processes, reviewer assignment, and quality control. Characterized by information asymmetry, voluntary labor, subjective evaluation, and publication bias.",
+      "representative_systems": [
+        "Journal editorial workflows",
+        "Conference paper review and area chairing",
+        "Grant proposal evaluation panels",
+        "Post-publication peer review platforms",
+        "Reviewer assignment and expertise matching"
+      ],
+      "key_structural_features": [
+        "Asymmetric information between authors and reviewers",
+        "Voluntary, uncompensated expert labor with declining participation",
+        "Noisy, subjective signals aggregated into binary accept/reject",
+        "Publication bias toward positive and novel results",
+        "Matthew effect: prestige reinforcement through cumulative advantage"
+      ]
+    },
+    {
+      "domain_id": "financial_regulation",
+      "display_name": "Financial Regulation",
+      "description": "Regulatory frameworks governing financial markets, banking, and systemic risk, including capital requirements, market microstructure rules, and shadow banking oversight. Characterized by adversarial dynamics between regulators and regulated entities, regulatory arbitrage, systemic interdependencies, and procyclical feedback loops.",
+      "representative_systems": [
+        "Bank capital adequacy regulation (Basel framework)",
+        "Securities market microstructure and circuit breakers",
+        "Shadow banking / non-bank financial intermediation oversight",
+        "Stablecoin and cryptocurrency market regulation",
+        "Anti-money laundering compliance systems"
+      ],
+      "key_structural_features": [
+        "Regulatory arbitrage: activity migration from regulated to unregulated entities",
+        "Goodhart's Law: metrics cease being useful once they become targets",
+        "Systemic risk from interconnected bilateral exposures",
+        "Procyclical feedback between asset prices and leverage",
+        "Information asymmetry between market participants and regulators"
+      ]
+    },
+    {
+      "domain_id": "ecology_evolutionary_biology",
+      "display_name": "Ecology & Evolutionary Biology",
+      "description": "Ecological and evolutionary systems including trophic networks, population dynamics, co-evolutionary arms races, and ecosystem services. Characterized by nonlinear dynamics, indirect effects, slow variables, threshold behavior, and multi-scale temporal processes.",
+      "representative_systems": [
+        "Predator-prey trophic cascades",
+        "Antimicrobial resistance evolution",
+        "Pollinator network dynamics and colony collapse",
+        "Invasive species spread and ecosystem disruption",
+        "Coral reef bleaching and recovery dynamics"
+      ],
+      "key_structural_features": [
+        "Indirect effects propagating across trophic levels",
+        "Co-evolutionary arms race dynamics (Red Queen hypothesis)",
+        "Threshold/tipping point behavior with hysteresis",
+        "Horizontal gene transfer crossing species boundaries",
+        "Tragedy of the commons in shared ecological resources"
+      ]
+    },
+    {
+      "domain_id": "supply_chain_logistics",
+      "display_name": "Supply Chain & Logistics",
+      "description": "Global supply chain networks including manufacturing, transportation, inventory management, and trade infrastructure. Characterized by geographic concentration risk, just-in-time fragility, bullwhip amplification, and chokepoint vulnerability.",
+      "representative_systems": [
+        "Global maritime shipping and chokepoint management",
+        "Semiconductor fabrication capacity allocation",
+        "Cold chain logistics for pharmaceuticals and vaccines",
+        "Automotive just-in-time manufacturing networks",
+        "Agricultural commodity supply and distribution"
+      ],
+      "key_structural_features": [
+        "Single-point-of-failure chokepoints in global trade routes",
+        "Bullwhip effect amplifying demand signals upstream",
+        "Just-in-time optimization creating systemic fragility",
+        "Geographic concentration of critical manufacturing capacity",
+        "End-to-end quality chain where weakest link determines outcome"
+      ]
+    }
+  ]
+}

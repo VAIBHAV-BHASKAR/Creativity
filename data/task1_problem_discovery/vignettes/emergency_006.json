@@ -1,0 +1,45 @@
+{
+  "vignette_id": "emergency_006",
+  "domain": "emergency_disaster_response",
+  "title": "2020 Beirut Port Explosion: Ammonium Nitrate Storage and Institutional Failure",
+  "scenario_text": "On August 4, 2020, approximately 2,750 tonnes of ammonium nitrate that had been stored in Warehouse 12 at the Port of Beirut for six years detonated, producing one of the largest non-nuclear explosions in history. The blast killed at least 218 people, injured over 7,000, and left approximately 300,000 people homeless. The explosion damaged buildings across a 10-kilometer radius from the port and generated an estimated $3.8 to $4.6 billion in physical damage.\n\nThe ammonium nitrate had arrived in Beirut in November 2013 aboard the MV Rhosus, a Moldovan-flagged cargo ship that was detained for port fees and safety violations. When the ship's owner abandoned the vessel, Lebanese customs authorities offloaded the cargo into Warehouse 12 as a temporary measure. Between 2014 and 2020, customs officials, port authority managers, and military intelligence officers sent at least ten letters to the Lebanese judiciary requesting authorization to either remove, sell, or donate the ammonium nitrate, but the judiciary never issued a ruling, and the explosive material remained in a warehouse with broken doors and windows, adjacent to a storage area where fireworks and other flammable materials were kept.\n\nThe explosion destroyed three hospitals within the blast radius, including St. George Hospital which lost 17 staff members and patients. The remaining hospitals in Beirut were already operating at near capacity due to a surge in COVID-19 cases, and the influx of 7,000 blast-injured patients overwhelmed the medical system within hours. Lebanon's foreign currency crisis had depleted the country's imported medical supply stockpiles months before the explosion, meaning hospitals lacked basic surgical materials, blood products, and medications needed to treat blast injuries at scale. International medical teams began arriving within 48 hours, but coordinating the response was complicated by the fact that the Port of Beirut itself, through which most of Lebanon's imports arrived, was the site of the disaster.",
+  "word_count": 300,
+  "latent_problems": [
+    {
+      "problem_id": "emergency_006_p1",
+      "description": "At least ten letters over six years from customs, port authority, and military intelligence requesting judicial authorization to remove the ammonium nitrate went unanswered. The hazard was known, documented, and escalated through official channels — but no single institution had both the authority and the incentive to act. Customs could identify the danger but not dispose of the material; the judiciary could authorize disposal but had no urgency; the port authority managed the warehouse but deferred to judicial authority.",
+      "evidence": [
+        "customs officials, port authority managers, and military intelligence officers sent at least ten letters to the Lebanese judiciary requesting authorization to either remove, sell, or donate the ammonium nitrate, but the judiciary never issued a ruling",
+        "the explosive material remained in a warehouse with broken doors and windows, adjacent to a storage area where fireworks and other flammable materials were kept"
+      ],
+      "difficulty": "obvious",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "emergency_006_p2",
+      "description": "The explosion destroyed the Port of Beirut, which was the primary logistics gateway through which most of Lebanon's imports arrived — including the medical supplies and reconstruction materials needed for the disaster response. The disaster destroyed the very infrastructure needed to respond to it, creating a circular dependency where recovery required port operations that could not resume until recovery was underway.",
+      "evidence": [
+        "coordinating the response was complicated by the fact that the Port of Beirut itself, through which most of Lebanon's imports arrived, was the site of the disaster",
+        "The explosion damaged buildings across a 10-kilometer radius from the port and generated an estimated $3.8 to $4.6 billion in physical damage"
+      ],
+      "difficulty": "moderate",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "emergency_006_p3",
+      "description": "The explosion destroyed three hospitals and sent 7,000 patients to a medical system already overwhelmed by COVID-19 and depleted of supplies by Lebanon's foreign currency crisis. The compounding of three simultaneous crises (explosion, pandemic, economic collapse) meant that each crisis degraded the capacity to respond to the others: the economic crisis depleted medical supplies before the explosion, the pandemic consumed hospital capacity before the blast injuries arrived, and the explosion destroyed hospitals that were treating COVID patients.",
+      "evidence": [
+        "The explosion destroyed three hospitals within the blast radius, including St. George Hospital which lost 17 staff members and patients",
+        "The remaining hospitals in Beirut were already operating at near capacity due to a surge in COVID-19 cases, and the influx of 7,000 blast-injured patients overwhelmed the medical system within hours",
+        "Lebanon's foreign currency crisis had depleted the country's imported medical supply stockpiles months before the explosion, meaning hospitals lacked basic surgical materials, blood products, and medications needed to treat blast injuries at scale"
+      ],
+      "difficulty": "subtle",
+      "category": "resource_mismatch"
+    }
+  ],
+  "control_details": [
+    "The ammonium nitrate arrived aboard the MV Rhosus, a Moldovan-flagged cargo ship — an origin detail",
+    "At least 218 people were killed and over 7,000 injured — casualty statistics"
+  ],
+  "source_notes": "Grounded in Human Rights Watch (2021, 'They Killed Us from the Inside: An Investigation into the August 4 Beirut Blast'). Judicial inaction from Forensic Architecture (2020, 'The Beirut Port Explosion'). Hospital destruction and medical response from Devi (2020, 'Lebanon Faces Humanitarian Disaster After Beirut Explosion', The Lancet). Port logistics dependency from World Bank (2020, 'Beirut Rapid Damage and Needs Assessment'). Economic crisis context from Nuwayhid et al. (2021, 'The Beirut Ammonium Nitrate Blast', Annals of Internal Medicine)."
+}

@@ -1,0 +1,44 @@
+{
+  "vignette_id": "legal_005",
+  "domain": "legal_proceedings",
+  "title": "Ted Stevens Prosecution and Brady Disclosure Failures",
+  "scenario_text": "In October 2008, US Senator Ted Stevens of Alaska was convicted on seven felony counts of making false statements on Senate financial disclosure forms, stemming from allegations that he had received unreported gifts and home renovations from an oil services company. The conviction came eight days before the November 2008 election, which Stevens narrowly lost. In April 2009, Attorney General Eric Holder moved to dismiss all charges after an internal investigation revealed that federal prosecutors had withheld exculpatory evidence from the defense, including a statement from the government's key witness that contradicted his trial testimony and notes from FBI interviews that would have supported Stevens's defense.\n\nThe Brady v. Maryland doctrine, established by the Supreme Court in 1963, requires prosecutors to disclose material exculpatory evidence to the defense. However, compliance depends entirely on prosecutorial self-regulation: the prosecutor who possesses the evidence is the same person who decides whether it is material enough to require disclosure. There is no independent mechanism for verifying whether all material evidence has been disclosed. The United States Court of Appeals for the Ninth Circuit reported in a 2013 study that Brady violations had been identified in approximately 30 cases within that circuit over a five-year period, but the study acknowledged that detected violations represented only a fraction of actual occurrences because violations are inherently difficult to discover when the defense does not know the evidence exists.\n\nIndividual prosecutors who commit Brady violations face minimal professional consequences. A 2010 study by the Northern California Innocence Project reviewed 707 cases involving prosecutorial misconduct findings by California courts and found that state bar disciplinary action was taken in only 6 cases — less than 1% — and no prosecutor was disbarred. The same study found that courts reversed convictions due to prosecutorial misconduct in only 159 of the 707 cases, while in the remaining 548 cases the misconduct was found to be harmless error, meaning the conviction stood despite the violation.",
+  "word_count": 308,
+  "latent_problems": [
+    {
+      "problem_id": "legal_005_p1",
+      "description": "Federal prosecutors withheld a statement from their key witness that contradicted his trial testimony and FBI interview notes that would have supported the defense. Brady compliance depends entirely on prosecutorial self-regulation — the person who possesses the evidence decides whether it must be disclosed — with no independent verification mechanism.",
+      "evidence": [
+        "federal prosecutors had withheld exculpatory evidence from the defense, including a statement from the government's key witness that contradicted his trial testimony and notes from FBI interviews that would have supported Stevens's defense",
+        "compliance depends entirely on prosecutorial self-regulation: the prosecutor who possesses the evidence is the same person who decides whether it is material enough to require disclosure"
+      ],
+      "difficulty": "obvious",
+      "category": "information_asymmetry"
+    },
+    {
+      "problem_id": "legal_005_p2",
+      "description": "Prosecutors who commit Brady violations face minimal professional consequences: of 707 cases with prosecutorial misconduct findings, state bar action was taken in less than 1% and no prosecutor was disbarred. Courts found the misconduct to be harmless error in 548 of 707 cases, letting convictions stand despite the violation. The incentive structure penalizes under-prosecution (losing cases hurts career advancement) but does not penalize withholding evidence (misconduct rarely results in discipline), creating a systematic asymmetry in enforcement incentives.",
+      "evidence": [
+        "A 2010 study by the Northern California Innocence Project reviewed 707 cases involving prosecutorial misconduct findings by California courts and found that state bar disciplinary action was taken in only 6 cases — less than 1% — and no prosecutor was disbarred",
+        "in the remaining 548 cases the misconduct was found to be harmless error, meaning the conviction stood despite the violation"
+      ],
+      "difficulty": "moderate",
+      "category": "incentive_misalignment"
+    },
+    {
+      "problem_id": "legal_005_p3",
+      "description": "Brady violations are inherently difficult to detect because the defense cannot know that undisclosed evidence exists — the violation is invisible to the party it harms. The Ninth Circuit identified approximately 30 violations in five years while acknowledging this was a fraction of actual occurrences. This creates a feedback loop where the low detection rate reduces the perceived risk of violation, which reduces compliance pressure, which produces more violations that are equally hard to detect. The system cannot measure its own failure rate because the failures are by definition invisible to everyone except the violator.",
+      "evidence": [
+        "There is no independent mechanism for verifying whether all material evidence has been disclosed",
+        "Brady violations had been identified in approximately 30 cases within that circuit over a five-year period, but the study acknowledged that detected violations represented only a fraction of actual occurrences because violations are inherently difficult to discover when the defense does not know the evidence exists"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "The conviction came eight days before the November 2008 election, which Stevens narrowly lost — a political timing detail",
+    "The Brady v. Maryland doctrine was established by the Supreme Court in 1963 — a doctrinal origin fact"
+  ],
+  "source_notes": "Grounded in Schuelke (2012, 'Report to Hon. Emmet G. Sullivan of Investigation Conducted Pursuant to the Court's Order', US District Court for the District of Columbia). Brady violation rates from Kozinski (2013, 'Criminal Law 2.0', Georgetown Law Journal Annual Review of Criminal Procedure). Prosecutorial misconduct discipline from Northern California Innocence Project (2010, 'Preventable Error: A Report on Prosecutorial Misconduct in California'). Harmless error doctrine from Bibas (2004, 'The Right to Remain Silent Helps Only the Guilty', Iowa Law Review)."
+}

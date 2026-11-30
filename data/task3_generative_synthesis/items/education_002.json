@@ -1,0 +1,65 @@
+{
+  "item_id": "education_002_synth",
+  "problem_id": "education_002",
+  "problem_statement": "Atlanta Public Schools' performance management system tied principal evaluations, school funding, and teacher bonuses directly to year-over-year standardized test score gains, creating an incentive architecture where the rational response to impossible improvement targets was to manipulate the metric rather than improve the underlying learning. Between 2005 and 2013, educators at 44 of 100 schools systematically altered student answer sheets, while a culture of fear suppressed internal reporting by threatening whistleblowers with termination. Statistical signals of cheating — erasure rates exceeding 20 standard deviations above the state mean — were present for years but went undetected because the monitoring system was designed to celebrate score gains, not audit their plausibility.",
+  "gold_mapping": {
+    "analogy_id": "education_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Batesian mimicry and signal degradation in predator-prey systems. Palatable prey species evolve to display the warning signals of toxic model species, receiving the signal's protective benefit without bearing the metabolic cost of producing actual toxins. As the mimic-to-model ratio increases, predators encounter palatable prey despite avoiding warning-colored organisms, eroding the learned avoidance response until the warning signal loses its protective value for both mimics and genuine models.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Unpalatable model species that bear the metabolic cost of producing toxins and display honest warning signals",
+        "target_element": "Schools that genuinely improved student learning and produced authentic test score gains through effective instruction",
+        "relationship_type": "structural_position",
+        "explanation": "Both are honest signal producers that invest real resources (metabolic cost of toxin production, instructional effort and pedagogical skill) to generate a signal (warning coloration, high test scores) that accurately represents the underlying quality (actual toxicity, actual student learning). Their investment in genuine quality is what gives the signal its initial credibility and value in the system."
+      },
+      {
+        "source_element": "Batesian mimics that display warning signals without producing the underlying toxin — receiving the signal's protective benefit at lower cost",
+        "target_element": "Cheating schools that produced high test scores through answer-sheet manipulation without delivering the underlying learning — receiving the signal's rewards (recognition, funding, bonuses) at lower cost",
+        "relationship_type": "functional_role",
+        "explanation": "Both are dishonest signal producers that mimic the output of genuine quality without the underlying substance. The mimic species displays the warning pattern without the toxin; the cheating school displays the score gains without the learning. Both receive the rewards associated with the signal (predator avoidance, superintendent awards) while bearing none of the costs required to make the signal honest."
+      },
+      {
+        "source_element": "Signal degradation as the mimic-to-model ratio increases — predators learn that warning coloration is unreliable and begin attacking all organisms displaying it",
+        "target_element": "Credibility degradation of test scores as cheating becomes widespread — policymakers, parents, and universities begin questioning whether high scores from any school represent genuine learning",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both exhibit frequency-dependent signal degradation: as dishonest signal producers become more common relative to honest ones, the signal's information value decreases for all observers. When enough schools cheat, the test score signal loses its ability to distinguish genuine learning from fabrication — harming honest schools whose legitimate gains are now treated with suspicion, just as honest warning-colored species are attacked when mimics are too frequent."
+      },
+      {
+        "source_element": "The evolutionary paradox that mimicry is individually advantageous but collectively destructive — each mimic benefits by free-riding on the signal's credibility, but their collective presence destroys the credibility they exploit",
+        "target_element": "The institutional paradox that cheating is individually rational but collectively destructive — each cheating school benefits from inflated scores, but widespread cheating destroys the assessment system's ability to measure learning",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both are commons tragedies where individual exploitation of a shared informational resource (signal credibility, metric trustworthiness) depletes the resource for all participants. Each mimic or cheating school captures a private benefit (protection, rewards) while imposing a diffuse cost (signal degradation) on the entire population, creating a tragedy of the informational commons that the high-stakes incentive system is powerless to prevent because it rewards the very behavior that destroys the metric."
+      }
+    ],
+    "documented_source": "Batesian mimicry and signal reliability from Ruxton et al. (2004, 'Avoiding Attack: The Evolutionary Ecology of Crypsis, Warning Signals and Mimicry', Oxford University Press). Frequency-dependent signal degradation from Lindström et al. (1997, Animal Behaviour). Signal honesty from Számadó (2011, Animal Behaviour). Mimicry frequency dynamics from Pfennig et al. (2001, Nature).",
+    "explanatory_power": "Reframes the Atlanta cheating scandal as a Batesian mimicry crisis: cheating schools are mimics displaying the signals of high performance without the underlying substance, and their proliferation degrades the information value of test scores for the entire system. The critical insight is the frequency-dependent signal collapse — predicting that the appropriate response is maintaining signal honesty through mechanisms that make mimicry costly, not punishing individual mimics."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions mimicry or signaling in passing but proposes generic anti-cheating measures (more monitoring, harsher penalties) without deriving the solution from the mimicry dynamics — specifically the frequency-dependent signal degradation and the commons tragedy structure.",
+      "score_3": "The response uses the mimicry framework to argue that assessment integrity requires making dishonest signaling costly, but does not design specific mechanisms that exploit the mimicry model's structural features — such as frequency-dependent detection thresholds, mimic-to-model ratio monitoring, or signal honesty enforcement through costliness conditions (Zahavian handicaps).",
+      "score_5": "The response designs an assessment integrity system derived from mimicry dynamics: it includes signal honesty enforcement (assessments where producing the score without the learning is more costly than producing the learning), frequency-dependent monitoring (statistical anomaly detection calibrated to the mimic-to-model ratio), and commons-based signal protection (system-level mechanisms that prevent individual free-riding from degrading the collective signal). The solution could not have been generated without the Batesian mimicry framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'make cheating more costly' or 'monitor for mimics' without specifying what assessment formats, what statistical thresholds, or what institutional mechanisms would implement the mimicry-derived principles.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., erasure analysis protocols, particular assessment formats resistant to answer-sheet manipulation, specific whistleblower protections) but leaves key implementation details unaddressed — such as how to calibrate detection thresholds to the mimic-to-model ratio or how to scale across 100 schools.",
+      "score_5": "The response provides a detailed assessment integrity system including: specific assessment formats designed to satisfy the costliness condition (where producing scores without learning is metabolically expensive), statistical anomaly detection protocols with specific thresholds (e.g., erasure rates, score gain distributions), whistleblower protection mechanisms that break the information suppression feedback loop, and a phased rollout plan for Atlanta-scale districts with 100+ schools."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only standard anti-cheating interventions (test security, proctor oversight, penalties for caught cheaters) without the mimicry framework adding any new design principle beyond 'prevent dishonest signaling.'",
+      "score_3": "The response uses the mimicry framework to propose at least one intervention that goes beyond standard practice — for example, a frequency-dependent monitoring system that increases scrutiny as statistical anomalies rise (analogous to predator learning rate adjusting to mimic frequency), or a multi-signal assessment portfolio designed on the principle that multi-dimensional signals are harder to fake.",
+      "score_5": "The response proposes a genuinely novel assessment integrity principle derived from Batesian mimicry dynamics that an education policy specialist would recognize as non-obvious. For example: a 'signal ecology' approach that maintains a minimum proportion of unfakeable assessment components (analogous to maintaining model-species density above the threshold needed for signal credibility), or an adaptive monitoring system that uses the same frequency-dependent logic that predators use — increasing skepticism of the signal proportionally to the detected mimic frequency."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of K-12 public school accountability (federal AYP requirements, Title I funding structures, teachers' union protections, state testing mandates) or requires resources far beyond typical district budgets.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (NCLB/ESSA requirements, existing testing infrastructure, political feasibility of changing accountability metrics) but may require optimistic assumptions about implementation capacity or willingness to modify federal compliance frameworks.",
+      "score_5": "The proposal works within realistic constraints of large urban school districts under federal accountability mandates, suggests phased implementation that maintains compliance while introducing mimicry-informed integrity checks, identifies specific existing statistical tools (erasure analysis, score gain distributions) that could be repurposed for frequency-dependent monitoring, and proposes manageable institutional changes. A superintendent in an Atlanta-scale district could realistically consider piloting it."
+    }
+  ]
+}

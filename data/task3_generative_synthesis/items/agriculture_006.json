@@ -1,0 +1,59 @@
+{
+  "item_id": "agriculture_006_synth",
+  "problem_id": "agriculture_006",
+  "problem_statement": "The 2012-2014 coffee leaf rust outbreak infected 70% of Central American farms, reducing production 20% with $3 billion in losses. The crisis was amplified by genetic uniformity of susceptible Arabica varieties, a market coordination failure where specialty buyers penalized resistant varieties with 10-20% price discounts, and a temporal feedback loop where years of low rust pressure led to reduced fungicide applications that created conditions for explosive pathogen growth when rising temperatures expanded the pathogen's viable range into highland areas.",
+  "gold_mapping": {
+    "analogy_id": "agriculture_006_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "Bark beetle outbreak dynamics and forest management feedback loops. Warming temperatures increase bark beetle survival, decades of fire suppression create dense stressed forests with reduced tree defenses, and threshold dynamics produce abrupt transitions when beetle populations cross the mass-attack coordination threshold. The crisis reflects three interacting factors: climate range expansion, management-weakened host defenses, and nonlinear population threshold dynamics.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "Warming temperatures expanding bark beetle range to higher elevations by reducing winter larval mortality",
+        "target_element": "Rising temperatures expanding rust range from lowland to highland growing altitudes (1,200-1,800 meters)",
+        "relationship_type": "causal_mechanism",
+        "explanation": "Both demonstrate climate change as a range-expansion mechanism for a pre-existing pest/pathogen, converting previously protected zones into viable habitat."
+      },
+      {
+        "source_element": "Fire suppression creating dense stressed forests with reduced tree defenses, weakening host resistance capacity",
+        "target_element": "Reduced fungicide applications during low-pressure years weakening farm protection, creating conditions for explosive pathogen growth",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both are management feedback loops where well-intentioned decisions during low-threat periods inadvertently weaken defenses, amplifying eventual outbreaks synergistically with climate change."
+      },
+      {
+        "source_element": "Mass-attack threshold: below-threshold beetle populations cause negligible damage; above-threshold populations overwhelm defenses through pheromone-coordinated attack",
+        "target_element": "Epidemic threshold: below-threshold rust spore loads cause manageable infection; above-threshold loads overwhelm farms through exponential multiplication across susceptible hosts",
+        "relationship_type": "functional_role",
+        "explanation": "Both exhibit nonlinear threshold dynamics where positive feedback above the threshold (beetle pheromones, rust spore multiplication) produces abrupt transition from stability to catastrophe."
+      }
+    ],
+    "documented_source": "Bark beetle dynamics from Raffa et al. (2008, BioScience). Climate-beetle interaction from Bentz et al. (2010, BioScience). Fire suppression and vulnerability from Fettig et al. (2007, Forest Ecology and Management). Threshold dynamics from Berryman (1982, Environmental Entomology).",
+    "explanatory_power": "Reframes the coffee rust crisis as a bark beetle outbreak: both are three-factor systems where climate change, management-weakened defenses, and threshold dynamics interact to produce catastrophe. Addressing any single factor alone is insufficient; effective management requires simultaneous intervention on all three."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The response mentions bark beetles or forest ecology in passing but proposes generic disease management (better fungicide, resistant varieties) without deriving the solution from the three-factor interaction model — specifically the climate-range-expansion mechanism, the management-weakened-defenses feedback, and the nonlinear epidemic threshold.",
+      "score_3": "The response uses the three-factor model to argue that comprehensive management requires addressing climate adaptation, prophylactic protection, and threshold monitoring simultaneously, but does not design specific mechanisms — such as altitude-specific variety selection informed by temperature projections, fungicide protocols calibrated to pathogen population thresholds rather than visible symptoms, or a market mechanism to overcome the resistant-variety coordination failure.",
+      "score_5": "The response designs a coffee disease management system derived from bark beetle three-factor dynamics: it includes climate-adaptive variety deployment (placing resistant varieties at altitudes where temperature projections predict rust range expansion), prophylactic defense maintenance (mandatory minimum fungicide protocols even during low-pressure years, analogous to prescribed burns that maintain forest health), epidemic threshold monitoring (spore-trap surveillance networks that trigger escalated response when pathogen populations approach the mass-attack threshold), and a market coordination mechanism to overcome the 10-20% quality premium penalty for resistant varieties. The solution could not have been generated without the bark beetle three-factor framework."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The response offers abstract suggestions like 'address all three factors simultaneously' or 'integrate climate adaptation with disease management' without specifying what altitude zones, what varieties, what fungicide protocols, what monitoring thresholds, or what market mechanisms would implement the three-factor principles for Central American coffee.",
+      "score_3": "The response specifies some concrete mechanisms (e.g., particular resistant varieties, altitude-specific planting recommendations, fungicide application schedules) but leaves key details unaddressed — such as the specific temperature threshold at which rust becomes viable at highland altitudes, the pathogen population density that constitutes the epidemic threshold, or how to finance the 10-20% quality premium gap for resistant varieties.",
+      "score_5": "The response provides a detailed management plan including: altitude-zone-specific variety recommendations (e.g., Catimor/Castillo below 1,400m, mixed portfolios at 1,400-1,600m, traditional Arabica above 1,600m with specific fungicide protocols), spore-trap monitoring network specifications with quantified epidemic thresholds, fungicide protocol that mandates minimum applications even during low-pressure years (with cost-sharing mechanism for smallholders farming under 5 hectares), market coordination mechanism (origin certification, specialty buyer commitment program) to close the 10-20% premium gap, and a financing structure appropriate for 90% smallholder participation. An ICO (International Coffee Organization) technical advisor could evaluate the plan."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The response proposes only well-known rust management strategies (resistant varieties, fungicide, shade management) without the three-factor model adding any principle beyond 'manage disease more comprehensively.'",
+      "score_3": "The response uses the three-factor model to propose at least one management feature that goes beyond standard rust management — for example, a 'threshold-triggered escalation' protocol where monitoring data automatically triggers intensified management when pathogen populations approach the epidemic threshold (analogous to beetle pheromone trap monitoring triggering forest management escalation).",
+      "score_5": "The response proposes a genuinely novel coffee management principle derived from bark beetle dynamics that a coffee agronomist would recognize as non-obvious. For example: a 'prescribed fire equivalent' for coffee — periodic deliberate management intensification (heavy pruning, aggressive fungicide, variety replacement) during low-pressure years specifically to prevent the accumulation of host vulnerability that amplifies future outbreaks, counterintuitively investing more in protection when the threat appears lowest. Or: an 'altitude migration plan' that proactively moves production to higher altitudes ahead of the rust range expansion front, analogous to assisted migration in forestry."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The proposal ignores practical constraints of Central American smallholder coffee production (farms under 5 hectares, limited capital for variety replacement or fungicide, 3-5 year delay before new plants produce, dependency on specialty market premiums, limited agricultural extension infrastructure) or requires investment beyond available development finance.",
+      "score_3": "The proposal is conceptually feasible and acknowledges major constraints (smallholder scale, capital limitations, production delay for new plantings, specialty market dynamics) but may require optimistic assumptions about farmer adoption rates, development financing availability, or specialty buyer willingness to accept resistant varieties.",
+      "score_5": "The proposal works within realistic constraints of Central American smallholder coffee systems: proposes phased variety transition over 5-7 years matching the natural replanting cycle, uses existing cooperative structures (already prevalent in Central American coffee) for collective fungicide purchasing and monitoring, leverages existing specialty certification programs (Fair Trade, Rainforest Alliance) to create a 'climate-resilient' premium that offsets the quality discount for resistant varieties, and sizes financing to available USAID/IDB agricultural development budgets. A World Coffee Research program manager could realistically implement it."
+    }
+  ]
+}

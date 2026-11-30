@@ -1,0 +1,46 @@
+{
+  "vignette_id": "energy_001",
+  "domain": "energy_grid_management",
+  "title": "California Duck Curve and Renewable Integration",
+  "scenario_text": "The California Independent System Operator (CAISO) manages a grid profoundly shaped by the \"duck curve,\" a phenomenon where net load — total demand minus wind and solar generation — plunges sharply midday as solar output peaks, then ramps steeply in the evening. This evening ramp, typically a three-hour window from 5 PM to 8 PM, presents a significant operational challenge. During this period, California grid operators must dispatch natural gas plants to ramp up by approximately 13,000 MW to compensate for the rapid decline in solar output coinciding with peak consumer demand, a response that represents the steepest ramp rate in U.S. grid history.\n\nDuring the midday solar surplus, the system often faces an abundance of power. On March 11, 2022, for instance, CAISO curtailed over 2,400 MW of solar generation because supply outstripped demand. This oversupply can drive wholesale electricity prices into negative territory, meaning generators effectively pay the grid to take their power. Yet, as the sun sets and demand peaks, prices can surge dramatically, sometimes exceeding $1,000 per megawatt-hour.\n\nTo help manage these extreme swings, California has seen significant investment in battery storage, growing from 250 MW in 2019 to over 5,800 MW by 2023. These batteries leverage the substantial price differential, charging during the cheap, solar-rich midday hours and discharging during the expensive evening peaks. While this strategy partially mitigates the duck curve's severity by smoothing out both the midday surplus and evening deficit, the very success of these deployments in flattening price volatility could, in turn, alter the economic incentives for future storage expansion. Throughout these dynamic shifts, grid frequency, a critical operational parameter, must be maintained within a tight band of 60 Hz ± 0.05 Hz to ensure system stability, with deviations potentially triggering automatic load shedding.",
+  "word_count": 293,
+  "latent_problems": [
+    {
+      "problem_id": "energy_001_p1",
+      "description": "The steep evening ramp requires fast-ramping natural gas plants to compensate for solar decline, creating a direct temporal mismatch between renewable generation and peak demand. The grid must add 13,000 MW in just three hours â€” the same period when solar output drops to zero â€” locking the system into fossil fuel dependence precisely during its highest-demand window.",
+      "evidence": [
+        "net load — total demand minus wind and solar generation — plunges sharply midday as solar output peaks, then ramps steeply in the evening",
+        "California grid operators must dispatch natural gas plants to ramp up by approximately 13,000 MW to compensate for the rapid decline in solar output coinciding with peak consumer demand"
+      ],
+      "difficulty": "obvious",
+      "category": "resource_mismatch"
+    },
+    {
+      "problem_id": "energy_001_p2",
+      "description": "Wholesale price swings from negative (midday) to $1,000+/MWh (evening) create a broken price signal: generators are penalized for producing during peak solar hours, yet retail consumers see flat rates and have no incentive to shift consumption to the solar-rich midday. The result is curtailment of clean energy during surplus hours while gas plants ramp for evening peaks â€” the price mechanism fails to coordinate supply and demand across the daily cycle.",
+      "evidence": [
+        "CAISO curtailed over 2,400 MW of solar generation because supply outstripped demand",
+        "This oversupply can drive wholesale electricity prices into negative territory, meaning generators effectively pay the grid to take their power",
+        "as the sun sets and demand peaks, prices can surge dramatically, sometimes exceeding $1,000 per megawatt-hour"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "energy_001_p3",
+      "description": "Battery storage investment is driven by arbitrage between cheap midday and expensive evening prices. But as storage scales and successfully flattens the price differential, it erodes the very economic signal that justified the investment â€” a self-defeating feedback loop. Storage deployment may stall at an intermediate level where the duck curve is partially mitigated but not resolved, because the remaining price spread no longer supports new investment.",
+      "evidence": [
+        "California has seen significant investment in battery storage, growing from 250 MW in 2019 to over 5,800 MW by 2023",
+        "These batteries leverage the substantial price differential, charging during the cheap, solar-rich midday hours and discharging during the expensive evening peaks",
+        "the very success of these deployments in flattening price volatility could, in turn, alter the economic incentives for future storage expansion"
+      ],
+      "difficulty": "subtle",
+      "category": "feedback_loop"
+    }
+  ],
+  "control_details": [
+    "Grid frequency must be maintained at 60 Hz — a technical requirement, not a problem in itself",
+    "California grew battery storage from 250 MW to 5,800 MW — an impressive fact that may appear to solve the problem"
+  ],
+  "source_notes": "Grounded in CAISO duck curve documentation (CAISO, 'Fast Facts: What the Duck Curve Tells Us', 2016), EIA electricity data, and California Energy Commission storage deployment data. The arbitrage feedback loop is discussed in Denholm et al., 'The Value of Energy Storage', NREL Technical Report, 2021."
+}

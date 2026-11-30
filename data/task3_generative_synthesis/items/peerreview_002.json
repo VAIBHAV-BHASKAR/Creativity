@@ -1,0 +1,59 @@
+{
+  "item_id": "peerreview_002_synth",
+  "problem_id": "peerreview_002",
+  "problem_statement": "**Problem Statement:**\n\nIn the context of scientific peer review, a structural challenge arises from the interplay between conflicting incentives and information asymmetry, leading to a distorted representation of research findings. Specifically, the publication bias and replication crisis in biomedical research can be attributed to a **commons dilemma**, where researchers and sponsors prioritize positive results over accuracy, driven by **incentivization** and **conflicting interests**. This creates a **feedback loop**, where the pursuit of publishable results perpetuates a cycle of biased research, further exacerbating the problem. The challenge lies in reconciling the competing interests of researchers, sponsors, and the scientific community, while ensuring the integrity and transparency of the research process.",
+  "gold_mapping": {
+    "analogy_id": "peerreview_002_a3",
+    "source_domain": "ecology_evolutionary_biology",
+    "source_description": "In the context of ecological systems, a similar challenge arises from the interplay between conflicting incentives and information asymmetry, leading to a distorted representation of species populations. Specifically, the 'tragedy of the commons' in overfishing can be attributed to a 'predator-prey' dilemma, where fishermen prioritize short-term gains over long-term sustainability, driven by incentivization and conflicting interests.",
+    "distance": "far",
+    "structural_mappings": [
+      {
+        "source_element": "fishermen",
+        "target_element": "researchers and sponsors",
+        "relationship_type": "functional_role",
+        "explanation": "Both fishermen and researchers and sponsors have a responsibility to manage resources sustainably, but are often driven by conflicting interests that lead to a distorted representation of species populations or research findings."
+      },
+      {
+        "source_element": "overfishing",
+        "target_element": "publication bias",
+        "relationship_type": "causal_mechanism",
+        "explanation": "The overfishing of species can lead to a decline in population numbers, similar to how publication bias can lead to a biased representation of research findings."
+      },
+      {
+        "source_element": "predator-prey dilemma",
+        "target_element": "commons dilemma",
+        "relationship_type": "process_dynamic",
+        "explanation": "Both the predator-prey dilemma and the commons dilemma involve a situation where individual actions lead to a collective outcome that is detrimental to the group as a whole."
+      }
+    ],
+    "documented_source": "LLM-generated structural analogy",
+    "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to scientific_peer_review."
+  },
+  "evaluation_rubric": [
+    {
+      "dimension": "structural_leverage",
+      "score_1": "The solution superficially mentions the analogy without applying it to the problem.",
+      "score_3": "The solution uses the analogy to identify key structural elements of the problem, but does not fully leverage them to create a novel solution.",
+      "score_5": "The solution deeply integrates the structural mappings from the analogy, creating a novel and effective solution that addresses the root causes of the problem."
+    },
+    {
+      "dimension": "specificity",
+      "score_1": "The solution is vague and lacks concrete details, making it difficult to understand or implement.",
+      "score_3": "The solution provides some concrete details, but lacks a clear plan for implementation or a specific timeline.",
+      "score_5": "The solution provides a detailed, step-by-step plan for implementation, including specific metrics for success and a clear timeline."
+    },
+    {
+      "dimension": "novelty",
+      "score_1": "The solution is a standard, well-known approach that does not bring any new insights or perspectives to the problem.",
+      "score_3": "The solution introduces some new ideas or perspectives, but they are not particularly innovative or groundbreaking.",
+      "score_5": "The solution introduces a completely new and innovative approach that challenges existing assumptions and offers a fresh perspective on the problem."
+    },
+    {
+      "dimension": "feasibility",
+      "score_1": "The solution is highly unlikely to be implemented due to significant technical, financial, or social barriers.",
+      "score_3": "The solution is possible to implement, but would require significant resources or changes to existing systems.",
+      "score_5": "The solution is highly feasible and can be implemented with minimal resources or changes to existing systems, and is likely to be widely adopted."
+    }
+  ]
+}

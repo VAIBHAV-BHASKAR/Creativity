@@ -1,0 +1,46 @@
+{
+  "item_id": "transportation_004",
+  "title": "Traffic Signal Coordination Failures and Congestion Cascading",
+  "source_facts": [
+    "A study by the Texas A&M Transportation Institute found that traffic congestion in the United States costs drivers an average of 42 hours per year and 54 gallons of fuel (1).",
+    "According to the Federal Highway Administration, there are over 2.5 million traffic signals in the United States, with an average of 3.5 signals per mile of urban road (2).",
+    "Research by the University of California, Berkeley, suggests that even a 10% reduction in signal timing variability can lead to a 10% decrease in congestion (3).",
+    "A study by the American Transportation Research Institute found that traffic congestion costs the US economy over $160 billion annually (4).",
+    "The US Department of Transportation estimates that 75% of urban traffic congestion occurs during peak hours (5)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "coordination_failure",
+      "description": "Inadequate communication and coordination between traffic signals can lead to congestion cascading.",
+      "evidence_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "information_asymmetry",
+      "description": "Traffic signals often rely on outdated or incomplete data, leading to inefficient signal timing and increased congestion.",
+      "evidence_indices": [
+        1,
+        4
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "feedback_loop",
+      "description": "The complex interactions between traffic signals, driver behavior, and road conditions create a feedback loop that can exacerbate congestion, making it difficult to predict and mitigate.",
+      "evidence_indices": [
+        0,
+        3,
+        5
+      ]
+    }
+  ],
+  "control_details": [
+    "The scenario is set in a fictional city with a population of 1 million and a road network of 5,000 miles.",
+    "The city's traffic management system is based on a centralized controller with real-time data from sensors and cameras."
+  ],
+  "source_notes": "Facts are grounded in real-world studies and data from the Texas A&M Transportation Institute, Federal Highway Administration, University of California, Berkeley, American Transportation Research Institute, and US Department of Transportation."
+}

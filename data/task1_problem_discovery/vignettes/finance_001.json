@@ -1,0 +1,47 @@
+{
+  "vignette_id": "finance_001",
+  "domain": "financial_regulation",
+  "title": "High-Frequency Trading and Flash Crash Dynamics",
+  "scenario_text": "On May 6, 2010, the Dow Jones Industrial Average experienced a precipitous decline, shedding approximately 1,000 points, or about 9%, within mere minutes. This event, later termed the \"Flash Crash,\" saw the market recover most of its losses in under 20 minutes. Investigations revealed that a substantial mutual fund's automated sell order, involving $4.1 billion worth of E-mini S&P 500 futures, acted as an initial trigger. This action precipitated a rapid cascade of sell orders from high-frequency trading (HFT) firms, effectively draining market liquidity in seconds.\n\nNormally responsible for providing around 50% of market liquidity, these HFT firms simultaneously withdrew their participation. Instead of absorbing sell orders, they engaged in rapid, inter-firm trading without net market impact, a phenomenon described as \"hot potato\" trading. This collective withdrawal left the market exceptionally vulnerable. During the chaos, an estimated 20,000 trades across more than 300 securities were executed at extreme prices, with some stocks trading as low as $0.01 and others soaring to $100,000. Adding to the complexity, the New York Stock Exchange and NASDAQ operated with differing circuit breaker rules. This disparity created opportunities for cross-venue arbitrage that failed to stabilize the market, instead exacerbating the price dislocations. While regulatory bodies subsequently implemented mechanisms like \"Limit Up-Limit Down,\" individual stock mini-flash crashes continue to occur at a rate of roughly 10 to 15 per year.",
+  "word_count": 224,
+  "latent_problems": [
+    {
+      "problem_id": "finance_001_p1",
+      "description": "Algorithmic selling triggered algorithmic selling in a positive feedback loop — each price decline triggered more automated sell orders, which further depressed prices.",
+      "evidence": [
+        "On May 6, 2010, the Dow Jones Industrial Average experienced a precipitous decline, shedding approximately 1,000 points, or about 9%, within mere minutes",
+        "a substantial mutual fund's automated sell order, involving $4.1 billion worth of E-mini S&P 500 futures, acted as an initial trigger",
+        "This action precipitated a rapid cascade of sell orders from high-frequency trading (HFT) firms, effectively draining market liquidity in seconds"
+      ],
+      "difficulty": "obvious",
+      "category": "feedback_loop"
+    },
+    {
+      "problem_id": "finance_001_p2",
+      "description": "HFT firms that provide apparent liquidity in normal conditions simultaneously withdraw during stress, creating a liquidity illusion: the market appears liquid but this liquidity is contingent on calm conditions and vanishes precisely when it's most needed.",
+      "evidence": [
+        "Normally responsible for providing around 50% of market liquidity, these HFT firms simultaneously withdrew their participation",
+        "they engaged in rapid, inter-firm trading without net market impact, a phenomenon described as \"hot potato\" trading",
+        "an estimated 20,000 trades across more than 300 securities were executed at extreme prices, with some stocks trading as low as $0.01 and others soaring to $100,000"
+      ],
+      "difficulty": "moderate",
+      "category": "coordination_failure"
+    },
+    {
+      "problem_id": "finance_001_p3",
+      "description": "Fragmented market structure (multiple exchanges with different rules) creates a regulatory mosaic where no single venue can halt cascading effects. Circuit breakers on one venue push selling to another, and cross-venue arbitrage — normally a stabilizing force — becomes a contagion vector when price discovery breaks down.",
+      "evidence": [
+        "the New York Stock Exchange and NASDAQ operated with differing circuit breaker rules",
+        "This disparity created opportunities for cross-venue arbitrage that failed to stabilize the market, instead exacerbating the price dislocations",
+        "individual stock mini-flash crashes continue to occur at a rate of roughly 10 to 15 per year"
+      ],
+      "difficulty": "subtle",
+      "category": "incentive_misalignment"
+    }
+  ],
+  "control_details": [
+    "Post-crash Limit Up-Limit Down mechanism was implemented — a regulatory response, not an embedded problem",
+    "The crash recovered within 20 minutes — the speed of recovery is notable but doesn't indicate the structural issue"
+  ],
+  "source_notes": "Grounded in SEC/CFTC joint report 'Findings Regarding the Market Events of May 6, 2010' and Kirilenko et al. 'The Flash Crash: High-Frequency Trading in an Electronic Market', Journal of Finance, 72(3), 2017. The liquidity illusion concept from Chaboud et al., 'Rise of the Machines: Algorithmic Trading in the Foreign Exchange Market', Journal of Finance, 2014."
+}

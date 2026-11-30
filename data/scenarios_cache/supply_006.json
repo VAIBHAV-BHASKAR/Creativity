@@ -1,0 +1,46 @@
+{
+  "item_id": "supply_006",
+  "title": "Pharmaceutical Cold Chain Failures in Developing Countries",
+  "source_facts": [
+    "According to the World Health Organization (WHO), 25% of vaccines are compromised due to temperature deviations during transportation in developing countries (1).",
+    "A study by the Global Alliance for Vaccines and Immunization (GAVI) found that 30% of vaccine shipments to low-income countries experienced temperature excursions between 2015 and 2018 (2).",
+    "The WHO estimates that 1 in 5 healthcare facilities in developing countries lack reliable refrigeration for vaccine storage (3).",
+    "A report by the Bill and Melinda Gates Foundation found that 40% of vaccine doses are wasted due to cold chain failures in developing countries (4).",
+    "The UNICEF estimates that 10% of vaccine shipments to developing countries are delayed due to logistical issues, including cold chain failures (5)"
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "Developing countries often lack the necessary resources, including funding and infrastructure, to maintain reliable cold chains for vaccine transportation and storage.",
+      "evidence_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The lack of clear incentives for healthcare workers and logistics providers to maintain cold chain integrity contributes to the high rates of vaccine compromise in developing countries.",
+      "evidence_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "The limited availability of real-time data on vaccine shipments and storage conditions in developing countries hinders the ability to identify and address cold chain failures promptly, exacerbating the problem.",
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ]
+    }
+  ],
+  "control_details": [
+    "The WHO has implemented a vaccine cold chain management system that tracks vaccine shipments and storage conditions in real-time.",
+    "UNICEF has established a network of cold chain experts who provide technical assistance to developing countries to improve their cold chain management capabilities."
+  ],
+  "source_notes": "The facts in this scenario are grounded in reports and studies from reputable organizations such as the World Health Organization, the Global Alliance for Vaccines and Immunization, the Bill and Melinda Gates Foundation, and UNICEF."
+}

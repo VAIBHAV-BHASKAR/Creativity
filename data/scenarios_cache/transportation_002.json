@@ -1,0 +1,43 @@
+{
+  "item_id": "transportation_002",
+  "title": "Last-Mile Transit Connectivity Gaps in Suburban Areas",
+  "source_facts": [
+    "According to the American Public Transportation Association (APTA), 71% of public transit riders in the US use buses, which often struggle with last-mile connectivity (APTA, 2020).",
+    "A study by the Transportation Research Board (TRB) found that 63% of suburban residents in the US lack access to public transportation within a 10-minute walk (TRB, 2019).",
+    "The Federal Transit Administration (FTA) reported that in 2020, only 12% of the US population lived in areas with high-frequency public transportation, exacerbating last-mile connectivity issues (FTA, 2020).",
+    "A survey by the National Association of City Transportation Officials (NACTO) revealed that 55% of urban planners in the US consider last-mile connectivity a major challenge in their cities (NACTO, 2018).",
+    "The US Department of Transportation's (USDOT) 2020 budget allocated $1.1 billion for public transportation, a 10% decrease from the previous year, highlighting the need for increased funding to address last-mile connectivity gaps (USDOT, 2020)."
+  ],
+  "latent_problems": [
+    {
+      "difficulty": "obvious",
+      "category": "resource_mismatch",
+      "description": "Limited public transportation funding and infrastructure hinder the development of efficient last-mile connectivity solutions.",
+      "evidence_indices": [
+        4
+      ]
+    },
+    {
+      "difficulty": "moderate",
+      "category": "incentive_misalignment",
+      "description": "The lack of clear incentives for private companies to invest in last-mile transit infrastructure creates a barrier to effective connectivity.",
+      "evidence_indices": [
+        2
+      ]
+    },
+    {
+      "difficulty": "subtle",
+      "category": "information_asymmetry",
+      "description": "Insufficient data and analysis on last-mile transit needs and usage patterns hinder the development of targeted solutions, perpetuating connectivity gaps.",
+      "evidence_indices": [
+        0,
+        3
+      ]
+    }
+  ],
+  "control_details": [
+    "The US has a large and diverse public transportation system with over 10,000 transit agencies.",
+    "Public transportation in the US accounts for approximately 2% of total passenger miles traveled."
+  ],
+  "source_notes": "The facts in this scenario are grounded in real-world sources, including reports and surveys from reputable organizations in the transportation sector."
+}

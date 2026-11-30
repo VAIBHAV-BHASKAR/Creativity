@@ -1,0 +1,92 @@
+{
+  "problem_id": "software_005",
+  "domain": "software_engineering_orgs",
+  "problem_statement": "**Problem Statement:**\n\nIn software engineering organizations, the reliability of Continuous Integration/Continuous Deployment (CI/CD) pipelines is compromised by cascading failures, resulting from inadequate resource allocation, misaligned incentives, and limited visibility into pipeline performance. Specifically, the structural challenge lies in the interplay between these factors, which creates a feedback loop: inadequate resource allocation exacerbates deployment failures, which in turn reinforce misaligned incentives and hinder visibility into pipeline performance. This self-reinforcing cycle perpetuates deployment failures, ultimately undermining the organization's ability to deliver software reliably and efficiently.",
+  "context": "This problem exemplifies resource_mismatch dynamics. The scenario is grounded in: The facts are grounded in real-world studies and surveys conducted by Puppet, CircleCI, GitLab, AWS, and GitHub....",
+  "gold_analogies": [
+    {
+      "analogy_id": "software_005_a1",
+      "source_domain": "healthcare_operations",
+      "source_description": "In healthcare operations, the reliability of treatment protocols is compromised by cascading failures, resulting from inadequate resource allocation, misaligned incentives, and limited visibility into treatment outcomes. This self-reinforcing cycle perpetuates treatment failures, ultimately undermining the organization's ability to deliver quality care.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "treatment protocols",
+          "target_element": "CI/CD pipelines",
+          "relationship_type": "functional_role",
+          "explanation": "Both treatment protocols and CI/CD pipelines serve as critical pathways for delivering quality care and software, respectively. Inadequate resource allocation and misaligned incentives can compromise the reliability of these pathways, leading to cascading failures."
+        },
+        {
+          "source_element": "inadequate resource allocation",
+          "target_element": "inadequate resource allocation",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, inadequate resource allocation can exacerbate failures, creating a self-reinforcing cycle."
+        },
+        {
+          "source_element": "limited visibility into treatment outcomes",
+          "target_element": "limited visibility into pipeline performance",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, limited visibility into outcomes can hinder the identification and mitigation of failures, perpetuating the self-reinforcing cycle."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from healthcare_operations to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_005_a2",
+      "source_domain": "urban_transportation",
+      "source_description": "In urban transportation systems, the reliability of public transit is compromised by cascading failures, resulting from inadequate resource allocation, misaligned incentives, and limited visibility into system performance. Specifically, the structural challenge lies in the interplay between these factors, which creates a feedback loop: inadequate resource allocation exacerbates service disruptions, which in turn reinforce misaligned incentives and hinder visibility into system performance.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "public transit services",
+          "target_element": "CI/CD pipelines",
+          "relationship_type": "functional_role",
+          "explanation": "Both public transit services and CI/CD pipelines serve as critical pathways for delivering essential services and software, respectively. Inadequate resource allocation and misaligned incentives can compromise the reliability of these pathways, leading to cascading failures."
+        },
+        {
+          "source_element": "service disruptions",
+          "target_element": "deployment failures",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, service disruptions and deployment failures can create a ripple effect, exacerbating the self-reinforcing cycle."
+        },
+        {
+          "source_element": "limited visibility into system performance",
+          "target_element": "limited visibility into pipeline performance",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, limited visibility into system performance can hinder the identification and mitigation of failures, perpetuating the self-reinforcing cycle."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from urban_transportation to software_engineering_orgs."
+    },
+    {
+      "analogy_id": "software_005_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "In ecological systems, the resilience of ecosystems is compromised by cascading failures, resulting from inadequate resource allocation, misaligned incentives, and limited visibility into ecosystem dynamics. Specifically, the structural challenge lies in the interplay between these factors, which creates a feedback loop: inadequate resource allocation exacerbates population declines, which in turn reinforce misaligned incentives and hinder visibility into ecosystem dynamics.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "ecosystem dynamics",
+          "target_element": "CI/CD pipeline performance",
+          "relationship_type": "functional_role",
+          "explanation": "Both ecosystem dynamics and CI/CD pipeline performance serve as critical pathways for maintaining the health and stability of ecosystems and software delivery, respectively. Inadequate resource allocation and misaligned incentives can compromise the resilience of these pathways, leading to cascading failures."
+        },
+        {
+          "source_element": "population declines",
+          "target_element": "deployment failures",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, population declines and deployment failures can create a ripple effect, exacerbating the self-reinforcing cycle."
+        },
+        {
+          "source_element": "limited visibility into ecosystem dynamics",
+          "target_element": "limited visibility into pipeline performance",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both domains, limited visibility into ecosystem dynamics and pipeline performance can hinder the identification and mitigation of failures, perpetuating the self-reinforcing cycle."
+        }
+      ],
+      "documented_source": "LLM-generated structural analogy",
+      "explanatory_power": "Transfers structural insights from ecology_evolutionary_biology to software_engineering_orgs."
+    }
+  ]
+}

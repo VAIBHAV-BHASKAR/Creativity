@@ -1,0 +1,105 @@
+{
+  "problem_id": "education_002",
+  "domain": "education_systems",
+  "problem_statement": "Atlanta Public Schools' performance management system tied principal evaluations, school funding, and teacher bonuses directly to year-over-year standardized test score gains, creating an incentive architecture where the rational response to impossible improvement targets was to manipulate the metric rather than improve the underlying learning. Between 2005 and 2013, educators at 44 of 100 schools systematically altered student answer sheets, while a culture of fear suppressed internal reporting by threatening whistleblowers with termination. Statistical signals of cheating — erasure rates exceeding 20 standard deviations above the state mean — were present for years but went undetected because the monitoring system was designed to celebrate score gains, not audit their plausibility.",
+  "context": "The No Child Left Behind Act (2001) required schools to demonstrate Adequate Yearly Progress (AYP) on standardized tests or face escalating sanctions including staff replacement. Atlanta Superintendent Beverly Hall intensified these stakes locally by creating a management system where schools that met targets received financial rewards and public recognition, while schools that failed faced reconstitution. This created a dual-pressure environment: federal sanctions for failing schools and local career consequences for individual educators. The cheating was concentrated in Title I schools serving predominantly low-income African American communities — the schools where the gap between current performance and required targets was largest, making honest improvement least feasible within the required timeline. The scandal ultimately resulted in RICO racketeering charges against 35 educators, with 11 convictions in 2015.",
+  "gold_analogies": [
+    {
+      "analogy_id": "education_002_a1",
+      "source_domain": "financial_regulation",
+      "source_description": "The Wells Fargo unauthorized accounts scandal (2012-2016). Wells Fargo's retail banking division imposed aggressive cross-selling quotas requiring employees to open eight accounts per customer ('Going for Gr-eight'). Branch managers tied employee evaluations, bonuses, and continued employment directly to meeting these quotas. Under this pressure, employees at approximately 5,300 branches opened over 3.5 million unauthorized deposit and credit card accounts without customer knowledge. The fraud was concentrated among lower-level employees with the least job security and fewest alternative employment options. Internal whistleblowers who reported the practice to the ethics hotline were terminated or demoted. Statistical anomalies — branches with account-opening rates far exceeding customer demand — were visible in internal data for years but were interpreted as evidence of successful sales culture rather than investigated as potential fraud.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Cross-selling quotas ('Going for Gr-eight') tying employee evaluations, bonuses, and continued employment to account-opening metrics",
+          "target_element": "Performance management system tying principal evaluations, school funding, and teacher bonuses directly to year-over-year CRCT score gains",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are high-stakes metric systems that couple career-critical outcomes (employment, income, recognition) to a single quantitative target, creating an incentive structure where the cost of failing to meet the target (termination, reconstitution) exceeds the cost of gaming it, making metric manipulation the individually rational response regardless of ethical considerations."
+        },
+        {
+          "source_element": "3.5 million unauthorized accounts opened without customer knowledge — fabricating the metric without delivering the underlying value (genuine customer relationships)",
+          "target_element": "Systematic alteration of student answer sheets — fabricating the metric without delivering the underlying value (genuine student learning)",
+          "relationship_type": "functional_role",
+          "explanation": "Both are metric fabrication rather than metric gaming: rather than finding ways to improve performance that happen to inflate the metric, participants directly manufactured the metric itself, creating a complete decoupling between the measured signal (account openings, test scores) and the underlying objective the metric was designed to capture (customer value, student achievement)."
+        },
+        {
+          "source_element": "Whistleblowers who reported unauthorized accounts to the ethics hotline were terminated or demoted, suppressing the information channel that would have revealed the fraud",
+          "target_element": "Teachers who raised concerns about cheating were threatened with termination or transferred, suppressing the information channel that would have revealed the manipulation",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both create an information suppression feedback loop where the people with the most direct knowledge of the fraud are the most vulnerable to retaliation, eliminating the detection mechanism that would normally constrain cheating. The hierarchy that benefits from inflated metrics has the authority to silence those who might report accurate information, creating a self-reinforcing system of manufactured ignorance."
+        },
+        {
+          "source_element": "Statistical anomalies (account-opening rates far exceeding customer demand) visible in internal data for years but interpreted as evidence of successful sales culture",
+          "target_element": "Erasure rates exceeding 20 standard deviations above the state mean visible in test data for years but interpreted as evidence of successful instruction",
+          "relationship_type": "information_asymmetry",
+          "explanation": "Both demonstrate a monitoring system designed to celebrate positive outcomes rather than audit their plausibility. The same data that would have revealed fraud was instead used to reward it: exceptional performance metrics triggered bonuses and recognition rather than investigation, because the monitoring architecture assumed good faith and lacked forensic auditing capability."
+        }
+      ],
+      "documented_source": "Wells Fargo unauthorized accounts from Independent Directors of the Board of Wells Fargo & Company (2017, 'Sales Practices Investigation Report'). Metric-driven fraud dynamics from Tayan (2019, 'The Wells Fargo Cross-Selling Scandal', Stanford Closer Look Series, Rock Center for Corporate Governance). Whistleblower retaliation from Cowley (2016, 'At Wells Fargo, Complaints About Fraudulent Accounts Since 2005', New York Times). High-stakes incentive and fraud relationship from Ordóñez et al. (2009, 'Goals Gone Wild: The Systematic Side Effects of Overprescribing Goal Setting', Academy of Management Perspectives).",
+      "explanatory_power": "Reframes the Atlanta cheating scandal as a financial fraud case structurally identical to Wells Fargo: both are organizations where high-stakes metric quotas, coupled with retaliation against whistleblowers and monitoring systems designed to celebrate rather than audit outcomes, produced systematic metric fabrication concentrated among the most vulnerable employees. The key transferable insight is that the problem is architectural, not moral — the same incentive structure produces the same fraud pattern in education and banking, suggesting that the solution must address the incentive architecture (decoupling career consequences from single-metric targets) rather than individual misconduct."
+    },
+    {
+      "analogy_id": "education_002_a2",
+      "source_domain": "healthcare_operations",
+      "source_description": "Hospital readmission penalties under the Affordable Care Act's Hospital Readmissions Reduction Program (HRRP). Beginning in 2012, CMS imposed financial penalties on hospitals with higher-than-expected 30-day readmission rates for specific conditions (heart failure, pneumonia, hip/knee replacement). Hospitals responded through multiple mechanisms: some improved discharge planning and follow-up care (genuine improvement), while others reclassified returning patients as 'observation status' rather than inpatient readmissions (metric gaming), or directed returning patients to emergency departments at other hospitals (cost shifting). Studies found that hospitals serving higher proportions of low-income patients were disproportionately penalized because their patient populations had fewer resources for post-discharge self-care, making readmissions more likely regardless of hospital quality.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Financial penalties tied to 30-day readmission rates creating incentives to reduce the metric rather than improve the underlying care quality",
+          "target_element": "Career consequences tied to year-over-year test score gains creating incentives to inflate the metric rather than improve the underlying student learning",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are Goodhart's Law failures where a metric intended to proxy for quality (readmission rate for care quality, test scores for learning) becomes the optimization target, and participants discover that gaming the metric is easier than improving the underlying quality, because the metric is more directly controllable than the complex, multi-causal outcome it represents."
+        },
+        {
+          "source_element": "Reclassifying returning patients as 'observation status' rather than inpatient readmissions — changing the label without changing the medical reality",
+          "target_element": "Altering student answer sheets to produce correct responses — changing the recorded answer without changing the student's actual knowledge",
+          "relationship_type": "functional_role",
+          "explanation": "Both are metric manipulation techniques that exploit the gap between the recorded signal and the underlying reality: the patient's return is medically identical whether classified as readmission or observation, and the student's knowledge is identical whether the answer sheet shows the correct or original response. The manipulation targets the recording system, not the underlying condition."
+        },
+        {
+          "source_element": "Hospitals serving higher proportions of low-income patients disproportionately penalized because their populations had fewer post-discharge resources, making readmissions more likely regardless of care quality",
+          "target_element": "Cheating concentrated in Title I schools serving predominantly low-income communities where the gap between current performance and required targets was largest",
+          "relationship_type": "structural_position",
+          "explanation": "Both demonstrate that high-stakes metric systems disproportionately pressure institutions serving disadvantaged populations, because these institutions face the largest gap between their starting performance and the required target, making honest improvement least feasible within the mandated timeline and metric manipulation most tempting as the only achievable path to compliance."
+        }
+      ],
+      "documented_source": "Hospital readmission penalties and gaming from Zuckerman et al. (2016, 'Readmissions, Observation, and the Hospital Readmissions Reduction Program', New England Journal of Medicine). Observation status reclassification from Feng et al. (2012, 'Sharp Drop in Hospital Readmissions', Health Affairs). Disproportionate impact on safety-net hospitals from Joynt & Jha (2013, 'Characteristics of Hospitals Receiving Penalties Under the Hospital Readmissions Reduction Program', JAMA). Goodhart's Law in healthcare from Muller (2018, 'The Tyranny of Metrics', Princeton University Press, Chapter 8).",
+      "explanatory_power": "Reframes the Atlanta cheating scandal as a healthcare metric gaming problem: both are systems where penalties tied to population-level outcome metrics disproportionately burden institutions serving disadvantaged populations and incentivize metric manipulation over genuine improvement. The key transferable insight is that when the gap between current performance and the mandated target exceeds what honest improvement can achieve within the required timeline, the system selects for gaming rather than improvement — and this selection pressure is strongest precisely where improvement is most needed, creating a perverse inverse relationship between regulatory pressure and genuine quality improvement."
+    },
+    {
+      "analogy_id": "education_002_a3",
+      "source_domain": "ecology_evolutionary_biology",
+      "source_description": "Batesian mimicry and signal degradation in predator-prey systems. In Batesian mimicry, palatable (non-toxic) prey species evolve to resemble unpalatable (toxic) model species, displaying the warning signals (bright coloration, patterning) that predators have learned to avoid. The mimic benefits by receiving the protection of the warning signal without bearing the metabolic cost of producing the actual toxin. However, as the proportion of mimics in the population increases relative to genuine models, predators begin encountering palatable prey despite avoiding warning-colored organisms, which erodes the learned avoidance response. Eventually, if mimics become too frequent, the warning signal loses its protective value entirely — predators learn that the signal is unreliable and begin attacking all organisms displaying it, harming both mimics and genuine models. The information value of the signal degrades as a function of the mimic-to-model ratio.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Unpalatable model species that bear the metabolic cost of producing toxins and display honest warning signals",
+          "target_element": "Schools that genuinely improved student learning and produced authentic test score gains through effective instruction",
+          "relationship_type": "structural_position",
+          "explanation": "Both are honest signal producers that invest real resources (metabolic cost of toxin production, instructional effort and pedagogical skill) to generate a signal (warning coloration, high test scores) that accurately represents the underlying quality (actual toxicity, actual student learning). Their investment in genuine quality is what gives the signal its initial credibility and value in the system."
+        },
+        {
+          "source_element": "Batesian mimics that display warning signals without producing the underlying toxin — receiving the signal's protective benefit at lower cost",
+          "target_element": "Cheating schools that produced high test scores through answer-sheet manipulation without delivering the underlying learning — receiving the signal's rewards (recognition, funding, bonuses) at lower cost",
+          "relationship_type": "functional_role",
+          "explanation": "Both are dishonest signal producers that mimic the output of genuine quality without the underlying substance. The mimic species displays the warning pattern without the toxin; the cheating school displays the score gains without the learning. Both receive the rewards associated with the signal (predator avoidance, superintendent awards) while bearing none of the costs required to make the signal honest."
+        },
+        {
+          "source_element": "Signal degradation as the mimic-to-model ratio increases — predators learn that warning coloration is unreliable and begin attacking all organisms displaying it",
+          "target_element": "Credibility degradation of test scores as cheating becomes widespread — policymakers, parents, and universities begin questioning whether high scores from any school represent genuine learning",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both exhibit frequency-dependent signal degradation: as dishonest signal producers become more common relative to honest ones, the signal's information value decreases for all observers. When enough schools cheat, the test score signal loses its ability to distinguish genuine learning from fabrication — harming honest schools whose legitimate gains are now treated with suspicion, just as honest warning-colored species are attacked when mimics are too frequent."
+        },
+        {
+          "source_element": "The evolutionary paradox that mimicry is individually advantageous but collectively destructive — each mimic benefits by free-riding on the signal's credibility, but their collective presence destroys the credibility they exploit",
+          "target_element": "The institutional paradox that cheating is individually rational but collectively destructive — each cheating school benefits from inflated scores, but widespread cheating destroys the assessment system's ability to measure learning",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are commons tragedies where individual exploitation of a shared informational resource (signal credibility, metric trustworthiness) depletes the resource for all participants. Each mimic or cheating school captures a private benefit (protection, rewards) while imposing a diffuse cost (signal degradation) on the entire population, creating a tragedy of the informational commons that the high-stakes incentive system is powerless to prevent because it rewards the very behavior that destroys the metric."
+        }
+      ],
+      "documented_source": "Batesian mimicry and signal reliability from Ruxton et al. (2004, 'Avoiding Attack: The Evolutionary Ecology of Crypsis, Warning Signals and Mimicry', Oxford University Press). Frequency-dependent signal degradation from Lindström et al. (1997, 'Batesian Mimicry in the Non-Toxic Butterfly Dismorphia: A Test of the Neophobia Explanation', Animal Behaviour). Signal honesty and cost of deception from Számadó (2011, 'The Cost of Honesty and the Fallacy of the Handicap Principle', Animal Behaviour). Evolutionary dynamics of mimicry frequency from Pfennig et al. (2001, 'Frequency-Dependent Batesian Mimicry', Nature).",
+      "explanatory_power": "Reframes the Atlanta cheating scandal as a Batesian mimicry crisis in an educational signaling system: cheating schools are mimics that display the signals of high performance (test score gains) without the underlying substance (actual learning), and their proliferation degrades the information value of test scores for the entire system — harming genuine high-performing schools whose legitimate gains are now questioned. The critical transferable insight is the evolutionary prediction that signal degradation is frequency-dependent: a few mimics can free-ride without consequence, but once the mimic-to-model ratio crosses a threshold, the signal collapses entirely. This predicts that the appropriate regulatory response is not punishing individual mimics but maintaining the signal's honesty through mechanisms that make mimicry costly — the educational equivalent of ensuring that test score gains cannot be produced without the underlying learning investment."
+    }
+  ],
+  "source_notes": "Grounded in Georgia Bureau of Investigation Special Report (2011, 'Atlanta Public Schools Investigation'). Georgia Governor's Special Investigation Commission Final Report (2011). Prosecution from Fulton County Superior Court, State v. Hall et al. (2015). Statistical detection from Jacob & Levitt (2003, 'Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating', Quarterly Journal of Economics). Incentive analysis from Nichols & Berliner (2007, 'Collateral Damage: How High-Stakes Testing Corrupts America's Schools', Harvard Education Press). Wells Fargo parallel from Ordóñez et al. (2009, 'Goals Gone Wild', Academy of Management Perspectives)."
+}

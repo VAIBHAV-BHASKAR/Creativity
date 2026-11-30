@@ -1,0 +1,105 @@
+{
+  "problem_id": "transportation_001",
+  "domain": "urban_transportation",
+  "problem_statement": "Urban highway expansion consistently fails to provide lasting congestion relief because of induced demand — additional road capacity generates new vehicle trips that fill the added lanes within a few years. The mechanism operates through multiple feedback channels: reduced travel times attract trips previously made at off-peak hours or by other modes, reduced perceived cost of driving attracts land development to newly accessible areas, and improved accessibility enables longer-distance commuting. The core structural challenge is that the system being optimized (traffic flow) responds endogenously to the intervention (capacity expansion), creating a negative feedback loop where the intervention undermines its own effectiveness. Standard traffic forecasting models fail to capture this because they treat trip generation as exogenous.",
+  "context": "This problem exemplifies a class of systems where supply creates its own demand through feedback mechanisms. It is one of the most robustly documented phenomena in transportation economics, with Duranton & Turner (2011) showing approximately unit elasticity of vehicle-kilometers traveled with respect to road capacity across US metropolitan areas. The challenge is not just building more roads but designing interventions that account for the endogenous behavioral response to infrastructure changes.",
+  "gold_analogies": [
+    {
+      "analogy_id": "transportation_001_a1",
+      "source_domain": "computer_science",
+      "source_description": "Jevons' Paradox in computing: improvements in computational efficiency (faster processors, more memory) consistently fail to reduce total resource consumption because efficiency gains enable new, more resource-intensive applications. Each generation of hardware that should have created surplus capacity instead enables applications (video streaming, AI training, real-time rendering) that consume all available resources, paralleling how road capacity enables trips that consume all available lanes.",
+      "distance": "near",
+      "structural_mappings": [
+        {
+          "source_element": "Hardware efficiency improvement (faster CPUs, more RAM)",
+          "target_element": "Highway capacity expansion (more lanes)",
+          "relationship_type": "functional_role",
+          "explanation": "Both represent supply-side interventions intended to relieve resource scarcity, but in both cases the intervention enables new demand that consumes the added capacity."
+        },
+        {
+          "source_element": "New applications enabled by hardware improvements (video, AI, gaming)",
+          "target_element": "New trips enabled by road expansion (development, mode shift, induced trips)",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, the added capacity does not sit idle — it enables qualitatively new uses that were previously prohibitively expensive, generating demand that did not exist before the expansion."
+        },
+        {
+          "source_element": "Software bloat: applications expanding to fill available resources",
+          "target_element": "Sprawl: land development expanding to fill accessible road network",
+          "relationship_type": "process_dynamic",
+          "explanation": "Both are manifestations of the same structural dynamic — when the cost of a resource drops (CPU cycles, travel time), producers (software developers, land developers) rationally consume more of it, filling the surplus."
+        },
+        {
+          "source_element": "Wirth's Law (software slows faster than hardware accelerates)",
+          "target_element": "Induced demand principle (traffic grows faster than or proportional to capacity expansion)",
+          "relationship_type": "causal_mechanism",
+          "explanation": "Both are empirical laws describing the counterintuitive outcome that supply expansion fails to create lasting surplus because demand responds endogenously."
+        }
+      ],
+      "documented_source": "The Jevons Paradox (1865) is the foundational statement of this dynamic: coal efficiency improvements increased total coal consumption. The computing manifestation is described as Wirth's Law (Wirth, 'A Plea for Lean Software', Computer, 1995) and discussed in the rebound effect literature (Sorrell, 2009, Energy Policy). The structural parallel to induced demand is explicitly noted in Alcott (2005, 'Jevons' paradox', Ecological Economics) as instances of the same underlying mechanism — supply-side efficiency improvements that increase total consumption through behavioral and market responses.",
+      "explanatory_power": "Clarifies that induced demand is not a transportation-specific anomaly but an instance of a general economic principle (Jevons Paradox / rebound effect). The computing parallel suggests that the solution is not on the supply side (more capacity) but on the demand side (pricing, rationing) or through architectural constraints that prevent demand expansion — analogous to how memory-managed languages constrain application resource use."
+    },
+    {
+      "analogy_id": "transportation_001_a2",
+      "source_domain": "medicine_antibiotic_resistance",
+      "source_description": "Antibiotic resistance operates through an analogous feedback loop: deploying antibiotics (the intervention) creates selective pressure that evolves resistant bacteria (the response), undermining the intervention's effectiveness. Overuse of broad-spectrum antibiotics accelerates resistance, paralleling how overbuilding roads accelerates induced demand. Both are cases where the target system adapts to the intervention in ways that defeat the intervention's purpose.",
+      "distance": "medium",
+      "structural_mappings": [
+        {
+          "source_element": "Antibiotic deployment as intervention against bacterial infection",
+          "target_element": "Highway expansion as intervention against traffic congestion",
+          "relationship_type": "functional_role",
+          "explanation": "Both are interventions deployed against a target problem, where the intervention itself triggers an adaptive response in the target system that degrades the intervention's efficacy over time."
+        },
+        {
+          "source_element": "Selective pressure on bacterial populations driving resistance evolution",
+          "target_element": "Reduced travel cost driving behavioral and land-use adaptation that generates new traffic",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, the intervention changes the environment in a way that selects for responses that counteract the intervention. Antibiotics select for resistant organisms; road expansion selects for land-use patterns and travel behaviors that generate traffic."
+        },
+        {
+          "source_element": "Antibiotic stewardship: using narrow-spectrum antibiotics and reserving broad-spectrum for critical cases",
+          "target_element": "Targeted capacity management: adding capacity only where induced demand effects are minimal, using demand management (pricing, transit) as the primary intervention",
+          "relationship_type": "structural_position",
+          "explanation": "Both represent a shift from blunt, broad interventions to precise, targeted ones — the recognition that the intervention itself has systemic costs that must be managed."
+        }
+      ],
+      "documented_source": "The structural parallel between antibiotic resistance and induced demand as instances of adaptive systems undermining interventions is a novel but rigorously grounded mapping. Both are examples of what Meadows (1999, 'Leverage Points') calls 'policy resistance' — systems pushing back against interventions through compensating feedback loops. The analogy is structurally valid because both systems exhibit: (1) intervention-response feedback, (2) adaptation that degrades intervention efficacy, (3) temporal delay masking the feedback (initial success followed by gradual reversal), (4) the correct solution being demand-side management rather than supply-side escalation.",
+      "explanatory_power": "Reframes induced demand as an adaptive resistance phenomenon rather than a simple capacity problem. The antibiotic stewardship parallel suggests that road expansion should be treated like a powerful drug — used sparingly, targeted to specific conditions, and always paired with demand-side interventions (congestion pricing, transit investment) — rather than deployed as a default response to congestion."
+    },
+    {
+      "analogy_id": "transportation_001_a3",
+      "source_domain": "thermodynamics",
+      "source_description": "Le Chatelier's Principle in chemical equilibrium: when an external change is imposed on a system at equilibrium, the system adjusts to partially counteract the imposed change and reach a new equilibrium. If pressure is increased on a gas-phase reaction, the equilibrium shifts toward the side with fewer gas molecules, partially counteracting the pressure increase. The system never fully undoes the change, but it systematically resists it.",
+      "distance": "far",
+      "structural_mappings": [
+        {
+          "source_element": "Chemical system at equilibrium",
+          "target_element": "Transportation network at traffic equilibrium (Wardrop equilibrium)",
+          "relationship_type": "structural_position",
+          "explanation": "Both are systems in a stable equilibrium state where the distribution of entities (molecules across reaction products / travelers across routes) has settled into a configuration determined by relative costs and constraints."
+        },
+        {
+          "source_element": "External perturbation (change in pressure, temperature, or concentration)",
+          "target_element": "Road capacity expansion as external perturbation to traffic equilibrium",
+          "relationship_type": "functional_role",
+          "explanation": "Both represent an exogenous change to a system parameter intended to shift the equilibrium in a desired direction."
+        },
+        {
+          "source_element": "System shifting to partially counteract the imposed change (Le Chatelier response)",
+          "target_element": "Induced demand partially counteracting the congestion relief from capacity expansion",
+          "relationship_type": "causal_mechanism",
+          "explanation": "In both systems, the equilibrium responds to the perturbation by shifting in a direction that partially offsets the imposed change. The system does not return fully to the original state (some congestion relief persists) but the net effect is much smaller than the perturbation would predict in a non-adaptive system."
+        },
+        {
+          "source_element": "The magnitude of the Le Chatelier response depends on the number of degrees of freedom available to the system",
+          "target_element": "The magnitude of induced demand depends on the number of response channels available (mode shift, time shift, destination shift, trip generation, land use change)",
+          "relationship_type": "process_dynamic",
+          "explanation": "In thermodynamics, systems with more degrees of freedom can more fully counteract perturbations. In transportation, regions with more response channels (latent demand, developable land, alternative modes to shift from) will show stronger induced demand effects."
+        }
+      ],
+      "documented_source": "The Le Chatelier Principle as a framework for understanding induced demand in transportation is a structurally novel far-transfer mapping. The formal validity of this analogy rests on the mathematical parallel between Le Chatelier's Principle (Samuelson, 1947, formalized it for economic systems in 'Foundations of Economic Analysis') and the concept of Wardrop equilibrium in traffic assignment (Wardrop, 1952). Samuelson explicitly showed that Le Chatelier's Principle applies to economic systems: when a constraint is relaxed (road capacity expanded), the equilibrium adjustment in an economic system with multiple behavioral margins will be larger than in a system with fixed behavioral responses — which is precisely why traditional models underpredict induced demand.",
+      "explanatory_power": "Provides a precise formal framework for understanding why induced demand partially but never fully consumes added capacity, and why the magnitude of induced demand depends on how many behavioral response channels are available. The degrees-of-freedom insight suggests that induced demand will be strongest in regions with the most responsive land-use markets and travel behavior flexibility."
+    }
+  ],
+  "source_notes": "The induced demand phenomenon is one of the most robustly documented findings in transportation economics (Duranton & Turner, AER 2011; Hymel et al., Journal of Urban Economics, 2010; Noland, Transportation Research A, 2001). The Jevons Paradox / rebound effect parallel is explicitly discussed in the transportation literature (Alcott, 2005). The antibiotic resistance analogy is a novel mapping grounded in systems dynamics (Meadows, 1999). The Le Chatelier analogy builds on Samuelson's (1947) formal extension of the principle to economic systems."
+}
